@@ -3926,7 +3926,7 @@ export const blogPosts: BlogPost[] = [
     description: "Ideas de tatuajes temporales para fiestas en México por tipo de evento: boda, XV años, baby shower y posada, con cuidados de piel y cómo cotizar.",
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-28",
     intro:
       "Un tatuaje temporal con las iniciales de los novios, el nombre de la festejada o el motivo de la fiesta es un detalle que el invitado se lleva puesto el resto del evento. Aquí encuentras tatuajes temporales para fiestas en México ordenados por tipo de evento: boda, despedida, XV años, primera comunión, bautizo, baby shower, cumpleaños, graduación, posada y evento de empresa, con cuidados de piel y lo que necesitamos para cotizar. Si buscas la versión para marcas, revisa nuestra guía de [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos).",
     sections: [
@@ -3934,7 +3934,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Tatuajes temporales para fiestas en México: qué tipo conviene",
         body: [
           "Para una fiesta en México conviene elegir tatuajes temporales de calcomanía con un diseño pensado para el evento: nombre, fecha, motivo o paleta de la celebración. Se aplican en el momento, se lucen durante la fiesta y salen en las fotos. Así el detalle se ve planeado y no genérico.",
-          "En tiendas y marketplaces suelen aparecer como un producto genérico para cumpleaños o despedidas. Nosotros los trabajamos por evento: nos cuentas la ocasión y adaptamos el diseño. Si es para una boda, combínalos con tus [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados) para que todo siga una misma línea.",
+          "Nosotros los trabajamos por evento: nos cuentas la ocasión y adaptamos el diseño.",
         ],
       },
       {
@@ -3957,6 +3957,20 @@ export const blogPosts: BlogPost[] = [
             ["Evento corporativo", "Logo y nombre del evento", "En el registro o en el kit de bienvenida"],
           ],
         },
+      },
+      {
+        heading: "Tatuajes temporales para boda: iniciales, fecha y paleta",
+        body: [
+          "En una boda, los tatuajes temporales pueden llevar las iniciales de los novios, su nombre o la fecha, adaptados a la paleta de la celebración. Si ya tienes decoración definida, mándanos una foto o una referencia y adaptamos el diseño para que el recuerdo se vea parte de ese día.",
+          "Si estás reuniendo los recuerdos de la celebración, revisa las ideas de [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados) y de [detalles de mesa de boda](/blog/detalles-de-mesa-boda-personalizados). Si te acompaña una organizadora, compártele la [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
+        ],
+      },
+      {
+        heading: "Tatuajes temporales para XV años y celebraciones familiares",
+        body: [
+          "Para XV años, primera comunión, bautizo, baby shower, cumpleaños o graduación, el diseño parte de lo que distingue a cada celebración: el nombre de la persona festejada, la fecha, el motivo o la temática. Así el recuerdo que se llevan tus invitados habla de esa persona y de ese día en particular.",
+          "Si en la fiesta también habrá [dulceros personalizados](/productos/dulceros-personalizados), su personalización incluye el nombre y la temática, así que los dos detalles pueden compartir la misma idea.",
+        ],
       },
       {
         heading: "¿Cómo se usan los tatuajes temporales durante la fiesta?",
@@ -3984,63 +3998,39 @@ export const blogPosts: BlogPost[] = [
         heading: "Calcomanía o henna negra: cuál elegir para una fiesta",
         body: [
           "Para una fiesta con invitados, elige tatuajes de calcomanía. La FDA indica que la henna negra puede llevar tinte para el cabello u otros colorantes para que dure más, y que no ha aprobado la henna ni el tinte para el cabello para uso en la piel. Evita la henna negra de un puesto improvisado.",
-          "Si alguien te ofrece henna para tu fiesta, pregunta qué lleva antes de aplicarla en la piel de tus invitados. Un tatuaje de calcomanía con diseño propio, además, te deja controlar cómo se ve cada pieza porque lo apruebas antes en una prueba digital.",
+          "Si alguien te ofrece henna para tu fiesta, pregunta qué lleva antes de aplicarla en la piel de tus invitados.",
         ],
       },
       {
         heading: "Tatuajes temporales para planners y eventos de empresa",
         body: [
           "Si organizas bodas o eventos, trabajamos por evento: te mandamos una prueba digital antes de producir y hablas directo con nosotros por WhatsApp. La cantidad la defines según el número de invitados. Sirve para wedding planners, event planners y empresas que organizan posadas, aniversarios o lanzamientos.",
-          "Cuando el evento ya tiene paleta de colores, invitación o decoración, mándanos una foto o una referencia y adaptamos el diseño a esa línea. En un evento de empresa, el tatuaje puede llevar el logo y el nombre del evento y entregarse en el registro. Para ver cómo funciona la aprobación, revisa la guía de [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
+          "En un evento de empresa, el tatuaje puede llevar el logo y el nombre del evento y entregarse en el registro. Para ver cómo funciona la aprobación, revisa la guía de [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners). Si preparas el convivio de diciembre, mira también los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados).",
         ],
       },
       {
         heading: "Qué necesitamos para cotizar tatuajes temporales para tu fiesta",
         body: [
-          "Necesitamos el diseño, nombre o frase que quieres, o una referencia del tema si aún no tienes diseño, el tamaño aproximado y la cantidad según el número de invitados. Con eso te preparamos la cotización y, antes de producir, te mandamos una prueba digital para que apruebes cómo se verá.",
-          "Producimos en Guadalajara y enviamos a cualquier parte de México, así que puedes cotizar sin importar dónde sea la celebración. Escríbenos con la fecha de tu evento y te confirmamos los tiempos. Los tatuajes temporales se cotizan por WhatsApp y no tienen un precio publicado. Entra a la página de [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados) para empezar tu cotización.",
+          "Necesitamos el diseño, nombre o frase que quieres, o una referencia del tema si aún no tienes diseño, el tamaño aproximado y la cantidad según el número de invitados. Con esos datos te preparamos la cotización de tu celebración por WhatsApp.",
+          "Entra a la página de [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados) para empezar.",
         ],
       },
       {
         heading: "Cómo combinarlos con el resto de tu papelería",
         body: [
           "Si ya personalizas invitaciones, menú de boda o stickers para la celebración, usa el mismo diseño o la misma paleta de colores en los tatuajes temporales. Así se sienten parte del mismo festejo y no un producto aparte. Cuéntanos qué otras piezas tienes en proceso para alinear el diseño.",
-          "Si además quieres un detalle que se pueda pegar y guardar, mira nuestros [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Para más ideas, revisa el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y los [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas). Con el mismo diseño en todo, tu evento se ve completo y cuidado.",
+          "Si además quieres un detalle que se pueda pegar y guardar, mira nuestros [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Para más ideas, revisa cómo pedir [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos), el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y los [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["tatuajes-temporales-personalizados-para-eventos", "cuanto-duran-los-tatuajes-temporales-y-como-quitarlos", "souvenirs-de-boda-personalizados", "stickers-para-bodas-eventos-y-fiestas", "menu-de-boda-personalizado", "prueba-digital-pedido-evento-planners"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "dulceros-personalizados"],
+    relatedBlogSlugs: ["tatuajes-temporales-personalizados-para-eventos", "cuanto-duran-los-tatuajes-temporales-y-como-quitarlos", "souvenirs-de-boda-personalizados", "detalles-de-mesa-boda-personalizados", "stickers-para-bodas-eventos-y-fiestas", "menu-de-boda-personalizado", "como-pedir-invitaciones-personalizadas-para-eventos", "prueba-digital-pedido-evento-planners"],
     serviceLink: { href: "/productos/tatuajes-temporales-personalizados", label: "Ver tatuajes temporales personalizados" },
     quoteMessage: "Hola, me interesa cotizar tatuajes temporales para una boda, evento o fiesta.",
     faq: [
       {
-        q: "¿Cuánto duran los tatuajes temporales?",
-        a: "Según la FDA, los tatuajes temporales de calcomanía se van en horas o días, y los de henna pueden durar hasta 3 o 4 semanas. La duración depende del tipo de producto y de la piel de cada persona.",
-      },
-      {
-        q: "¿Son seguros los tatuajes temporales para una fiesta?",
-        a: "La FDA advierte que las tintas o colorantes pueden irritar la piel y causar erupciones, así que conviene probar en una zona pequeña antes del evento. No encontramos una norma mexicana específica para tatuajes temporales.",
-      },
-      {
         q: "¿Con cuánta anticipación debo pedirlos?",
-        a: "Depende de tu diseño y de la fecha del evento. Escríbenos por WhatsApp con la fecha y te confirmamos los tiempos. Antes de producir te mandamos una prueba digital para que la apruebes.",
-      },
-      {
-        q: "¿Pueden llevar el nombre y la fecha de mi boda?",
-        a: "Sí. Puedes pedir las iniciales de los novios, el nombre o la fecha, y adaptamos el diseño a la paleta de tu boda. Antes de producir te mandamos una prueba digital para que apruebes cómo se verá.",
-      },
-      {
-        q: "¿Sirven para fiestas infantiles?",
-        a: "Sí, se pueden usar como actividad en una fiesta infantil, con personajes o diseños del tema. Haz antes la prueba en una zona pequeña, sobre todo si algún niño tiene piel sensible.",
-      },
-      {
-        q: "¿Es buena idea usar henna negra en una fiesta?",
-        a: "La FDA indica que la henna negra puede llevar tinte para el cabello u otros colorantes para que dure más, y que no ha aprobado la henna ni el tinte para el cabello para uso en la piel. Para una fiesta conviene elegir tatuajes de calcomanía.",
-      },
-      {
-        q: "¿Qué necesito para cotizar mis tatuajes temporales?",
-        a: "El diseño, nombre o frase (o una referencia del tema), el tamaño aproximado y la cantidad según el número de invitados.",
+        a: "Depende de tu diseño y de la fecha del evento. Escríbenos por WhatsApp con la fecha y te confirmamos los tiempos.",
       },
       {
         q: "¿Cuánto cuestan los tatuajes temporales?",
@@ -4048,7 +4038,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Envían a todo México?",
-        a: "Sí. Producimos en Guadalajara y enviamos a cualquier parte de México.",
+        a: "Sí. Producimos en Guadalajara y enviamos a cualquier parte de México, así que puedes cotizar sin importar dónde sea la celebración.",
+      },
+      {
+        q: "¿Sirven para fiestas infantiles?",
+        a: "Sí, se pueden usar como actividad en una fiesta infantil, con personajes o diseños del tema.",
       },
     ],
     sources: [
