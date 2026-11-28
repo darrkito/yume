@@ -7945,73 +7945,94 @@ export const blogPosts: BlogPost[] = [
     slug: "resenas-google-dentistas-consultorios",
     title: "Reseñas de Google para dentistas: cómo pedirlas bien",
     description:
-      "Cómo pedir reseñas de Google en tu consultorio dental sin incentivos, sin presión y sin datos clínicos: cuándo, con qué guion y cómo responder.",
+      "Reseñas de Google para dentistas: cómo pedirlas sin incentivos ni presión en tu consultorio, con ejemplos de invitación y cómo responderlas.",
     category: "Guías",
     publishedAt: "2026-11-13",
+    modifiedAt: "2026-11-28",
     intro:
-      "Pedir reseñas de Google en un consultorio dental no se parece a pedirlas en una cafetería: aquí la confianza y la privacidad del paciente van primero. Esta guía te explica qué sí puedes hacer, qué no, cuándo ofrecer la placa en recepción y cómo responder sin revelar datos de nadie.",
+      "Pedir reseñas de Google en un consultorio dental no se parece a pedirlas en una cafetería: aquí la confianza y la privacidad del paciente van primero. Esta guía te explica qué sí puedes hacer, qué no, cómo redactar una invitación neutral, cuándo ofrecer la placa en recepción y cómo responder sin revelar datos de nadie.",
     sections: [
       {
-        heading: "Cómo pedir reseñas de Google a tus pacientes sin romper las reglas",
+        heading: "Cómo pedir reseñas de Google para dentistas sin romper las reglas",
         body: [
-          "Puedes pedir reseñas de Google a tus pacientes siempre que sean auténticas, sin incentivos y sin dictar lo que deben decir. Invita a todos por igual, no ofrezcas descuentos ni regalos y no presiones en el consultorio. La invitación es una puerta abierta, no una tarea que el paciente debe cumplir.",
+          "Pide reseñas de Google a tus pacientes con una invitación neutral, igual para todos, que no condicione nada ni indique qué calificación poner. Google pide que cada contribución refleje una experiencia genuina, así que tu papel es abrir la puerta y dejar que cada persona decida si opina y qué cuenta.",
+          "No filtres a tus pacientes según su satisfacción: preguntar primero cómo les fue y compartir el enlace solo con quien contesta bien es pedir opiniones positivas de forma selectiva, algo que Google no permite. Quien tiene una queja recibe la misma invitación que quien salió contento.",
           "Antes de pedir nada, revisa que tu perfil esté completo. Aquí tienes cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas) y dejarlo listo para recibir opiniones.",
         ],
       },
       {
         heading: "Qué nunca debes ofrecer ni pedir a un paciente",
         body: [
-          "Google prohíbe dar pagos, descuentos o servicios gratis a cambio de una reseña, y también a cambio de cambiar o retirar una negativa. Tampoco permite pedir reseñas solo a pacientes contentos ni pedir contenido concreto, como mencionar a una persona del equipo. El contenido obtenido con incentivo se elimina.",
-          "Google tampoco permite ponerle cuotas de reseñas al personal. Si alguien del equipo hace la invitación, que sea igual para todos los pacientes, sin metas ni premios, y sin desalentar a quien quiera dejar una crítica.",
+          "No ofrezcas pagos, descuentos, artículos ni servicios gratuitos a cambio de una opinión: la política de Google Maps prohíbe esos incentivos a los comercios. En un consultorio, eso significa no condicionar una limpieza, un descuento ni un regalo a una reseña.",
+          "Para revisar casos que van más allá del consultorio, aquí tienes explicadas las [políticas para pedir reseñas](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
+        ],
+      },
+      {
+        heading: "Ejemplos de invitación neutral para tus pacientes",
+        body: [
+          "Una invitación neutral pide la opinión sin sugerir calificación, contenido ni recompensa. Puede ser una frase en recepción, un texto impreso que el paciente se lleva o un mensaje que le envías, siempre sin exigir que conteste en ese momento. Usa el mismo texto con todos y adapta solo el saludo.",
+          "Para decir en recepción: «Si quieres, puedes dejar tu opinión sobre la atención; acerca tu celular a la placa».",
+          "Para entregar impreso: «Tu opinión sobre tu experiencia en el consultorio es bienvenida. Si quieres, puedes dejarla en Google cuando te acomode, desde este código».",
+          "Para enviar por mensaje: «Hola, te compartimos el enlace por si quieres contar en Google cómo fue tu experiencia con nosotros. Tú decides si lo haces y cuándo».",
         ],
       },
       {
         heading: "Cuándo y cómo ofrecer la placa NFC en recepción",
         body: [
-          "Ofrece la placa al despedirte, como una invitación discreta, sin insistir y sin guion fijo. Déjala a la vista en recepción para que el paciente la acerque a su celular cuando quiera. Google no permite presionar a nadie para reseñar mientras está en el local, así que si no la usa, no pasa nada.",
-          "Un guion corto y neutral puede ser: «Si quieres, puedes dejar tu opinión sobre la atención; acerca tu celular a la placa». Dilo igual a todos los pacientes.",
-          "La [placa NFC para reseñas](/productos/placa-resena-google-nfc) de Yume se entrega ya programada con el enlace de reseñas de tu consultorio y con el QR de respaldo impreso. Se compra desde 1 pieza, con pago único, sin suscripción ni app. También hay un stand de pie que no se pega. Para ver cómo encaja en tu giro, revisa la [placa de reseñas para consultorios](/blog/placa-resenas-google-para-consultorios).",
+          "Puedes ofrecer la placa al despedirte, como una invitación sin insistencia, y dejarla a la vista en recepción para quien quiera acercar su celular. La política de Google veta exigir o presionar a los clientes para que opinen o califiquen mientras están en las instalaciones, así que si alguien no la usa, no pasa nada.",
+          "La [placa NFC para reseñas](/productos/placa-resena-google-nfc) de Yume se entrega ya programada con el enlace de reseñas de tu consultorio y con el QR de respaldo impreso. Se compra desde 1 pieza, con pago único, sin suscripción ni app.",
+          "Si prefieres no pegar nada, también hay un [stand de reseñas](/productos/stand-resena-google-nfc) que se coloca de pie. Para ver cómo encaja en tu giro, revisa la [placa de reseñas para consultorios](/blog/placa-resenas-google-para-consultorios), y si tienes dudas sobre los celulares, consulta cómo funciona el [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
         ],
       },
       {
         heading: "Qué pedir en la reseña: experiencia, no datos clínicos",
         body: [
-          "Invita al paciente a contar su experiencia: trato, puntualidad y claridad de las explicaciones. No sugieras textos sobre diagnósticos ni resultados de tratamientos. Google prohíbe compartir información personal o médica sin consentimiento y considera desinformación el contenido de salud engañoso, además de que no puedes prometer resultados clínicos.",
-          "Evita pedir que mencionen a una persona del equipo o un tratamiento específico. Si un paciente decide escribir sobre su caso, es decisión suya, pero tu invitación no debe llevarlo ahí.",
+          "Invita al paciente a contar su experiencia con sus palabras, sin dictarle texto ni temas obligatorios. La política de Google tampoco admite que los comercios requieran a su personal pedir opiniones con contenido específico, así que tu invitación puede quedarse en una pregunta abierta y dejar lo demás en manos de quien escribe.",
+          "Una pregunta como «¿Cómo fue tu experiencia en el consultorio?» no lleva a hablar de diagnósticos ni de tratamientos. Por prudencia, no sugieras datos clínicos: si un paciente decide escribir sobre su caso, es decisión suya, pero tu invitación no debe llevarlo ahí.",
         ],
       },
       {
         heading: "Cómo responder una reseña sin revelar que es tu paciente",
         body: [
-          "Responde con agradecimiento y sin confirmar que la persona fue paciente ni mencionar su tratamiento. Por prudencia, tu respuesta es pública y la privacidad del paciente va primero. Invita a continuar la conversación por un canal privado, como el teléfono del consultorio, y responde tanto las positivas como las negativas.",
-          "No repitas en tu respuesta nombre, motivo de consulta ni fecha de cita. Un mensaje como «Gracias por tu comentario, nos importa tu opinión. Escríbenos al consultorio para atenderte personalmente» no confirma nada sobre nadie.",
+          "Responde con agradecimiento, sin confirmar que la persona fue paciente y sin mencionar tratamientos, motivo de consulta ni fecha de cita. Es un criterio de prudencia, no una cita legal: tu respuesta es pública y la privacidad va primero. Para atender el caso, invita a continuar por un canal privado.",
+          "Ante una opinión positiva puedes escribir: «Gracias por tomarte el tiempo de compartir tu comentario. Lo leemos con mucho gusto».",
+          "Ante una crítica: «Gracias por tu comentario, nos importa tu opinión. Escríbenos al consultorio para atenderte personalmente». Ninguno de los dos mensajes confirma nada sobre nadie.",
+          "Tampoco repitas nombres ni otros detalles personales que aparezcan en la reseña, aunque los haya escrito la propia persona.",
+        ],
+      },
+      {
+        heading: "Qué pasa después de responder una reseña",
+        body: [
+          "Google revisa cada respuesta del negocio antes de publicarla. La revisión suele tardar unos 10 minutos, aunque puede extenderse hasta 30 días, y si el texto no se aprueba, Google pide editarlo. Así que enviar una respuesta no significa que ya esté visible para tus pacientes ni para quien consulta tu perfil.",
+          "Una vez publicada, el cliente recibe una notificación y puede cambiar su opinión. Cuando lo hace, la fecha de la reseña se actualiza. Escribe cada respuesta pensando en que esa persona la va a leer y en que cualquiera que visite tu perfil también puede verla.",
         ],
       },
       {
         heading: "Por qué la confianza del paciente pesa más que las estrellas",
         body: [
-          "En un consultorio, la reseña sirve para que otra persona decida si confiar en ti, y eso depende de que sea honesta. Por eso conviene pedirla a todos, aceptar las críticas y no filtrar. Una calificación perfecta lograda con trampas puede costarte reseñas eliminadas y la confianza de tus pacientes.",
-          "Si quieres convertirlo en hábito, compara la [placa NFC y el QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas) y revisa cómo [conseguir más reseñas con NFC](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
+          "En un consultorio, una reseña ayuda a otra persona a decidir si confiar en ti, y eso depende de que sea honesta. Google no permite desalentar ni prohibir las opiniones negativas, así que acepta las críticas como parte del perfil y contéstalas con la misma cortesía que los elogios.",
+          "Si quieres convertir la invitación en hábito, compara la [placa NFC y el QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas) y revisa cómo [conseguir más reseñas con NFC](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
         ],
       },
     ],
     relatedProductSlugs: ["placa-resena-google-nfc", "stand-resena-google-nfc"],
-    relatedBlogSlugs: ["placa-resenas-google-para-consultorios", "como-conseguir-mas-resenas-de-google-nfc-qr", "como-configurar-perfil-de-google-y-pedir-resenas", "placa-nfc-vs-codigo-qr-impreso-resenas"],
+    relatedBlogSlugs: ["placa-resenas-google-para-consultorios", "que-si-y-que-no-pedir-resenas-google-politicas", "como-conseguir-mas-resenas-de-google-nfc-qr", "como-configurar-perfil-de-google-y-pedir-resenas", "placa-nfc-vs-codigo-qr-impreso-resenas"],
     sources: [
-      { label: "Google: políticas de contenido de las contribuciones (reseñas)", url: "https://support.google.com/contributionpolicy/answer/7400114?hl=es" },
+      { label: "Google: políticas de contenido de las contribuciones (reseñas)", url: "https://support.google.com/contributionpolicy/answer/7400114?hl=es-419" },
+      { label: "Ayuda de Perfil de Negocio de Google: respuestas a las opiniones", url: "https://support.google.com/business/answer/3474050?hl=es-419" },
     ],
     faq: [
       {
-        q: "¿Puedo dar un descuento a quien deje una reseña?",
-        a: "No. Google prohíbe ofrecer pagos, descuentos o bienes y servicios gratis a cambio de una reseña, y el contenido publicado por un incentivo se elimina.",
+        q: "¿Puedo pagar por reseñas para mi consultorio?",
+        a: "No. Google prohíbe las opiniones pagadas, tanto en dinero como en especie.",
       },
       {
-        q: "¿Puedo pedir la reseña solo a los pacientes que salieron contentos?",
-        a: "No. Google no permite desalentar las reseñas negativas ni pedir reseñas positivas solo a los clientes contentos. Se invita a todos por igual.",
+        q: "¿Puedo ponerle a mi equipo una meta de reseñas?",
+        a: "No. La política de Google menciona entre las prácticas no permitidas exigir al personal que consiga cierta cantidad de opiniones, así que nadie en recepción ni en consulta debe tener una cuota.",
       },
       {
-        q: "¿Qué le sugiero al paciente que escriba?",
-        a: "Nada concreto. Google no permite pedir contenido específico y prohíbe compartir información médica de alguien sin su consentimiento. Puedes invitarlo a hablar de su experiencia, sin guion.",
+        q: "¿Puedo pedir que mencionen a la doctora o al doctor por su nombre?",
+        a: "No lo pidas. Sugerir un nombre es dictar parte del contenido. Deja que cada paciente elija a quién menciona, si es que quiere mencionar a alguien.",
       },
       {
         q: "¿La placa NFC garantiza más reseñas?",

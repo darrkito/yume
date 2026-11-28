@@ -7451,73 +7451,94 @@ export const blogPostsEn: BlogPost[] = [
     slug: "google-reviews-for-dentists-how-to-ask",
     title: "Google Reviews for Dentists: How to Ask the Right Way",
     description:
-      "How to ask for Google reviews at your dental practice with no incentives, no pressure and no clinical details: when, what to say and how to reply.",
+      "Google reviews for dentists: how to ask with no incentives or pressure at your practice, with sample invitations and how to reply to reviews.",
     category: "Guides",
     publishedAt: "2026-11-13",
+    modifiedAt: "2026-11-28",
     intro:
-      "Asking for Google reviews at a dental practice is not like asking in a cafe: patient trust and privacy come first. This guide explains what you can do, what you cannot, when to offer the plate at reception and how to reply without revealing anyone's details.",
+      "Asking for Google reviews at a dental practice is not like asking in a cafe: patient trust and privacy come first. This guide explains what you can do, what you cannot, how to word a neutral invitation, when to offer the plate at reception and how to reply without revealing anyone's details.",
     sections: [
       {
-        heading: "How to ask patients for Google reviews without breaking the rules",
+        heading: "How to get Google reviews for dentists without breaking the rules",
         body: [
-          "You can ask your patients for Google reviews as long as they are genuine, free of incentives and not scripted. Invite everyone equally, do not offer discounts or gifts, and do not pressure anyone in the office. The invitation is an open door, not a task the patient has to complete.",
+          "Ask your patients for Google reviews with a neutral invitation, the same for everyone, that sets no conditions and does not suggest a rating. Google requires every contribution to reflect a genuine experience, so your role is to open the door and let each person decide whether to review and what to share.",
+          "Do not screen patients by how satisfied they are: asking first how it went and sharing the link only with those who answer well is selectively asking for positive reviews, which Google does not allow. A patient with a complaint gets the same invitation as one who left happy.",
           "Before asking, make sure your profile is complete. Here is how to [set up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews) so it is ready to receive reviews.",
         ],
       },
       {
         heading: "What you should never offer or ask a patient",
         body: [
-          "Google prohibits payments, discounts or free services in exchange for a review, and also in exchange for changing or removing a negative one. It also does not allow asking only happy patients, or requesting specific content such as naming a team member. Content obtained with an incentive is removed.",
-          "Google also does not allow review quotas for staff. If someone on your team makes the invitation, it should be the same for every patient, with no targets or prizes, and without discouraging anyone who wants to leave criticism.",
+          "Do not offer payments, discounts, free items or free services in exchange for a review: the Google Maps policy prohibits businesses from using those incentives. At a dental practice, that means never making a cleaning, a discount or a gift depend on whether a patient leaves a review.",
+          "For cases that go beyond the dental office, here are the [review request policies](/en/blog/google-review-policies-what-you-can-and-cannot-do) explained.",
+        ],
+      },
+      {
+        heading: "Sample neutral invitations for your patients",
+        body: [
+          "A neutral invitation asks for an opinion without suggesting a rating, content or reward. It can be a line at reception, a printed text the patient takes home or a message you send, never demanding an answer on the spot. Use the same wording with everyone and adapt only the greeting.",
+          "To say at reception: “If you like, you can share your opinion about the care you received; tap your phone on the plate.”",
+          "To hand out in print: “Your opinion about your experience at our practice is welcome. If you like, you can leave it on Google whenever it suits you, using this code.”",
+          "To send as a message: “Hi, here is the link in case you want to share on Google how your experience with us was. You decide whether to do it and when.”",
         ],
       },
       {
         heading: "When and how to offer the NFC plate at reception",
         body: [
-          "Offer the plate when saying goodbye, as a discreet invitation, without insisting and without a fixed script. Leave it in view at reception so patients can tap their phone whenever they like. Google does not allow pressuring anyone to review while they are on the premises, so if they skip it, that is fine.",
-          "A short, neutral line could be: \"If you like, you can share your opinion about the care you received; tap your phone on the plate.\" Say it the same way to every patient.",
-          "The Yume [NFC review plate](/en/products/google-review-nfc-plate) arrives already programmed with your practice's review link and with the backup QR printed on it. You can buy from 1 piece, with a one-time payment, no subscription and no app. There is also a standing stand that does not need sticking. To see how it fits your field, read the [review plate for medical practices](/en/blog/google-review-plate-for-medical-practices).",
+          "You can offer the plate when saying goodbye, as an invitation without insisting, and leave it in view at reception for anyone who wants to tap their phone. Google's policy bars requiring or pressuring customers to review or rate while they are on the premises, so if someone skips it, that is fine.",
+          "The Yume [NFC review plate](/en/products/google-review-nfc-plate) arrives already programmed with your practice's review link and with the backup QR printed on it. You can buy from 1 piece, with a one-time payment, no subscription and no app.",
+          "If you would rather not stick anything, there is also a [review stand](/en/products/google-review-nfc-stand) that stands on its own. To see how it fits your field, read about the [review plate for medical practices](/en/blog/google-review-plate-for-medical-practices), and if you have questions about phones, check how [NFC on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android) works.",
         ],
       },
       {
         heading: "What to ask for in the review: experience, not clinical details",
         body: [
-          "Invite patients to describe their experience: the service, punctuality and how clearly things were explained. Do not suggest text about diagnoses or treatment results. Google prohibits sharing personal or medical information without consent and treats misleading health content as misinformation, and you cannot promise clinical results.",
-          "Avoid asking them to name a team member or a specific treatment. If a patient decides to write about their own case, that is their choice, but your invitation should not lead them there.",
+          "Invite patients to describe their experience in their own words, without dictating text or required topics. Google's policy also rules out businesses requiring their staff to ask for reviews with specific content, so your invitation can stay as one open question and leave the rest to the person writing.",
+          "A question such as “How was your experience at our practice?” does not lead anyone to discuss diagnoses or treatments. As a precaution, do not suggest clinical details: if a patient decides to write about their own case, that is their choice, but your invitation should not lead them there.",
         ],
       },
       {
         heading: "How to reply to a review without revealing the person is your patient",
         body: [
-          "Reply with thanks and without confirming that the person was a patient or mentioning their treatment. As a precaution, your reply is public and patient privacy comes first. Invite them to continue by a private channel, such as the office phone, and answer both positive and negative reviews.",
-          "Do not repeat a name, reason for the visit or appointment date in your reply. A message such as \"Thank you for your comment, your opinion matters to us. Contact the office so we can help you personally\" confirms nothing about anyone.",
+          "Reply with thanks, without confirming that the person was a patient and without mentioning treatments, the reason for a visit or an appointment date. This is a precaution, not a legal citation: your reply is public and privacy comes first. To handle the case, invite them to continue through a private channel.",
+          "For a positive review you can write: “Thank you for taking the time to share your comment. We are glad to read it.”",
+          "For criticism: “Thank you for your comment, your opinion matters to us. Contact the office so we can help you personally.” Neither message confirms anything about anyone.",
+          "Do not repeat names or other personal details that appear in the review either, even if the person wrote them.",
+        ],
+      },
+      {
+        heading: "What happens after you reply to a review",
+        body: [
+          "Google reviews every business reply before publishing it. The check usually takes about 10 minutes, although it can stretch to 30 days, and if the text is not approved, Google asks you to edit it. So sending a reply does not mean it is already visible to patients or anyone viewing your profile.",
+          "Once it is published, the customer gets a notification and can change their review. When they do, the review date is updated. Write every reply knowing that this person is going to read it and that anyone visiting your profile can see it too.",
         ],
       },
       {
         heading: "Why patient trust matters more than the stars",
         body: [
-          "For a practice, a review helps another person decide whether to trust you, and that depends on it being honest. So ask everyone, accept criticism and do not filter. A perfect rating earned through tricks can cost you removed reviews and your patients' trust.",
-          "To make it a habit, compare the [NFC plate and printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews) and see how to [get more reviews with NFC](/en/blog/how-to-get-more-google-reviews-nfc-qr).",
+          "For a practice, a review helps another person decide whether to trust you, and that depends on it being honest. Google does not allow discouraging or prohibiting negative reviews, so accept criticism as part of your profile and answer it with the same courtesy you give to praise.",
+          "To make the invitation a habit, compare the [NFC plate and printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews) and see how to [get more reviews with NFC](/en/blog/how-to-get-more-google-reviews-nfc-qr).",
         ],
       },
     ],
     relatedProductSlugs: ["placa-resena-google-nfc", "stand-resena-google-nfc"],
-    relatedBlogSlugs: [BLOG_SLUG_EN["placa-resenas-google-para-consultorios"], BLOG_SLUG_EN["como-conseguir-mas-resenas-de-google-nfc-qr"], BLOG_SLUG_EN["como-configurar-perfil-de-google-y-pedir-resenas"], BLOG_SLUG_EN["placa-nfc-vs-codigo-qr-impreso-resenas"]],
+    relatedBlogSlugs: [BLOG_SLUG_EN["placa-resenas-google-para-consultorios"], BLOG_SLUG_EN["que-si-y-que-no-pedir-resenas-google-politicas"], BLOG_SLUG_EN["como-conseguir-mas-resenas-de-google-nfc-qr"], BLOG_SLUG_EN["como-configurar-perfil-de-google-y-pedir-resenas"], BLOG_SLUG_EN["placa-nfc-vs-codigo-qr-impreso-resenas"]],
     sources: [
-      { label: "Google: contribution content policies (reviews)", url: "https://support.google.com/contributionpolicy/answer/7400114?hl=es" },
+      { label: "Google: contribution content policies (reviews)", url: "https://support.google.com/contributionpolicy/answer/7400114?hl=es-419" },
+      { label: "Google Business Profile Help: replies to reviews", url: "https://support.google.com/business/answer/3474050?hl=es-419" },
     ],
     faq: [
       {
-        q: "Can I give a discount to anyone who leaves a review?",
-        a: "No. Google prohibits offering payments, discounts or free goods and services in exchange for a review, and content published for an incentive is removed.",
+        q: "Can I pay for reviews for my practice?",
+        a: "No. Google prohibits paid reviews, whether paid in money or in kind.",
       },
       {
-        q: "Can I ask for the review only from patients who left happy?",
-        a: "No. Google does not allow discouraging negative reviews or asking only happy customers for positive ones. Everyone is invited equally.",
+        q: "Can I set a review target for my team?",
+        a: "No. Google's policy lists requiring staff to collect a certain number of reviews among the practices that are not allowed, so nobody at reception or in the treatment room should have a quota.",
       },
       {
-        q: "What should I suggest the patient write?",
-        a: "Nothing specific. Google does not allow requesting specific content and prohibits sharing someone's medical information without their consent. You can invite them to talk about their experience, with no script.",
+        q: "Can I ask patients to mention the dentist by name?",
+        a: "Do not ask for it. Suggesting a name means dictating part of the content. Let each patient choose whom to mention, if they want to mention anyone.",
       },
       {
         q: "Does the NFC plate guarantee more reviews?",
