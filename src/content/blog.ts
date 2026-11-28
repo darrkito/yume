@@ -6989,9 +6989,9 @@ export const blogPosts: BlogPost[] = [
       "Cómo aprobar la prueba digital de un pedido de evento sin retrasos: qué entregar, rondas de cambios, color en pantalla y calendario para planners.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-28",
     intro:
-      "Para una planner, la prueba digital es el último filtro antes de producir. Si llega con datos completos y comentarios ordenados, hay menos vueltas; si no, puede mover toda la fecha del evento. Aquí tienes qué entregar, cuántas rondas de cambios conviene cuidar, qué revisar, qué esperar del color en pantalla y cómo calcular tu calendario hacia atrás desde la fecha del evento.",
+      "Para una planner, la prueba digital es el último filtro antes de producir. Si llega con datos completos y comentarios ordenados, hay menos vueltas; si no, puede mover toda la fecha del evento. Aquí tienes qué entregar, cuántas rondas de cambios conviene cuidar, qué revisar en stickers de vinil y dulceros, qué esperar del color en pantalla y cómo calcular tu calendario hacia atrás desde la fecha del evento.",
     sections: [
       {
         heading: "Prueba digital para planners: qué es y por qué marca el calendario",
@@ -7005,14 +7005,14 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué datos entregar antes de que llegue la prueba",
         body: [
           "Entrega todo en un solo mensaje: textos finales ya corregidos, nombres completos, fecha y hora del evento, cantidades, paleta de colores y la referencia de la invitación o la decoración. Con datos incompletos la prueba se repite y puedes gastar las rondas de ajustes incluidas, así que espera a tener la versión final.",
-          "Como referencia, Un proveedor de papelería empieza a contar el plazo de su prueba cuando recibe el texto final, y otro diseñador de papelería cuenta su plazo desde que recibe contrato, pago y texto final. Son políticas de esas tiendas, no un estándar del sector ni un plazo de Yume. Si tu cliente aún está decidiendo el texto, espera a tenerlo cerrado antes de pedir la prueba.",
+          "Como referencia, un proveedor de papelería empieza a contar el plazo de su prueba cuando recibe el texto final, y otro diseñador de papelería cuenta su plazo desde que recibe contrato, pago y texto final. Son políticas de esas tiendas, no un estándar del sector ni un plazo de Yume.",
           "Para tener a la mano todo lo que debes juntar por evento, revisa el [checklist de pedido para planners](/blog/checklist-planners-pedido-detalles-evento).",
         ],
       },
       {
         heading: "Cómo reunir los comentarios de todos sin gastar rondas",
         body: [
-          "Nombra a una sola persona que reciba los comentarios de la planner, el cliente, la familia o la empresa, y manda al proveedor un único mensaje con todos los cambios juntos. Así una ronda de ajustes cubre todas las opiniones. En los stickers de vinil de Yume se incluyen hasta 2 rondas.",
+          "Nombra a una sola persona que reciba los comentarios de la planner, el cliente, la familia o la empresa, y manda al proveedor un único mensaje con todos los cambios juntos. Así una sola ronda de ajustes cubre todas las opiniones.",
           "Muchos proveedores limitan las rondas. Un estudio de papelería de boda incluye dos rondas de revisión, y otro permite dos rondas más una prueba final, con cargo por cada prueba extra. Son ejemplos de proveedores individuales, no una regla del mercado. Otro proveedor pide comentarios concisos justamente para no gastar rondas.",
           "Si trabajas por WhatsApp con Yume, reenvía la prueba al grupo de decisores, junta las respuestas y contesta una sola vez con una lista numerada, por ejemplo para unos [stickers con tu logo](/productos/stickers-logo-personalizado) del evento. Cuando todos estén de acuerdo, escribe un 'aprobado' claro.",
         ],
@@ -7020,7 +7020,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué revisar en la prueba antes de aprobarla",
         body: [
-          "Revisa primero lo que no se puede corregir después: ortografía de los nombres, fechas, horarios, cantidades, medidas y ubicación del diseño en la pieza. Compara cada dato con la información final del cliente. Algunas imprentas no responden por errores que ya estaban en la prueba aprobada.",
+          "Revisa primero lo que no se puede corregir después: ortografía de los nombres, fechas, horarios, cantidades, medidas y ubicación del diseño en la pieza. Compara cada dato con la información final del cliente y marca cualquier diferencia antes de escribir que apruebas. La tabla de abajo ordena esa revisión.",
           "Una tienda de letreros para bodas pide revisar también el formato de las fechas. Otro proveedor explica que después de la aprobación final no vuelve a revisar ortografía, puntuación ni contenido, porque la prueba aprobada se usa directamente para fabricar. Una imprenta indica que una vez en producción ya no se pueden hacer cambios. Son políticas individuales, pero muestran por qué conviene revisar con calma antes de firmar.",
         ],
         table: {
@@ -7031,16 +7031,39 @@ export const blogPosts: BlogPost[] = [
             ["Direcciones", "¿La dirección y el lugar son los correctos?"],
             ["Cantidades", "¿Es el número de piezas que pediste?"],
             ["Medidas y ubicación", "¿El diseño está donde debe y con el tamaño acordado?"],
-            ["Colores", "¿Siguen la paleta del evento? Recuerda que la pantalla puede variar."],
+            ["Colores", "¿Siguen la paleta del evento?"],
           ],
         },
+      },
+      {
+        heading: "Qué confirmar en la prueba digital de stickers de vinil",
+        body: [
+          "En los stickers de vinil de Yume confirma cuatro cosas junto con el diseño: tamaño, tipo de corte, acabado y cantidad. El corte puede ser troquelado o semitroquelado, el acabado mate, brillante u holográfico, y el pedido parte de 40 piezas. Así la planner aprueba sabiendo qué va a recibir.",
+          "Puedes pedir la cantidad exacta que necesitas a partir del mínimo. Una medida mayor de 8 cm o algo más específico se cotiza por WhatsApp. Si dudas entre los dos cortes, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+        ],
+        table: {
+          headers: ["Decisión", "Opciones"],
+          rows: [
+            ["Tamaño", "Chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm)"],
+            ["Corte", "Troquelado o semitroquelado"],
+            ["Acabado", "Mate, brillante u holográfico (el holográfico tiene costo extra por pieza)"],
+            ["Cantidad", "Desde 40 piezas"],
+          ],
+        },
+      },
+      {
+        heading: "Prueba digital en dulceros personalizados para el evento",
+        body: [
+          "Los [dulceros personalizados](/productos/dulceros-personalizados) de Yume también pasan por prueba digital: te la enviamos antes de producir y nada se produce hasta que la apruebas. La personalización incluye nombre y temática, así que revisa ambos en la imagen. El pedido mínimo es de 10 piezas.",
+          "El dulcero es tipo lunch box, con asa, y llega armado y vacío, así que el relleno lo eliges tú. Mándanos una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Si es un evento de empresa, la personalización también puede incluir el logo de la marca.",
+        ],
       },
       {
         heading: "Por qué el color en pantalla puede variar del impreso",
         body: [
           "La pantalla emite luz (RGB) y el papel refleja luz sobre la tinta (CMYK), por eso los tonos muy brillantes o saturados suelen verse más apagados al imprimir. La prueba digital es una simulación y depende de un monitor calibrado: no garantiza el color exacto que ves en la pantalla de tu teléfono.",
           "Una guía de impresión recomienda pedir una copia impresa para probar el color antes de un pedido grande. Otro proveedor añade que el papel y el método de impresión, offset o digital, también afectan el color, y que para que varias piezas combinen conviene usar el mismo papel y pedir e imprimir todo al mismo tiempo.",
-          "Si el color de la boda o de tu cliente es crítico, dilo antes de aprobar y pregunta por WhatsApp qué opciones hay para tu pedido. No prometemos que la pantalla muestre el color exacto del impreso.",
+          "Si el color de la boda o de tu cliente es crítico, dilo antes de aprobar y pregunta por WhatsApp qué opciones hay para tu pedido.",
         ],
       },
       {
@@ -7052,31 +7075,30 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
-    relatedBlogSlugs: ["checklist-planners-pedido-detalles-evento", "guia-planners-proveedor-detalles-personalizados", "cuanto-tarda-un-pedido-de-stickers-personalizados"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
+    relatedBlogSlugs: ["checklist-planners-pedido-detalles-evento", "guia-planners-proveedor-detalles-personalizados", "cuanto-tarda-un-pedido-de-stickers-personalizados", "troquelado-vs-semitroquelado-stickers"],
     faq: [
       {
-        q: "¿Cuánto tarda la prueba digital de los stickers de vinil?",
-        a: "Normalmente llega en un máximo de 24 horas después de tu pago e incluye hasta 2 rondas de ajustes.",
+        q: "¿Qué envío para recibir la prueba de mis stickers de vinil?",
+        a: "Envíanos la imagen o el diseño que quieres convertir en sticker. Con eso preparamos la vista que vas a revisar.",
       },
       {
-        q: "¿La prueba siempre viene incluida en el pedido?",
-        a: "Depende del proveedor. Un proveedor de letreros, por ejemplo, la incluye gratis en algunos y la cobra aparte en otros. En Yume, confirma por WhatsApp qué incluye tu pedido.",
+        q: "¿Puedo usar la foto de una mascota en los stickers del evento?",
+        a: "Sí. Envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
       },
       {
-        q: "¿Las rondas extra se cobran?",
-        a: "En las tiendas que consultamos, las rondas incluidas son pocas y las extra tienen costo, pero son políticas individuales de cada tienda. Pregunta por WhatsApp cómo funciona en tu pedido.",
+        q: "¿Los stickers de vinil llevan laminado?",
+        a: "Sí. Todos llevan laminado BOPP de alta calidad, incluido sin costo extra.",
       },
       {
-        q: "¿La prueba digital garantiza el color exacto del impreso?",
-        a: "No. Es una simulación en pantalla y depende de un monitor calibrado. Si el color es crítico, avísanos antes de aprobar.",
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí, son de vinil premium resistente al agua, al sol y a rayones.",
       },
       {
-        q: "¿Qué pasa después de aprobar la prueba?",
-        a: "Nada se imprime sin tu aprobación, y al aprobar das luz verde a la producción. Revisa nombres, fechas y direcciones antes de aprobar y confirma por WhatsApp qué cambios acepta tu pedido después.",
+        q: "¿Cuándo conviene elegir stickers con logo en lugar de stickers de vinil personalizados?",
+        a: "Los stickers y etiquetas con tu logo están pensados para el logo de un negocio y parten de 50 piezas. Los de vinil personalizados sirven para cualquier diseño, personaje, mascota o foto.",
       },
     ],
-
   },
   {
     slug: "cuando-pedir-souvenirs-de-boda",

@@ -6498,9 +6498,9 @@ export const blogPostsEn: BlogPost[] = [
       "How to approve a digital proof for an event order without delays: what to send, change rounds, screen color and a timeline for planners.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-28",
     intro:
-      "For a planner, the digital proof is the last filter before production. If it arrives with complete details and organized comments, there are fewer rounds; if not, it can move the whole event date. Here is what to send, how to protect your change rounds, what to check, what to expect from screen color and how to plan your timeline backwards from the event date.",
+      "For a planner, the digital proof is the last filter before production. If it arrives with complete details and organized comments, there are fewer rounds; if not, it can move the whole event date. Here is what to send, how to protect your change rounds, what to check on vinyl stickers and party favor boxes, what to expect from screen color and how to plan your timeline backwards from the event date.",
     sections: [
       {
         heading: "Digital proof for planners: what it is and why it sets the calendar",
@@ -6514,23 +6514,23 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What details to send before the proof arrives",
         body: [
           "Send everything in a single message: final proofread texts, full names, event date and time, quantities, color palette and a reference of the invitation or decor. With incomplete details the proof gets repeated and you may use up the included adjustment rounds, so wait until you have the final version.",
-          "As a reference, one stationery supplier starts counting its proof timeline when it receives the final text, and another counts its timeline from the moment it receives the contract, payment and final text. Those are individual suppliers' policies, not an industry standard or a Yume lead time. If your client is still deciding the text, wait until it is settled before asking for the proof.",
+          "As a reference, one stationery supplier starts counting its proof timeline when it receives the final text, and another stationery designer counts its timeline from the moment it receives the contract, payment and final text. Those are individual suppliers' policies, not an industry standard or a Yume lead time.",
           "To keep everything you need to gather per event in one place, see the [planner checklist for custom favors orders](/en/blog/planner-checklist-custom-favors-order-event).",
         ],
       },
       {
         heading: "How to gather everyone's comments without using up rounds",
         body: [
-          "Name one person to collect comments from the planner, the client, the family or the company, and send your supplier a single message with all changes together. That way one adjustment round covers every opinion. Yume's vinyl stickers include up to 2 adjustment rounds.",
-          "Many suppliers limit rounds. One wedding stationery studio includes two rounds of revision, and another allows two rounds plus a final proof, with a charge for each extra proof. These are examples from individual suppliers, not a market rule. One supplier asks for concise comments to avoid using up rounds.",
+          "Name one person to collect comments from the planner, the client, the family or the company, and send your supplier a single message with all changes together. That way a single adjustment round covers every opinion from all of the people involved.",
+          "Many suppliers limit rounds. One wedding stationery studio includes two rounds of revision, and another allows two rounds plus a final proof, with a charge for each extra proof. These are examples from individual suppliers, not a market rule. Another supplier asks for concise comments to avoid using up rounds.",
           "If you work on WhatsApp with Yume, forward the proof to the group of decision makers, collect their answers and reply once with a numbered list, for example for [stickers with your logo](/en/products/custom-logo-stickers) for the event. When everyone agrees, write a clear 'approved'.",
         ],
       },
       {
         heading: "What to check in the proof before approving it",
         body: [
-          "Check first what cannot be fixed later: spelling of names, dates, times, quantities, measurements and where the design sits on the piece. Compare each detail with the client's final information. Some print shops are not responsible for errors that were already in the approved proof.",
-          "One wedding signage supplier also asks you to check date formatting. Another supplier explains that after final approval it does not review spelling, punctuation or content again, because the approved proof is used directly to manufacture. Another states that once an order is in production, changes can no longer be made. Those are their policies, but they show why a calm review matters before you sign off.",
+          "Check first what cannot be fixed later: spelling of names, dates, times, quantities, measurements and where the design sits on the piece. Compare each detail with the client's final information and flag any difference before you write that you approve. The table below organizes that review.",
+          "One wedding signage supplier also asks you to check date formatting. Another supplier explains that after final approval it does not review spelling, punctuation or content again, because the approved proof is used directly to manufacture. A print shop states that once an order is in production, changes can no longer be made. Those are individual policies, but they show why a calm review matters before you sign off.",
         ],
         table: {
           headers: ["What to check", "Question to confirm"],
@@ -6540,52 +6540,74 @@ export const blogPostsEn: BlogPost[] = [
             ["Addresses", "Are the address and venue correct?"],
             ["Quantities", "Is it the number of pieces you ordered?"],
             ["Measurements and placement", "Is the design where it should be and at the agreed size?"],
-            ["Colors", "Do they follow the event palette? Remember that screens can vary."],
+            ["Colors", "Do they follow the event palette?"],
           ],
         },
+      },
+      {
+        heading: "What to confirm in a digital proof for vinyl stickers",
+        body: [
+          "On Yume's vinyl stickers, confirm four things along with the design: size, cut type, finish and quantity. The cut can be die cut or kiss cut, the finish matte, glossy or holographic, and orders start at 40 pieces. That way the planner approves knowing what will arrive.",
+          "You can order the exact quantity you need from the minimum up. A size larger than 8 cm or something more specific is quoted on WhatsApp. If you are unsure about the cut, see the differences between [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+        ],
+        table: {
+          headers: ["Decision", "Options"],
+          rows: [
+            ["Size", "Small (up to 4 cm), medium (5 to 6 cm) or large (7 to 8 cm)"],
+            ["Cut", "Die cut or kiss cut"],
+            ["Finish", "Matte, glossy or holographic (holographic has an extra cost per piece)"],
+            ["Quantity", "From 40 pieces"],
+          ],
+        },
+      },
+      {
+        heading: "Digital proof for personalized party favor boxes",
+        body: [
+          "Yume's [personalized party favor boxes](/en/products/personalized-party-favor-boxes) also go through a digital proof: we send it before production and nothing is produced until you approve it. Personalization includes name and theme, so check both on the image. The minimum order is 10 pieces.",
+          "The favor box is a lunch box style box with a handle, and it arrives assembled and empty, so you choose the filling. Send us a photo of the invitation or the decor and we adapt the design to those colors. For a company event, personalization can also include the brand logo.",
+        ],
       },
       {
         heading: "Why screen color can differ from the printed piece",
         body: [
           "Screens emit light (RGB) while paper reflects light off ink (CMYK), so very bright or saturated tones often look duller when printed. A digital proof is only a simulation and depends on a calibrated monitor: it does not guarantee the exact color you see on your phone screen.",
           "One printing guide recommends ordering a printed copy to test color before a large order. Another supplier notes that the paper and the printing method, offset or digital, also affect color, and that for several pieces to match it helps to use the same paper and order and print everything at the same time.",
-          "If the wedding or client color is critical, say so before approving and ask on WhatsApp what options exist for your order. We do not promise that the screen shows the exact printed color.",
+          "If the wedding or client color is critical, say so before approving and ask on WhatsApp what options exist for your order.",
         ],
       },
       {
         heading: "How to plan your timeline backwards from the event date",
         body: [
           "Start from the event date and subtract, in this order: shipping time, production time, approval time and design time. The result is your deadline to deliver final details. Ask on WhatsApp for the lead times of your order and your city before setting dates with the client.",
-          "As a reference from other stores: one supplier asks for final details about 4 weeks before the wedding, another adds 4 to 6 weeks of design when there is custom artwork, and a semi-custom supplier sends the full stationery proof about 2 to 3 weeks after receiving the final text. Those are their lead times, not Yume's, and they vary a lot from one studio to another.",
+          "As a reference from other stores: one signage store asks for final details about 4 weeks before the wedding, a stationery supplier adds 4 to 6 weeks of design when there is custom artwork, and a semi-custom supplier sends the full stationery proof about 2 to 3 weeks after receiving the final text. Those are their lead times, not Yume's, and they vary a lot from one studio to another.",
           "To see how timing works on a sticker order, read [how long custom stickers take to arrive](/en/blog/how-long-do-custom-stickers-take-to-arrive). If you work with Yume regularly, see the [planners page](/en/planners) and the [guide for working with a favors supplier](/en/blog/guide-for-planners-working-with-custom-favors-supplier). Once you have your deadline, request a quote for your [custom stickers for events](/en/products/waterproof-vinyl-stickers) on WhatsApp.",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
-    relatedBlogSlugs: ["planner-checklist-custom-favors-order-event", "guide-for-planners-working-with-custom-favors-supplier", "how-long-do-custom-stickers-take-to-arrive"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
+    relatedBlogSlugs: ["planner-checklist-custom-favors-order-event", "guide-for-planners-working-with-custom-favors-supplier", "how-long-do-custom-stickers-take-to-arrive", "die-cut-vs-kiss-cut-stickers"],
     faq: [
       {
-        q: "How long does the digital proof take for vinyl stickers?",
-        a: "It normally arrives within 24 hours after your payment and includes up to 2 rounds of adjustments.",
+        q: "What do I send to get the proof for my vinyl stickers?",
+        a: "Send us the image or design you want to turn into a sticker. With it we prepare the view you will review.",
       },
       {
-        q: "Is the proof always included in the order?",
-        a: "It depends on the supplier. One supplier, for example, includes it free on some signs and charges for it on others. At Yume, confirm on WhatsApp what your order includes.",
+        q: "Can I use a pet photo on the event stickers?",
+        a: "Yes. Send us a photo of your dog or cat and we turn it into a die cut sticker with its silhouette.",
       },
       {
-        q: "Do extra rounds cost money?",
-        a: "At the stores we checked, included rounds are few and extra ones have a cost, but these are individual store policies. Ask on WhatsApp how it works for your order.",
+        q: "Are the vinyl stickers laminated?",
+        a: "Yes. All of them have high quality BOPP lamination, included at no extra cost.",
       },
       {
-        q: "Does the digital proof guarantee the exact printed color?",
-        a: "No. It is a simulation on a screen and depends on a calibrated monitor. If color is critical, tell us before approving.",
+        q: "Do the vinyl stickers resist water and sun?",
+        a: "Yes, they are premium vinyl that resists water, sun and scratches.",
       },
       {
-        q: "What happens after I approve the proof?",
-        a: "Nothing is printed without your approval, and approving gives the green light to production. Check names, dates and addresses before approving and confirm on WhatsApp what changes your order accepts afterwards.",
+        q: "When should I choose logo stickers instead of custom vinyl stickers?",
+        a: "Stickers and labels with your logo are meant for a business logo and start at 50 pieces. Custom vinyl stickers work for any design, character, pet or photo.",
       },
     ],
-
   },
   {
     slug: "when-to-order-wedding-favors",
