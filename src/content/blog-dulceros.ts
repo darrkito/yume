@@ -701,56 +701,70 @@ export const dulceroPosts: BlogPost[] = [
       "Qué regalar a los invitados de un bautizo: dulceros y detalles personalizados, cómo elegir según el invitado, cuántos pedir, precio y fechas.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-28",
     intro:
-      "Si te preguntas qué regalar a los invitados de un bautizo, aquí tienes un criterio para elegir entre dulces, galletas o una vela, y cómo un dulcero personalizado puede ser el recuerdo. También respondemos lo que buscas si necesitas dulceros para primera comunión en Guadalajara: cuántos pedir según tu lista, cuándo cerrar el pedido, qué poner dentro, cómo diseñarlo y cuánto cuesta. Es una guía para familias y también para planners que coordinan el detalle de sus clientes.",
+      "Si te preguntas qué regalar a los invitados de un bautizo, aquí tienes un criterio para elegir y la forma de convertir un dulcero personalizado en el recuerdo. Esta guía de dulceros para bautizo y primera comunión cubre diseño, relleno, cantidad, precio y fechas, para familias en Guadalajara y todo México, y para planners que coordinan el detalle de sus clientes.",
     sections: [
       {
         heading: "Qué regalar a los invitados de un bautizo: cómo decidir",
         body: [
-          "Lo que conviene regalar a los invitados de un bautizo es un detalle que se pueda consumir o guardar, con el nombre del niño o la niña y la fecha. Un dulcero personalizado cumple las dos cosas: lleva dulces dentro y la caja queda como recuerdo. Decide según quién lo recibe: familia cercana o invitados generales.",
-          "Pregúntate tres cosas: quién lo recibe, si se va a comer o a guardar y si combina con la invitación. Con esas tres respuestas, la decisión se reduce a pocas opciones.",
+          "Lo que conviene regalar a los invitados de un bautizo es un detalle que se pueda comer o guardar, con el nombre del niño o la niña y la fecha. Un dulcero personalizado cumple las dos cosas: lleva los dulces que elijas y la caja queda como recuerdo.",
+          "Pregúntate tres cosas: quién lo recibe, si se va a comer o a guardar y si combina con la invitación. Además del dulcero, otras ideas de recuerdo son un marco de fotos, bolsitas de tul con dulces o una vela personalizada con la fecha y el nombre del bebé.",
         ],
       },
       {
-        heading: "Ideas de recuerdo para invitados: lo que proponen otras guías",
+        heading: "Familia cercana, invitados generales y padrinos: qué dar a cada uno",
         body: [
-          "Una guía de celebraciones reúne nueve ideas de recuerdo para invitados de bautizo: marco de fotos, galletas decoradas o cakepops, figurita pinza para foto, bolsitas de tul con dulces, caja de galletas, cucurucho de caramelos, cestita de caramelos, cesta de tela y vela personalizada con fecha y nombre del bebé.",
-          "Es una lista general, sin cantidades ni precios. La guía presenta las galletas en caja como opción económica y vistosa, envueltas en papel de seda con lazo grande. Las galletas y los cakepops se comen, así que es probable que se consuman en lugar de quedar guardados.",
-        ],
-      },
-      {
-        heading: "Familia cercana o invitados generales: qué dar a cada uno",
-        body: [
-          "Para invitados generales basta un recuerdo común con el nombre del niño o la niña y la fecha. Para familia cercana, padrinos y abuelos puedes pensar en algo distinto, con su nombre. Define los grupos antes de contar piezas, porque cada grupo puede llevar un diseño diferente y su propia cantidad.",
-        ],
-      },
-      {
-        heading: "Dulcero y detalle personalizado en un solo conjunto",
-        body: [
-          "El dulcero y los stickers del mismo diseño llevan el nombre y la fecha, y así el recuerdo y la mesa de dulces se ven como un solo conjunto. El dulcero llega armado y vacío, tú eliges el relleno, y los stickers del nombre pueden acompañarlo. Revisas todo junto en la prueba digital.",
-          "Si también organizas un baby shower, revisa los [recuerdos de baby shower personalizados](/blog/recuerdos-baby-shower-personalizados).",
+          "Para invitados generales basta un recuerdo común con el nombre del niño o la niña y la fecha. Para padrinos, abuelos y familia cercana puedes pensar en un dulcero distinto, con su nombre. Define esos grupos antes de contar piezas, porque cada uno puede llevar su diseño y cantidad.",
+          "Cuéntanos por WhatsApp qué grupos quieres con un diseño distinto y lo platicamos antes de producir.",
         ],
       },
       {
         heading: "Dulceros para primera comunión Guadalajara: qué pedir y cuándo",
         body: [
-          "Para una primera comunión o un bautizo en Guadalajara conviene un dulcero con el nombre del niño o la niña, el tipo de celebración y la fecha, en la paleta de colores de la fiesta. Llega armado y vacío, así que tú eliges el relleno, y antes de producir revisas una prueba digital.",
-          "Es tipo lunch box, con asa. Funciona igual para el recuerdo que se entrega al salir de la iglesia que para la mesa de dulces del salón, y como lleva nombre y fecha, se queda como recuerdo después del evento.",
+          "Para una primera comunión o un bautizo en Guadalajara conviene un dulcero con el nombre del niño o la niña, el tipo de celebración y la fecha, en la paleta de colores de la fiesta. Pídelo en cuanto tengas la fecha de la misa y la lista confirmada.",
+          "Sirve tanto para entregarlo al salir de la iglesia como para ponerlo en la mesa de dulces del salón.",
+        ],
+      },
+      {
+        heading: "Diseños y datos que lleva el dulcero",
+        body: [
+          "El dulcero lleva como base el nombre del niño o la niña, el tipo de celebración (Mi bautizo o Mi primera comunión) y la fecha. Con esos tres datos el diseño está completo; padrinos, lugar o una frase corta son opcionales y los revisas en la prueba digital.",
+          "Revisa bien la ortografía de los nombres y la fecha antes de aprobar la prueba: un error ahí se repite en todas las piezas. Nada se produce hasta que la apruebas.",
+        ],
+      },
+      {
+        heading: "Recuerdos de bautizo para niña, niño y primera comunión",
+        body: [
+          "Para una niña puedes elegir rosa, beige o el tono que prefiera la familia; para un niño, azul, neutro o el color de la invitación; y para primera comunión, blanco o los colores del evento. En los tres casos adaptamos la temática a la celebración que estás preparando.",
+          "En bautizo puedes usar tonos pastel con una paloma, una cruz o angelitos. En primera comunión funcionan el blanco con dorado, un cáliz o una cruz sencilla y el nombre en letra elegante. Si tienes la invitación, mándanosla y adaptamos el diseño a esos tonos.",
+        ],
+      },
+      {
+        heading: "Qué poner dentro de un dulcero de bautizo",
+        body: [
+          "Dentro de un dulcero de bautizo puedes poner chocolates finos, almendras cubiertas, peladillas, mazapanes o galletas decoradas, solos o combinados según tu presupuesto. Si invitas a niños que no conoces bien, pregunta por alergias antes de comprar y define el relleno de acuerdo con quién lo recibe.",
+          "Si quieres sumar algo que se guarde, agrega un rosario pequeño o una medallita. Para más opciones, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y las ideas de [dulces para un dulcero](/blog/que-dulces-le-puedo-poner-a-un-dulcero).",
+        ],
+      },
+      {
+        heading: "Stickers con el nombre para completar el recuerdo",
+        body: [
+          "Los stickers personalizados del mismo diseño llevan el nombre y la fecha para que el dulcero y la mesa de dulces se vean como un solo conjunto. En vinil, el pedido mínimo es de 40 piezas y eliges tamaño, tipo de corte y acabado al pedir.",
+          "Los [stickers de vinil](/productos/stickers-vinil-impermeable) vienen en tamaño chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm), con corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo adicional por pieza. Antes de imprimir recibes una prueba digital.",
         ],
       },
       {
         heading: "Cuántos dulceros pedir según tus invitados confirmados",
         body: [
-          "Parte de la lista de invitados confirmados, no de la lista de invitaciones enviadas. Antes de contar, decide a quién le toca un dulcero: solo niños, niños y adultos, padrinos y familia cercana. Con esa regla definida, el número de piezas sale directo y el pedido mínimo es de 10 piezas.",
-          "Si pides uno por familia en lugar de uno por invitado, cuenta familias confirmadas. Si los padrinos o quienes ayudan en el evento también reciben uno, súmalos aparte para ver el total.",
+          "Pide tantos dulceros como personas confirmadas vayan a recibir uno, no según las invitaciones enviadas. Decide antes si les toca solo a niños, a niños y adultos, o también a padrinos y familia cercana. Con esa regla, el número de piezas sale directo; el mínimo es de 10.",
+          "Si entregas uno por familia en lugar de uno por invitado, cuenta familias confirmadas. Si la lista cambia antes de aprobar la prueba digital, escríbenos por WhatsApp y ajustamos la cantidad. Para otros detalles del evento, revisa [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento).",
         ],
       },
       {
         heading: "Cuánto cuesta pedir dulceros para tu lista",
         body: [
-          `Primeras 100 piezas: $${dulceroUnit} MXN por [dulcero personalizado](/productos/${DULCERO}), con pedido mínimo de 10 piezas. 30 dulceros son $${dulceroTotal(30)} y 50 son $${dulceroTotal(50)}. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos. Multiplica el precio por pieza por tus invitados confirmados y tendrás el presupuesto de dulceros.`,
-          `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis, y en la zona metropolitana de Guadalajara puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería disponibles.`,
+          `Primeras 100 piezas: $${dulceroUnit} MXN por [dulcero personalizado](/productos/${DULCERO}). Con ese precio, 30 dulceros son $${dulceroTotal(30)} MXN y 50 son $${dulceroTotal(50)} MXN. Multiplica el precio por pieza por tus invitados confirmados y tendrás tu presupuesto. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos.`,
         ],
         table: {
           headers: ["Primeras 100 piezas", "Total"],
@@ -765,151 +779,48 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo cerrar el pedido para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de paquetería disponible en Guadalajara. Esos días se cuentan desde que apruebas la prueba, así que conviene cerrar pronto nombre, fecha y cantidad.`,
-          "Cuenta hacia atrás desde el día en que necesitas los dulceros en la mano y ten confirmada la lista de invitados antes de aprobar la prueba digital.",
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de paquetería disponible en Guadalajara. Cuenta hacia atrás desde el día en que los necesitas.`,
+          "Si entregas los dulceros al salir de la iglesia, ese día es el de la misa; si solo los pones en la mesa del salón, es el de la fiesta.",
+          "Sobre la fecha del bautizo, el canon 867 del Código de Derecho Canónico dice que los padres deben procurar que los niños sean bautizados en las primeras semanas de vida.",
         ],
       },
       {
-        heading: "Calendario de bautizo y comunión: cuenta desde la misa",
+        heading: "Cómo pedir tus dulceros para bautizo y primera comunión",
         body: [
-          "Si entregas los dulceros al salir de la iglesia, el plazo se cuenta hacia atrás desde la fecha de la misa, no desde la de la fiesta. Si solo los pones en la mesa del salón, tu fecha límite es la de la fiesta. Define primero dónde los entregas.",
-          "El Código de Derecho Canónico (canon 867) dice que los padres deben procurar que los niños sean bautizados en las primeras semanas de vida. Por eso, si ya tienes fecha en la parroquia, conviene pedir los dulceros pronto.",
-          "Cada parroquia fija su calendario: confirma tu fecha de misa con la tuya antes de cerrar el pedido.",
-        ],
-      },
-      {
-        heading: "Primera comunión: la fecha se conoce con meses de margen",
-        body: [
-          "La fecha de una primera comunión se conoce con mucha anticipación, porque antes el niño o la niña cursa la catequesis, que según una guía externa dura al menos uno o dos años, dependiendo de la parroquia. Eso te da meses de margen para elegir diseño, definir la lista y pedir con calma.",
-          "Para la comunión, una guía externa menciona que se piden acta de nacimiento, fe de bautismo (original y copia) y haber cursado la catequesis. La edad también depende de la parroquia: la Arquidiócesis de México fija nueve años como mínimo, pero esa es una norma de esa arquidiócesis, no de Guadalajara. Confirma las reglas con tu parroquia.",
-        ],
-      },
-      {
-        heading: "Qué hacer si la lista de invitados cambia a última hora",
-        body: [
-          `Si la lista cambia antes de aprobar la prueba digital, escríbenos por WhatsApp y ajustamos la cantidad del pedido. Dentro de las primeras 100 piezas el precio por dulcero es el mismo ($${dulceroUnit} MXN), con mínimo de 10 piezas. Nada se produce hasta que apruebas la prueba.`,
-          "Después de aprobarla, los cambios de cantidad dependen del paso en que va tu pedido: escríbenos por WhatsApp cuanto antes y te decimos qué es posible.",
-        ],
-      },
-      {
-        heading: "Detalle para los padrinos de bautizo y comunión",
-        body: [
-          "Según una guía externa, los padrinos de comunión deben ser católicos y estar confirmados, y si están casados se pide acta de matrimonio por la Iglesia. Son parte central de la ceremonia, así que conviene decidir pronto si recibirán un dulcero igual al de los invitados o uno con un nombre distinto. Escríbenos por WhatsApp y lo platicamos.",
-          "Si quieres que el dulcero de los padrinos lleve su nombre o una frase corta, cuéntanos al pedir y lo revisas en la prueba digital junto con el resto del diseño.",
-        ],
-      },
-      {
-        heading: "Recuerdos de bautizo para niña",
-        body: [
-          "Para una niña, el dulcero lleva su nombre y la temática de la celebración en una paleta rosa, beige o la que prefiera la familia. Complementa el detalle con stickers coordinados y revisa la prueba digital antes de aprobarla, para que nombre, fecha y colores queden como los imaginaste.",
-        ],
-      },
-      {
-        heading: "Recuerdos de bautizo para niño",
-        body: [
-          "Para un niño, elige una paleta azul, neutra o del color de la invitación y personaliza el dulcero con su nombre y la fecha. Llega armado y vacío para que la familia elija el relleno, y los stickers del mismo diseño pueden acompañarlo.",
-        ],
-      },
-      {
-        heading: "Recuerdos de primera comunión",
-        body: [
-          "Para primera comunión, el nombre y una temática en blanco o en los colores del evento dan unidad al dulcero y a los stickers. Comparte con nosotros los datos del niño o la niña y los colores de la invitación, y revisa la prueba digital antes de que se produzca.",
-        ],
-      },
-      {
-        heading: "Qué poner dentro de un dulcero de bautizo",
-        body: [
-          "Una guía de mesas de dulces para bodas recomienda mezclar dulces clásicos con algunas opciones especiales y mantener un estilo coherente. Puedes usar chocolates finos, almendras cubiertas, peladillas, mazapanes o galletas decoradas. El dulcero llega armado y vacío, así que tú eliges el relleno y su presupuesto.",
-          "Si quieres que dure como recuerdo, agrega un rosario pequeño, una medallita o una vela, o unos [stickers con el nombre](/productos/stickers-vinil-impermeable). Pregunta por alergias antes de comprar si invitas a niños que no conoces bien.",
-        ],
-      },
-      {
-        heading: "Cuántos dulces calcular por invitado: una referencia",
-        body: [
-          "Una guía de mesas de dulces para bodas calcula unos 150 g por invitado en eventos pequeños, unos 100 g en medianos y unos 80 g en grandes. Es una referencia de otro tipo de evento, no una norma de bautizo ni de comunión, así que úsala solo como punto de partida.",
-          "Si entregas un dulcero por invitado, el cálculo es por caja y lo que cambia es el relleno que pones dentro. Para más ideas por edad, revisa la [guía de qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
-        ],
-      },
-      {
-        heading: "Diseños y datos que lleva el dulcero",
-        body: [
-          "Lo básico es el nombre del niño o la niña, el tipo de celebración (Mi bautizo, Mi primera comunión) y la fecha. Con esos tres datos el dulcero ya funciona como recuerdo, y todo lo demás es opcional: padrinos, una frase corta o el lugar.",
-          "Para bautizo, puedes usar tonos pastel con una paloma, una cruz o angelitos. Para primera comunión, blanco con dorado, un cáliz o una cruz sencilla y el nombre en letra elegante. Si tienes la invitación, mándanosla y adaptamos el diseño a esos tonos.",
-          "Revisa bien la ortografía de los nombres y la fecha en la prueba digital antes de aprobarla: un error ahí se repite en todas las piezas. Nada se produce hasta que la apruebas.",
-        ],
-      },
-      {
-        heading: "Cómo pedirlos",
-        body: [
-          "Puedes pedirlos desde la tienda en línea eligiendo la cantidad y pagando con tarjeta, OXXO o SPEI, o cotizar primero por WhatsApp si quieres platicar el diseño antes de pagar. En ambos casos recibes una prueba digital antes de que se produzca nada.",
-          `Puedes empezar por la página de [dulceros personalizados](/productos/${DULCERO}). Si organizas también una boda, XV años o baby shower, tienes la [guía de dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower). Para decidir cómo entregarlos, compara [cajas, bolsas o vasos](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir). Si estás en la zona, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).`,
+          `Puedes pedirlos en línea desde la página de [dulceros personalizados](/productos/${DULCERO}) eligiendo la cantidad, o cotizar primero por WhatsApp si quieres platicar el diseño antes de pagar. Comparte el nombre del niño o la niña, la fecha y los colores de la invitación para preparar tu prueba digital.`,
+          "Para decidir la presentación, compara [cajas, bolsas o vasos](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir). Si estás en la zona, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Si coordinas el evento de un cliente, conoce la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
+          "Si también organizas una boda, XV años o baby shower, hay opciones en [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower) y en [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Qué regalar a los invitados de un bautizo?",
-        a: "Un detalle con el nombre del niño o la niña y la fecha, que se pueda comer o guardar. Un dulcero personalizado llega vacío para que elijas el relleno. Otras ideas incluyen bolsitas de tul con dulces, galletas decoradas o una vela personalizada.",
-      },
-      {
-        q: "¿El dulcero sustituye al recuerdo de bautizo?",
-        a: "Puede ser el recuerdo: lleva dulces para comer y una caja con nombre y fecha para guardar. Si prefieres sumar otro detalle, como unos stickers con el nombre, decídelo según tus invitados y tu presupuesto.",
-      },
-      {
-        q: "¿Cuántos recuerditos pedir para un bautizo?",
-        a: "Cuenta los invitados confirmados y define a quién le toca uno. Con el dulcero el pedido mínimo es de 10 piezas, y si la lista cambia antes de aprobar la prueba digital ajustamos la cantidad por WhatsApp.",
-      },
-      {
-        q: "¿Cuántos dulceros debo pedir para una primera comunión?",
-        a: "Parte de los invitados confirmados y define a quién le toca uno: solo niños, niños y adultos, o también padrinos y familia cercana. El pedido mínimo es de 10 piezas.",
-      },
-      {
-        q: "¿Cuánto cuesta un dulcero para bautizo o primera comunión?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
-      },
-      {
-        q: "¿Cuándo conviene pedir los dulceros?",
-        a: "En cuanto tengas la fecha de la misa y la lista de invitados confirmada. Los días de producción se cuentan desde que apruebas la prueba digital, así que conviene cerrar nombre, fecha y cantidad con tiempo.",
-      },
-      {
-        q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de paquetería disponible en Guadalajara.`,
-      },
-      {
-        q: "¿Se entrega en Guadalajara?",
-        a: `Sí. En la zona metropolitana de Guadalajara puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería disponibles. También enviamos a todo México.`,
-      },
-      {
-        q: "¿Qué pasa si cambia la lista de invitados?",
-        a: "Si el cambio llega antes de aprobar la prueba digital, escríbenos por WhatsApp y ajustamos la cantidad. Nada se produce hasta que apruebas la prueba.",
-      },
-      {
-        q: "¿Qué incluye la prueba digital?",
-        a: "Es la vista previa de tu dulcero con el nombre, la fecha y los colores que elegiste. La revisas antes de que se produzca y nada se produce hasta que la apruebas.",
-      },
-      {
         q: "¿Los dulceros para bautizo y comunión incluyen dulces?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o recuerdos que tú elijas.",
       },
       {
-        q: "¿Qué datos lleva el dulcero?",
-        a: "Lo básico es el nombre del niño o la niña, el tipo de celebración (Mi bautizo, Mi primera comunión) y la fecha. Puedes agregar padrinos o una frase corta. Te mandamos una prueba digital para revisar la ortografía antes de producir.",
+        q: "¿Qué forma tiene el dulcero?",
+        a: "Es tipo lunch box, con asa.",
       },
       {
-        q: "¿Se puede personalizar un dulcero para los padrinos?",
-        a: "Sí, cuéntanos al pedir si los padrinos llevarán el mismo diseño o uno con su nombre y lo revisas en la prueba digital. Escríbenos por WhatsApp para platicarlo.",
+        q: "¿Hay envío gratis o recolección en Guadalajara?",
+        a: `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. En la zona metropolitana de Guadalajara puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería disponibles.`,
       },
       {
-        q: "¿A qué edad se hace la primera comunión?",
-        a: "Depende de la parroquia. Según una guía externa, la Arquidiócesis de México fija nueve años como edad mínima, y algunas parroquias aceptan niños más pequeños si ya fueron a catecismo. Es una norma de esa arquidiócesis, no de Guadalajara, así que confírmalo con tu parroquia.",
+        q: "¿Cómo puedo pagar el pedido en línea?",
+        a: "En la tienda en línea puedes pagar con tarjeta, OXXO o SPEI.",
       },
       {
-        q: "¿Cuántos dulces calcular por invitado?",
-        a: "Como referencia de mesas de dulces en bodas, unos 150 g por invitado en eventos pequeños, unos 100 g en medianos y unos 80 g en grandes. Es una estimación de otro tipo de evento, no una norma de bautizo ni de comunión.",
+        q: "¿Qué incluye la prueba digital del dulcero?",
+        a: "Es la vista previa de tu dulcero con el nombre, la fecha y los colores que elegiste.",
       },
       {
-        q: "¿Cuándo se bautiza a un niño según el Código de Derecho Canónico?",
-        a: "El canon 867 dice que los padres deben procurar que los niños sean bautizados en las primeras semanas de vida. Por eso conviene pedir los dulceros en cuanto tengas fecha en la parroquia.",
+        q: "¿Puedo cambiar la cantidad después de aprobar la prueba?",
+        a: "Después de aprobarla, los cambios de cantidad dependen del paso en que va tu pedido: escríbenos por WhatsApp cuanto antes y te decimos qué es posible.",
+      },
+      {
+        q: "¿Los stickers de vinil resisten el agua?",
+        a: "Sí. Son de vinil premium con laminado BOPP, resistentes al agua, al sol y a rayones.",
       },
     ],
     sources: [
