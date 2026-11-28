@@ -3497,13 +3497,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "papeleria-personalizada-vs-plantillas-genericas",
-    title: "Papelería personalizada vs. plantillas genéricas: qué cambia realmente",
+    title: "Papelería personalizada vs. plantillas genéricas",
     metaTitle: "Papelería personalizada vs. plantillas genéricas",
     description:
       "Papelería personalizada vs. plantillas genéricas: qué cambia en una boda, un evento o tu marca y cuándo conviene el diseño a medida.",
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-28",
     intro:
       "Cuando cotizas papelería es fácil toparte con dos tipos de proveedor muy distintos: el que te vende una plantilla genérica ya lista, y el que diseña la pieza a la medida de tu evento o de tu marca. Los dos resuelven tener papelería impresa, pero no resuelven lo mismo. Si estás planeando una boda, un bautizo, unos XV años o un detalle para alguien especial, la diferencia se nota en la mesa. Aquí está lo que cambia entre papelería personalizada y plantilla, y cuándo cada opción tiene sentido.",
     sections: [
@@ -3535,9 +3535,25 @@ export const blogPosts: BlogPost[] = [
         heading: "Para bodas y eventos: por qué el detalle a medida sí se nota",
         body: [
           "En un evento, la papelería es lo que tus invitados tocan, leen y a veces se llevan a casa. Cuando el menú, la invitación o el sticker comparten estilo y llevan los nombres reales de la ocasión, el evento se ve planeado. Una plantilla suelta rara vez logra esa coherencia entre piezas.",
-          "En Yume trabajamos por cotización los menús de boda, las invitaciones, los stickers para bodas y eventos, los tatuajes temporales y los dulceros. Si ya tienes paleta de colores o una referencia visual, la usamos de base para que todas las piezas se vean como una sola familia. Si estás armando una boda, empieza por el [menú de boda personalizado](/blog/menu-de-boda-personalizado), que suele ser la pieza que más se luce en la mesa. También puedes ver cómo [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos) y las ideas de [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
-          "Si eres wedding planner o event planner, el flujo es el mismo: nos mandas los datos del evento por WhatsApp, te enviamos la prueba digital y, cuando tu cliente la aprueba, pasa a producción. Así puedes mostrarle el diseño antes de que se imprima una sola pieza.",
+          "Si ya tienes paleta de colores o una referencia visual, la usamos de base para que todas las piezas se vean como una sola familia. Si estás armando una boda, empieza por el [menú de boda personalizado](/blog/menu-de-boda-personalizado), que suele ser la pieza que más se luce en la mesa. También puedes ver cómo [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos) y las ideas de [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "Si eres wedding planner o event planner, puedes mostrarle el diseño a tu cliente antes de que se imprima y pasar a producción cuando lo apruebe. Conoce más en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
         ],
+      },
+      {
+        heading: "Qué papelería personalizada y detalles puedes pedir en Yume",
+        body: [
+          "En Yume puedes pedir recetarios médicos, etiquetas con tu logo, stickers de vinil, dulceros y tatuajes temporales personalizados, además de menús de boda e invitaciones por cotización. Cada pieza parte de tu diseño, tus datos o tu temática, así que eliges según la ocasión: consultorio, negocio, boda, cumpleaños o un regalo.",
+          "Conoce las opciones de [stickers con tu logo](/productos/stickers-logo-personalizado), [stickers de vinil](/productos/stickers-vinil-impermeable), [dulceros personalizados](/productos/dulceros-personalizados) y [tatuajes temporales](/productos/tatuajes-temporales-personalizados).",
+        ],
+        table: {
+          headers: ["Pieza", "Qué personalizas", "Pedido mínimo o cotización"],
+          rows: [
+            ["Stickers y etiquetas con tu logo", "El logo de tu negocio", "Desde 50 piezas"],
+            ["Stickers de vinil", "Cualquier diseño, personaje o foto", "Desde 40 piezas"],
+            ["Dulceros", "Nombre y temática", "Desde 10 piezas"],
+            ["Menús de boda e invitaciones", "Colores, textos y nombres de la ocasión", "Se cotiza según cantidad y formato"],
+          ],
+        },
       },
       {
         heading: "Cuándo sí conviene una plantilla",
@@ -3551,7 +3567,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Yume opera como una imprenta personalizada en Guadalajara, no como una imprenta de plantillas. Cada recetario, etiqueta o pieza de papelería se diseña con los datos reales de quien la pide, pasa por una prueba digital que tú apruebas y se envía a todo México desde Guadalajara.",
           "Si ya tienes un logo o una identidad de marca, la adaptamos directo a la pieza; si no la tienes, la construimos contigo antes de llegar a la prueba digital. En ambos casos, lo que recibes es una pieza que es tuya, no una plantilla con tu nombre encima.",
-          `El [recetario médico personalizado](/productos/recetario-medico-personalizado) de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo. Para invitaciones, menús de boda y otras piezas de evento cotizamos por WhatsApp según cantidad y formato.`,
+          `El [recetario médico personalizado](/productos/recetario-medico-personalizado) de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo. Para elegir, compara el [recetario con o sin diseño](/blog/recetario-medico-con-diseno-vs-sin-diseno).`,
         ],
       },
       {
@@ -3564,32 +3580,28 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Qué diferencia hay entre papelería personalizada y una plantilla genérica?",
-        a: "La plantilla es un molde ya hecho donde solo cambias algunos datos. La papelería personalizada se diseña con tus colores, textos y estilo, y pasa por una prueba digital que apruebas antes de producir.",
-      },
-      {
-        q: "¿Se imprime algo antes de que yo apruebe el diseño?",
-        a: "No. Todo pedido pasa primero por una prueba digital y no se manda a producción hasta que la apruebas.",
-      },
-      {
-        q: "¿Puedo pedir papelería para una boda o un evento?",
-        a: "Sí. Cotizamos por WhatsApp menús de boda, invitaciones, stickers para bodas y eventos, tatuajes temporales y dulceros. Cuéntanos el tipo de evento, la fecha y la cantidad estimada.",
+        q: "¿Qué datos mando para cotizar la papelería de un evento?",
+        a: "Cuéntanos por WhatsApp el tipo de evento, la fecha y la cantidad estimada.",
       },
       {
         q: "¿Cuánto cuestan las etiquetas con mi logo?",
-        a: `Las 100 piezas (tamaño chico) cuestan $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
+        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
       },
       {
-        q: "¿Cuánto tarda mi pedido?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, recoger en Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
+        q: "¿Cuándo llega la prueba digital?",
+        a: "Normalmente llega en un máximo de 24 horas después del pago.",
       },
       {
-        q: "¿Envían fuera de Guadalajara?",
-        a: `Sí, producimos en Guadalajara y enviamos a todo México por $${NATIONAL_SHIPPING_PRICE} MXN, gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más.`,
+        q: "¿Puedo elegir el corte y el acabado de mis stickers de vinil?",
+        a: "Sí. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza.",
+      },
+      {
+        q: "¿Cuánto cuesta el envío?",
+        a: `El envío a domicilio a todo México cuesta $${NATIONAL_SHIPPING_PRICE} MXN y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más.`,
       },
     ],
     relatedProductSlugs: ["recetario-medico-personalizado", "stickers-logo-personalizado", "dulceros-personalizados"],
-    relatedBlogSlugs: ["papeleria-personalizada-para-negocios-jalisco", "como-pedir-papeleria-personalizada-en-linea", "menu-de-boda-personalizado", "como-pedir-invitaciones-personalizadas-para-eventos", "stickers-para-bodas-eventos-y-fiestas"],
+    relatedBlogSlugs: ["papeleria-personalizada-para-negocios-jalisco", "como-pedir-papeleria-personalizada-en-linea", "menu-de-boda-personalizado", "como-pedir-invitaciones-personalizadas-para-eventos", "stickers-para-bodas-eventos-y-fiestas", "guia-planners-proveedor-detalles-personalizados"],
   },
   {
     slug: "stickers-para-empaques-de-negocio",
