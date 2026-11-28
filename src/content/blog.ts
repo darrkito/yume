@@ -4677,33 +4677,40 @@ export const blogPosts: BlogPost[] = [
     slug: "etiquetas-escolares-personalizadas-guadalajara",
     title: "Etiquetas escolares personalizadas en Guadalajara: guía",
     metaTitle: "Etiquetas escolares personalizadas en Guadalajara",
-    description: `Etiquetas escolares personalizadas en Guadalajara: qué llevan, cuántas pedir y cuándo. 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}, prueba digital y envío a todo México.`,
+    description: `Etiquetas escolares personalizadas en Guadalajara: qué llevan y cuándo pedirlas. Primeras 100 piezas chicas: $${priceOf("stickers-vinil-impermeable", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-10-17",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-28",
     intro:
-      "Las etiquetas escolares son pegatinas con el nombre del niño (y a veces su grupo o un dibujo) para marcar cuadernos, loncheras, botellas y mochilas, y que nada se pierda ni se confunda en el salón. En Yume las hacemos en vinil resistente al agua, con el diseño que tú elijas. Todos nuestros stickers llevan laminado BOPP de alta calidad, y el acabado lo eliges tú. Esta guía explica qué llevan, en qué útiles se pegan, cuántas conviene pedir, cuánto cuestan, cuándo pedirlas en el ciclo 2026-2027 y cómo llegan a tu casa o a una sucursal en Guadalajara.",
+      "Las etiquetas escolares son pegatinas con el nombre del niño (y a veces su grupo o un dibujo) para marcar cuadernos, loncheras, botellas y mochilas, y que nada se pierda ni se confunda en el salón. En Yume las hacemos en vinil, con el diseño que tú elijas. Esta guía explica qué llevan, en qué útiles se pegan, qué tamaños y acabados hay, cómo se piden, cuántas pedir, cuándo hacerlo en el ciclo 2026-2027 y cómo recibirlas en tu casa o en una sucursal en Guadalajara.",
     sections: [
       {
         heading: "Etiquetas escolares personalizadas: qué llevan",
         body: [
-          "Una etiqueta escolar lleva, como mínimo, el nombre del niño o la niña en letra grande y fácil de leer. Muchas familias agregan el grado o el grupo, y un dibujo o ícono para que los más pequeños reconozcan sus cosas aunque todavía no lean. Tú decides el diseño y nosotros te mandamos prueba digital.",
-          "Para los más grandes funciona mejor algo sencillo: nombre y apellido, con buen contraste entre la letra y el fondo. Si son varios hermanos, pide un color distinto para cada uno: así saben cuál es la suya sin leer.",
+          "Una etiqueta escolar lleva, como mínimo, el nombre del niño o la niña en letra grande y fácil de leer. Muchas familias agregan el grado o el grupo, y un dibujo o ícono para que los más pequeños reconozcan sus cosas aunque todavía no lean. Tú decides el diseño.",
           "Si lo prefieres, también puedes poner un teléfono de contacto en las etiquetas de la mochila y la lonchera. Cuéntanos qué quieres incluir y lo preparamos contigo antes de imprimir.",
+          "Para saber más sobre cómo marcar botellas, loncheras y mochilas, visita la guía de [etiquetas con nombre](/blog/etiquetas-con-nombre-para-botellas-loncheras-y-mochilas).",
         ],
       },
       {
         heading: "¿En qué útiles se pegan las etiquetas?",
         body: [
-          "Las etiquetas escolares se pegan en cuadernos, libros, estuches, loncheras, botellas de agua, termos y mochilas. El vinil de Yume es resistente al agua, al sol y a los rayones, según la ficha del producto, así que está pensado para objetos que se mojan, se llevan de un lado a otro y se limpian seguido.",
-          "Para nombres y diseños, usa los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), desde 40 piezas. Para kits de una escuela o un grupo con logo, están las [etiquetas con tu logo](/productos/stickers-logo-personalizado), desde 50 piezas.",
+          "Las etiquetas escolares se pegan en cuadernos, libros, estuches, loncheras, botellas de agua, termos y mochilas. El vinil premium de Yume es resistente al agua, al sol y a los rayones, y según la ficha del producto aguanta bien en botellas y en superficies que se mojan o se exponen al sol.",
+          "Para nombres y diseños, usa los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Para kits de una escuela o un grupo con logo, están las [etiquetas con tu logo](/productos/stickers-logo-personalizado).",
+        ],
+      },
+      {
+        heading: "¿Qué tamaños, corte y acabado puedes elegir?",
+        body: [
+          "Hay tres tamaños: chico de hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Al pedir eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todas llevan laminado BOPP, y el holográfico tiene un costo extra por pieza.",
+          "Para comparar los dos cortes, revisa [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Para decidir el material, revisa la diferencia entre [vinil y papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
         heading: "¿Cómo se piden las etiquetas escolares personalizadas?",
         body: [
-          `Se cotizan por WhatsApp: nos mandas el nombre o los nombres, el diseño que te gusta y cuántas piezas necesitas. Trabajamos con stickers de vinil desde 40 piezas. 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}.`,
-          "Te mandamos una prueba digital, normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación. Así se ve el precio por cantidad:",
+          "Se cotizan por WhatsApp: nos mandas el nombre o los nombres, el diseño que te gusta y cuántas piezas necesitas. Te mandamos una prueba digital, normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
+          "Así se ve el precio por cantidad:",
         ],
         table: {
           ...sizeTable(["stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
@@ -4712,14 +4719,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Cuántas etiquetas pedir para el ciclo escolar?",
         body: [
-          "Cuenta cada útil de la lista y multiplícalo por el número de hijos. Como se venden por cantidad de piezas y no por planilla, puedes pedir cerca del número real, con un mínimo de 40 piezas.",
-          "Si ya tienes la lista de útiles, escríbenos con ella por WhatsApp y te ayudamos a calcular cuántas etiquetas necesitas. Para decidir el material, revisa la diferencia entre [vinil y papel](/blog/stickers-vinil-vs-papel-diferencias).",
+          "La cantidad depende de cuántos útiles quieras marcar y para cuántos niños. El mínimo es de 40 piezas en stickers de vinil y de 50 en etiquetas con logo. Como se venden por cantidad de piezas y no por planilla, puedes pedir cerca del número que realmente necesitas.",
+          "En los stickers de vinil puedes elegir la cantidad exacta o escribirla. Si ya tienes la lista de útiles, escríbenos con ella por WhatsApp y te ayudamos a calcular cuántas etiquetas necesitas.",
         ],
       },
       {
         heading: "¿Cuándo pedir etiquetas en el ciclo escolar 2026-2027?",
         body: [
-          "El ciclo escolar 2026-2027 de educación básica empezó el 31 de agosto de 2026 y termina el 9 de julio de 2027. Con el ciclo en marcha, el pedido de regreso a clases ya pasó, pero hay tiempo para planear etiquetas nuevas o de reposición antes del regreso del 7 de enero de 2027.",
+          "El ciclo escolar 2026-2027 de educación básica empezó el 31 de agosto de 2026 y termina el 9 de julio de 2027. Con el ciclo en marcha, el pedido de regreso a clases ya pasó, pero hay tiempo para planear etiquetas nuevas o de reposición antes del 7 de enero de 2027.",
           "Estas son las fechas del calendario de la SEP que sirven para planear un pedido:",
         ],
         table: {
@@ -4736,31 +4743,27 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Cómo recibir las etiquetas en Guadalajara o en todo México?",
         body: [
-          `Desde que apruebas la prueba digital, el pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. La prueba digital llega normalmente en un máximo de 24 horas después del pago.`,
-          "Producimos en Guadalajara y puedes elegir la sucursal al pagar. Para ver cada etapa, revisa [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados) de stickers personalizados.",
+          `Desde que apruebas la prueba digital, el pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. Producimos en Guadalajara y puedes elegir la sucursal al pagar.`,
+          "Para ver cada etapa, revisa [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados) de stickers personalizados.",
         ],
       },
     ],
     faq: [
       {
         q: "¿Cuánto cuestan las etiquetas escolares personalizadas?",
-        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}.`,
-      },
-      {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "40 piezas. Se venden por cantidad de piezas, no por planilla, así que puedes pedir cerca del número que realmente necesitas.",
-      },
-      {
-        q: "¿Las etiquetas resisten el agua?",
-        a: "Se imprimen en vinil premium resistente al agua, al sol y a rayones, según la ficha del producto.",
+        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN. El precio depende del tamaño y de la cantidad.`,
       },
       {
         q: "¿Puedo pedir etiquetas con los nombres de varios hermanos?",
-        a: "Sí. Mándanos los nombres, el diseño que te gusta y la cantidad, y te enviamos una prueba digital antes de imprimir.",
+        a: "Sí. Mándanos por WhatsApp el nombre de cada uno, junto con el diseño que te gusta y la cantidad.",
       },
       {
-        q: "¿Cuándo regresan a clases después de las vacaciones de invierno?",
-        a: "Según el calendario de la SEP para el ciclo 2026-2027, las vacaciones de invierno van del 21 de diciembre de 2026 al 5 de enero de 2027, y el regreso a clases es el 7 de enero de 2027.",
+        q: "¿Puedo usar un personaje, una mascota o una foto?",
+        a: "Sí. Los stickers de vinil se personalizan con tu diseño, personaje o foto. Envíanos la imagen o una referencia.",
+      },
+      {
+        q: "¿Puedo pedir una etiqueta de más de 8 cm o con una medida específica?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
         q: "¿Envían fuera de Guadalajara?",
@@ -4771,7 +4774,7 @@ export const blogPosts: BlogPost[] = [
       { label: "UnoTV: calendario escolar 2026-2027 de la SEP", url: "https://www.unotv.com/nacional/cuando-regresan-a-clases-sep-fija-la-fecha-para-iniciar-el-ciclo-escolar-2026-2027/" },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
-    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados"],
+    relatedBlogSlugs: ["etiquetas-con-nombre-para-botellas-loncheras-y-mochilas", "troquelado-vs-semitroquelado-stickers", "stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados"],
     serviceLink: { href: "/productos/stickers-vinil-impermeable", label: "Ver stickers de vinil personalizados" },
     quoteMessage: "Hola, quiero cotizar etiquetas escolares personalizadas.\n\nNombre(s):\nCantidad aproximada:\n¿Ya tengo diseño? (sí / no):",
   },
