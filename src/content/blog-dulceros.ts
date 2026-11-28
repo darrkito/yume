@@ -563,39 +563,38 @@ export const dulceroPosts: BlogPost[] = [
     title: "Dulceros para graduación de kínder, primaria y secundaria",
     metaTitle: "Dulceros para graduación de kínder y primaria",
     description:
-      "Dulceros personalizados para graduación de kínder, primaria y secundaria: diseño por nivel, precio, cuántos pedir y cuándo hacer el pedido.",
+      "Dulceros para graduación de kínder, primaria y secundaria: diseño con nombre y generación, qué poner dentro, precio y cuándo hacer el pedido.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-28",
     intro:
       "Una graduación suma togas, birretes, paquetes fotográficos, cenas y salones, y en medio de todo eso el dulcero es el detalle que se queda en la mano de cada invitado. Bien pensado, cierra el ciclo escolar con un recuerdo de la generación. Esta guía explica qué dulcero conviene, cómo cambia el diseño entre kínder, primaria y secundaria, qué poner dentro, cuánto cuesta y cuándo pedirlo según el calendario escolar 2026-2027, tanto si lo organizas como mamá o papá como si coordinas el evento.",
     sections: [
       {
         heading: "Dulceros para graduación: cuál conviene",
         body: [
-          "Para una graduación conviene un dulcero con el nombre del graduado o de la generación, los colores de la escuela y la fecha. El nuestro es tipo lunch box, con asa, de cartulina opalina, y mide 15.7 × 11.7 × 9.9 cm. Llega armado y vacío, así que tú eliges qué lleva dentro.",
-          `La personalización incluye nombre y temática, así que el mismo [dulcero personalizado](/productos/${DULCERO}) sirve para un kínder, una primaria o una secundaria: lo que cambia es el diseño. Antes de producir te mandamos una prueba digital, y nada se produce hasta que la apruebas.`,
+          "Para una graduación conviene un dulcero con el nombre del graduado o de la generación, los colores de la escuela y la fecha de la ceremonia. El nuestro es una caja tipo lunch box, con asa, y su diseño se adapta a kínder, primaria o secundaria con el nombre y la temática que elijas.",
+          `En la ficha del [dulcero personalizado](/productos/${DULCERO}) eliges la cantidad. Si todavía estás decidiendo el formato, revisa la comparación de [cajas, bolsas o vasos](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir) antes de definir el diseño.`,
         ],
       },
       {
         heading: "Ideas de diseño por nivel",
         body: [
-          "En kínder funciona un diseño alegre con birrete, el nombre del niño y la frase Me gradué. En primaria y secundaria, los colores de la escuela con el nombre de la generación se sienten más formales. Si cada dulcero lleva un nombre es recuerdo personal; si es para invitados, basta la generación y la fecha.",
-          "Para primaria y secundaria puedes usar el nombre de la generación (por ejemplo, Generación 2021-2027) y el escudo o la mascota del colegio. Si tienes el escudo, el logo o una foto del uniforme, mándanoslo junto con la invitación a la ceremonia y adaptamos el diseño a esos colores.",
-          "Revisa con calma la ortografía de cada nombre y el año de la generación en la prueba digital, porque es el último paso antes de producir.",
+          "El diseño cambia con la edad: en kínder funciona un estilo alegre con birrete, el nombre del niño y la frase Me gradué. En primaria y secundaria se sienten más formales los colores de la escuela con el nombre de la generación y el escudo o la mascota del colegio.",
+          "El nombre de la generación puede llevar sus años, por ejemplo Generación 2021-2027. Si los más pequeños celebran con una fiesta aparte, estas [ideas para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil) te ayudan a elegir la temática.",
         ],
       },
       {
         heading: "Un graduado o todo el grupo: cómo cambia el pedido",
         body: [
-          "Para un solo festejado, el dulcero lleva su nombre y funciona como detalle personal. Para un grupo, un solo diseño con la generación y la fecha ordena el pedido y se ve parejo. Si quieres un nombre distinto por dulcero, coméntalo al cotizar por WhatsApp.",
-          "En ambos casos el pedido mínimo es de 10 piezas, así que un festejado con su familia y un grupo completo parten de la misma base y solo cambia la cantidad.",
+          "Para un solo festejado, el dulcero lleva su nombre y funciona como detalle personal. Para un grupo, un solo diseño con la generación y la fecha ordena el pedido y se ve parejo. En ambos casos el pedido mínimo es de 10 piezas y solo cambia la cantidad.",
+          "Si quieres un nombre distinto por dulcero, coméntalo al cotizar por WhatsApp. Si el grupo cierra el año con un convivio, también te pueden servir estas ideas de [dulceros de fin de ciclo](/blog/dulceros-detalles-fin-de-ano-escolar).",
         ],
       },
       {
         heading: "Qué poner dentro de un dulcero de graduación",
         body: [
-          "El dulcero llega vacío, así que tú decides el relleno. Para una graduación funcionan chocolates, gomitas, galletas y dulces tradicionales mexicanos, más un detalle que no sea dulce, como stickers con el nombre de la generación. Entre 8 y 12 piezas de dulce se ve completo en esta caja.",
+          "Para un dulcero de graduación funcionan chocolates, gomitas, galletas y dulces tradicionales mexicanos, más un detalle que no sea dulce, como stickers con el nombre de la generación. El relleno lo decides tú, así que puedes ajustarlo a la edad de los graduados y al estilo de la celebración.",
           "En kínder, evita dulces duros, cacahuates enteros y juguetes con piezas pequeñas que se puedan tragar; mejor gomitas suaves, galletas o chocolates pequeños. En primaria y secundaria puedes sumar paletas, dulces enchilados, mazapanes y botanas.",
           `Pregunta a la escuela o a los papás por alergias antes de comprar. Para una lista por tipo de dulce y edad, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Si quieres un detalle extra, también hacemos [stickers de vinil](/productos/stickers-vinil-impermeable) resistentes al agua con el nombre o el escudo de la generación.`,
         ],
@@ -603,31 +602,52 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuántos dulceros pedir y cuánto cuestan",
         body: [
-          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas, así que pides exactamente el número de graduados o invitados. 20 dulceros son $${dulceroTotal(20)} y 40 son $${dulceroTotal(40)}. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos.`,
-          `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca. Más opciones en la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara).`,
-          "Si el comité de graduación lo organiza, antes de aprobar la prueba digital confirma la lista final de alumnos: es el mejor momento para corregir nombres.",
+          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero personalizado. Pide tantos como graduados o invitados vayan a recibir uno: como referencia, 20 dulceros son $${dulceroTotal(20)} y 40 son $${dulceroTotal(40)}. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y cotizamos para tu grupo.`,
+          "En la tabla tienes otros totales de ejemplo para calcular el presupuesto de tu festejo o de todo el grupo.",
         ],
+        table: {
+          headers: ["Cantidad", "Total"],
+          rows: [
+            ["10 dulceros", `$${dulceroTotal(10)} MXN`],
+            ["30 dulceros", `$${dulceroTotal(30)} MXN`],
+            ["60 dulceros", `$${dulceroTotal(60)} MXN`],
+            ["100 dulceros", `$${dulceroTotal(100)} MXN`],
+          ],
+        },
       },
       {
         heading: "Cuándo pedirlos según el calendario escolar 2026-2027",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. Para el ciclo 2026-2027, que termina el 9 de julio de 2027, conviene cerrar el diseño antes de mayo.`,
+          `Para el ciclo 2026-2027, que termina el 9 de julio de 2027, conviene cerrar el diseño antes de mayo. La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
           "Según el calendario publicado por la SEP, el ciclo de educación básica empieza el 31 de agosto de 2026 y tiene un receso de invierno desde el 21 de diciembre de 2026 y uno de Semana Santa desde el 22 de marzo de 2027. Esas pausas dejan menos días hábiles en la escuela para aprobar nombres y diseño.",
           "La fecha de la ceremonia la decide cada escuela, así que confírmala con la tuya antes de contar tiempos. Si la aprobación del diseño pasa por varias personas del comité o de la escuela, empieza todavía antes.",
+        ],
+      },
+      {
+        heading: "Entrega de dulceros para graduación: envío y Guadalajara",
+        body: [
+          `El envío nacional es gratis desde $${FREE_SHIPPING_THRESHOLD} de compra. Si estás en la zona metropolitana de Guadalajara, también puedes recoger tus dulceros por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca, una opción útil si prefieres pasar por tu pedido en lugar de esperarlo en casa.`,
+          "Para pedidos locales, consulta la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
       {
         heading: "Para planners, comités y escuelas",
         body: [
           "Si coordinas la graduación como planner, comité o escuela, te atendemos por WhatsApp con diseño y prueba digital antes de producir. Una sola persona puede reunir la lista de nombres, la temática y la cantidad, y aprobar la prueba por todos. Así el pedido avanza con una sola conversación.",
-          "Escríbenos con el nivel, la fecha de la ceremonia y el número aproximado de graduados, y armamos la cotización contigo.",
+          "Escríbenos con el nivel, la fecha de la ceremonia y el número aproximado de graduados, y armamos la cotización contigo. Si organizas eventos con frecuencia, revisa la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
         ],
       },
       {
         heading: "Cómo hacer el pedido paso a paso",
         body: [
-          "Eliges la cantidad en la tienda en línea o cotizas por WhatsApp, nos das el nombre y la temática, revisas la prueba digital y, cuando la apruebas, empieza la producción. Nada se produce antes de tu aprobación. Puedes pagar con tarjeta, OXXO o SPEI.",
-          "Si quieres platicar el diseño antes de pagar, escríbenos por WhatsApp. Ten en cuenta que no emitimos factura (CFDI); si la escuela o el comité la necesita, escríbenos antes de pedir.",
+          "Para hacer tu pedido, eliges la cantidad en la tienda en línea o cotizas por WhatsApp, nos das el nombre y la temática, revisas la prueba digital que te enviamos y, cuando la apruebas, empieza la producción de tus dulceros de graduación.",
+        ],
+      },
+      {
+        heading: "Qué revisar en la prueba digital antes de aprobar",
+        body: [
+          "Antes de aprobar la prueba digital revisa con calma la ortografía de cada nombre, el año de la generación, la fecha de la ceremonia y los colores de la escuela. Es el último paso antes de producir: nada se fabrica sin tu aprobación, así que es el momento para pedir correcciones.",
+          "Si el comité de graduación organiza el pedido, confirma la lista final de alumnos antes de dar el visto bueno.",
         ],
       },
     ],
@@ -637,20 +657,20 @@ export const dulceroPosts: BlogPost[] = [
         a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
       },
       {
-        q: "¿Cuánto cuesta un dulcero para graduación?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
+        q: "¿Cuánto mide el dulcero y de qué material es?",
+        a: "Es de cartulina opalina y mide 15.7 × 11.7 × 9.9 cm.",
       },
       {
-        q: "¿Puedo poner el nombre de la generación y de cada graduado?",
-        a: "Sí. La personalización incluye nombre y temática: puede ser la generación y la fecha para todos, o el nombre de cada graduado. Si quieres un nombre distinto por dulcero, coméntalo al cotizar.",
+        q: "¿Puedo poner el escudo del colegio en el dulcero?",
+        a: "Sí. Mándanos el escudo, el logo o una foto del uniforme junto con la invitación a la ceremonia y adaptamos el diseño a esos colores.",
       },
       {
-        q: "¿Cuándo termina el ciclo escolar 2026-2027?",
-        a: "Según el calendario de la SEP para educación básica, el ciclo empieza el 31 de agosto de 2026 y termina el 9 de julio de 2027. La fecha de cada ceremonia la decide la escuela.",
+        q: "¿Qué formas de pago aceptan?",
+        a: "Puedes pagar con tarjeta, OXXO o SPEI.",
       },
       {
-        q: "¿Cuánto tardan en producirse y llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        q: "¿Puedo platicar el diseño antes de pagar?",
+        a: "Sí. Escríbenos por WhatsApp y cuéntanos tu idea antes de hacer el pago.",
       },
       {
         q: "¿Emiten factura?",
@@ -662,7 +682,7 @@ export const dulceroPosts: BlogPost[] = [
       { label: "Plano Informativo: el negocio de las graduaciones", url: "https://planoinformativo.com/1152385/el-negocio-de-las-graduaciones" },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["dulceros-para-dia-del-nino", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "ideas-de-dulceros-para-fiesta-infantil", "cajas-bolsas-o-vasos-dulceros-cual-elegir"],
+    relatedBlogSlugs: ["dulceros-detalles-fin-de-ano-escolar", "dulceros-para-dia-del-nino", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "ideas-de-dulceros-para-fiesta-infantil", "cajas-bolsas-o-vasos-dulceros-cual-elegir"],
   },
   {
     slug: "dulceros-para-bautizo-y-primera-comunion",
