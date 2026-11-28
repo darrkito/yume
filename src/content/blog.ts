@@ -7995,65 +7995,69 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "como-conseguir-resenas-google-restaurante-cafeteria",
-    title: "Reseñas Google para restaurante y cafetería: guía práctica",
+    title: "Cómo conseguir reseñas Google en restaurante y cafetería",
     description:
-      "Cómo conseguir reseñas de Google para tu restaurante o cafetería: dónde pedirlas en mesa y caja, qué prohíbe Google y cómo responder.",
+      "Cómo conseguir reseñas Google en tu restaurante o cafetería: dónde pedirlas en mesa y caja, guion para tu equipo, qué prohíbe Google y cómo responder.",
     category: "Guías",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-28",
     intro:
       "Si tienes un restaurante o una cafetería, tus clientes ya opinan de ti: la pregunta es si esa opinión llega a Google. Aquí tienes cómo pedir reseñas en la mesa y en la caja, con un guion corto para tu equipo, qué cosas te prohíbe Google para que no pongas en riesgo tu perfil y cómo responder cuando llega una reseña negativa.",
     sections: [
       {
-        heading: "Reseñas de Google para tu restaurante: por dónde empezar",
+        heading: "Cómo conseguir reseñas de Google en tu restaurante o cafetería",
         body: [
-          "Para conseguir reseñas de Google en un restaurante o cafetería, pide en el momento justo, facilita el paso con un enlace o código QR del Perfil de Empresa y nunca ofrezcas nada a cambio. Google recomienda recordar a tus clientes que pueden reseñar, y permite crear ese enlace y ese QR.",
-          "En esta guía vemos por qué importan las reseñas, dónde pedirlas en mesa y caja, qué decir, cuándo conviene una placa NFC, qué prohíbe Google y cómo responder.",
+          "Para conseguir reseñas de Google en un restaurante o cafetería, recuerda a tus clientes que pueden opinar, hazlo en el momento justo y facilita el paso con un enlace o código QR. Google recomienda ese recordatorio y permite crear ambos desde tu Perfil de Empresa.",
+          "Para ampliar el tema, revisa [reseñas con NFC y QR](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
         ],
       },
       {
         heading: "Por qué importan las reseñas antes de que alguien reserve",
         body: [
-          "Muchos comensales revisan las reseñas antes de elegir dónde comer. Según una encuesta de TheFork a más de 6.000 usuarios, el 62% de los comensales en España descarta un restaurante si encuentra malas reseñas antes de reservar. Es un dato de España, no de México, pero muestra el peso que tiene la opinión pública de tu local.",
+          "Las reseñas pesan antes de que alguien elija tu mesa. En una encuesta de TheFork a más de 6,000 usuarios, el 62% de los comensales en España descarta un restaurante si encuentra malas reseñas antes de reservar. Es un dato de España, no de México.",
           "La cifra viene de una plataforma de reservas, así que tómala como referencia y no como promesa de resultados. Lo que sí depende de ti es que quien te visite tenga una forma sencilla de contar su experiencia.",
         ],
       },
       {
         heading: "Dónde pedir reseñas en mesa y en caja",
         body: [
-          "Los dos puntos naturales son la caja y la mesa. En la caja, la placa va a la altura de los ojos, junto a la terminal de pago. En la mesa, sirve cuando el cliente ya terminó de comer. Un código escondido bajo el mostrador no se usa, así que ponlo donde el cliente mira.",
-          "Otros lugares que sugerimos son la salida y el ticket o el empaque para llevar. Para ver errores comunes de colocación, lee [dónde poner la placa de reseñas](/blog/donde-poner-placa-resenas-google).",
+          "Los dos puntos naturales para pedir reseñas son la caja y la mesa. En la caja, la placa va a la altura de los ojos, junto a la terminal de pago. En la mesa, sirve cuando el cliente ya terminó de comer.",
+          "Un código escondido bajo el mostrador no se usa, así que ponlo donde el cliente mira. Otros lugares que sugerimos son la salida y el ticket o el empaque para llevar. Para ver errores comunes, revisa [dónde poner la placa](/blog/donde-poner-placa-resenas-google).",
         ],
       },
       {
         heading: "Qué decir: guion corto para meseros y cajeros",
         body: [
-          "Un buen guion es corto, neutral y sin presión. Lo importante es agradecer, invitar y señalar la placa, sin insistir ni pedir una calificación en particular. Por ejemplo: «Gracias por venir. Si quieres contarnos cómo te fue, nos ayuda una reseña en Google; acerca tu celular a la placa».",
-          "Para dejar una reseña, el cliente necesita iniciar sesión en una cuenta de Google. Puede crear una con un correo que no sea de Gmail. Es una fricción real: si alguien no tiene cuenta a la mano, no lo presiones; puede hacerlo después.",
+          "Un buen guion para meseros y cajeros es corto, neutral y sin presión. Lo importante es agradecer la visita, invitar al cliente a contar en Google cómo le fue y señalar la placa, sin insistir ni pedir una calificación en particular.",
+          "Por ejemplo: «Gracias por venir. Si quieres contarnos cómo te fue, nos ayuda una reseña en Google; acerca tu celular a la placa».",
         ],
       },
       {
         heading: "Enlace directo, placa NFC o QR: cuál usar",
         body: [
-          "Pedirlo de palabra funciona, pero depende de que el cliente recuerde el nombre de tu negocio y lo busque. Un enlace directo, un QR o una placa NFC le ahorran ese camino: abre tu formulario de reseña con un toque o un escaneo. Google permite crear el enlace y el QR desde tu Perfil de Empresa.",
-          "La [placa NFC para reseñas](/productos/placa-resena-google-nfc) de Yume llega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso. Es de pago único, sin suscripción ni app. Va con adhesivo; si prefieres algo de pie, el [stand NFC para reseñas](/productos/stand-resena-google-nfc) no se pega.",
-          "No todos los celulares leen NFC igual, por eso existe el QR de respaldo. Para comparar ambas opciones, lee [NFC contra QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas). Si te preguntas por los celulares de tus clientes, revisa si la [placa NFC funciona con iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
+          "Usa lo que le ahorre pasos a tu cliente. Pedir la reseña de palabra funciona, pero depende de que recuerde el nombre de tu negocio y lo busque. Un enlace directo, un código QR o una placa NFC abren tu formulario de reseña con un toque o un escaneo.",
+          "Para comparar el toque con el escaneo, revisa [NFC contra QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas). Si te preguntas por los equipos de tus clientes, consulta la [compatibilidad con iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
+        ],
+      },
+      {
+        heading: "Placa o stand NFC para restaurante y cafetería",
+        body: [
+          "Para tu restaurante o cafetería hay dos formatos. La [placa NFC para reseñas](/productos/placa-resena-google-nfc) de Yume va con adhesivo y llega ya programada con el enlace de reseñas de tu negocio. Si prefieres algo de pie, el [stand NFC para reseñas](/productos/stand-resena-google-nfc) no se pega.",
+          "Antes de decidir, puedes revisar [tarjeta o placa NFC](/blog/tarjeta-nfc-resenas-google-que-elegir), comparar [pago único y suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion) y ver [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume).",
         ],
       },
       {
         heading: "Qué prohíbe Google al pedir reseñas de tu restaurante",
         body: [
           "Google prohíbe ofrecer productos o servicios gratis o con descuento a cambio de reseñas, de cambiarlas o de eliminar las negativas. En un restaurante, eso incluye regalar un postre, un café o un descuento por reseñar. Google lo considera interacción falsa y está estrictamente prohibido.",
-          "Las reseñas deben reflejar una experiencia auténtica, y las infracciones pueden llevar a restricciones en tu Perfil de Empresa. La alternativa legítima es agradecer, pedir con naturalidad y responder.",
-          "Según medios especializados que dan seguimiento a la política, Google puede quitar las reseñas incentivadas y las restricciones pueden acumularse si las infracciones se repiten. También piden reportar carteles, volantes o códigos QR que ofrezcan incentivos, así que tu QR puede invitar a reseñar, pero no debe prometer nada a cambio.",
-          "Para un repaso más amplio de lo permitido, lee [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
+          "Las reseñas deben reflejar una experiencia auténtica. Según medios especializados que dan seguimiento a la política, Google pide reportar carteles, volantes o códigos QR que ofrezcan incentivos, así que tu QR puede invitar a reseñar, pero no debe prometer nada a cambio.",
+          "Para un repaso más amplio de lo permitido, revisa [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
         ],
       },
       {
         heading: "Cómo responder reseñas, también las negativas",
         body: [
-          "Varias guías de reseñas recomiendan responder todas, no solo las positivas. A una reseña buena, agradece con una frase. A una negativa, responde con calma y sin discutir. Nunca ofrezcas algo a cambio de que la cambien, porque Google lo prohíbe.",
-          "Un protocolo breve para una reseña negativa: léela con calma antes de contestar, agradece que el cliente se tomó el tiempo, reconoce lo que vivió sin discutir los detalles en público e invítalo a seguir la conversación por un canal directo. No prometas compensaciones a cambio de que cambie su opinión.",
+          "A una reseña buena, agradece con una frase. Antes de contestar una negativa, léela con calma, agradece que el cliente se tomó el tiempo, reconoce lo que vivió sin discutir los detalles en público e invítalo a seguir la conversación por un canal directo.",
           "Para configurar tu perfil y el enlace paso a paso, revisa [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas).",
         ],
       },
@@ -8061,7 +8065,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Pide a todos tus clientes, no solo a los contentos",
         body: [
           "Conviene pedir la reseña a todos los clientes y no solo a los que salen contentos. Según blogs de terceros que citan la política de Google, pedir reseñas solo a clientes satisfechos o desalentar las negativas también está prohibido. Elegir a quién pedir sería una selección interesada.",
-          "Eso es una lectura de fuentes secundarias, no texto literal de Google. Para ver cómo aplica esto a tu giro, lee [placa de reseñas para restaurantes](/blog/placa-resenas-google-para-restaurantes).",
+          "Eso es una lectura de fuentes secundarias, no texto literal de Google. Para ver cómo aplica esto a tu giro, revisa [placa de reseñas para restaurantes](/blog/placa-resenas-google-para-restaurantes).",
         ],
       },
     ],
@@ -8080,20 +8084,20 @@ export const blogPosts: BlogPost[] = [
         a: "No. La placa facilita el paso al cliente, pero no garantiza reseñas. Que alguien reseñe depende de su experiencia y de que decida hacerlo.",
       },
       {
-        q: "¿Pedir reseñas con un QR me puede traer problemas con Google?",
-        a: "Google recomienda recordar a tus clientes que pueden reseñar y permite crear un enlace y un código QR en tu Perfil de Empresa. Lo prohibido es ofrecer algo a cambio. Las infracciones pueden llevar a restricciones en el perfil.",
+        q: "¿Mi cliente necesita Gmail para dejar una reseña?",
+        a: "Necesita iniciar sesión en una cuenta de Google, que puede crear con un correo que no sea de Gmail. Si no la tiene a la mano, no lo presiones; puede dejar su reseña después.",
       },
       {
-        q: "¿Puedo regalar un postre a quien deje una reseña?",
-        a: "No. Google prohíbe ofrecer productos, servicios gratis o descuentos a cambio de reseñas. Agradece de palabra y deja que cada cliente decida.",
+        q: "¿Qué pasa si un celular no lee la placa NFC?",
+        a: "No todos los celulares leen NFC igual. Por eso la placa NFC de Yume lleva un código QR de respaldo impreso, que el cliente puede escanear.",
       },
       {
-        q: "¿Puedo pedir reseñas solo a los clientes que salieron contentos?",
-        a: "Es mejor no hacerlo. Según blogs de terceros que citan la política de Google (no es texto oficial), pedir solo a clientes satisfechos no está permitido. Usa el mismo guion con todos.",
+        q: "¿La placa de Yume cobra suscripción o necesita app?",
+        a: "No. La placa NFC para reseñas de Yume es de pago único, sin suscripción ni app.",
       },
       {
-        q: "¿El 62% de TheFork aplica a México?",
-        a: "No hay un dato para México en este artículo. El 62% viene de una encuesta de TheFork en España y se cita solo como referencia.",
+        q: "¿Qué puede pasar si incumplo la política de reseñas?",
+        a: "Las infracciones pueden llevar a restricciones en tu Perfil de Empresa. Según medios especializados que dan seguimiento a la política, Google también puede quitar las reseñas incentivadas y las restricciones pueden acumularse si las faltas se repiten.",
       },
     ],
   },

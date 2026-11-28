@@ -7504,65 +7504,69 @@ export const blogPostsEn: BlogPost[] = [
   },
   {
     slug: "how-to-get-google-reviews-restaurant-cafe",
-    title: "Google Reviews for Restaurants and Cafés: Practical Guide",
+    title: "How to Get Google Reviews for Restaurants and Cafés",
     description:
-      "How to get Google reviews for your restaurant or café: where to ask at the table and register, what Google prohibits and how to reply.",
+      "How to get Google reviews for your restaurant or café: where to ask at the table and register, a team script, what Google prohibits and how to reply.",
     category: "Guides",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-28",
     intro:
       "If you run a restaurant or a café, your customers already have opinions about you: the question is whether those opinions reach Google. Here is how to ask for reviews at the table and the register, with a short script for your team, what Google prohibits so you do not put your profile at risk, and how to reply when a negative review arrives.",
     sections: [
       {
-        heading: "Google reviews for your restaurant: where to start",
+        heading: "How to get Google reviews for your restaurant or café",
         body: [
-          "To get Google reviews for a restaurant or café, ask at the right moment, make it easy with a link or QR code from your Business Profile, and never offer anything in return. Google recommends reminding customers they can leave reviews, and it lets you create that link and QR code.",
-          "This guide covers why reviews matter, where to ask at the table and the register, what to say, when an NFC plate makes sense, what Google prohibits and how to reply.",
+          "To get Google reviews for a restaurant or café, remind customers they can share their opinion, do it at the right moment, and make the step easy with a link or QR code. Google recommends that reminder and lets you create both from your Business Profile.",
+          "To go further, read [reviews with NFC and QR](/en/blog/how-to-get-more-google-reviews-nfc-qr).",
         ],
       },
       {
         heading: "Why reviews matter before anyone books a table",
         body: [
-          "Many diners check reviews before choosing where to eat. In a TheFork survey of more than 6,000 users, 62% of diners in Spain rule out a restaurant if they find bad reviews before booking. It is a Spanish figure, not a Mexican one, but it shows how much weight your public reputation carries.",
+          "Reviews carry weight before anyone chooses your table. In a TheFork survey of more than 6,000 users, 62% of diners in Spain rule out a restaurant if they find bad reviews before booking. It is a Spanish figure, not a Mexican one.",
           "The figure comes from a booking platform, so treat it as a reference and not as a promise of results. What does depend on you is giving visitors an easy way to share their experience.",
         ],
       },
       {
         heading: "Where to ask for reviews: table and register",
         body: [
-          "The two natural spots are the register and the table. At the register, put the plate at eye level, next to the card terminal. At the table, use it once the customer has finished eating. A code hidden under the counter does not get used, so place it where customers look.",
-          "Other spots we suggest are the exit and the receipt or takeout packaging. For common placement mistakes, read [where to put your review plate](/en/blog/where-to-put-your-google-review-plate).",
+          "The two natural spots to ask for reviews are the register and the table. At the register, put the plate at eye level, next to the card terminal. At the table, use it once the customer has already finished eating.",
+          "A code hidden under the counter does not get used, so place it where customers look. Other spots we suggest are the exit and the receipt or takeout packaging. For common mistakes, read [where to put the plate](/en/blog/where-to-put-your-google-review-plate).",
         ],
       },
       {
         heading: "What to say: a short script for waiters and cashiers",
         body: [
-          "A good script is short, neutral and pressure-free. What matters is thanking, inviting and pointing to the plate, without insisting or asking for a particular rating. For example: “Thanks for coming. If you would like to tell us how it went, a Google review helps us; hold your phone near the plate.”",
-          "To leave a review, the customer must sign in to a Google account. They can create one with an email address that is not Gmail. This is real friction: if someone has no account handy, do not pressure them; they can do it later.",
+          "A good script for waiters and cashiers is short, neutral and pressure-free. What matters is thanking customers for the visit, inviting them to say on Google how it went and pointing to the plate, without insisting or asking for a particular rating.",
+          "For example: “Thanks for coming. If you would like to tell us how it went, a Google review helps us; hold your phone near the plate.”",
         ],
       },
       {
         heading: "Direct link, NFC plate or QR: which one to use",
         body: [
-          "Asking in person works, but it depends on the customer remembering your business name and searching for it. A direct link, a QR code or an NFC plate saves that step: it opens your review form with a tap or a scan. Google lets you create the link and the QR code from your Business Profile.",
-          "The Yume [NFC review plate](/en/products/google-review-nfc-plate) arrives already programmed with your business review link and with a backup QR printed on it. It is a one-time payment, with no subscription and no app. It comes with adhesive; if you prefer something freestanding, the [NFC review stand](/en/products/google-review-nfc-stand) does not need to be stuck down.",
-          "Not every phone reads NFC the same way, which is why the backup QR is there. To compare both options, read [NFC versus printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews). If you wonder about your customers' phones, check whether the [NFC plate works with iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android).",
+          "Use whatever saves your customer steps. Asking in person works, but it depends on the customer remembering your business name and searching for it. A direct link, a QR code or an NFC plate opens your review form with a tap or a scan.",
+          "To compare tapping with scanning, read [NFC versus printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews). If you wonder about your customers' devices, check whether the plate [works with iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android).",
+        ],
+      },
+      {
+        heading: "NFC plate or stand for restaurants and cafés",
+        body: [
+          "For your restaurant or café there are two formats. The Yume [NFC review plate](/en/products/google-review-nfc-plate) comes with adhesive and arrives already programmed with your business review link. If you prefer something freestanding, the [NFC review stand](/en/products/google-review-nfc-stand) does not need to be stuck down.",
+          "Before deciding, you can read [review card or plate](/en/blog/nfc-review-card-or-plate-which-to-choose), compare [one-time price and subscription](/en/blog/google-review-plates-one-time-price-vs-subscription) and see [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate).",
         ],
       },
       {
         heading: "What Google prohibits when you ask for restaurant reviews",
         body: [
           "Google prohibits offering free or discounted products or services in exchange for reviews, for changing them or for removing negative ones. In a restaurant, that includes giving away a dessert, a coffee or a discount for reviewing. Google treats it as fake engagement and it is strictly prohibited.",
-          "Reviews must reflect an authentic experience, and violations can lead to restrictions on your Business Profile. The legitimate alternative is to thank customers, ask naturally and reply.",
-          "According to specialized media that follow the policy, Google can remove incentivized reviews, and restrictions can stack up if violations repeat. They also say Google asks to be told about signs, flyers or QR codes that offer incentives, so your QR can invite a review, but it must not promise anything in return.",
+          "Reviews must reflect an authentic experience. According to specialized media that follow the policy, Google asks to be told about signs, flyers or QR codes that offer incentives, so your QR can invite a review, but it must not promise anything in return.",
           "For a broader look at what is allowed, read [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do).",
         ],
       },
       {
         heading: "How to reply to reviews, including negative ones",
         body: [
-          "Several review guides recommend replying to all of them, not only the positive ones. To a good review, say thanks in a sentence. To a negative one, reply calmly and without arguing. Never offer anything in exchange for changing it, because Google prohibits that.",
-          "A short protocol for a negative review: read it calmly before answering, thank the customer for taking the time, acknowledge what they went through without debating details in public, and invite them to continue the conversation through a direct channel. Do not promise compensation in exchange for changing their opinion.",
+          "To a good review, say thanks in a sentence. Before answering a negative one, read it calmly, thank the customer for taking the time, acknowledge what they went through without debating details in public, and invite them to continue the conversation through a direct channel.",
           "To set up your profile and link step by step, see [set up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews).",
         ],
       },
@@ -7589,20 +7593,20 @@ export const blogPostsEn: BlogPost[] = [
         a: "No. The plate makes the step easier for the customer, but it does not guarantee reviews. Whether someone reviews depends on their experience and their choice to do it.",
       },
       {
-        q: "Can asking for reviews with a QR code get me in trouble with Google?",
-        a: "Google recommends reminding customers they can leave reviews and lets you create a link and a QR code in your Business Profile. What is prohibited is offering something in return. Violations can lead to restrictions on the profile.",
+        q: "Does my customer need Gmail to leave a review?",
+        a: "They must sign in to a Google account, which they can create with an email address that is not Gmail. If they do not have it handy, do not pressure them; they can leave the review later.",
       },
       {
-        q: "Can I give a free dessert to anyone who leaves a review?",
-        a: "No. Google prohibits offering free products, services or discounts in exchange for reviews. Thank customers in person and let each one decide.",
+        q: "What happens if a phone does not read the NFC plate?",
+        a: "Not every phone reads NFC the same way. That is why the Yume NFC plate has a backup QR code printed on it, which the customer can scan.",
       },
       {
-        q: "Can I ask for reviews only from customers who left happy?",
-        a: "Better not to. According to third-party blogs that cite Google's policy (not official text), asking only satisfied customers is not allowed. Use the same script with everyone.",
+        q: "Does the Yume plate charge a subscription or need an app?",
+        a: "No. The Yume NFC review plate is a one-time payment, with no subscription and no app.",
       },
       {
-        q: "Does the TheFork 62% figure apply to Mexico?",
-        a: "This article has no figure for Mexico. The 62% comes from a TheFork survey in Spain and is cited only as a reference.",
+        q: "What can happen if I break the review policy?",
+        a: "Violations can lead to restrictions on your Business Profile. According to specialized media that follow the policy, Google can also remove incentivized reviews, and restrictions can stack up if violations repeat.",
       },
     ],
   },
