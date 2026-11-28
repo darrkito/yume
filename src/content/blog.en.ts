@@ -6616,15 +6616,15 @@ export const blogPostsEn: BlogPost[] = [
       "When to order wedding favors: a calendar counted back from your wedding date, what to decide first, and what to do if time is short.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-28",
     intro:
       "Wedding favors need to be ordered earlier than it seems, but there is no single date: it depends on the supplier and on how much you personalize the piece. This guide breaks the process into stages: what to decide, when to reserve with an estimated quantity, when to close the final count and which delivery date to mark. It is designed for brides and wedding planners who want every detail to arrive without rushing.",
     sections: [
       {
         heading: "When to order wedding favors: reference lead times",
         body: [
-          "There is no single lead time. In answers from Australian suppliers, the most common advice is to order 3 to 6 weeks before the wedding, but one asks for at least 12 weeks and another prefers 3 months. These are references from another country, not Mexico: the real lead time depends on your supplier and how much you personalize.",
-          "Another supplier suggests 1 to 3 months depending on whether the piece is personalized or from a catalog. These answers come from an Australian industry reference published in 2021. Use them to get your bearings, and confirm the lead time with whoever will make your piece.",
+          "There is no single lead time. In answers from Australian suppliers, the most common advice is to order 3 to 6 weeks before the wedding, but one asks for at least 12 weeks and another prefers 3 months. These are references from another country, not Yume's lead times: yours depends on your supplier and personalization.",
+          "Another supplier suggests 1 to 3 months depending on whether the piece is personalized or from a catalog. These answers were published in 2021, so use them to get your bearings and confirm the lead time with whoever will make your piece.",
         ],
         table: {
           headers: ["Stage", "When", "What you do"],
@@ -6642,68 +6642,85 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "Reserve with an estimated quantity and close the final count once you have the attendance confirmations. One Australian supplier allows this: the order is held, and the final guest number and names are confirmed about 3 to 4 weeks before the shipping date. Ask your supplier whether they offer something similar.",
           "If your favor carries each guest's name, another supplier suggests ordering it 4 to 8 weeks ahead, so you do not depend on every attendance confirmation arriving. That is why it makes sense to set the idea and design first and leave the final count for later.",
+          "If you have not defined the piece yet, see ideas for [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date). Since the final count comes from the confirmations, also check [when to send invitations](/en/blog/when-to-send-wedding-invitations).",
         ],
       },
       {
         heading: "How many pieces to order and what margin to leave",
         body: [
           "Start from the number of confirmed guests and add a small margin. One supplier recommends ordering a few extra units to give to the people who work at the wedding, for example the celebrant, the photographer or the hairdresser. How many extras you need depends on your wedding, so settle it with your supplier.",
+          "To work out the count in more detail, we have a guide on [how many favors to order](/en/blog/how-many-party-favors-to-order-per-event) and another on the [budget per guest](/en/blog/wedding-favor-budget-per-guest).",
         ],
+      },
+      {
+        heading: "Which wedding favors you can order from Yume",
+        body: [
+          "At Yume you can order custom vinyl stickers, stickers with your logo and personalized party favor boxes. Each product has a different minimum order: 40 pieces, 50 pieces and 10 pieces, respectively. Compare that number with your guest list before deciding which wedding favor you will give.",
+          "See the pages for [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), [stickers with your logo](/en/products/custom-logo-stickers) and [personalized party favor boxes](/en/products/personalized-party-favor-boxes). Logo stickers are meant for a business logo, while vinyl stickers work for any design or photo.",
+        ],
+      },
+      {
+        heading: "What to have ready to order wedding stickers",
+        body: [
+          "To order vinyl stickers for your wedding, have your image or design ready, work out how many pieces you need and choose three things: size, cut type and finish. They are sold by quantity, starting at the minimum order, and you can pick a suggested amount or type your own.",
+          "If you are unsure about the two cuts, here we compare [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers). To see more uses at celebrations, visit the guide to [stickers for weddings](/en/blog/stickers-for-weddings-events-and-parties).",
+        ],
+        table: {
+          headers: ["Choice", "Options"],
+          rows: [
+            ["Size", "Small (up to 4 cm), medium (5 to 6 cm) or large (7 to 8 cm)"],
+            ["Cut", "Die cut or kiss cut"],
+            ["Finish", "Matte, glossy or holographic (holographic has an extra cost per piece)"],
+            ["Lamination", "BOPP, included on all of them"],
+          ],
+        },
       },
       {
         heading: "Digital proof and delivery: the date you should mark",
         body: [
           "Mark the delivery deadline on your calendar, not just the order date. Shipping or pickup counts separately from production, and the lead time depends on the delivery method and the shipping date you need. For personalized pieces, also add time for the design review.",
-          "At Yume, vinyl stickers get a digital proof before printing, with up to 2 rounds of adjustments, and nothing is printed without your approval. If your favors are stickers, see the [custom vinyl stickers](/productos/stickers-vinil-impermeable) or the [stickers with your logo](/productos/stickers-logo-personalizado). To know how long your specific piece takes, message us on WhatsApp with your wedding date.",
         ],
       },
       {
         heading: "A milestone calendar for wedding planners",
         body: [
           "If you coordinate several weddings, keep a milestone table for each event with the key dates: reservation with an estimated quantity, final count, digital proof approval if your piece has one, and delivery with a margin. Ask each supplier for their lead time before you set them.",
-          "At Yume we work with wedding planners through direct WhatsApp contact. Share the event date and the piece with us so we can tell you the lead time before you commit it to your client.",
+          "At Yume we work with [wedding and event planners](/en/planners) through direct WhatsApp contact. Share the event date and the piece with us so we can tell you the lead time before you commit it to your client.",
         ],
-        table: {
-          headers: ["Milestone", "What you define"],
-          rows: [
-            ["Reservation", "Piece and estimated quantity"],
-            ["Final count", "Quantity based on confirmed guests"],
-            ["Digital proof", "Design, if your piece has a proof"],
-            ["Delivery", "Place and deadline"],
-          ],
-        },
       },
       {
         heading: "What if my wedding is less than a month away?",
         body: [
           "Message us on WhatsApp as soon as possible with your wedding date, the piece you have in mind and the approximate quantity, and we will tell you whether we can make it in time. A short deadline is not always impossible, but it depends on the piece and the workshop, so confirm it before deciding.",
+          "You can also find us on the [contact page](/en/contact).",
         ],
       },
       {
         heading: "Where to receive them: at the wedding venue or at home",
         body: [
-          "Decide early whether the favors will arrive at the wedding venue or at your home, because the delivery method affects the lead time. If you work with a wedding planner, ask them to coordinate with you how the package is received and the delivery deadline.",
-          "Browse the [product catalog](/productos) and, if you organize several weddings, message us on WhatsApp with the dates for each one.",
+          "Decide early whether the favors will arrive at the wedding venue or at your home. Yume ships all over Mexico, so have the destination address clear. If you work with a wedding planner, ask them to coordinate with you how the package is received.",
+          "Browse the [product catalog](/en/products) to choose your piece and solve other questions in the [frequently asked questions](/en/faq).",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
+    relatedBlogSlugs: ["personalized-wedding-favors-with-name-and-date", "how-many-party-favors-to-order-per-event", "wedding-favor-budget-per-guest", "when-to-send-wedding-invitations"],
     faq: [
-      {
-        q: "When should I order my wedding favors?",
-        a: "It depends on the supplier and on how much you personalize. The most common answer in the Australian reference is 3 to 6 weeks before, but confirm the lead time with whoever makes your piece.",
-      },
       {
         q: "Do you send a digital proof before printing?",
         a: "Yes, for vinyl stickers the digital proof usually arrives within 24 hours after your payment and includes up to 2 rounds of adjustments. We do not print anything without your approval.",
       },
       {
-        q: "Does shipping count inside the production lead time?",
-        a: "No, shipping or pickup counts separately. That is why it makes sense to mark the delivery deadline and not just the order date.",
+        q: "Are the vinyl stickers water and sun resistant?",
+        a: "Yes. They are made of premium vinyl that resists water, sun and scratches.",
       },
       {
-        q: "Are the lead times in this guide Yume's?",
-        a: "No. They are references from Australian suppliers, published in an industry guide with answers from 2021. The lead time for your piece depends on the product: ask us on WhatsApp with your wedding date.",
+        q: "Can I order a wedding sticker larger than 8 cm?",
+        a: "Yes, larger or specific sizes are quoted separately. Message us on WhatsApp with the size and the quantity you need.",
+      },
+      {
+        q: "Can I give stickers with my pet's photo at the wedding?",
+        a: "Yes. Send us the photo of your dog or cat and we turn it into a die cut sticker with its silhouette.",
       },
     ],
   },

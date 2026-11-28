@@ -7110,15 +7110,15 @@ export const blogPosts: BlogPost[] = [
       "Cuándo pedir souvenirs de boda: calendario por etapas desde la fecha del evento, qué decidir primero y qué hacer si tu boda es en menos de un mes.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-28",
     intro:
       "Los souvenirs de boda se piden antes de lo que parece, pero no hay una fecha única: depende del proveedor y de cuánto personalices la pieza. Esta guía ordena el proceso por etapas: qué decidir, cuándo reservar con una cantidad estimada, cuándo cerrar el número final y qué fecha de entrega marcar. Está pensada para novias y wedding planners que quieren que cada detalle llegue sin prisas.",
     sections: [
       {
         heading: "Cuándo pedir souvenirs de boda: plazos de referencia",
         body: [
-          "No hay un plazo único. En respuestas de proveedores australianos, lo más habitual es pedir entre 3 y 6 semanas antes de la boda, pero uno pide mínimo 12 semanas y otro prefiere 3 meses. Son referencias de otro país, no de México: el plazo real depende de tu proveedor y de cuánto personalices.",
-          "Otro proveedor sugiere entre 1 y 3 meses según sea personalizado o de catálogo. Estas respuestas son de 2021 y corresponden a una referencia australiana. Úsalas para ubicarte, y confirma el plazo con quien vaya a hacer tu pieza.",
+          "No hay un plazo único. En respuestas de proveedores australianos, lo más habitual es pedir entre 3 y 6 semanas antes de la boda, pero uno pide mínimo 12 semanas y otro prefiere 3 meses. Son referencias de otro país, no los plazos de Yume: el plazo real depende de tu proveedor y de cuánto personalices.",
+          "Otro proveedor sugiere entre 1 y 3 meses según sea personalizado o de catálogo. Estas respuestas son de 2021, así que úsalas para ubicarte y confirma el plazo con quien vaya a hacer tu pieza.",
         ],
         table: {
           headers: ["Etapa", "Cuándo", "Qué haces"],
@@ -7136,68 +7136,85 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Reserva con una cantidad estimada y cierra la cifra final cuando tengas las confirmaciones de asistencia. Un proveedor australiano lo permite: se aparta el pedido y los nombres y el número final se confirman unas 3 a 4 semanas antes de la fecha de envío. Pregunta a tu proveedor si ofrece algo parecido.",
           "Si tu detalle lleva el nombre de cada invitado, otro proveedor sugiere pedirlo con 4 a 8 semanas de antelación, para no depender de que lleguen todas las confirmaciones de asistencia. Por eso conviene fijar primero la idea y el diseño, y dejar la cifra final para después.",
+          "Si todavía no defines la pieza, mira ideas de [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados). Como el número final sale de las confirmaciones, revisa también [cuándo enviar las invitaciones](/blog/cuando-enviar-invitaciones-de-boda).",
         ],
       },
       {
         heading: "Cuántas piezas pedir y qué margen dejar",
         body: [
           "Parte del número de invitados confirmados y suma un pequeño margen. Un proveedor recomienda pedir algunas unidades de más para regalar a quienes trabajan en la boda, por ejemplo el celebrante, el fotógrafo o el peluquero. Cuántas extra necesitas depende de tu boda, así que defínelo con tu proveedor.",
+          "Para hacer la cuenta con más detalle, tenemos una guía sobre [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento) y otra sobre el [presupuesto por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
         ],
+      },
+      {
+        heading: "Qué souvenirs de boda puedes pedir en Yume",
+        body: [
+          "En Yume puedes pedir stickers de vinil personalizados, stickers con tu logo y dulceros personalizados. Cada producto tiene un pedido mínimo distinto: 40 piezas, 50 piezas y 10 piezas, respectivamente. Compara esa cifra con tu lista de invitados antes de decidir qué detalle vas a regalar.",
+          "Revisa las fichas de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), [etiquetas con tu logo](/productos/stickers-logo-personalizado) y [dulceros personalizados](/productos/dulceros-personalizados). Las etiquetas con logo están pensadas para el logo de un negocio, mientras que los stickers de vinil sirven para cualquier diseño o foto.",
+        ],
+      },
+      {
+        heading: "Qué tener listo para pedir stickers de boda",
+        body: [
+          "Para pedir stickers de vinil para tu boda, ten lista la imagen o el diseño, calcula cuántas piezas necesitas y elige tres cosas: tamaño, tipo de corte y acabado. Se venden por cantidad, desde el mínimo de compra, y puedes escoger una de las cantidades sugeridas o escribir la tuya.",
+          "Si dudas entre los dos cortes, aquí comparamos [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Para ver más usos en celebraciones, visita la guía de [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
+        ],
+        table: {
+          headers: ["Elección", "Opciones"],
+          rows: [
+            ["Tamaño", "Chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm)"],
+            ["Corte", "Troquelado o semitroquelado"],
+            ["Acabado", "Mate, brillante u holográfico (el holográfico tiene costo extra por pieza)"],
+            ["Laminado", "BOPP, incluido en todos"],
+          ],
+        },
       },
       {
         heading: "Prueba digital y entrega: la fecha que sí debes marcar",
         body: [
           "Marca en tu calendario la fecha límite de entrega, no solo la del pedido. El envío o la recogida cuentan aparte de la producción, y el plazo depende del método de entrega y de la fecha de envío que necesites. En las piezas personalizadas, suma también la revisión del diseño.",
-          "En Yume, los stickers de vinil llevan prueba digital antes de imprimir, con hasta 2 rondas de ajustes, y no se imprime nada sin tu aprobación. Si tus souvenirs son stickers, mira los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) o las [etiquetas con tu logo](/productos/stickers-logo-personalizado). Para saber cuánto tarda tu pieza concreta, escríbenos por WhatsApp con la fecha de tu boda.",
         ],
       },
       {
         heading: "Calendario de hitos para wedding planners",
         body: [
           "Si coordinas varias bodas, lleva un cuadro de hitos por evento con las fechas clave: reserva con cantidad estimada, cierre del número final, aprobación de la prueba digital si tu pieza la lleva y entrega con margen. Pregunta a cada proveedor su plazo antes de fijarlas.",
-          "En Yume atendemos a wedding planners con trato directo por WhatsApp. Comparte con nosotros la fecha del evento y la pieza para que te digamos el plazo antes de comprometerlo con tu clienta.",
+          "En Yume atendemos a [wedding y event planners](/planners) con trato directo por WhatsApp. Comparte con nosotros la fecha del evento y la pieza para que te digamos el plazo antes de comprometerlo con tu clienta.",
         ],
-        table: {
-          headers: ["Hito", "Qué defines"],
-          rows: [
-            ["Reserva", "Pieza y cantidad estimada"],
-            ["Número final", "Cantidad según invitados confirmados"],
-            ["Prueba digital", "Diseño, si tu pieza lleva prueba"],
-            ["Entrega", "Lugar y fecha límite"],
-          ],
-        },
       },
       {
         heading: "¿Qué hago si mi boda es en menos de un mes?",
         body: [
           "Escríbenos por WhatsApp cuanto antes con la fecha de tu boda, la pieza que imaginas y la cantidad aproximada, y te decimos si llegamos a tiempo. Un plazo corto no siempre es imposible, pero depende de la pieza y del taller, por eso conviene confirmarlo antes de decidir.",
+          "También puedes encontrarnos en la [página de contacto](/contacto).",
         ],
       },
       {
         heading: "Dónde recibirlos: en el lugar de la boda o en tu casa",
         body: [
-          "Decide con tiempo si los souvenirs llegarán al lugar de la boda o a tu casa, porque el método de entrega influye en el plazo. Si trabajas con una wedding planner, pídele que coordine contigo la recepción del paquete y la fecha límite de entrega.",
-          "Mira el [catálogo de productos](/productos) y, si organizas varias bodas, escríbenos por WhatsApp con las fechas de cada una.",
+          "Decide con tiempo si los souvenirs llegarán al lugar de la boda o a tu casa. Yume hace envíos a todo México, así que ten clara la dirección de destino. Si trabajas con una wedding planner, pídele que coordine contigo la recepción del paquete.",
+          "Mira el [catálogo de productos](/productos) para elegir la pieza y resuelve otras dudas en las [preguntas frecuentes](/preguntas-frecuentes).",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
+    relatedBlogSlugs: ["souvenirs-de-boda-personalizados", "cuantos-souvenirs-pedir-por-evento", "presupuesto-recuerdos-de-boda-por-invitado", "cuando-enviar-invitaciones-de-boda"],
     faq: [
-      {
-        q: "¿Cuándo debo pedir los souvenirs de mi boda?",
-        a: "Depende del proveedor y de cuánto personalices. Lo más habitual en la referencia australiana es de 3 a 6 semanas antes, pero confirma el plazo con quien haga tu pieza.",
-      },
       {
         q: "¿Hacen prueba digital antes de imprimir?",
         a: "Sí, en los stickers de vinil la prueba digital llega normalmente en un máximo de 24 horas después de tu pago e incluye hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
       },
       {
-        q: "¿El envío cuenta dentro del plazo de producción?",
-        a: "No, el envío o la recogida cuentan aparte. Por eso conviene marcar la fecha límite de entrega y no solo la del pedido.",
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Son de vinil premium, resistente al agua, al sol y a rayones.",
       },
       {
-        q: "¿Los plazos de esta guía son los de Yume?",
-        a: "No. Son referencias de proveedores australianos, basadas en respuestas de 2021. El plazo de tu pieza depende del producto: pregúntanos por WhatsApp con la fecha de tu boda.",
+        q: "¿Puedo pedir un sticker de boda de más de 8 cm?",
+        a: "Sí, las medidas más grandes o específicas se cotizan aparte. Escríbenos por WhatsApp con la medida y la cantidad que necesitas.",
+      },
+      {
+        q: "¿Puedo regalar stickers con la foto de mi mascota en la boda?",
+        a: "Sí. Envíanos la foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
       },
     ],
   },
