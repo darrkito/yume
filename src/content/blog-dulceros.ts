@@ -154,37 +154,34 @@ export const dulceroPosts: BlogPost[] = [
   {
     slug: "ideas-de-dulceros-para-fiesta-infantil",
     title: "Ideas de dulceros para fiesta infantil y cumpleaños de niña",
-    metaTitle: "Ideas de dulceros para fiesta infantil por tema",
+    metaTitle: "Ideas de dulceros para fiesta infantil: temas y colores",
     description:
-      "Ideas de dulceros para fiesta infantil: temas, paletas de color, qué personalizar, cuántos pedir y cuándo pedirlos con prueba digital.",
+      "Ideas de dulceros para fiesta infantil: temas y colores para niña y niño, qué poner dentro, cantidades y cómo pedirlos con prueba digital.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-12",
+    modifiedAt: "2026-11-28",
     intro:
-      "El dulcero es de lo último que se llevan los invitados de la fiesta, y muchas veces lo primero que enseñan en casa. Por eso vale la pena que combine con la temática del cumpleaños y lleve el nombre de la festejada. Aquí tienes ideas de dulceros para fiesta infantil y cumpleaños de niña por tema, paletas de color, qué se puede personalizar, cuántos pedir, qué llevan dentro y cuándo pedirlos para que lleguen a tiempo.",
+      "Un dulcero que combina con la temática y lleva el nombre de quien cumple años hace que el recuerdo de la fiesta se vea pensado. Aquí tienes ideas de dulceros para fiesta infantil y cumpleaños de niña: temas, paletas de color, qué se personaliza, cantidades con su precio, relleno y tiempos de entrega.",
     sections: [
       {
         heading: "Ideas de dulceros para fiesta infantil: cómo elegir el tema",
         body: [
-          "Para un dulcero de fiesta infantil, elige el tema que ya está en la fiesta: el del pastel, la invitación y la decoración. Si no hay un tema definido, usa una paleta de dos o tres colores con su nombre y su edad al frente. Así el dulcero se ve parte de la fiesta.",
-          "Una guía casera de Guiainfantil sugiere usar los colores y las figuras del tema favorito del niño y dejar que participe en el diseño. Es una referencia de otro sitio, pero la idea sirve: pregúntale a la festejada qué colores quiere ver.",
-          "Mándanos una foto de la invitación o de la decoración y adaptamos el diseño del dulcero a esos colores. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas.",
+          "Para elegir entre las ideas de dulceros para fiesta infantil, parte del tema que ya tienen el pastel, la invitación y la decoración. Si todavía no hay uno definido, empieza con un color principal, el nombre y la edad al frente. Así el dulcero se ve parte de la celebración.",
+          "Una guía casera de Guiainfantil sugiere usar los colores y las figuras del tema favorito del niño y dejar que participe en el diseño. Es una referencia de otro sitio, pero la idea sirve para que quien cumple años se reconozca en su dulcero.",
         ],
       },
       {
         heading: "Ideas de dulceros para niña por tema",
         body: [
-          "Estas son ideas de diseño para arrancar, no productos con licencia: princesa, unicornio, mariposas, bailarina, sirena, tea party, jardín y boho. Cada una se traduce en una paleta, un detalle del tema y el nombre grande. Elige la que combine con el pastel, la invitación y la edad de la festejada.",
+          "Para un cumpleaños de niña puedes partir de ocho ideas de diseño: princesa, unicornio, mariposas, bailarina, sirena, tea party, jardín y boho. Cada una se traduce en una paleta, un detalle del tema y el nombre en grande. Son puntos de partida de estilo, no productos con licencia.",
           "Para los primeros años, mariposas, jardín o un unicornio en colores tranquilos se ven dulces y no recargan el diseño. Para primaria, bailarina, sirena o tea party dejan espacio para un nombre grande y más detalle.",
-          "Si la niña tiene un personaje favorito o de moda, cuéntanos por WhatsApp y revisamos contigo qué se puede diseñar antes de la prueba digital.",
         ],
       },
       {
         heading: "Paletas de color para dulceros de niña",
         body: [
-          "Una paleta de dos o tres colores hace que el dulcero se vea planeado. Cuatro combinaciones que sirven para niña: rosa pastel con dorado, lila con blanco, salvia con durazno y rojo con crema. Son sugerencias de estilo de Yume, y las adaptamos a los colores de tu invitación.",
-          "Rosa pastel con dorado se siente delicado y festivo, y va con princesa o tea party. Lila con blanco se ve fresco y limpio, y acompaña bien a unicornio, mariposas o sirena. Salvia con durazno es suave y natural, ideal para jardín o boho. Rojo con crema es más clásico y llamativo, y va con bailarina.",
-          "Si ya tienes globos, manteles o el fondo de fotos, toma una foto con todo junto y mándala al cotizar. Con esa referencia ajustamos los colores del dulcero y te lo mostramos en la prueba digital.",
+          "Una paleta de dos o tres colores hace que el dulcero se vea planeado. Cuatro combinaciones para niña son rosa pastel con dorado, lila con blanco, salvia con durazno y rojo con crema. Son sugerencias de estilo de Yume y se pueden adaptar a los colores de tu invitación.",
+          "Rosa pastel con dorado se siente delicado y festivo. Lila con blanco se ve fresco y limpio. Salvia con durazno es suave y natural, y rojo con crema es más clásico y llamativo.",
         ],
         table: {
           headers: ["Paleta", "Va bien con"],
@@ -199,126 +196,99 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Qué se personaliza en un dulcero de cumpleaños",
         body: [
-          "La personalización de nuestro dulcero incluye el nombre y la temática que elijas. Para cumpleaños, lo más común es poner el nombre de la festejada con su edad, por ejemplo Sofía 7 años, y repetir los colores de la fiesta. Te mandamos una prueba digital antes de producir.",
-          `El dulcero es tipo lunch box, con asa, y llega armado y vacío; los dulces y el relleno los pones tú. Es el mismo para niña y para niño: lo que cambia es el diseño. Para verlo y pedirlo, entra a la página de [dulceros personalizados](/productos/${DULCERO}), donde eliges la cantidad desde 10 piezas.`,
-          "Como referencia, Guiainfantil recomienda incluir nombre, fecha y datos del evento en una tarjeta o etiqueta. Si quieres sumar algo más al nombre y la temática, coméntalo al cotizar y te decimos qué se puede incluir.",
-          "Si la fiesta es de un grupo, como un salón, el nombre puede ser el del grupo o el de la escuela. Si prefieres el nombre de cada invitado, coméntalo al cotizar y revisamos si conviene.",
+          "La personalización de nuestro dulcero incluye el nombre y la temática que elijas. En un cumpleaños, una opción es poner el nombre de quien celebra con su edad, por ejemplo Sofía 7 años, y repetir los colores de la fiesta en un dulcero tipo lunch box, con asa.",
+          `Si la fiesta es de un grupo, como un salón, el nombre puede ser el del grupo o el de la escuela. Para ver el producto y elegir la cantidad, entra a la página de [dulceros personalizados](/productos/${DULCERO}). Si quieres sumar algo más al nombre y la temática, coméntalo al cotizar y te decimos qué se puede incluir.`,
         ],
       },
       {
         heading: "Dulceros para niña y para niño: qué cambia y qué no",
         body: [
-          "Casi nada cambia en el dulcero: la diferencia está en la temática y los colores, no en el producto. Elige el diseño por el gusto del festejado, no por una regla de color. Si la fiesta es mixta, una paleta neutra con el nombre grande y un detalle del tema sirve para todos los invitados.",
-          "Para una fiesta con niñas y niños, lo más práctico es un solo diseño con la temática central y el nombre del festejado. Si prefieres dos estilos distintos, coméntalo al cotizar y lo revisamos contigo. Recuerda que el pedido mínimo es de 10 piezas.",
+          "Casi nada cambia entre un dulcero para niña y uno para niño: es el mismo producto, y la diferencia está en la temática, los colores y el nombre. Elige el diseño por el gusto de quien festeja, no por una regla de color. En fiestas mixtas ayuda una paleta neutra.",
+          "Para una fiesta con niñas y niños, lo más práctico es un solo diseño con la temática central y el nombre del festejado. Si prefieres dos estilos distintos, coméntalo al cotizar y lo revisamos contigo. Si además preparas una celebración escolar, revisa las ideas de [dulceros para Día del Niño](/blog/dulceros-para-dia-del-nino).",
         ],
       },
       {
         heading: "Cuántos dulceros pedir para una fiesta infantil",
         body: [
-          `Cuenta a los niños invitados para saber cuántos dulceros necesitas. El pedido mínimo es de 10 piezas, así que pides la cantidad que necesitas. Primeras 100 piezas: $${dulceroUnit} MXN por dulcero. Por ejemplo, 15 son $${dulceroTotal(15)}, 25 son $${dulceroTotal(25)} y 50 son $${dulceroTotal(50)}.`,
-          "Si también vas a dar dulceros a los adultos, considera un diseño un poco más sobrio con el mismo nombre, o simplemente la misma temática: se pueden pedir juntos en una sola orden.",
-          "Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos.",
+          `Para saber cuántos dulceros pedir, cuenta a los niños invitados a la fiesta infantil. El pedido mínimo es de 10 piezas. Primeras 100 piezas: $${dulceroUnit} MXN por dulcero. En la tabla tienes el total de varias cantidades, y arriba de 100 piezas es precio mayoreo.`,
+          "Si también vas a dar dulceros a los adultos, considera un diseño un poco más sobrio con el mismo nombre, o la misma temática: se pueden pedir juntos en una sola orden.",
+          "Para cotizar más de 100 piezas, escríbenos por WhatsApp. Si vas a combinar varios recuerdos, consulta [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
         ],
+        table: {
+          headers: ["Dulceros", "Total (primeras 100 piezas)"],
+          rows: [
+            ["10", `$${dulceroTotal(10)} MXN`],
+            ["15", `$${dulceroTotal(15)} MXN`],
+            ["25", `$${dulceroTotal(25)} MXN`],
+            ["50", `$${dulceroTotal(50)} MXN`],
+            ["100", `$${dulceroTotal(100)} MXN`],
+          ],
+        },
       },
       {
-        heading: "Qué poner dentro de los dulceros y cómo cuidar a los invitados pequeños",
+        heading: "Qué poner dentro de los dulceros de fiesta infantil",
         body: [
-          "El dulcero llega armado y vacío, sin dulces, así que tú decides el relleno. Funcionan bien los dulces de siempre, galletas, gomitas y un detalle pequeño como unos stickers del mismo diseño. Con niños pequeños, evita dulces duros y piezas que se puedan tragar, y pregunta por alergias antes de comprar.",
-          "Entre las ideas caseras de Guiainfantil hay peceras de cristal, pero esa guía las recomienda para adultos por el riesgo de rotura. Para una fiesta infantil, lo más prudente es evitar el vidrio.",
-          "Puedes sumar [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con el nombre o el diseño de la fiesta, en vinil premium resistente al agua, al sol y a rayones. Si buscas más ideas por edad, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Y si dudas entre dulcero, caja, bolsa o vaso, esta comparativa de [cajas, bolsas o vasos dulceros](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir) te ayuda a decidir.",
-        ],
-      },
-      {
-        heading: "Cómo combinar los dulceros con la decoración de la mesa",
-        body: [
-          "Repite en el diseño los colores del pastel, los globos o el fondo de fotos, y el dulcero se vuelve parte de la decoración. Mándanos una foto con todo junto al cotizar y adaptamos los colores. Antes de producir te mostramos una prueba digital para que veas cómo combina con la mesa de dulces.",
-          "Si la mesa de dulces o el pastel ya tienen un tema, lo más sencillo es repetirlo en el dulcero con el nombre del festejado. Así los invitados lo reconocen de inmediato.",
-        ],
-      },
-      {
-        heading: "Si organizas la fiesta como planner: cómo pedir dulceros",
-        body: [
-          "Si eres planner u organizas fiestas infantiles para clientes, pide los dulceros con el nombre del festejado y la temática del evento, y compártenos fotos de la invitación y la decoración. Te mandamos una prueba digital para que tu cliente la apruebe antes de producir, y platicamos todo por WhatsApp.",
-          "Los dulceros se piden desde 10 piezas, así que sirven para un evento pequeño o mediano. Para más de 100 piezas, escríbenos y te cotizamos. Si tu cliente está en la zona, revisa también la guía de [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+          "El dulcero llega armado y vacío, sin dulces, así que tú decides el relleno según tus invitados. Entre las opciones están los dulces de siempre, las galletas, las gomitas y un detalle pequeño, como stickers con el mismo diseño de la fiesta. Así el interior combina con el exterior.",
+          "Los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) son de vinil premium resistente al agua, al sol y a rayones. Puedes elegir corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo extra por pieza.",
+          "Para ampliar la lista, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y [qué dulces puede llevar](/blog/que-dulces-le-puedo-poner-a-un-dulcero). Si dudas entre formatos, esta comparativa de [cajas, bolsas o vasos dulceros](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir) te ayuda a decidir.",
         ],
       },
       {
         heading: "Cómo pedir tus dulceros de cumpleaños paso a paso",
         body: [
-          "Cuenta a tus invitados, elige la temática y el nombre, y escríbenos por WhatsApp con una foto de la invitación o la decoración. Te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas. Cuando la apruebas, tu pedido pasa a producción.",
-          "Ten claros cuatro datos desde el inicio: la fecha de la fiesta, el número de piezas, el nombre que va en cada dulcero y si lo recibirás por envío o lo recogerás en Guadalajara. Con esos datos, la cotización y la prueba digital son rápidas de preparar.",
+          "Para pedir tus dulceros de cumpleaños, define cantidad, temática y nombre, y escríbenos por WhatsApp con una foto de la invitación o la decoración. Te enviamos una prueba digital y nada se produce hasta que la apruebas. Después, tu pedido pasa a producción.",
+          "Ten claros cuatro datos desde el inicio: la fecha de la fiesta, el número de piezas, el nombre que va en cada dulcero y si lo recibirás por envío o lo recogerás en Guadalajara.",
         ],
       },
       {
-        heading: "Precio y cuándo pedirlos para que lleguen a tiempo",
+        heading: "Si organizas la fiesta como planner: cómo pedir dulceros",
         body: [
-          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas. La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Pídelos con holgura antes de la fecha de la fiesta.`,
-          `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca, y el tiempo extra es de ${PICKUP_EXTRA_DAYS} día hábil.`,
+          "Si eres planner u organizas fiestas infantiles para clientes, puedes pedir los dulceros con el nombre del festejado y la temática de cada evento. El trato es directo por WhatsApp, así que ahí mismo revisamos contigo cantidades, fecha de la fiesta y cualquier detalle que tu cliente quiera sumar.",
+          "Conoce [cómo trabajar con planners](/blog/guia-planners-proveedor-detalles-personalizados) y, si tu cliente está en la zona, revisa la guía de [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+        ],
+      },
+      {
+        heading: "Cuándo pedir los dulceros para que lleguen a tiempo",
+        body: [
+          `La producción de los dulceros toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, y a eso se suman de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Cuenta desde la fecha de la fiesta hacia atrás y haz tu pedido con holgura para aprobar el diseño sin prisas.`,
+          "Si tienes otra duda sobre tu pedido, consulta las [preguntas frecuentes](/preguntas-frecuentes).",
         ],
       },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "cajas-bolsas-o-vasos-dulceros-cual-elegir"],
+    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "cajas-bolsas-o-vasos-dulceros-cual-elegir", "dulceros-para-dia-del-nino"],
     faq: [
       {
-        q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
-      },
-      {
-        q: "¿Cuánto cuesta un dulcero personalizado?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
-      },
-      {
-        q: "¿Qué puedo personalizar en un dulcero de cumpleaños de niña?",
-        a: "El nombre y la temática que elijas, por ejemplo el nombre de la festejada con su edad y los colores de la fiesta. Te mandamos una prueba digital antes de producir.",
-      },
-      {
-        q: "¿Cuántos dulceros pido para una fiesta infantil?",
-        a: "Cuenta a los niños invitados para saber cuántos necesitas. El pedido mínimo es de 10 piezas.",
+        q: "¿Puedo pedir la cantidad exacta de dulceros?",
+        a: "Sí. Además de las cantidades de la lista, en la página del producto o en el carrito puedes escribir el número entero que necesites a partir del mínimo.",
       },
       {
         q: "¿Puedo poner el nombre de cada invitado?",
-        a: "Coméntalo al cotizar y revisamos contigo si conviene personalizar cada dulcero con el nombre de cada invitado.",
-      },
-      {
-        q: "¿El dulcero es distinto para niña y para niño?",
-        a: "No. Es el mismo dulcero, tipo lunch box con asa. Lo que cambia es el diseño: la temática, los colores y el nombre.",
-      },
-      {
-        q: "¿Qué temas puedo elegir para un dulcero de niña?",
-        a: "Unicornio, mariposas, bailarina, princesa, jardín, tea party, boho o sirena son ideas de diseño para arrancar. Elige según la edad y el estilo de la fiesta.",
+        a: "Coméntalo al cotizar y revisamos contigo si conviene personalizar cada dulcero con un nombre distinto.",
       },
       {
         q: "¿Puedo pedir un dulcero con un personaje de moda?",
-        a: "Cuéntanos por WhatsApp qué personaje tiene en mente y lo revisamos contigo antes de preparar la prueba digital. Los temas de este artículo son ideas de diseño, no productos con licencia.",
+        a: "Cuéntanos por WhatsApp qué personaje tienes en mente y lo revisamos contigo antes de preparar la prueba digital.",
       },
       {
-        q: "¿Qué colores combinan para un dulcero de niña?",
-        a: "Algunas combinaciones que sugerimos son rosa pastel con dorado, lila con blanco, salvia con durazno y rojo con crema. También podemos adaptar el diseño a los colores de tu invitación o decoración.",
+        q: "¿El envío de los dulceros puede salir gratis?",
+        a: `Sí. Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis.`,
       },
       {
-        q: "¿Cuándo debo ordenar los dulceros de niña?",
-        a: `Cuenta desde la fecha de la fiesta hacia atrás: la producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        q: "¿Puedo recoger mi pedido en Guadalajara?",
+        a: `Sí. En la zona metropolitana de Guadalajara puedes recoger en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca por $${CASABLANCA_PRICE}. En ese caso, en lugar del envío nacional se suma ${PICKUP_EXTRA_DAYS} día hábil.`,
       },
       {
         q: "¿Conviene un dulcero de vidrio para una fiesta infantil?",
         a: "Mejor evitarlo. Guiainfantil, en su guía de dulceros caseros, recomienda las peceras de cristal para adultos por el riesgo de rotura.",
       },
       {
-        q: "¿Qué debo cuidar si hay niños pequeños en la fiesta?",
-        a: "Revisa la edad de los invitados y evita piezas duras o pequeñas con niños pequeños. Pregunta por alergias antes de comprar el relleno.",
+        q: "¿Qué datos puede llevar una etiqueta o tarjeta del dulcero?",
+        a: "Como referencia, Guiainfantil recomienda incluir nombre, fecha y datos del evento en una tarjeta o etiqueta.",
       },
       {
-        q: "¿Puedo ver una prueba antes de que se produzca?",
-        a: "Sí. Te enviamos una prueba digital antes de producir y nada se produce hasta que la apruebas.",
-      },
-      {
-        q: "¿Trabajan con planners y organizadoras de eventos?",
-        a: "Sí. Puedes pedir los dulceros para el evento de tu cliente, con prueba digital y trato directo por WhatsApp. El pedido mínimo es de 10 piezas.",
-      },
-      {
-        q: "¿Puedo recoger mi pedido en Guadalajara?",
-        a: `Sí. En la zona metropolitana de Guadalajara puedes recoger en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca por $${CASABLANCA_PRICE}.`,
+        q: "¿Los stickers para acompañar el dulcero tienen pedido mínimo?",
+        a: "Sí. Los stickers de vinil personalizados se piden desde 40 piezas y su precio depende del tamaño.",
       },
     ],
     sources: [
