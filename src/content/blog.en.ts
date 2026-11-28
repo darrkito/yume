@@ -6831,15 +6831,15 @@ export const blogPostsEn: BlogPost[] = [
       "Planner checklist with the details a supplier needs to quote and produce custom event favors: quantity, texts, colors, proof and delivery.",
     category: "Guides",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-28",
     intro:
-      "An order of custom favors moves faster when the supplier has every detail from the start. This checklist gathers what a planner should have ready before asking for a quote: quantity, texts, design, a timeline by type of piece, digital proof, the deadline to lock the order and delivery.",
+      "An order of custom favors moves faster when the supplier has every detail from the start. This checklist gathers what a planner should have ready before asking for a quote: quantity, product, texts, design, a timeline by type of piece, digital proof, the deadline to lock the order and delivery.",
     sections: [
       {
         heading: "Planner checklist for ordering custom event favors",
         body: [
           "A supplier needs nine details to quote and produce well: event date and place, confirmed quantity, how it was counted, buffer, texts and names, palette and references, digital proof, the deadline to lock the quantity, and delivery with a direct contact. Gather them before you write and the order moves forward without back and forth.",
-          "Below we go through each point. If this is your first order with a new supplier, start with the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier).",
+          "Below we go through the key points. If this is your first order with a new supplier, start with the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier).",
         ],
         table: {
           headers: ["Detail", "What the supplier needs to know"],
@@ -6856,18 +6856,34 @@ export const blogPostsEn: BlogPost[] = [
         },
       },
       {
+        heading: "Checklist by product: minimum orders and options to define",
+        body: [
+          "Before asking for a quote, decide which product your event needs, because the minimum order and options change. At Yume, party favor boxes start at 10 pieces, custom vinyl stickers at 40 and logo stickers at 50. Also note the design for each one and, for vinyl stickers, size, cut and finish.",
+          "For [personalized party favor boxes](/en/products/personalized-party-favor-boxes), the personalization includes the name and the theme you choose, with your brand logo if you need it. The box is lunch box style, with a handle. To plan the filling, see [what to put inside](/en/blog/what-to-put-in-a-party-favor-box).",
+          "[Custom vinyl stickers](/en/products/waterproof-vinyl-stickers) are ordered in small (up to 4 cm), medium (5 to 6 cm) or large (7 to 8 cm), with a [die cut or kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers) and a matte, glossy or holographic finish (holographic has an extra cost per piece). If the piece will carry your brand or your client's, see [custom logo stickers](/en/products/custom-logo-stickers).",
+        ],
+        table: {
+          headers: ["Product", "Minimum order", "What to define"],
+          rows: [
+            ["Personalized party favor boxes", "10 pieces", "Name, theme and logo if you need it"],
+            ["Custom vinyl stickers", "40 pieces", "Design or photo, size, cut and finish"],
+            ["Stickers and labels with your logo", "50 pieces", "Logo and size"],
+          ],
+        },
+      },
+      {
         heading: "Quantity: how to count it and how much buffer to leave",
         body: [
           "Give the confirmed quantity and say how you counted it: per guest, per couple or per table. On the buffer, a general guideline suggests a small margin when the favor is inexpensive and, when it is costly or personalized, limiting extras to what the budget can hold. There is no fixed number.",
           "Reasons for extras include pieces damaged, broken or lost in shipping (worse for destination weddings), fragile pieces, guests added at the last minute and guests who go from no to yes. Some couples accept that a few guests go without a favor.",
-          "If your order is [personalized party favor boxes](/en/products/personalized-party-favor-boxes), the minimum order is 10 pieces. For other calculations by event type, see [how many favors to order](/en/blog/how-many-party-favors-to-order-per-event).",
+          "For other calculations by event type, see [how many favors to order](/en/blog/how-many-party-favors-to-order-per-event).",
         ],
       },
       {
         heading: "Timeline: what to order first and what waits for the final count",
         body: [
-          "Order the generic pieces first, the ones without guest names, and leave for last the pieces that depend on the final count and the seating chart. As a general reference, a general timeline suggests an order by weeks before the event.",
-          "A general timeline suggests ordering menus 8 to 10 weeks before the event, ceremony programs and signs 6 to 8 weeks before, and place cards and table numbers 4 to 6 weeks before. All of them are used on the day of the event. The same timeline suggests closing RSVPs 4 to 6 weeks before.",
+          "As a general reference, order menus 8 to 10 weeks before the event, ceremony programs and signs 6 to 8 weeks before, and place cards and table numbers 4 to 6 weeks before. Use this timeline as a guide for your planning, not as a fixed rule.",
+          "All of those pieces are used on the day of the event. The same reference places the RSVP deadline 4 to 6 weeks before.",
           "Yume's own lead times are the ones that apply to your order: confirm them with us when you request a quote on WhatsApp. For menus, see [custom wedding menus](/en/blog/custom-wedding-menus). For invitations, read [how to order event invitations](/en/blog/how-to-order-custom-event-invitations). For keepsakes, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
         ],
         table: {
@@ -6884,14 +6900,13 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Generic pieces and named pieces: how to split them",
         body: [
           "Split your order into two groups. Generic pieces, like signs, can be ordered early. Pieces with names, like place cards, depend on the final count and the seating chart. As a general reference, caterers may ask for the confirmed guest count 2 to 4 weeks before the event.",
-          "Close the seating chart before ordering place cards. For a wedding, see [how many candy boxes to order for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) to work out the quantity from your count.",
+          "Close the seating chart before ordering place cards. For a wedding, work out your [wedding candy boxes](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) from your count.",
         ],
       },
       {
         heading: "Texts, names and who approves them",
         body: [
           "Hand the supplier the final texts already written: names, date, phrase and any detail that will be printed, with exact spelling. Name one person to approve them, either your client or you. That way the digital proof is reviewed once and not corrected with different versions from several people.",
-          "Ask what the personalization includes. For the favor boxes, for example, it includes the name and the theme you choose, with your brand logo if you need it.",
         ],
       },
       {
@@ -6912,7 +6927,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Delivery and direct contact",
         body: [
           "Tell the supplier where and when you need the pieces: the event date is not the delivery date. Give the city and address, and whether you receive them in Guadalajara or in another city in the country. Leave a direct WhatsApp contact, of whoever decides, to settle questions on the spot.",
-          "As a reference, a general guideline recommends delivering the stationery to the event venue during the last week.",
+          "As a general reference, you can deliver the stationery to the event venue during the last week.",
           "If you organize events often, visit the [page for planners](/en/planners) and request a quote on WhatsApp with your details at hand.",
         ],
       },
@@ -6921,20 +6936,28 @@ export const blogPostsEn: BlogPost[] = [
     relatedBlogSlugs: ["guide-for-planners-working-with-custom-favors-supplier", "digital-proof-event-order-planners", "how-many-party-favors-to-order-per-event", "when-to-order-wedding-favors"],
     faq: [
       {
-        q: "How many extra pieces should I order?",
-        a: "There is no fixed number. A general guideline suggests a small buffer when the favor is inexpensive (for example, about 10 extra) and, when it is costly or personalized, limiting extras to what the budget can hold.",
-      },
-      {
-        q: "What is the minimum order for personalized favor boxes?",
-        a: "The minimum order is 10 pieces.",
-      },
-      {
         q: "Do you quote per event?",
         a: "Yes, we quote per event, with the number of pieces you need. Message us on WhatsApp.",
       },
       {
         q: "How long does the digital proof take for vinyl stickers?",
         a: "The digital proof usually arrives within 24 hours after payment and includes up to 2 rounds of adjustments. We print nothing without your approval.",
+      },
+      {
+        q: "Do the party favor boxes include candy?",
+        a: "No. The box arrives assembled and empty, ready to fill with the candy or details you choose.",
+      },
+      {
+        q: "Are vinyl stickers sold by sheet or by the piece?",
+        a: "They are sold by piece count, not by sheet. You can pick or type the exact quantity you need, starting at the minimum.",
+      },
+      {
+        q: "Do vinyl stickers resist water and sun?",
+        a: "Yes. They are premium vinyl with BOPP lamination, resistant to water, sun and scratches.",
+      },
+      {
+        q: "What if I need a sticker larger than 8 cm or a specific size?",
+        a: "Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
     ],
   },

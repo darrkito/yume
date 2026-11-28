@@ -7324,15 +7324,15 @@ export const blogPosts: BlogPost[] = [
       "Checklist para planners: los datos que un proveedor necesita para cotizar y producir los detalles personalizados de tu evento.",
     category: "Guías",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-28",
     intro:
-      "Un pedido de detalles personalizados avanza más rápido cuando el proveedor tiene todos los datos desde el inicio. Esta checklist reúne lo que conviene tener listo como planner antes de pedir una cotización: cantidad, textos, diseño, cronograma por tipo de pieza, prueba digital, fecha de cierre y entrega.",
+      "Un pedido de detalles personalizados avanza más rápido cuando el proveedor tiene todos los datos desde el inicio. Esta checklist reúne lo que conviene tener listo como planner antes de pedir una cotización: cantidad, producto, textos, diseño, cronograma por tipo de pieza, prueba digital, fecha de cierre y entrega.",
     sections: [
       {
         heading: "Checklist de planner para pedir detalles personalizados de un evento",
         body: [
           "Un proveedor necesita nueve datos para cotizar y producir bien: fecha y lugar del evento, cantidad confirmada, cómo se contó, colchón, textos y nombres, paleta y referencias, prueba digital, fecha para cerrar la cantidad y entrega con contacto directo. Si los reúnes antes de escribirle, el pedido avanza sin idas y vueltas.",
-          "Abajo desarrollamos cada punto. Si es tu primer pedido con un proveedor nuevo, empieza por la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
+          "Abajo desarrollamos los puntos clave. Si es tu primer pedido con un proveedor nuevo, empieza por la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
         ],
         table: {
           headers: ["Dato", "Qué necesita saber el proveedor"],
@@ -7349,18 +7349,34 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Checklist por producto: mínimos y opciones que debes definir",
+        body: [
+          "Antes de cotizar, define qué producto lleva tu evento, porque cambian el pedido mínimo y las opciones. En Yume, los dulceros parten de 10 piezas, los stickers de vinil personalizados de 40 y los stickers con logo de 50. Anota también el diseño de cada uno y, en stickers de vinil, tamaño, corte y acabado.",
+          "En los [dulceros personalizados](/productos/dulceros-personalizados), la personalización incluye el nombre y la temática que elijas, con el logo de tu marca si lo necesitas. El dulcero es tipo lunch box, con asa. Para planear el relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) se piden en tamaño chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm), con [corte troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y acabado mate, brillante u holográfico (el holográfico tiene un costo extra por pieza). Si la pieza llevará tu marca o la de tu clienta, revisa los [stickers con tu logo](/productos/stickers-logo-personalizado).",
+        ],
+        table: {
+          headers: ["Producto", "Pedido mínimo", "Qué debes definir"],
+          rows: [
+            ["Dulceros personalizados", "10 piezas", "Nombre, temática y logo si lo necesitas"],
+            ["Stickers de vinil personalizados", "40 piezas", "Diseño o foto, tamaño, corte y acabado"],
+            ["Stickers y etiquetas con tu logo", "50 piezas", "Logo y tamaño"],
+          ],
+        },
+      },
+      {
         heading: "Cantidad: cómo contarla y cuánto colchón dejar",
         body: [
           "Indica la cantidad confirmada y cómo la contaste: por invitado, por pareja o por mesa. Como referencia general, deja un margen pequeño cuando el detalle es barato y, si es costoso o personalizado, limita los extras a lo que aguante el presupuesto. No hay una cifra fija.",
           "Entre los motivos para pedir extras están las piezas dañadas, rotas o perdidas en el envío (más grave en bodas de destino), las piezas frágiles, los invitados añadidos a última hora y los que pasan de no a sí. Algunas parejas aceptan que unos pocos invitados se queden sin detalle.",
-          "Si tu pedido es de [dulceros personalizados](/productos/dulceros-personalizados), el pedido mínimo es de 10 piezas. Para otros cálculos por tipo de evento, revisa [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento).",
+          "Para otros cálculos por tipo de evento, revisa [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento).",
         ],
       },
       {
         heading: "Cronograma: qué pedir primero y qué esperar al conteo final",
         body: [
-          "Pide primero las piezas genéricas, las que no llevan nombres de invitados, y deja para el final las que dependen del conteo y del plano de mesas. Como referencia general, puedes organizar las piezas por semanas antes del evento. Usa este calendario como guía y no como regla.",
-          "Como referencia general, puedes pedir los menús 8 a 10 semanas antes del evento, los programas de ceremonia y los letreros 6 a 8 semanas antes, y las tarjetas de lugar y los números de mesa 4 a 6 semanas antes. Todas se usan el día del evento. También puedes cerrar el RSVP 4 a 6 semanas antes.",
+          "Como referencia general, pide los menús de 8 a 10 semanas antes del evento, los programas de ceremonia y letreros de 6 a 8 semanas, y las tarjetas de lugar y números de mesa de 4 a 6 semanas. Usa este calendario como guía y no como regla.",
+          "Todas esas piezas se usan el día del evento. La misma referencia coloca el cierre del RSVP de 4 a 6 semanas antes.",
           "Los plazos propios de Yume son los que valen para tu pedido: confírmalos con nosotros al cotizar por WhatsApp. Para menús, revisa el [menú de boda personalizado](/blog/menu-de-boda-personalizado). Para invitaciones, lee [cómo pedir invitaciones](/blog/como-pedir-invitaciones-personalizadas-para-eventos). Para recuerdos, consulta [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
         table: {
@@ -7377,14 +7393,13 @@ export const blogPosts: BlogPost[] = [
         heading: "Piezas genéricas y piezas con nombre: cómo separarlas",
         body: [
           "Separa tu pedido en dos grupos. Las piezas genéricas, como los letreros, se pueden pedir con anticipación. Las piezas con nombres, como las tarjetas de lugar, dependen del conteo final y del plano de mesas. Como referencia general, el catering suele pedir el número confirmado de invitados 2 a 4 semanas antes.",
-          "Conviene cerrar el plano de mesas antes de pedir las tarjetas de lugar. Si tu evento es una boda, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda) y calcula la cantidad con tu conteo.",
+          "Conviene cerrar el plano de mesas antes de pedir las tarjetas de lugar. Si tu evento es una boda, calcula tus [dulceros para boda](/blog/cuantos-dulceros-pedir-para-una-boda) a partir de tu conteo.",
         ],
       },
       {
         heading: "Textos, nombres y quién los aprueba",
         body: [
           "Entrega al proveedor los textos finales ya escritos: nombres, fecha, frase y cualquier dato que irá impreso, con la ortografía exacta. Designa a una sola persona que los apruebe, sea tu clienta o tú. Así la prueba digital se revisa una vez y no se corrige con versiones distintas de varias personas.",
-          "Pregunta qué incluye la personalización. En los dulceros, por ejemplo, incluye el nombre y la temática que elijas, con el logo de tu marca si lo necesitas.",
         ],
       },
       {
@@ -7414,20 +7429,28 @@ export const blogPosts: BlogPost[] = [
     relatedBlogSlugs: ["guia-planners-proveedor-detalles-personalizados", "prueba-digital-pedido-evento-planners", "cuantos-souvenirs-pedir-por-evento", "cuando-pedir-souvenirs-de-boda"],
     faq: [
       {
-        q: "¿Cuántas piezas extra debo pedir?",
-        a: "No hay una cifra fija. Como referencia general, puedes dejar un colchón pequeño cuando el detalle es barato (por ejemplo, unos 10 de más) y, cuando es costoso o personalizado, limitar los extras a lo que aguante el presupuesto.",
-      },
-      {
-        q: "¿Cuál es el pedido mínimo de dulceros personalizados?",
-        a: "El pedido mínimo es de 10 piezas.",
-      },
-      {
         q: "¿Cotizan por evento?",
         a: "Sí, cotizamos por evento, con el número de piezas que necesites. Escríbenos por WhatsApp.",
       },
       {
         q: "¿Cuánto tarda la prueba digital en los stickers de vinil?",
         a: "La prueba digital llega normalmente en un máximo de 24 horas después de tu pago e incluye hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
+      },
+      {
+        q: "¿Los dulceros incluyen dulces?",
+        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
+      },
+      {
+        q: "¿Los stickers de vinil se venden por planilla o por pieza?",
+        a: "Se venden por cantidad de piezas, no por planilla. Puedes elegir o escribir la cantidad exacta que necesitas a partir del mínimo.",
+      },
+      {
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Son de vinil premium con laminado BOPP, resistentes al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Y si necesito un sticker de más de 8 cm o una medida específica?",
+        a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
     ],
   },
