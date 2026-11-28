@@ -3264,22 +3264,22 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "placa-nfc-vs-codigo-qr-impreso-resenas",
-    title: "Placa NFC vs. código QR impreso: ¿cuál conviene para pedir reseñas?",
+    title: "Placa NFC vs. código QR impreso para reseñas de Google",
     metaTitle: "Placa NFC vs. QR impreso para reseñas de Google",
     description:
-      "Placa NFC vs. código QR impreso para pedir reseñas de Google: cuándo conviene cada uno, sus límites y por qué lo mejor es una pieza con ambos.",
+      "Placa NFC vs. código QR impreso para reseñas de Google: diferencias, costo, cuándo usar cada uno y por qué conviene una pieza con ambos.",
     category: "Guías",
     publishedAt: "2026-09-15",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-11-28",
     intro:
-      "Imprimir un código QR en una hoja y ponerlo en el mostrador es gratis y cualquiera lo puede hacer. Entonces, ¿por qué considerar una placa con NFC? La respuesta no es que uno funcione y el otro no: los dos llevan a la misma página de reseñas. La diferencia está en la comodidad, en los teléfonos donde funciona cada uno, en la imagen que proyecta la pieza y en las reglas de Google que aplican a ambos.",
+      "¿Basta con un código QR impreso en el mostrador o conviene una placa con NFC? Aquí comparamos placa NFC vs. código QR impreso para pedir reseñas de Google: cómo se usa cada uno, cuál elegir, qué cambia en costo y configuración y qué reglas debes respetar.",
     sections: [
       {
         heading: "Placa NFC vs. código QR: la diferencia en la práctica",
         body: [
-          "La diferencia principal es cómo llega el cliente a la reseña. Con el QR abre la cámara y escanea. Con el NFC acerca el teléfono a la placa y toca. Los dos llevan al mismo lugar, así que ninguno garantiza más reseñas por sí solo. Lo que cambia es la comodidad y en qué teléfono funciona.",
-          "Un QR impreso es el medio más conocido: casi todo el mundo sabe escanearlo y solo necesita una cámara. Para que se lea bien, debe ser lo bastante grande y tener espacio libre alrededor. El NFC agrega un solo toque, sin apuntar ni enfocar, pero depende de que el cliente tenga NFC activado, y la ubicación y el material de la superficie pueden afectar la lectura.",
-          "Estos puntos vienen de una guía de tarjetas de reseña de un proveedor, no de una prueba independiente. Por eso no damos porcentajes ni listas exactas de compatibilidad: depende del modelo y de los ajustes de cada teléfono.",
+          "La diferencia principal es cómo llega el cliente a la reseña. Con el QR abre la cámara y escanea. Con el NFC acerca el teléfono a la placa y toca. Los dos llevan a la misma página, así que cambian la comodidad y los requisitos del teléfono.",
+          "Un QR impreso necesita que el teléfono tenga cámara. Para que se lea bien, debe ser lo bastante grande y tener espacio libre alrededor. El NFC permite un solo toque, sin apuntar ni enfocar, pero depende de que el cliente lo tenga activado, y la ubicación y el material de la superficie pueden afectar la lectura.",
+          "Estos puntos sobre lectura vienen de una guía de tarjetas de reseña de un proveedor, no de una prueba independiente. Por eso no damos porcentajes.",
         ],
         table: {
           headers: ["Aspecto", "Código QR", "NFC"],
@@ -3293,47 +3293,62 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuándo conviene el QR y cuándo el NFC",
         body: [
-          "El QR conviene cuando quieres que cualquier teléfono con cámara pueda usarlo, incluso en material impreso. El NFC conviene cuando quieres un toque rápido, siempre que el cliente tenga NFC activado. Como no todos los teléfonos lo tienen activo, lo más seguro es no depender de uno solo.",
-          "Piensa en el lugar donde va la pieza y en quién la va a usar. En una recepción o un mostrador, el cliente está cerca y puede elegir entre tocar o escanear. En la mesa de un evento hay invitados con teléfonos distintos, así que un QR visible sirve de respaldo si el toque no funciona. En un kit de bienvenida, la pieza se ve de cerca y puede acompañar una nota amable que invite a contar la experiencia.",
-          "Si solo vas a imprimir una hoja con QR, cuida que sea grande, que no tenga adornos encima y que quede en un lugar donde el cliente pueda apuntar con calma.",
+          "El código QR conviene cuando quieres que cualquier teléfono con cámara pueda usarlo, incluso desde material impreso. El NFC conviene cuando buscas un toque rápido y tus clientes lo tienen activado. Como eso no pasa en todos los teléfonos, lo más seguro es ofrecer las dos opciones juntas.",
+          "Piensa en el lugar donde va la pieza y en quién la va a usar. En una recepción o un mostrador, el cliente está cerca de ella. En la mesa de un evento hay invitados con teléfonos distintos, así que un QR visible sirve de respaldo si el toque no funciona.",
+          "Si te preocupa qué equipos leen la placa, revisa la guía de [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
         ],
       },
       {
         heading: "Por qué la mejor opción es una placa con NFC y QR",
         body: [
-          "La opción más segura es una sola pieza que tenga NFC y QR. Así el cliente que tiene NFC activado toca y el que no lo tiene escanea. Conviene tener ese respaldo y probar con teléfonos comunes antes de comprar en volumen.",
-          "Nuestra [placa de reseñas NFC](/productos/placa-resena-google-nfc) reúne las dos formas de usarla en el mismo objeto y lleva adhesivo para fijarla. El [stand de reseñas NFC](/productos/stand-resena-google-nfc) lo hace en versión de pie, sin pegar. Ambos se ofrecen en blanco o negro.",
-          "Antes de usarla en tu negocio o en un evento, pruébala con dos o tres teléfonos distintos, el tuyo y el de alguien más. Si quieres ver cómo se presenta al cliente, revisa la guía para [usar la placa de reseñas](/blog/como-usar-placa-resenas-google-yume).",
+          "La opción más segura es una sola pieza que tenga NFC y QR. Quien tiene el NFC activado acerca su teléfono y toca; quien lo tiene apagado, o un equipo donde la detección falla, abre la cámara y escanea. Así no dependes de un solo método para pedir la reseña.",
+          "Nuestra [placa de reseñas NFC](/productos/placa-resena-google-nfc) reúne las dos formas de uso en el mismo objeto, y el [stand de reseñas NFC](/productos/stand-resena-google-nfc) lo hace en versión de pie.",
+          "Antes de usar cualquiera en tu negocio o en un evento, pruébala con dos o tres teléfonos distintos, el tuyo y el de alguien más. También puedes ver cómo [usar la placa de reseñas](/blog/como-usar-placa-resenas-google-yume) frente al cliente.",
         ],
+      },
+      {
+        heading: "Placa, stand o QR en hoja: cómo elegir",
+        body: [
+          "Elige la placa si quieres fijar la pieza con su adhesivo, el stand si prefieres tenerla de pie sin pegar nada y una hoja con QR si solo buscas una opción gratuita que tú preparas. La placa y el stand combinan NFC con QR; la hoja ofrece únicamente escaneo.",
+          "Si quieres que la pieza lleve tu marca, revisa la opción de [placa NFC con logo](/blog/placa-nfc-personalizada-con-logo). Si estás valorando otro formato, compara con la [tarjeta NFC para reseñas](/blog/tarjeta-nfc-resenas-google-que-elegir).",
+        ],
+        table: {
+          headers: ["Aspecto", "QR en hoja", "Placa", "Stand"],
+          rows: [
+            ["Formas de uso", "Escaneo", "Toque NFC o escaneo", "Toque NFC o escaneo"],
+            ["Cómo se coloca", "Tú decides cómo ponerla", "Con adhesivo", "De pie, sin pegar"],
+            ["Enlace de reseñas", "Tú lo generas", "Llega programado", "Llega programado"],
+            ["Pago", "Imprimirla es gratis", "Pago único", "Pago único"],
+          ],
+        },
       },
       {
         heading: "Qué cambia en costo y configuración",
         body: [
-          "Imprimir un QR en una hoja es gratis, pero tú generas el enlace y lo imprimes. Nuestra placa llega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso. Se compra desde una pieza, con pago único y sin suscripción ni app.",
-          "Si comparas con placas que cobran mensualidad, mira el análisis de [pago único vs. suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion). Y si te preocupa qué teléfonos la leen, la guía de [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android) lo explica con franqueza.",
+          "En costo, imprimir un QR en una hoja es gratis, pero tú generas el enlace y lo imprimes. En configuración, nuestra placa y nuestro stand llegan programados con el enlace de reseñas de tu negocio y con el QR de respaldo impreso, así que ese paso ya viene resuelto.",
+          "Si comparas con placas que cobran mensualidad, mira el análisis de [pago único vs. suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion). Si todavía no tienes listo tu negocio en Google, revisa cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas).",
         ],
       },
       {
         heading: "Imagen y diseño: que la pieza se vea parte de tu marca o evento",
         body: [
-          "Una hoja con un QR comunica algo distinto que una placa diseñada para verse como parte de la marca o del evento. Para planners, empresas y quienes cuidan cada detalle, el acabado importa. Nuestras placas y stands se ofrecen en blanco o negro, para combinar con el espacio donde se colocan.",
-          "Un consultorio, una cafetería, una tienda o la recepción de un salón de eventos ya cuidan su imagen: una pieza que se integra con la decoración se nota más que un aviso suelto. Si organizas eventos, también puede ser un detalle más de la mesa de bienvenida o del módulo de atención a invitados.",
-          "Para elegir el lugar, revisa [dónde poner la placa](/blog/donde-poner-placa-resenas-google).",
+          "Una placa o un stand puede verse como parte de tu marca o de tu evento, algo distinto a una hoja suelta con un QR. Nuestras dos piezas se ofrecen en blanco o negro, para combinar con el espacio donde las coloques, ya sea una recepción, un mostrador o una mesa.",
+          "Si organizas eventos, la pieza también puede sumarse a la mesa de bienvenida o al módulo de atención a invitados. Para elegir el lugar, revisa [dónde poner la placa](/blog/donde-poner-placa-resenas-google).",
         ],
       },
       {
         heading: "Reglas de Google que aplican igual al QR y al NFC",
         body: [
-          "Google permite pedir reseñas genuinas, pero no ofrecer incentivos a cambio, ni pedir solo reseñas positivas, ni desalentar las negativas. Estas reglas aplican igual a una placa NFC y a un código QR, porque el medio no cambia la política. El texto de la pieza debe ser neutral.",
-          "Según la política de contenido de Google Maps, no se debe ofrecer pago, descuentos, bienes o servicios gratis a cambio de una reseña, de modificarla o de quitar una negativa. Tampoco se debe filtrar a quién se le pide la reseña. Por eso la placa no debe decir cosas como 'deja 5 estrellas y te regalamos algo'.",
-          "La política también indica no pedir contenido específico ni presionar al personal para que deje calificaciones en el local. Un texto sencillo como 'Cuéntanos tu experiencia' cumple: invita sin dictar qué escribir. Para más detalle, lee [qué sí y qué no pedir](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
+          "Google permite pedir reseñas genuinas, y sus límites son los mismos para una placa NFC y para un código QR: nada de incentivos a cambio, nada de pedir solo opiniones positivas y nada de desalentar las negativas. El medio que uses no cambia la política.",
+          "Según la política de contenido de Google Maps, no se debe ofrecer pago, descuentos, bienes o servicios gratis a cambio de una reseña. Por eso la placa no debe decir cosas como 'deja 5 estrellas y te regalamos algo'.",
+          "La política también indica no pedir contenido específico ni presionar al personal para que deje calificaciones en el local. Aquí tienes con más detalle las [reglas para pedir reseñas](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
         ],
       },
       {
         heading: "Qué esperar: una facilidad, no una garantía de más reseñas",
         body: [
-          "Ninguna de las dos opciones asegura más reseñas por sí sola. No hay una cifra confiable que lo respalde: una pieza bien ubicada y una petición amable pueden ayudar, nada más. Úsalas como facilitador, no como garantía, y revisa que la pieza esté a la vista.",
-          "Lo que sí puedes controlar es que funcione al probarla y que la petición sea amable y honesta. Para ideas sobre cómo pedirlas sin salirte de las reglas, lee [cómo conseguir más reseñas de Google](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
+          "Ni la placa NFC ni el código QR aseguran más reseñas por sí solos, y no hay una cifra confiable que lo respalde. Una pieza bien ubicada y una petición amable pueden ayudar. Tómalas como una forma de facilitar el paso, nunca como un resultado garantizado.",
+          "Lo que sí puedes controlar es que la pieza esté a la vista y que la petición sea honesta. Para más ideas, revisa cómo [conseguir más reseñas de Google](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
         ],
       },
     ],
@@ -3341,40 +3356,24 @@ export const blogPosts: BlogPost[] = [
     relatedBlogSlugs: ["tarjeta-nfc-resenas-google-que-elegir", "placa-nfc-personalizada-con-logo", "placas-resenas-google-pago-unico-vs-suscripcion", "placa-nfc-funciona-iphone-android", "donde-poner-placa-resenas-google", "que-si-y-que-no-pedir-resenas-google-politicas", "como-conseguir-mas-resenas-de-google-nfc-qr", "como-usar-placa-resenas-google-yume", "como-configurar-perfil-de-google-y-pedir-resenas", "placa-resenas-google-para-consultorios", "placa-resenas-google-para-restaurantes", "placa-resenas-google-para-salones-esteticas-y-barberias", "placa-resenas-google-para-planners-y-eventos", "como-hacer-una-encuesta-de-satisfaccion-del-cliente"],
     faq: [
       {
-        q: "¿El NFC reemplaza al código QR?",
-        a: "No. Algunos clientes tienen el NFC apagado o un teléfono donde la detección falla; por eso conviene agregar un QR de respaldo. Lo más seguro es una pieza con NFC y QR.",
+        q: "¿Hay que instalar una app o pagar suscripción?",
+        a: "No. La placa y el stand de Yume funcionan sin app y sin suscripción.",
       },
       {
-        q: "¿Un código QR impreso sirve para pedir reseñas?",
-        a: "Sí. Funciona con cualquier teléfono con cámara y en material impreso. Debe ser lo bastante grande y tener espacio libre alrededor para escanearse bien.",
+        q: "¿Puedo comprar una sola placa o un solo stand?",
+        a: "Sí. Ambos se venden desde una pieza.",
       },
       {
-        q: "¿La placa de Yume viene lista para usarse?",
-        a: "Sí. Se entrega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso.",
-      },
-      {
-        q: "¿Hay que pagar suscripción o instalar una app?",
-        a: "No. La placa y el stand se compran desde una pieza, con pago único, sin suscripción ni app.",
-      },
-      {
-        q: "¿Cuál es la diferencia entre la placa y el stand?",
-        a: "La placa lleva adhesivo para fijarla. El stand es de pie y no se pega. Ambos se ofrecen en blanco o negro.",
-      },
-      {
-        q: "¿Puedo dar un descuento o un regalo a cambio de una reseña?",
-        a: "No. La política de Google prohíbe ofrecer incentivos como pagos, descuentos, bienes o servicios gratis a cambio de una reseña, y aplica igual a una placa NFC y a un QR.",
-      },
-      {
-        q: "¿Puedo pedir reseñas solo a los clientes satisfechos?",
-        a: "No. Google no permite solicitar selectivamente reseñas positivas ni desalentar las negativas. Se permite pedir reseñas genuinas sin influir en la calificación ni en el contenido.",
+        q: "¿Todos los teléfonos leen la placa por NFC?",
+        a: "No damos una lista exacta de compatibilidad, porque depende del modelo y de los ajustes de cada teléfono.",
       },
       {
         q: "¿Qué texto conviene poner en la placa?",
-        a: "Uno neutral, por ejemplo 'Cuéntanos tu experiencia'. Google indica no pedir contenido específico en la reseña.",
+        a: "Uno neutral, por ejemplo 'Cuéntanos tu experiencia', que invita sin dictar qué escribir.",
       },
       {
-        q: "¿Con NFC voy a recibir más reseñas?",
-        a: "No hay una cifra confiable que lo respalde.",
+        q: "¿Puedo ofrecer algo para que un cliente quite una reseña negativa?",
+        a: "No. La política de Google tampoco permite incentivar que alguien modifique o quite una reseña negativa.",
       },
     ],
     sources: [
