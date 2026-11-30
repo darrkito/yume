@@ -4,7 +4,7 @@ import { MessageCircle } from "lucide-react";
 import { SITE, waLink } from "@/content/site";
 import { pageMetadata, breadcrumbSchema, aboutPageSchema } from "@/lib/seo";
 import { FounderBlock } from "@/components/FounderBlock";
-import { CASABLANCA_BRANCHES, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, CASABLANCA_BRANCHES, PRODUCTION_DAYS } from "@/content/shipping";
 import { ShopCta } from "@/components/ShopCta";
 
 export const metadata: Metadata = pageMetadata({
@@ -36,7 +36,7 @@ const SECTIONS = [
 // site uses (dates, shipping, branches): what an answer engine can quote.
 const FACTS = [
   `Abrimos en agosto de 2026, en ${SITE.city}, ${SITE.state}.`,
-  `Producción de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar tu prueba digital.`,
+  `Producción de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar tu prueba digital. ${EVENT_LEAD.es}`,
   `Envíos a todo México, o recolección en ${CASABLANCA_BRANCHES.length} sucursales Casa Blanca de la zona metropolitana de Guadalajara.`,
   "Tienda en línea: no tenemos mostrador para visitar.",
 ];

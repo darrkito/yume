@@ -1,7 +1,7 @@
 import type { BlogPost } from "@/content/blog";
 import { priceOf, perPiece, casablancaBranchNames, recetarioPrice } from "@/content/blog";
 import { getProduct, sizeTable } from "@/content/products";
-import { CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_SHIPPING_PRICE, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_SHIPPING_PRICE, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
 import { BLOG_SLUG_EN } from "@/lib/i18n";
 import { dulceroPostsEn } from "@/content/blog-dulceros.en";
 
@@ -990,7 +990,7 @@ export const blogPostsEn: BlogPost[] = [
     description: "What to give baby shower guests besides candy: favor boxes, stickers and temporary tattoos, how to combine them and when to order them.",
     category: "Guides",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro: "If you're wondering what to give baby shower guests besides candy, Yume produces three options with your party design: a favor box, a sticker and a temporary tattoo. Here you can compare them, see which suits each guest, calculate how many to order with an example, and decide when to order, whether you're organizing the party yourself or working with a planner.",
     sections: [
       {
@@ -1083,7 +1083,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "When to order baby shower favors",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days from approval of the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping or ${PICKUP_EXTRA_DAYS} business day for pickup at Casa Blanca in Guadalajara. Order with time to spare to decide on the name and theme and review the proof.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days from approval of the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping or ${PICKUP_EXTRA_DAYS} business day for pickup at Casa Blanca in Guadalajara. Order with time to spare to decide on the name and theme and review the proof. ${EVENT_LEAD.en}`,
           "As a general reference, baby shower guides suggest starting to plan about 8 weeks ahead, sending invitations about 4 weeks ahead and setting the RSVP deadline about 2 weeks ahead. They also suggest buying favor wrapping and nonperishable items about 2 weeks ahead. You can use that schedule and add the production time above.",
           "Another baby shower guide also recommends organizing the event several weeks in advance. For stickers and temporary tattoos, share the baby shower date and quantity on WhatsApp and we'll confirm the schedule before you order.",
         ],
@@ -1108,7 +1108,7 @@ export const blogPostsEn: BlogPost[] = [
       { q: "How many favor boxes should I order if 60 guests confirm?", a: "Using the rule of 1.1 per guest, that's 66 boxes: one per person plus a 10% margin." },
       { q: "What is the minimum order?", a: "The minimum for personalized favor boxes is 10 pieces. For vinyl stickers, the minimum is 40 pieces." },
       { q: "Can I see the design before production?", a: "Yes. We send you a digital proof before production, and nothing is produced until you approve it." },
-      { q: "How long do favor boxes take to arrive?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara.` },
+      { q: "How long do favor boxes take to arrive?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}` },
       { q: "How far ahead should I start planning the baby shower?", a: "Baby shower guides suggest starting about 8 weeks ahead, sending invitations about 4 weeks ahead and closing RSVPs about 2 weeks ahead. For the personalized favor, add production and shipping time." },
     ],
   },
@@ -3573,7 +3573,7 @@ export const blogPostsEn: BlogPost[] = [
     description: `Stickers for weddings, events, and parties: uses, sizes, and formats. 100 pieces (small size): $${priceOf("stickers-logo-personalizado", 100)} MXN, with a digital proof and shipping across Mexico.`,
     category: "Guides",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "A sticker with the couple's names, the date, or the party theme turns a favor bag or box into a detail that looks planned. This guide explains how to use stickers for weddings, events, and parties on favor bags, boxes, envelopes, and bottles, which format to order, how many to buy, and how far in advance to order for weddings, quinceañeras, baptisms, and parties.",
     sections: [
@@ -3629,7 +3629,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How long it takes and how far in advance to order",
         body: [
-          `The digital proof normally arrives within 24 hours of payment. Once you approve it, your order reaches your door in ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days anywhere in Mexico, or is ready for pickup at a Casa Blanca branch in Guadalajara in ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days.`,
+          `The digital proof normally arrives within 24 hours of payment. Once you approve it, your order reaches your door in ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days anywhere in Mexico, or is ready for pickup at a Casa Blanca branch in Guadalajara in ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days. ${EVENT_LEAD.en}`,
           `Home delivery costs $${NATIONAL_SHIPPING_PRICE} MXN and branch pickup $${CASABLANCA_PRICE} MXN; on orders of $${FREE_SHIPPING_THRESHOLD} MXN or more, both are free. For the full process, read [how long a sticker order takes](/en/blog/${BLOG_SLUG_EN["cuanto-tarda-un-pedido-de-stickers-personalizados"]}).`,
         ],
       },
@@ -3668,7 +3668,7 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "How long does an order take?",
-        a: `The digital proof normally arrives within 24 hours of payment. Once you approve it, your order reaches your door in ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days, or is ready for pickup at Casa Blanca in ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days.`,
+        a: `The digital proof normally arrives within 24 hours of payment. Once you approve it, your order reaches your door in ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days, or is ready for pickup at Casa Blanca in ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days. ${EVENT_LEAD.en}`,
       },
       {
         q: "Do you ship outside Guadalajara?",
@@ -3970,7 +3970,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How long does a custom sticker order take to arrive?",
         body: [
-          `From the moment you approve the digital proof, an order takes ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days to reach your door anywhere in Mexico, or ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days if you pick it up at a Casa Blanca branch in Guadalajara. The digital proof normally arrives within 24 hours of payment.`,
+          `From the moment you approve the digital proof, an order takes ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days to reach your door anywhere in Mexico, or ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days if you pick it up at a Casa Blanca branch in Guadalajara. The digital proof normally arrives within 24 hours of payment. ${EVENT_LEAD.en}`,
           "The full timeline has four parts: the digital proof, your approval, production, and shipping or pickup. The table shows how long each stage takes; the total starts when you approve the proof, not when you pay.",
         ],
         table: {
@@ -3989,7 +3989,7 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "A sticker order goes through the digital proof, your approval, production, and delivery, either to your door or at a branch. The proof normally arrives within 24 hours of payment and includes up to 2 rounds of changes. Nothing is printed without your approval, and the production clock starts when you approve it.",
           "Digital proof: this is an image of how your sticker will look. If you want a change, you can request up to 2 rounds of changes.",
-          `Production: once you approve the proof, your order goes into production, which takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days.`,
+          `Production: once you approve the proof, your order goes into production, which takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days. ${EVENT_LEAD.en}`,
           `Delivery: home delivery anywhere in Mexico adds ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days. If you pick up at a Casa Blanca branch in Guadalajara, it adds ${PICKUP_EXTRA_DAYS} business day.`,
         ],
       },
@@ -4004,9 +4004,9 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How to plan backwards from your event date",
         body: [
-          `Start with your event date and count backwards: first shipping or pickup, then the ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days for production and, before all that, the days you take to approve the digital proof. Add them up to find the day you need to pay, and leave a margin in case you request a change.`,
+          `Start with your event date and count backwards: first shipping or pickup, then the ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days for production and, before all that, the days you take to approve the digital proof. Add them up to find the day you need to pay, and leave a margin in case you request a change. ${EVENT_LEAD.en}`,
           `For home delivery, the estimate is ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days from approval; for pickup, it is ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS}. Add the days you take to review and approve the proof to that figure.`,
-          "This calculation works for a wedding, birthday, baby shower, or company event. If you organize several events, make the same calculation for each one using its own date. For high-demand dates such as Christmas or graduations, it is best to order at least two weeks ahead.",
+          "This calculation works for a wedding, birthday, baby shower, or company event. If you organize several events, make the same calculation for each one using its own date.",
           "Once you know your date, choose between [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), for any design, character, or photo, and [stickers with your logo](/en/products/custom-logo-stickers), for your brand or event. All our stickers have high-quality BOPP lamination, and you choose the finish.",
         ],
       },
@@ -4031,7 +4031,7 @@ export const blogPostsEn: BlogPost[] = [
     faq: [
       {
         q: "How long does a custom sticker order take?",
-        a: `From the moment you approve the digital proof, it takes ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days for home delivery anywhere in Mexico, or ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days if you pick it up at a Casa Blanca branch in Guadalajara.`,
+        a: `From the moment you approve the digital proof, it takes ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days for home delivery anywhere in Mexico, or ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days if you pick it up at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "When does production time start?",
@@ -4745,7 +4745,7 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized wedding favors with names and date: favor boxes, stickers and temporary tattoos, how many to order, quantity prices and when to request a quote.",
     category: "Guides",
     publishedAt: "2026-10-28",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
       "Personalized wedding favors turn a table detail into something your guests will want to take home: a keepsake with the couple's names and date in a unique design. Names and date alone are no longer enough; what lasts is a piece designed for your wedding. This guide explains what you can order at Yume, how to give it an elegant design, how many to order, how to match your stationery and when to request a quote so you can prepare without rushing.",
     sections: [
@@ -4804,7 +4804,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "When should you order wedding favors?",
         body: [
           "Request a quote as soon as you have a date, a venue and an idea of your colors, and order for real when the guest list is nearly final. That leaves room to review the digital proof, make adjustments and receive the order without rushing, especially if your event has a fixed date.",
-          `The digital proof usually arrives within 24 hours of payment and includes up to 2 rounds of adjustments. Once you approve it, your order takes ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days to reach your door anywhere in Mexico, or is ready for pickup at a pickup branch in Guadalajara in ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days.`,
+          `The digital proof usually arrives within 24 hours of payment and includes up to 2 rounds of adjustments. Once you approve it, your order takes ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} to ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days to reach your door anywhere in Mexico, or is ready for pickup at a pickup branch in Guadalajara in ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} to ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} business days. ${EVENT_LEAD.en}`,
           `Home delivery costs $${NATIONAL_SHIPPING_PRICE} MXN and is free on orders of $${FREE_SHIPPING_THRESHOLD} MXN or more. If you are also ordering invitations or menus, it helps to coordinate everything in one conversation so each piece's timing fits your date. For the full schedule, see [when to order wedding favors](/en/blog/${BLOG_SLUG_EN["cuando-pedir-souvenirs-de-boda"]}).`,
         ],
       },

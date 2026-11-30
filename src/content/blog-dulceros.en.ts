@@ -1,6 +1,6 @@
 import type { BlogPost } from "@/content/blog";
 import { getProduct, tieredPrice } from "@/content/products";
-import { CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
 import { BLOG_SLUG_EN } from "@/lib/i18n";
 
 // English versions of the dulceros cluster (see blog-dulceros.ts). English
@@ -23,7 +23,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Personalized favor boxes in Guadalajara: price, minimum order, size, materials, production time and how to order, with delivery across Mexico.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
       "A personalized party favor box is the little box each guest takes home when the party ends. With the guest of honor's name and the event theme, it becomes part of the decor. At Yume we make lunch-box-style boxes with a handle, from Guadalajara, with shipping across Mexico. This guide covers what you need to know before ordering for a birthday, baby shower, wedding or company event: price, size, material, timing and how the design works.",
     sections: [
@@ -91,7 +91,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "Delivery times: when to order your favor boxes",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof. If you receive them by courier, add ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping; if you collect them at a Guadalajara pickup branch, add ${PICKUP_EXTRA_DAYS} business day.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof. If you receive them by courier, add ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping; if you collect them at a Guadalajara pickup branch, add ${PICKUP_EXTRA_DAYS} business day. ${EVENT_LEAD.en}`,
           `The clock starts when you approve the proof, so having the name and theme ready from the start helps most. If your party is in November, see [Day of the Dead favor boxes](/en/blog/${en("dulceros-dia-de-muertos-noviembre")}); if it's in December, see [personalized Christmas favor boxes](/en/blog/${en("dulceros-navidenos-personalizados")}).`,
         ],
       },
@@ -112,7 +112,7 @@ export const dulceroPostsEn: BlogPost[] = [
       { q: "What does customization include?", a: "The name (of the guest of honor, the couple, the baby or your company) and the theme you choose, including your brand logo. We send a digital proof before production, and nothing is produced until you approve it." },
       { q: "Can I order favor boxes for a wedding?", a: "Yes. Tell us the date, quantity and colors by message and we'll provide a quote. Each favor box carries the couple's name and the theme you choose." },
       { q: "How is an order of more than 100 pieces quoted?", a: "Above 100 pieces, wholesale pricing applies. Message us with the quantity and your event date and we'll provide a quote." },
-      { q: "How long do they take to arrive?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you collect at a Guadalajara pickup branch.` },
+      { q: "How long do they take to arrive?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you collect at a Guadalajara pickup branch. ${EVENT_LEAD.en}` },
       { q: "Can I pick them up in Guadalajara?", a: `Yes. In the Guadalajara metropolitan area you can pick them up for $${CASABLANCA_PRICE} at any of the ${CASABLANCA_BRANCHES.length} parcel pickup branches.` },
       { q: "Do you ship outside Guadalajara?", a: "Yes, we ship by courier throughout Mexico." },
     ],
@@ -126,7 +126,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Party favor box ideas for your son's or daughter's birthday: how to choose the theme, which name to put on it, how many to order and how to match the party decor.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-12",
+    modifiedAt: "2026-11-30",
     intro:
       "The favor box is one of the last things guests take from the party, and often the first thing they show off at home. That's why it's worth matching it to the birthday theme and putting the birthday girl's name on it. Here are kids' party and girls' birthday favor box ideas by theme, color palettes, what you can personalize, how many to order, what to put inside and when to order so they arrive on time.",
     sections: [
@@ -219,7 +219,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "Price and when to order so they arrive on time",
         body: [
-          `First 100 pieces: $${dulceroUnit} MXN per favor box, with a minimum order of 10 pieces. Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after approving the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping. Order with plenty of time before the party.`,
+          `First 100 pieces: $${dulceroUnit} MXN per favor box, with a minimum order of 10 pieces. Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after approving the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping. Order with plenty of time before the party. ${EVENT_LEAD.en}`,
           `National shipping is free on purchases from $${FREE_SHIPPING_THRESHOLD}. If you're in the Guadalajara metro area, you can pick them up for $${CASABLANCA_PRICE} at any of the ${CASABLANCA_BRANCHES.length} parcel service branches, with ${PICKUP_EXTRA_DAYS} extra business day.`,
         ],
       },
@@ -236,7 +236,7 @@ export const dulceroPostsEn: BlogPost[] = [
       { q: "What themes can I choose for a girl's favor box?", a: "Unicorn, butterflies, ballerina, princess, garden, tea party, boho or mermaid are design ideas to get started. Choose according to the age and style of the party." },
       { q: "Can I order a favor box with a popular character?", a: "Tell us by message which character you have in mind and we'll review it with you before preparing the digital proof. The themes in this article are design ideas, not licensed products." },
       { q: "Which colors go together for a girl's favor box?", a: "Some combinations we suggest are pastel pink with gold, lilac with white, sage with peach, and red with cream. We can also adapt the design to the colors of your invitation or decorations." },
-      { q: "When should I order girls' favor boxes?", a: `Count backwards from the party date: production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after approving the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel service branch in Guadalajara.` },
+      { q: "When should I order girls' favor boxes?", a: `Count backwards from the party date: production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after approving the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel service branch in Guadalajara. ${EVENT_LEAD.en}` },
       { q: "Is a glass favor container a good idea for a kids' party?", a: "It's better to avoid it. A homemade favor guide recommends glass fishbowls for adults because of the risk of breakage." },
       { q: "What should I consider if there are young children at the party?", a: "Check the guests' ages and avoid hard or small pieces with young children. Ask about allergies before buying the filling." },
       { q: "Can I see a proof before production?", a: "Yes. We send you a digital proof before production and nothing is produced until you approve it." },
@@ -258,7 +258,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Personalized Christmas treat boxes for posadas, school and gift exchanges: designs, filling ideas, how many to order and when to place your order.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-12",
+    modifiedAt: "2026-11-30",
     intro:
       "Posadas are celebrated from December 16 to 24, and between school holiday shows, office gatherings and gift exchanges, a personalized Christmas treat box becomes a thoughtful detail. With the recipient's name, it turns the classic aguinaldo of candy into a keepsake. This guide covers designs, uses, quantities and, above all, how far ahead to order.",
     sections: [
@@ -313,7 +313,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order Christmas treat boxes so they arrive on time",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara). Since posadas run from December 16 to 24, the safest choice is to order in November.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara). Since posadas run from December 16 to 24, the safest choice is to order in November. ${EVENT_LEAD.en}`,
           "If you already know the date of your posada or school show, count backward from that day using the timelines above.",
         ],
       },
@@ -359,7 +359,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long do they take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "When are posadas?",
@@ -376,7 +376,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Personalized favor boxes for Children's Day in Mexico (April 30): classroom designs, school rules, filling ideas, quantities and ordering times.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-10-30",
+    modifiedAt: "2026-11-30",
     intro:
       "April 30 is Children's Day in Mexico, and teachers, parent committee members and families look for something special to give each child. A favor box with each child's name or the group name feels much more special than a generic bag. Here is how to choose the design, what to check with the school, what to put inside, how many to order and when to do it.",
     sections: [
@@ -414,7 +414,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order favor boxes for April 30",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. Order ahead to leave time to fill the favor boxes before April 30.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. Order ahead to leave time to fill the favor boxes before April 30. ${EVENT_LEAD.en}`,
           `The favor boxes arrive assembled, ready to fill. If you also have a graduation coming up, the same supplier can cover both dates; see the guide to [graduation favor boxes](/en/blog/${en("dulceros-para-graduacion")}).`,
         ],
       },
@@ -447,7 +447,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long do they take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
     ],
     relatedBlogSlugs: [en("que-poner-en-un-dulcero"), en("ideas-de-dulceros-para-fiesta-infantil"), en("dulceros-para-graduacion"), en("dulceros-personalizados-guadalajara")],
@@ -470,7 +470,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Personalized graduation favor boxes for kindergarten, elementary and middle school: designs by level, price, quantities and when to order.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-30",
     intro:
       "A graduation brings gowns, caps, photo packages, dinners and venues, and amid all of that the favor box is the detail each guest gets to hold. Thoughtfully chosen, it closes the school year with a keepsake of the class. This guide explains which box to choose, how the design changes for kindergarten, elementary and middle school, what to put inside, what it costs and when to order according to the 2026-2027 school calendar, whether you are a parent or coordinating the event.",
     sections: [
@@ -515,7 +515,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order according to the 2026-2027 school calendar",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. For the 2026-2027 school year, which ends July 9, 2027, it is best to finalize the design before May.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. For the 2026-2027 school year, which ends July 9, 2027, it is best to finalize the design before May. ${EVENT_LEAD.en}`,
           "According to the calendar published by Mexico's education ministry (SEP), the basic education school year begins August 31, 2026, with winter break starting December 21, 2026 and Holy Week break starting March 22, 2027. Those breaks leave fewer school business days to approve names and the design.",
           "Each school decides the ceremony date, so confirm it with yours before counting the time needed. If design approval goes through several people on the committee or at the school, start even earlier.",
         ],
@@ -554,7 +554,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long do production and delivery take?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a parcel branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "Do you issue invoices?",
@@ -576,7 +576,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "What to give baptism guests: personalized favor boxes and keepsakes, how to choose for each guest, how many to order, prices and timing.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "If you're wondering what to give baptism guests, here's how to choose between candy, cookies or a candle, and how a personalized favor box can be the keepsake. We also answer questions about first communion favor boxes in Guadalajara: how many to order from your guest list, when to finalize the order, what to put inside, how to design it and what it costs. This guide is for families and planners coordinating the details for their clients.",
     sections: [
@@ -640,7 +640,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to finalize your order so it arrives on time",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Guadalajara parcel branch. Those days count from proof approval, so it's best to settle the name, date and quantity early.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Guadalajara parcel branch. Those days count from proof approval, so it's best to settle the name, date and quantity early. ${EVENT_LEAD.en}`,
           "Count backwards from the day you need the boxes in hand and confirm the guest list before approving the digital proof.",
         ],
       },
@@ -722,7 +722,7 @@ export const dulceroPostsEn: BlogPost[] = [
       { q: "How many first communion favor boxes should I order?", a: "Start with confirmed guests and decide who gets one: children only, children and adults, or godparents and close family too. The minimum order is 10 pieces." },
       { q: "How much does a baptism or first communion favor box cost?", a: `First 100 pieces: $${dulceroUnit} MXN per piece, with a minimum order of 10. Above 100 pieces it's wholesale pricing, quoted by message. Orders from $${FREE_SHIPPING_THRESHOLD} ship free across Mexico.` },
       { q: "When should I order the favor boxes?", a: "As soon as you have the Mass date and confirmed guest list. Production days count from approval of the digital proof, so settle the name, date and quantity in good time." },
-      { q: "How long does delivery take?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day for pickup at a Guadalajara parcel branch.` },
+      { q: "How long does delivery take?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day for pickup at a Guadalajara parcel branch. ${EVENT_LEAD.en}` },
       { q: "Do you deliver in Guadalajara?", a: `Yes. In the Guadalajara metro area you can pick them up for $${CASABLANCA_PRICE} at any of the ${CASABLANCA_BRANCHES.length} parcel branches. We also ship across Mexico.` },
       { q: "What if the guest list changes?", a: "If it changes before you approve the digital proof, message us and we'll adjust the quantity. Nothing is produced until you approve the proof." },
       { q: "What does the digital proof include?", a: "It's a preview of your favor box with the name, date and colors you chose. You review it before production, and nothing is produced until you approve it." },
@@ -747,7 +747,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Personalized favor boxes with your company logo for holiday parties, anniversaries and client events: design, quantities, price and delivery times.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "Favor boxes aren't just for kids' parties. With your company's logo and colors, a lunch-box-style treat box is a corporate gift that looks well put together: for the year-end posada, the company anniversary, welcome kits for new team members or a client event. This guide explains how to order corporate event favor boxes in Guadalajara or with shipping across Mexico: occasions, design, what to put inside, quantities, price and timing.",
     sections: [
@@ -795,7 +795,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "Delivery timing for a corporate event",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara. If approval goes through several people, start the order two or three weeks ahead.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}`,
           `Adding the maximum of production and national shipping gives ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days, not counting the time your team takes to approve the proof.`,
           `The boxes arrive assembled, so on the day of the event you only need to fill and arrange them. If your posada has a Christmas theme, see the guide to [Christmas favor boxes](/en/blog/${en("dulceros-navidenos-personalizados")}).`,
         ],
@@ -828,7 +828,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How far ahead should I order for a year-end posada?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping. If approval goes through several people, it's best to start two or three weeks ahead.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping. ${EVENT_LEAD.en}`,
       },
       {
         q: "Can I pick up my order in Guadalajara?",
@@ -934,8 +934,8 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order so they arrive on time",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping. For a quinceañera, the order is design, digital proof, approval, production and delivery before the event. The article recommends ordering several weeks in advance.`,
-          `If you pick up at a parcel branch in Guadalajara, add ${PICKUP_EXTRA_DAYS} business day. For large events, it is best to order three or four weeks ahead. Leave that margin to adjust the design without rushing and confirm the final guest count before approving the proof.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping. For a quinceañera, the order is design, digital proof, approval, production and delivery before the event. The article recommends ordering several weeks in advance. ${EVENT_LEAD.en}`,
+          `If you pick up at a parcel branch in Guadalajara, add ${PICKUP_EXTRA_DAYS} business day. Leave that margin to adjust the design without rushing and confirm the final guest count before approving the proof.`,
         ],
       },
     ],
@@ -958,7 +958,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long do they take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you collect at a parcel branch in Guadalajara.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day if you collect at a parcel branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "How many quinceañera keepsakes do I need for 100 guests?",
@@ -966,7 +966,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How far ahead should I order quinceañera keepsakes?",
-        a: `One article recommends ordering several weeks ahead. At Yume, production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after digital proof approval, plus shipping or pickup. For large events, order three or four weeks ahead.`,
+        a: `One article recommends ordering several weeks ahead. At Yume, production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after digital proof approval, plus shipping or pickup. ${EVENT_LEAD.en}`,
       },
       {
         q: "What can I personalize on a quinceañera favor box?",
@@ -989,7 +989,7 @@ export const dulceroPostsEn: BlogPost[] = [
     description: "What to put in a favor box: which candy to choose, how many pieces fit per guest, and how to arrange them by height, color and event type.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-03",
+    modifiedAt: "2026-11-30",
     intro:
       "A favor box looks full with 8 to 12 pieces: a chocolate, a gummy or lollipop, a spicy or sour candy, a traditional Mexican sweet and a small snack, plus a non-candy extra such as stickers. Below you'll find what to put in a favor box by candy type and age, how many pieces fit by size, how much to serve per guest at a candy table and how to arrange it by height and color.",
     sections: [
@@ -1097,6 +1097,7 @@ export const dulceroPostsEn: BlogPost[] = [
       { q: "Which candy is safe for kids ages 1 to 5?", a: "Soft gummies, marshmallows, cookies, small chocolates, raisins or dried fruit. Avoid hard candy, whole peanuts and toys with small parts." },
       { q: "What can I put in the box besides candy?", a: "Stickers with the name or party character, crayons, bubbles, a bracelet or a bouncy ball." },
       { q: "How do I avoid allergy problems in a favor box?", a: "Ask parents if you don't know the guests well. Peanuts and chocolate are among the most common: if in doubt, prepare a few boxes without those ingredients and mark them separately." },
+      { q: "How long do favor boxes take to arrive?", a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after proof approval, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days for national shipping, or ${PICKUP_EXTRA_DAYS} business day for pickup at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}` },
       { q: "How much does a personalized favor box cost?", a: `First 100 pieces: $${dulceroUnit} MXN per piece, with a minimum order of 10. Above 100 pieces, wholesale pricing applies and is quoted on WhatsApp.` },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
@@ -1110,7 +1111,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Ideas for personalized Halloween treat boxes for parties, school or trick-or-treating: designs, what to put inside and how far ahead to order before October 31.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-10-26",
+    modifiedAt: "2026-11-30",
     intro:
       "Halloween is one of the busiest dates for treat boxes in Mexico, along with Christmas and Children's Day. A personalized treat box with the child's name works for the class party, for handing out at a costume party or even for trick-or-treating. Here are design ideas, what to put inside, what it costs and the real timing so it arrives before October 31.",
     sections: [
@@ -1152,7 +1153,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order so they arrive on time",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara). Adding the maximum of both is ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days, so an order placed in the last days of October may not arrive by the 31st.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara). Adding the maximum of both is ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} business days, so an order placed in the last days of October may not arrive by the 31st. ${EVENT_LEAD.en}`,
           "If your event is after the 31st, such as a school festival or a November get-together, you are still on time: a seasonal design in orange and purple works for those dates too. For November see our Day of the Dead guide, and if you are already thinking about posadas, our Christmas treat box guide.",
         ],
       },
@@ -1174,7 +1175,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long do they take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "What should I leave out of a very young child's treat box?",
@@ -1200,7 +1201,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Favor boxes, goodie bags, treat cups or fabric pouches: compare presentation, personalization, price and which one suits your party or event.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "Look for party favors and you'll find lots of options: cellophane or paper goodie bags, plastic treat cups, fabric pouches and cardstock boxes. None is best at everything; it depends on the occasion, guest age and how much you want the favor to look like part of the decor. This comparison helps you decide, with the price, size and timing of our personalized box so you can compare with real numbers.",
     sections: [
@@ -1250,7 +1251,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order so they arrive on time",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara). Count back from your event date and leave room to review the proof.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara). Count back from your event date and leave room to review the proof. ${EVENT_LEAD.en}`,
           `To choose the filling, our guide on [what to put in a favor box](/en/blog/${en("que-poner-en-un-dulcero")}) has a list by age. If you're in Guadalajara, see also [personalized favor boxes in Guadalajara](/en/blog/${en("dulceros-personalizados-guadalajara")}).`,
         ],
       },
@@ -1291,7 +1292,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long does it take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping. ${EVENT_LEAD.en}`,
       },
       {
         q: "Can I pick up my order in Guadalajara?",
@@ -1349,7 +1350,7 @@ export const dulceroPostsEn: BlogPost[] = [
       {
         heading: "When to order so they arrive on time",
         body: [
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara). With those timings, an order placed at the end of October won't arrive for November 1 and 2.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping (or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara). With those timings, an order placed at the end of October won't arrive for November 1 and 2. ${EVENT_LEAD.en}`,
           "If your event is in the weeks after, such as a school festival, a birthday or an end-of-month get-together, order as soon as you can. And if you're already thinking about posadas, the same order can cover both dates with a neutral-color design; for a Christmas one, see our Christmas treat boxes guide.",
         ],
       },
@@ -1371,7 +1372,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long does it take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping, or ${PICKUP_EXTRA_DAYS} business day if you pick up at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "When is Day of the Dead celebrated?",
@@ -1393,7 +1394,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "How many party favors to order per event: how to count for weddings, quinceañeras, baptisms and kids' parties, what margin to use and when to lock the final number.",
     category: "Guides",
     publishedAt: "2026-11-07",
-    modifiedAt: "2026-11-07",
+    modifiedAt: "2026-11-30",
     intro:
       "If you plan an event, or several at once, the question of how many party favors to order always comes up before you close the order. Ordering too few leaves a guest without a keepsake, and ordering too many raises the cost for nothing. Here is how to count by party type, a formula for your spreadsheet and the moment to lock the final number.",
     sections: [
@@ -1452,7 +1453,7 @@ export const dulceroPostsEn: BlogPost[] = [
         heading: "When to lock the final number of pieces",
         body: [
           "Lock the final number when your client has the definitive confirmed list and approves the digital proof, because production days are counted from that approval. Before that, keep adjusting your sheet and confirm any doubt on WhatsApp.",
-          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping. With those timelines, close the confirmed list with room to spare before the event date.`,
+          `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping. With those timelines, close the confirmed list with room to spare before the event date. ${EVENT_LEAD.en}`,
         ],
       },
       {
@@ -1484,7 +1485,7 @@ export const dulceroPostsEn: BlogPost[] = [
       },
       {
         q: "How long does it take to arrive?",
-        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping.`,
+        a: `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} days of national shipping. ${EVENT_LEAD.en}`,
       },
     ],
   },

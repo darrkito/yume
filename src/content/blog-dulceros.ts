@@ -1,6 +1,6 @@
 import type { BlogPost } from "@/content/blog";
 import { getProduct, tieredPrice } from "@/content/products";
-import { CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
 
 // Dulceros (party favor boxes) cluster, one post per real Google Trends query
 // group from the 2026-10 research (MX, 12 months): "dulceros" is the head
@@ -26,7 +26,7 @@ export const dulceroPosts: BlogPost[] = [
     description: `Dulceros personalizados en Guadalajara: primeras 100 piezas a $${dulceroUnit} c/u, mínimo 10. Medidas, material, tiempos y cómo pedirlos. Envío a todo México.`,
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
       "Un dulcero personalizado es la cajita que se lleva cada invitado al terminar la fiesta: con el nombre del festejado y la temática del evento, deja de ser una bolsa genérica y se vuelve parte de la decoración. En Yume los hacemos tipo lunch box, con asa, desde Guadalajara y con envío a todo México. Esta guía reúne lo que necesitas saber antes de pedirlos para un cumpleaños, un baby shower, una boda o un evento de tu empresa: precio, medidas, material, tiempos y cómo funciona el diseño.",
     sections: [
@@ -94,7 +94,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Tiempos de entrega: cuándo pedir tu dulcero",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital. Si los recibes por paquetería, suma ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional; si los recoges en una sucursal Casa Blanca de Guadalajara, suma ${PICKUP_EXTRA_DAYS} día hábil.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital. Si los recibes por paquetería, suma ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional; si los recoges en una sucursal Casa Blanca de Guadalajara, suma ${PICKUP_EXTRA_DAYS} día hábil. ${EVENT_LEAD.es}`,
           "El reloj empieza cuando apruebas la prueba, así que tener definidos el nombre y la temática desde el inicio es lo que más ayuda. Si tu fiesta es en noviembre, mira los [dulceros para Día de Muertos](/blog/dulceros-dia-de-muertos-noviembre); si es en diciembre, los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
         ],
       },
@@ -139,7 +139,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Puedo recogerlos en Guadalajara?",
@@ -159,7 +159,7 @@ export const dulceroPosts: BlogPost[] = [
       "Ideas de dulceros para fiesta infantil: temas y colores para niña y niño, qué poner dentro, cantidades y cómo pedirlos con prueba digital.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-11-30",
     intro:
       "Un dulcero que combina con la temática y lleva el nombre de quien cumple años hace que el recuerdo de la fiesta se vea pensado. Aquí tienes ideas de dulceros para fiesta infantil y cumpleaños de niña: temas, paletas de color, qué se personaliza, cantidades con su precio, relleno y tiempos de entrega.",
     sections: [
@@ -250,7 +250,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedir los dulceros para que lleguen a tiempo",
         body: [
-          `La producción de los dulceros toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, y a eso se suman de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Cuenta desde la fecha de la fiesta hacia atrás y haz tu pedido con holgura para aprobar el diseño sin prisas.`,
+          `La producción de los dulceros toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, y a eso se suman de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Cuenta desde la fecha de la fiesta hacia atrás y haz tu pedido con holgura para aprobar el diseño sin prisas. ${EVENT_LEAD.es}`,
           "Si tienes otra duda sobre tu pedido, consulta las [preguntas frecuentes](/preguntas-frecuentes).",
         ],
       },
@@ -306,7 +306,7 @@ export const dulceroPosts: BlogPost[] = [
       "Dulceros para posada personalizados para casa, escuela y empresa: cuál elegir, qué poner dentro, cuántos pedir, factura y cuándo ordenarlos.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-11-30",
     intro:
       "Las posadas se celebran del 16 al 24 de diciembre, y un dulcero para posada con el nombre de quien lo recibe convierte el clásico aguinaldo de dulces en un recuerdo. Esta guía separa tres casos: la posada en casa, en la escuela y en la empresa, con diseño, cantidades, factura y, sobre todo, con cuánto tiempo pedirlos.",
     sections: [
@@ -389,7 +389,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedir dulceros navideños para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Como las posadas son del 16 al 24 de diciembre, lo más seguro es pedir en noviembre.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Como las posadas son del 16 al 24 de diciembre, lo más seguro es pedir en noviembre. ${EVENT_LEAD.es}`,
           "Si ya tienes la fecha de tu posada o de tu festival, cuenta hacia atrás desde ese día con los plazos de arriba.",
         ],
       },
@@ -456,7 +456,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Cuándo son las posadas?",
@@ -472,7 +472,7 @@ export const dulceroPosts: BlogPost[] = [
       "Dulceros personalizados para el Día del Niño (30 de abril): diseños para el salón, reglas escolares, qué poner dentro, cuántos pedir y cuándo.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-10-30",
+    modifiedAt: "2026-11-30",
     intro:
       "El 30 de abril es el Día del Niño en México, y maestras, mamás del comité y familias buscan darle algo especial a cada niño. Un dulcero con el nombre de cada niño o del grupo se siente mucho más especial que una bolsa genérica. Aquí tienes cómo elegir el diseño, qué revisar con la escuela, qué poner dentro, cuántos pedir y cuándo hacerlo.",
     sections: [
@@ -510,7 +510,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedir los dulceros para el 30 de abril",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. Pide con tiempo para tener margen de llenar los dulceros antes del 30 de abril.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. Pide con tiempo para tener margen de llenar los dulceros antes del 30 de abril. ${EVENT_LEAD.es}`,
           "Los dulceros te llegan armados, listos para llenar. Si además tienes una graduación cerca, el mismo proveedor puede cubrir ambas fechas; revisa la guía de [dulceros para graduación](/blog/dulceros-para-graduacion).",
         ],
       },
@@ -544,7 +544,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
     ],
     sources: [
@@ -566,7 +566,7 @@ export const dulceroPosts: BlogPost[] = [
       "Dulceros para graduación de kínder, primaria y secundaria: diseño con nombre y generación, qué poner dentro, precio y cuándo hacer el pedido.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-11-30",
     intro:
       "Una graduación suma togas, birretes, paquetes fotográficos, cenas y salones, y en medio de todo eso el dulcero es el detalle que se queda en la mano de cada invitado. Bien pensado, cierra el ciclo escolar con un recuerdo de la generación. Esta guía explica qué dulcero conviene, cómo cambia el diseño entre kínder, primaria y secundaria, qué poner dentro, cuánto cuesta y cuándo pedirlo según el calendario escolar 2026-2027, tanto si lo organizas como mamá o papá como si coordinas el evento.",
     sections: [
@@ -618,7 +618,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedirlos según el calendario escolar 2026-2027",
         body: [
-          `Para el ciclo 2026-2027, que termina el 9 de julio de 2027, conviene cerrar el diseño antes de mayo. La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+          `Para el ciclo 2026-2027, que termina el 9 de julio de 2027, conviene cerrar el diseño antes de mayo. La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
           "Según el calendario publicado por la SEP, el ciclo de educación básica empieza el 31 de agosto de 2026 y tiene un receso de invierno desde el 21 de diciembre de 2026 y uno de Semana Santa desde el 22 de marzo de 2027. Esas pausas dejan menos días hábiles en la escuela para aprobar nombres y diseño.",
           "La fecha de la ceremonia la decide cada escuela, así que confírmala con la tuya antes de contar tiempos. Si la aprobación del diseño pasa por varias personas del comité o de la escuela, empieza todavía antes.",
         ],
@@ -691,7 +691,7 @@ export const dulceroPosts: BlogPost[] = [
       "Qué regalar a los invitados de un bautizo: dulceros y detalles personalizados, cómo elegir según el invitado, cuántos pedir, precio y fechas.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-11-30",
     intro:
       "Si te preguntas qué regalar a los invitados de un bautizo, aquí tienes un criterio para elegir y la forma de convertir un dulcero personalizado en el recuerdo. Esta guía de dulceros para bautizo y primera comunión cubre diseño, relleno, cantidad, precio y fechas, para familias en Guadalajara y todo México, y para planners que coordinan el detalle de sus clientes.",
     sections: [
@@ -769,7 +769,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo cerrar el pedido para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de paquetería disponible en Guadalajara. Cuenta hacia atrás desde el día en que los necesitas.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de paquetería disponible en Guadalajara. Cuenta hacia atrás desde el día en que los necesitas. ${EVENT_LEAD.es}`,
           "Si entregas los dulceros al salir de la iglesia, ese día es el de la misa; si solo los pones en la mesa del salón, es el de la fiesta.",
           "Sobre la fecha del bautizo, el canon 867 del Código de Derecho Canónico dice que los padres deben procurar que los niños sean bautizados en las primeras semanas de vida.",
         ],
@@ -830,7 +830,7 @@ export const dulceroPosts: BlogPost[] = [
       "Dulceros para eventos empresariales con el logo de tu empresa: ocasiones, diseño, cantidades, precio y tiempos de entrega para posadas y aniversarios.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "Los dulceros no son solo para fiestas infantiles. Con el logo y los colores de tu empresa, una cajita tipo lunch box es un detalle corporativo que se ve cuidado: para la posada de fin de año, el aniversario de la empresa, la bienvenida de nuevos colaboradores o un evento con clientes. Esta guía explica cómo pedir dulceros para eventos empresariales en Guadalajara o con envío a todo México: ocasiones, diseño, qué meter dentro, cantidades, precio y tiempos.",
     sections: [
@@ -875,7 +875,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Tiempos de entrega para un evento corporativo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. Si la aprobación pasa por varias personas, empieza el pedido con dos o tres semanas de anticipación.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
           `Sumando el máximo de producción y envío nacional son ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, sin contar lo que tarde tu equipo en aprobar la prueba. Los dulceros te llegan armados, así que el día del evento solo tienes que llenarlos y acomodarlos. Si tu evento es una posada con tema navideño, revisa la guía de [dulceros navideños](/blog/dulceros-navidenos-personalizados).`,
         ],
       },
@@ -907,7 +907,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Con cuánta anticipación pido los dulceros para una posada?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Si la aprobación pasa por varias personas, conviene empezar con dos o tres semanas de anticipación.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Puedo recoger mi pedido en Guadalajara?",
@@ -1022,8 +1022,8 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo hacer el pedido para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Para XV años, el orden es: diseño, prueba digital, aprobación, producción y entrega antes del evento. El Imparcial recomienda encargar con varias semanas de anticipación.`,
-          `Si recoges en una sucursal Casa Blanca de Guadalajara, se suma ${PICKUP_EXTRA_DAYS} día hábil. Para eventos grandes conviene pedirlos con tres o cuatro semanas de anticipación. Deja ese margen para ajustar el diseño con calma y confirmar la cantidad final de invitados antes de aprobar la prueba.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Para XV años, el orden es: diseño, prueba digital, aprobación, producción y entrega antes del evento. El Imparcial recomienda encargar con varias semanas de anticipación. ${EVENT_LEAD.es}`,
+          `Si recoges en una sucursal Casa Blanca de Guadalajara, se suma ${PICKUP_EXTRA_DAYS} día hábil. Deja ese margen para ajustar el diseño con calma y confirmar la cantidad final de invitados antes de aprobar la prueba.`,
         ],
       },
     ],
@@ -1048,7 +1048,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Cuántos recuerdos necesito para 100 invitados de XV años?",
@@ -1056,7 +1056,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Con cuánta anticipación pido los recuerdos de XV años?",
-        a: `El Imparcial recomienda encargar con varias semanas de anticipación. En Yume, la producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más el envío o la recolección. Para eventos grandes conviene pedir con tres o cuatro semanas.`,
+        a: `El Imparcial recomienda encargar con varias semanas de anticipación. En Yume, la producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más el envío o la recolección. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Qué puedo personalizar en un dulcero para XV años?",
@@ -1077,7 +1077,7 @@ export const dulceroPosts: BlogPost[] = [
     description: "Qué poner en un dulcero: 8 a 12 piezas, tipos de dulces por ocasión y edad, cuántos por invitado y cómo acomodarlos. Pídelos personalizados.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-11-30",
     intro:
       "Qué poner en un dulcero: un dulcero se ve completo con 8 a 12 piezas, entre un chocolate, una gomita o paleta, un dulce enchilado o ácido, un dulce tradicional mexicano y una botana chica, más un detalle que no sea dulce, como stickers. Abajo tienes los tipos de dulces para dulceros y cómo elegirlos según la ocasión, qué poner por edad, cuántas piezas caben según el tamaño, cuánto repartir por invitado en una mesa de dulces y cómo acomodarlo por altura y color.",
     sections: [
@@ -1283,7 +1283,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar los dulceros?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
@@ -1300,7 +1300,7 @@ export const dulceroPosts: BlogPost[] = [
       "Dulceros de Halloween personalizados para fiesta, salón o pedir dulces: ideas de diseño, qué poner dentro, precio y cuánto tardan en llegar antes del 31 de octubre.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-10-26",
+    modifiedAt: "2026-11-30",
     intro:
       "Halloween es una de las fechas en las que más se buscan dulceros en México, junto con Navidad y el Día del Niño. Un dulcero personalizado con el nombre del niño sirve para la fiesta del salón, para repartir en una fiesta de disfraces o incluso para salir a pedir dulces. Aquí tienes ideas de diseño, qué poner dentro, cuánto cuesta y los tiempos reales para que llegue antes del 31 de octubre.",
     sections: [
@@ -1342,7 +1342,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedirlos para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Sumando el máximo de ambos son ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, así que un pedido de los últimos días de octubre puede no llegar al 31.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Sumando el máximo de ambos son ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, así que un pedido de los últimos días de octubre puede no llegar al 31. ${EVENT_LEAD.es}`,
           "Si tu evento es después del 31, por ejemplo un festival escolar o un convivio de noviembre, todavía estás a tiempo: un diseño de temporada en naranja y morado también sirve para esas fechas. Para noviembre revisa la guía de dulceros para Día de Muertos, y si ya piensas en posadas, la de dulceros navideños.",
         ],
       },
@@ -1364,7 +1364,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Qué no debo poner en el dulcero de un niño muy pequeño?",
@@ -1390,7 +1390,7 @@ export const dulceroPosts: BlogPost[] = [
       "Cajas, bolsas o vasos dulceros: compara presentación, personalización, precio y tiempos para elegir el dulcero que mejor va con tu fiesta o evento.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "Cuando buscas dulceros aparecen muchas opciones: bolsas, vasos dulceros, morralitos de tela y cajitas de cartón. Ninguna es mejor en todo; depende de la ocasión, la edad de los invitados y qué tanto quieres que el dulcero se vea como parte de la decoración. Esta comparación de cajas, bolsas o vasos dulceros te ayuda a decidir, con el precio, las medidas y los tiempos de nuestra caja personalizada para que compares con datos reales.",
     sections: [
@@ -1440,7 +1440,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedir tus dulceros para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Cuenta hacia atrás desde la fecha de tu evento y deja margen para revisar la prueba.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Cuenta hacia atrás desde la fecha de tu evento y deja margen para revisar la prueba. ${EVENT_LEAD.es}`,
           "Para decidir el relleno, en la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) hay una lista por edad. Si estás en Guadalajara, mira también los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
@@ -1489,7 +1489,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Puedo recoger mi pedido en Guadalajara?",
@@ -1505,7 +1505,7 @@ export const dulceroPosts: BlogPost[] = [
       "Cuántos souvenirs pedir por evento: cómo contar en bodas, XV años, bautizos y fiestas infantiles, qué margen usar y cuándo cerrar la cifra final.",
     category: "Guías",
     publishedAt: "2026-11-07",
-    modifiedAt: "2026-11-07",
+    modifiedAt: "2026-11-30",
     intro:
       "Si organizas un evento, o varios a la vez, la pregunta de cuántos souvenirs pedir aparece siempre antes de cerrar el pedido. Pedir de menos deja a un invitado sin su recuerdo, y pedir de más sube el costo sin necesidad. Aquí tienes cómo contar según el tipo de fiesta, una fórmula para tu hoja de cálculo y el momento de cerrar la cifra final.",
     sections: [
@@ -1564,7 +1564,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "¿Cuándo cerrar la cifra final de piezas?",
         body: [
           "Cierra la cifra final cuando tu cliente tenga la lista de confirmados definitiva y apruebe la prueba digital, porque los días de producción se cuentan desde esa aprobación. Antes de eso, sigue ajustando tu hoja y confirma por WhatsApp cualquier duda.",
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Con esos plazos, deja la lista de confirmados cerrada con margen antes de la fecha del evento.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Con esos plazos, deja la lista de confirmados cerrada con margen antes de la fecha del evento. ${EVENT_LEAD.es}`,
         ],
       },
       {
@@ -1596,7 +1596,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. ${EVENT_LEAD.es}`,
       },
     ],
   },
@@ -1650,7 +1650,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedirlos para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Con esos tiempos, un pedido hecho a finales de octubre ya no llega para el 1 y 2 de noviembre.`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Con esos tiempos, un pedido hecho a finales de octubre ya no llega para el 1 y 2 de noviembre. ${EVENT_LEAD.es}`,
           "Si tu evento es en las semanas siguientes, como un festival escolar, un cumpleaños o un convivio de fin de mes, pídelos cuanto antes. Y si ya estás pensando en posadas, el mismo pedido puede cubrir ambas fechas con un diseño de colores neutros; para uno navideño revisa la guía de dulceros navideños.",
         ],
       },
@@ -1672,7 +1672,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Cuándo se celebra el Día de Muertos?",

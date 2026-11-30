@@ -5,30 +5,30 @@ import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Política de Devoluciones y Cambios",
-  description: "Política de devoluciones y cambios de Yume: solo aplica a artículos defectuosos, tienes 48 horas desde que llega tu paquete y el envío de regreso corre por tu cuenta.",
+  description: "Política de devoluciones y cambios de Yume: solo cambios por defectos de fábrica, tienes 48 horas desde que llega tu paquete y el envío de regreso corre por tu cuenta.",
   path: "/politica-de-devoluciones",
 });
 
 const SECTIONS = [
   {
     title: "1. Solo artículos defectuosos",
-    body: "Todos nuestros productos se hacen sobre pedido con tu diseño o tus datos, por eso solo aceptamos devoluciones o cambios cuando el artículo llega defectuoso. No aceptamos devoluciones ni cambios de artículos sin defecto.",
+    body: "Todos nuestros productos se hacen sobre pedido con tu diseño o tus datos. Solo aceptamos cambios por defectos de fábrica; no aceptamos cambios de artículos sin defecto.",
   },
   {
     title: "2. Plazo: 48 horas",
-    body: "Tienes 48 horas a partir de que llega tu paquete para solicitar la devolución o el cambio. Después de ese plazo ya no podemos aceptarlo.",
+    body: "Tienes 48 horas a partir de que llega tu paquete para solicitar el cambio. Después de ese plazo ya no podemos aceptarlo.",
   },
   {
     title: "3. Cómo solicitarlo",
-    body: `Escríbenos por WhatsApp o a ${SITE.email} dentro de esas 48 horas con tu número de pedido y fotos del defecto.`,
+    body: `Escríbenos por WhatsApp o a ${SITE.email} dentro de esas 48 horas con tu número de pedido y fotos o video del defecto.`,
   },
   {
     title: "4. Envío de regreso",
-    body: "El artículo defectuoso debe enviarse de regreso a Yume, tanto para una devolución como para un cambio. El costo del envío de regreso corre por cuenta del cliente.",
+    body: "El artículo defectuoso debe enviarse de regreso a Yume, para realizar el cambio. El costo del envío de regreso corre por cuenta del cliente.",
   },
   {
-    title: "5. Devolución o cambio",
-    body: "Cuando recibimos el artículo y confirmamos el defecto, puedes elegir la devolución de tu dinero o que te enviemos el artículo de nuevo.",
+    title: "5. Cambio del artículo",
+    body: "Cuando recibimos el artículo y confirmamos el defecto, te enviamos el artículo de nuevo.",
   },
 ];
 
@@ -37,7 +37,7 @@ export default function PoliticaDevolucionesPage() {
   return (
     <section className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
       <h1 className="animate-fade-up font-display text-4xl text-ink sm:text-5xl">Política de Devoluciones y Cambios</h1>
-      <p className="animate-fade-up animate-fade-up-2 mt-4 text-sm text-ink-soft">Última actualización: 4 de octubre de 2026</p>
+      <p className="animate-fade-up animate-fade-up-2 mt-4 text-sm text-ink-soft">Última actualización: 30 de noviembre de 2026</p>
 
       <div className="mt-12 space-y-8">
         {SECTIONS.map((s) => (

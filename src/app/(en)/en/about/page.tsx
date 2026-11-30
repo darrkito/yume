@@ -4,7 +4,7 @@ import { MessageCircle } from "lucide-react";
 import { SITE, waLink } from "@/content/site";
 import { pageMetadata, breadcrumbSchema, aboutPageSchema } from "@/lib/seo";
 import { FounderBlock } from "@/components/FounderBlock";
-import { CASABLANCA_BRANCHES, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, CASABLANCA_BRANCHES, PRODUCTION_DAYS } from "@/content/shipping";
 import { ShopCta } from "@/components/ShopCta";
 
 export const metadata: Metadata = pageMetadata({
@@ -37,7 +37,7 @@ const SECTIONS = [
 // site uses (dates, shipping, branches): what an answer engine can quote.
 const FACTS = [
   `Opened in August 2026 in ${SITE.city}, ${SITE.state}.`,
-  `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve your digital proof.`,
+  `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve your digital proof. ${EVENT_LEAD.en}`,
   `Shipping across Mexico, or pickup at ${CASABLANCA_BRANCHES.length} Casa Blanca branches in the Guadalajara metro area.`,
   "Online store: there's no walk-in counter to visit.",
 ];

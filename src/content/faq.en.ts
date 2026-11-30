@@ -1,3 +1,4 @@
+import { EVENT_LEAD, WHATSAPP_DEPOSIT_PCT } from "@/content/shipping";
 import type { FaqCategory, FaqItem } from "@/content/faq";
 import { waLink } from "@/content/site";
 import { getProductTranslation } from "@/content/products.en";
@@ -18,11 +19,11 @@ export const generalFaqEn: FaqItem[] = [
   },
   {
     q: "How long does my order take?",
-    a: "Everything is made to order: usually 3-5 days of production after you approve your digital proof, plus 2-5 days of home delivery. Have a deadline? Message us and we'll confirm. Exception: the NFC Google review plates and stands are made to order and subject to availability; because of high demand they can take 2 to 3 weeks of production, so it is best to ask about availability.",
+    a: `Everything is made to order: usually 3-5 days of production after you approve your digital proof, plus 2-5 days of home delivery. Have a deadline? Message us and we'll confirm. Exception: the NFC Google review plates and stands are made to order and subject to availability; because of high demand they can take 2 to 3 weeks of production, so it is best to ask about availability. ${EVENT_LEAD.en}`,
   },
   {
     q: "How can I get a quote or place an order?",
-    a: "Add your product to the cart and pay online by card, OXXO, or SPEI. If you'd rather get a quote first or need something custom, message us on WhatsApp at +52 33 1895 8175 or email yume.studiomx@gmail.com.",
+    a: `Add your product to the cart and pay online by card, OXXO, or SPEI. If you'd rather get a quote first or need something custom, message us on WhatsApp at +52 33 1895 8175 or email yume.studiomx@gmail.com. WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`,
     cta: { label: "See the shop", href: "/en/products" },
   },
   {
@@ -37,7 +38,7 @@ export const generalFaqEn: FaqItem[] = [
   },
   {
     q: "Do you accept returns or exchanges?",
-    a: "Only for defective items, since everything is made to order with your design. You have 48 hours from when your package arrives to let us know; the item is shipped back (return shipping is on you) and you choose a refund or having the item sent again.",
+    a: "We only exchange items with factory defects, since everything is made to order. Request an exchange within 48 hours of delivery by WhatsApp or email with your order number and photos or video of the defect. Send the item back to Yume and pay return shipping; once we receive it and confirm the defect, we send it again.",
     cta: { label: "See the returns policy", href: "/en/returns-policy" },
   },
   {

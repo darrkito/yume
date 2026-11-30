@@ -55,6 +55,10 @@ export function deliverySurcharge(method: DeliveryMethod, subtotal: number): num
 // same 3-5 day production + 2-5 day national shipping already promised in
 // the copy (UI.factTiming). Weekends are skipped; national holidays are not,
 // which is why the UI words it as an estimate.
+export const EVENT_LEAD_WEEKS = { min: 3, max: 4 };
+export const WHATSAPP_DEPOSIT_PCT = 50;
+export const EVENT_LEAD = { es: `Para pedidos de evento, pide con al menos ${EVENT_LEAD_WEEKS.min} a ${EVENT_LEAD_WEEKS.max} semanas de anticipación para alcanzar a producirlos.`, en: `For event orders, order at least ${EVENT_LEAD_WEEKS.min} to ${EVENT_LEAD_WEEKS.max} weeks ahead so we have time to produce them.` };
+
 export const PRODUCTION_DAYS = { min: 3, max: 5 };
 export const NATIONAL_TRANSIT_DAYS = { min: 2, max: 5 };
 

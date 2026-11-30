@@ -1,6 +1,6 @@
 import { dulceroPosts } from "@/content/blog-dulceros";
 import { getProduct, tieredPrice, sizeTable } from "@/content/products";
-import { CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_SHIPPING_PRICE, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, CASABLANCA_BRANCHES, CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_SHIPPING_PRICE, NATIONAL_TRANSIT_DAYS, PICKUP_EXTRA_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
 
 // Catalog-derived figures for posts, so copy never drifts from real prices.
 export const priceOf = (slug: string, qty: number) => {
@@ -1071,7 +1071,7 @@ export const blogPosts: BlogPost[] = [
     description: "Recuerdos baby shower personalizados: dulceros, stickers y tatuajes temporales para tus invitados, cómo combinarlos, cuántos pedir y cuándo.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-11-30",
     intro: "Si buscas recuerdos de baby shower personalizados además de dulces, tienes tres opciones que Yume produce con el diseño de tu fiesta: dulcero, sticker y tatuaje temporal. Aquí las comparas, ves cuál conviene según el invitado, cuántos pedir con un ejemplo de cálculo y con qué tiempo hacerlo, tanto si organizas tú como si trabajas con una planner.",
     sections: [
       {
@@ -1149,7 +1149,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuándo pedir los recuerdos de baby shower",
         body: [
-          `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles desde la aprobación de la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional o ${PICKUP_EXTRA_DAYS} día hábil para recoger en Guadalajara. Suma esos tiempos a la fecha de tu baby shower y pide con holgura para definir nombre, temática y revisar la prueba.`,
+          `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles desde la aprobación de la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional o ${PICKUP_EXTRA_DAYS} día hábil para recoger en Guadalajara. Suma esos tiempos a la fecha de tu baby shower y pide con holgura para definir nombre, temática y revisar la prueba. ${EVENT_LEAD.es}`,
           "Para stickers y tatuajes temporales, comparte la fecha del baby shower y la cantidad por WhatsApp y confirmamos la planificación antes de pedir.",
         ],
       },
@@ -1190,7 +1190,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar los dulceros?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de Guadalajara.`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Envían fuera de Guadalajara?",
@@ -3808,7 +3808,7 @@ export const blogPosts: BlogPost[] = [
     description: `Stickers personalizados para bodas, eventos y fiestas: bolsitas, cajas y botellas. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-11-30",
     intro:
       "Un sticker con el nombre de los novios, la fecha o el tema de la fiesta convierte una bolsita o una caja de recuerdo en un detalle que se ve planeado. Esta guía explica cómo usar stickers para bodas, eventos y fiestas en bolsitas de recuerdo, cajas, sobres y botellas, qué formato pedir, cuántos encargar y con qué anticipación hacerlo, para bodas, XV años, bautizos y fiestas.",
     sections: [
@@ -3864,7 +3864,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuánto tarda y con cuánta anticipación pedirlo",
         body: [
-          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. ${EVENT_LEAD.es}`,
           `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis. Para ver el proceso completo, lee [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
         ],
       },
@@ -3903,7 +3903,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tarda el pedido?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Envían fuera de Guadalajara?",
@@ -4272,14 +4272,14 @@ export const blogPosts: BlogPost[] = [
       "Cuánto tarda un pedido de stickers personalizados en Yume: prueba digital, producción y envío a todo México o recolección en Guadalajara.",
     category: "Guías",
     publishedAt: "2026-10-06",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-11-30",
     intro:
       "Si necesitas tus stickers para una fecha, ya sea una boda, un cumpleaños, un baby shower, un evento de tu empresa o un lanzamiento, lo primero es saber cuántos días tarda cada etapa. Estos son los tiempos reales de un pedido en Yume, desde que pagas hasta que lo tienes en tus manos, y cómo contar hacia atrás desde tu fecha para pedir a tiempo.",
     sections: [
       {
         heading: "¿Cuánto tarda en llegar un pedido de stickers personalizados?",
         body: [
-          `Desde que apruebas la prueba digital, un pedido tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en llegar a tu domicilio en cualquier parte de México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si lo recoges en una sucursal Casa Blanca en Guadalajara. La prueba digital llega normalmente en un máximo de 24 horas después del pago.`,
+          `Desde que apruebas la prueba digital, un pedido tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en llegar a tu domicilio en cualquier parte de México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si lo recoges en una sucursal Casa Blanca en Guadalajara. La prueba digital llega normalmente en un máximo de 24 horas después del pago. ${EVENT_LEAD.es}`,
           "La cuenta completa tiene cuatro partes: la prueba digital, tu aprobación, la producción y el envío o la recolección. La tabla muestra el tiempo de cada etapa; el total empieza a contar cuando apruebas la prueba, no cuando pagas.",
         ],
         table: {
@@ -4298,7 +4298,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Un pedido de stickers pasa por la prueba digital, tu aprobación, la producción y la entrega, ya sea a domicilio o en sucursal. La prueba llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Nada se imprime sin tu aprobación, y el reloj de producción empieza cuando la apruebas.",
           "Prueba digital: es la imagen de cómo quedará tu sticker. Si quieres un cambio, puedes pedirlo, hasta 2 rondas de ajustes.",
-          `Producción: cuando apruebas la prueba, tu pedido entra a producción, que toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles.`,
+          `Producción: cuando apruebas la prueba, tu pedido entra a producción, que toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles. ${EVENT_LEAD.es}`,
           `Entrega: el envío a domicilio a todo México suma de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles. Si recoges en una sucursal Casa Blanca de Guadalajara, se suma ${PICKUP_EXTRA_DAYS} día hábil.`,
         ],
       },
@@ -4320,7 +4320,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo planear hacia atrás desde la fecha de tu evento",
         body: [
-          `Parte de la fecha de tu evento y cuenta hacia atrás: primero el envío o la recolección, luego los ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles de producción y, antes de todo, los días que tardes en aprobar la prueba digital. Con esa suma sabes qué día debes pagar, y conviene dejar un margen por si pides un ajuste.`,
+          `Parte de la fecha de tu evento y cuenta hacia atrás: primero el envío o la recolección, luego los ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles de producción y, antes de todo, los días que tardes en aprobar la prueba digital. Con esa suma sabes qué día debes pagar, y conviene dejar un margen por si pides un ajuste. ${EVENT_LEAD.es}`,
           `En un envío a domicilio, la estimación va de ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles desde la aprobación; en recolección, de ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS}. A esa cifra súmale los días que tardes tú en revisar y aprobar la prueba.`,
           "Esta cuenta sirve para una boda, un cumpleaños, un baby shower o un evento de empresa. Si organizas varios eventos, haz la misma cuenta para cada uno, con su propia fecha.",
           "Cuando tengas la fecha clara, elige entre [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), para cualquier diseño, personaje o foto, y [stickers con tu logo](/productos/stickers-logo-personalizado), para tu marca o tu evento. Todos nuestros stickers llevan laminado BOPP de alta calidad, y el acabado lo eliges tú.",
@@ -4347,7 +4347,7 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto tarda un pedido de stickers personalizados?",
-        a: `Desde que apruebas la prueba digital, tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles a domicilio en cualquier parte de México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si recoges en una sucursal Casa Blanca en Guadalajara.`,
+        a: `Desde que apruebas la prueba digital, tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles a domicilio en cualquier parte de México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si recoges en una sucursal Casa Blanca en Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Cuándo empieza a contar el tiempo de producción?",
@@ -5159,7 +5159,7 @@ export const blogPosts: BlogPost[] = [
       "Souvenirs de boda personalizados con nombre y fecha: dulceros, stickers y tatuajes temporales, cuántos pedir, precios por cantidad y cuándo cotizar.",
     category: "Guías",
     publishedAt: "2026-10-28",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
       "Los souvenirs de boda personalizados convierten un detalle de mesa en algo que tus invitados sí quieren llevarse a casa: un recuerdo con el nombre de los novios y la fecha, dentro de un diseño propio. Hoy el nombre y la fecha solos ya no bastan, lo que se queda es una pieza pensada para tu boda. Esta guía te explica qué puedes pedir en Yume, cómo darle un diseño elegante, cuántos pedir, cómo combinarlo con tu papelería y cuándo cotizar para llegar con calma a tu boda.",
     sections: [
@@ -5218,7 +5218,7 @@ export const blogPosts: BlogPost[] = [
         heading: "¿Cuándo pedir los recuerdos de boda?",
         body: [
           "Cotiza en cuanto tengas fecha, lugar y una idea de los colores, y pide en firme cuando la lista de invitados esté casi cerrada. Así queda margen para revisar la prueba digital, hacer ajustes y recibir el pedido sin prisas antes de la boda, sobre todo si tu evento tiene fecha fija.",
-          `La prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          `La prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. ${EVENT_LEAD.es}`,
           `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Si también pides invitaciones o menús, conviene coordinar todo en la misma conversación para que los tiempos de cada pieza se acomoden a tu fecha. Para el calendario completo, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).`,
         ],
       },

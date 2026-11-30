@@ -1,3 +1,4 @@
+import { EVENT_LEAD, WHATSAPP_DEPOSIT_PCT } from "@/content/shipping";
 import { getProduct } from "@/content/products";
 import { waLink } from "@/content/site";
 
@@ -35,11 +36,11 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "¿Cuánto tiempo tarda mi pedido?",
-    a: "Todo se hace sobre pedido: normalmente 3-5 días de producción después de que apruebas tu prueba digital, más 2-5 días de envío a domicilio. ¿Tienes fecha límite? Escríbenos y te confirmamos. Excepción: las placas y stands NFC para reseñas de Google se hacen sobre pedido y están sujetos a disponibilidad; por la alta demanda pueden tardar de 2 a 3 semanas de producción, así que conviene preguntar disponibilidad.",
+    a: `Todo se hace sobre pedido: normalmente 3-5 días de producción después de que apruebas tu prueba digital, más 2-5 días de envío a domicilio. ¿Tienes fecha límite? Escríbenos y te confirmamos. Excepción: las placas y stands NFC para reseñas de Google se hacen sobre pedido y están sujetos a disponibilidad; por la alta demanda pueden tardar de 2 a 3 semanas de producción, así que conviene preguntar disponibilidad. ${EVENT_LEAD.es}`,
   },
   {
     q: "¿Cómo puedo cotizar o hacer un pedido?",
-    a: "Agrega tu producto al carrito y paga en línea con tarjeta, OXXO o SPEI. Si prefieres cotizar primero o necesitas algo a la medida, escríbenos por WhatsApp al 33 1895 8175 o a yume.studiomx@gmail.com.",
+    a: `Agrega tu producto al carrito y paga en línea con tarjeta, OXXO o SPEI. Si prefieres cotizar primero o necesitas algo a la medida, escríbenos por WhatsApp al 33 1895 8175 o a yume.studiomx@gmail.com. Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`,
     cta: { label: "Ver la tienda", href: "/productos" },
   },
   {
@@ -54,7 +55,7 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "¿Aceptan devoluciones o cambios?",
-    a: "Solo en artículos defectuosos, porque todo se hace sobre pedido con tu diseño. Tienes 48 horas desde que llega tu paquete para avisarnos; el artículo se envía de regreso (el envío corre por tu cuenta) y eliges la devolución de tu dinero o el reenvío del artículo.",
+    a: "Solo cambiamos artículos con defectos de fábrica, porque todo se hace sobre pedido. Solicita el cambio dentro de las 48 horas posteriores a la entrega por WhatsApp o correo con tu número de pedido y fotos o video del defecto. Debes enviar el artículo de regreso a Yume y pagar el envío; al recibirlo y confirmar el defecto, te lo enviamos de nuevo.",
     cta: { label: "Ver la política de devoluciones", href: "/politica-de-devoluciones" },
   },
   {

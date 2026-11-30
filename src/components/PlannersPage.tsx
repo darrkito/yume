@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getProduct, tieredPrice } from "@/content/products";
-import { FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
+import { EVENT_LEAD, WHATSAPP_DEPOSIT_PCT, FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
 import { SITE, waLink } from "@/content/site";
 import { formatMXN } from "@/lib/format";
 import { esPathToEnPath, type Lang } from "@/lib/i18n";
@@ -61,7 +61,7 @@ const COPY = {
       "Escríbenos por WhatsApp con la fecha del evento, el tipo de evento, las piezas aproximadas, la temática o los colores y la ciudad de entrega.",
       "Te cotizamos. Los dulceros y los stickers tienen precio publicado en la tienda; lo demás lo cotizamos según tu pedido.",
       "Te enviamos una prueba digital del diseño. No imprimimos nada sin tu aprobación, y puedes mostrársela a tu cliente antes de aprobar.",
-      `Producimos en ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba (los tatuajes temporales, en 2 a 3 días hábiles después del anticipo del 50%). Después va el envío, de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles, o recoges en Casa Blanca, Guadalajara.`,
+      `Producimos en ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba (los tatuajes temporales, en 2 a 3 días hábiles después del anticipo del ${WHATSAPP_DEPOSIT_PCT}%). Después va el envío, de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles, o recoges en Casa Blanca, Guadalajara. ${EVENT_LEAD.es} Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`,
     ],
     knowTitle: "Lo que conviene saber antes de pedir",
     know: [
@@ -74,7 +74,7 @@ const COPY = {
     faq: [
       ["¿Cuál es el pedido mínimo?", `Depende de la pieza: ${DULCERO_MIN} dulceros, ${VINYL_MIN} stickers de vinil. Los tatuajes temporales, los menús y las invitaciones se cotizan por WhatsApp.`],
       ["¿Puedo mostrar el diseño a mi cliente antes de producir?", "Sí. Antes de producir te mandamos una prueba digital del diseño y no imprimimos nada hasta que la apruebes, así que puedes compartirla con la pareja o con el cliente."],
-      ["¿Cuánto tardan los pedidos?", `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más el envío o la recolección. Los tatuajes temporales, 2 a 3 días hábiles después del anticipo del 50%.`],
+      ["¿Cuánto tardan los pedidos?", `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más el envío o la recolección. Los tatuajes temporales, 2 a 3 días hábiles después del anticipo del ${WHATSAPP_DEPOSIT_PCT}%. ${EVENT_LEAD.es} Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`],
       ["¿Envían a otra ciudad?", "Sí, enviamos a todo México. También puedes recoger en sucursales Casa Blanca de la zona metropolitana de Guadalajara."],
       ["¿Emiten factura?", "No emitimos factura (CFDI). Si tu agencia necesita una, escríbenos por WhatsApp antes de pagar."],
       ["¿Tienen precios especiales para planners?", `Los precios son los publicados en la tienda: los dulceros cuestan ${formatMXN(DULCERO_UNIT)} por pieza y los stickers cuestan desde $3.50 por pieza según el tamaño. Si manejas varios eventos al año, cuéntanos tu volumen por evento al cotizar.`],
@@ -132,7 +132,7 @@ const COPY = {
       "Message us on WhatsApp with the event date, the event type, the approximate pieces, the theme or colors, and the delivery city.",
       "We send you a quote. Favor boxes and stickers have a published price in the store; everything else we quote based on your order.",
       "We send a digital proof of the design. Nothing is printed without your approval, and you can show it to your client before approving.",
-      `We produce in ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof (temporary tattoos in 2 to 3 business days after the 50% deposit). Then shipping takes ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days, or you pick up at Casa Blanca, Guadalajara.`,
+      `We produce in ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof (temporary tattoos in 2 to 3 business days after the ${WHATSAPP_DEPOSIT_PCT}% deposit). Then shipping takes ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days, or you pick up at Casa Blanca, Guadalajara. ${EVENT_LEAD.en} WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`,
     ],
     knowTitle: "What to know before ordering",
     know: [
@@ -145,7 +145,7 @@ const COPY = {
     faq: [
       ["What is the minimum order?", `It depends on the piece: ${DULCERO_MIN} favor boxes, ${VINYL_MIN} vinyl stickers. Temporary tattoos, menus, and invitations are quoted on WhatsApp.`],
       ["Can I show the design to my client before production?", "Yes. Before production we send a digital proof of the design and nothing is printed until you approve it, so you can share it with the couple or the client."],
-      ["How long do orders take?", `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus shipping or pickup. Temporary tattoos take 2 to 3 business days after the 50% deposit.`],
+      ["How long do orders take?", `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus shipping or pickup. Temporary tattoos take 2 to 3 business days after the ${WHATSAPP_DEPOSIT_PCT}% deposit. ${EVENT_LEAD.en} WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`],
       ["Do you ship to other cities?", "Yes, we ship across Mexico. You can also pick up at Casa Blanca branches in the Guadalajara metro area."],
       ["Do you issue invoices?", "We do not issue invoices (CFDI). If your agency needs one, message us on WhatsApp before paying."],
       ["Do you have special prices for planners?", `Prices are the ones published in the store: favor boxes are ${formatMXN(DULCERO_UNIT)} per piece and stickers start at $3.50 per piece depending on size. If you handle several events a year, tell us your volume per event when you ask for a quote.`],

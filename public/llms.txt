@@ -74,7 +74,7 @@ Guías reales de papelería personalizada para comercio local en Guadalajara y J
 - [Nosotros](https://studioyume.mx/nosotros): quiénes somos, cómo trabajamos, honestidad sobre reseñas (aún no tenemos testimonios publicados).
 - [Contacto](https://studioyume.mx/contacto): WhatsApp, correo, Instagram y cobertura de envío.
 - [Aviso de Privacidad](https://studioyume.mx/privacidad): qué datos recabamos y cómo los usamos.
-- [Política de Devoluciones y Cambios](https://studioyume.mx/politica-de-devoluciones): solo artículos defectuosos, dentro de las 48 horas posteriores a la llegada del paquete; el envío de regreso lo paga el cliente; devolución de dinero o reenvío del artículo.
+- [Política de Devoluciones y Cambios](https://studioyume.mx/politica-de-devoluciones): solo cambios por defectos de fábrica; solicita el cambio dentro de las 48 horas posteriores a la entrega por WhatsApp o correo con el número de pedido y fotos o video del defecto. El cliente paga el envío de regreso a Yume; al recibir el artículo y confirmar el defecto, se envía de nuevo.
 - [Cotizar por WhatsApp](https://api.whatsapp.com/send?phone=523318958175): forma principal de contacto y cotización.
 - [Pagar en línea](https://studioyume.mx/pago): checkout con Mercado Pago (tarjeta, cuenta Mercado Pago, transferencia SPEI y pago en efectivo en tiendas como OXXO).
 - [Instagram](https://www.instagram.com/studioyume.mx)
@@ -109,7 +109,7 @@ Every page above also has a real, independently crawlable English URL at the sam
 
 - Yume no tiene tienda física para visitar: es producción sobre pedido con envíos a todo México, con sede en Guadalajara, Jalisco.
 - Los precios están en pesos mexicanos (MXN). Envío a domicilio a todo México: $199 MXN, gratis en compras de $750 MXN o más. Recolección en una de las 11 sucursales Casa Blanca de la zona metropolitana de Guadalajara: $20 MXN, también gratis desde $750 MXN.
-- La prueba digital llega en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. La producción toma 3-5 días hábiles tras aprobarla, más 2-5 días de envío o 1 día hábil a la sucursal.
+- La prueba digital llega en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. La producción toma 3-5 días hábiles tras aprobarla, más 2-5 días de envío o 1 día hábil a la sucursal. Para pedidos de evento, pide con al menos 3 a 4 semanas de anticipación para alcanzar a producirlos. Los pedidos por WhatsApp comienzan a producirse con un anticipo del 50%.
 - Yume no emite factura (CFDI). El comprobante es el correo de confirmación del pedido.
 - Los tatuajes temporales personalizados se cotizan por WhatsApp desde su página: [Tatuajes temporales personalizados](https://studioyume.mx/productos/tatuajes-temporales-personalizados) (sin compra directa en el carrito).
 - Cada producto requiere aprobación de un diseño/prueba digital antes de producción, con hasta 2 rondas de ajustes incluidas; algunos productos (como las etiquetas) requieren que el cliente envíe su propio logo o diseño, que puede subir en la página del producto o al pagar.

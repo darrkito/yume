@@ -1,3 +1,4 @@
+import { EVENT_LEAD } from "@/content/shipping";
 import Link from "next/link";
 import { tattooItems } from "@/content/gallery";
 import { getGalleryItemsEn } from "@/content/gallery.en";
@@ -26,7 +27,7 @@ const COPY = {
       ["Tintas", "Aptas para la piel, de uso externo"],
       ["Dónde se aplican", "Brazo, muñeca, mano, cuello y pierna (fotos reales abajo). No en ojos ni sobre piel lastimada"],
       ["Edad", "El fabricante no marca edad mínima. En menores, con supervisión de un adulto y una prueba previa en un área pequeña"],
-      ["Producción", "2-3 días hábiles después del anticipo del 50%"],
+      ["Producción", `2-3 días hábiles después del anticipo del 50%. ${EVENT_LEAD.es}`],
       ["Precio y mínimo", "Se cotizan por WhatsApp según diseño, tamaño y cantidad"],
       ["Prueba digital", "Después del anticipo y antes de producir, con hasta 2 rondas de ajustes"],
     ],
@@ -60,7 +61,7 @@ const COPY = {
       ["¿Cómo se quitan?", "Con aceite corporal, crema o alcohol, frotando suavemente. También se van solos con el paso de los días."],
       ["¿De qué tamaño pueden ser?", "El tamaño es personalizado: dinos cuál necesitas y confirmamos que tu diseño se vea bien a ese tamaño."],
       ["¿Cuánto cuestan y cuál es el pedido mínimo?", "Se cotizan por WhatsApp porque dependen del diseño, el tamaño y la cantidad. Escríbenos y te respondemos con precio."],
-      ["¿Cuánto tardan?", "La producción toma 2-3 días hábiles después del anticipo del 50%, más el envío a tu ciudad o la recolección en Casa Blanca."],
+      ["¿Cuánto tardan?", `La producción toma 2-3 días hábiles después del anticipo del 50%, más el envío a tu ciudad o la recolección en Casa Blanca. ${EVENT_LEAD.es}`],
     ],
     cta: "Cotizar por WhatsApp",
     wa: "Hola, quiero cotizar tatuajes temporales personalizados.\n\nTamaño:\nCantidad:\n¿Ya tengo diseño? (sí / no):",
@@ -87,7 +88,7 @@ const COPY = {
       ["Inks", "Skin-safe, for external use"],
       ["Where to apply", "Arm, wrist, hand, neck, and leg (real photos below). Not on eyes or broken skin"],
       ["Age", "The maker gives no minimum age. For children, an adult should supervise and do a small patch test first"],
-      ["Production", "2-3 business days after the 50% deposit"],
+      ["Production", `2-3 business days after the 50% deposit. ${EVENT_LEAD.en}`],
       ["Price and minimum", "Quoted on WhatsApp based on design, size, and quantity"],
       ["Digital proof", "After the deposit and before production, with up to 2 rounds of adjustments"],
     ],
@@ -121,7 +122,7 @@ const COPY = {
       ["How do you remove them?", "With body oil, lotion, or rubbing alcohol, rubbing gently. They also fade on their own over a few days."],
       ["What sizes are available?", "Size is custom: tell us what you need and we will confirm your design looks good at that size."],
       ["How much do they cost and what is the minimum order?", "They are quoted on WhatsApp because they depend on the design, size, and quantity. Message us and we will reply with a price."],
-      ["How long do they take?", "Production takes 2-3 business days after the 50% deposit, plus shipping to your city or pickup at Casa Blanca."],
+      ["How long do they take?", `Production takes 2-3 business days after the 50% deposit, plus shipping to your city or pickup at Casa Blanca. ${EVENT_LEAD.en}`],
     ],
     cta: "Get a quote on WhatsApp",
     wa: "Hi, I'd like a quote for custom temporary tattoos.\n\nSize:\nQuantity:\nDo I already have a design? (yes / no):",

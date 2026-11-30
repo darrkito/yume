@@ -1,3 +1,4 @@
+import { EVENT_LEAD } from "@/content/shipping";
 export interface ProductVariant {
   id: string;
   label: string;
@@ -411,7 +412,7 @@ export const products: Product[] = [
       },
       {
         q: "¿Con cuánto tiempo debo pedirlos?",
-        a: "La producción toma de 3 a 5 días hábiles después de aprobar tu prueba digital, más el envío (2 a 5 días) o 1 día hábil más si lo recoges en una sucursal Casa Blanca de Guadalajara. Para fechas como Navidad, Día del Niño o graduaciones, pídelos con al menos dos semanas de anticipación.",
+        a: `La producción toma de 3 a 5 días hábiles después de aprobar tu prueba digital, más el envío (2 a 5 días) o 1 día hábil más si lo recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
       },
       {
         q: "¿Emiten factura?",

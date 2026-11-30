@@ -1,3 +1,4 @@
+import { EVENT_LEAD } from "@/content/shipping";
 import { getProduct, parseVariant, pieceCount, type Product } from "@/content/products";
 
 export interface ProductTranslation {
@@ -138,7 +139,7 @@ export const productsEn: Record<string, ProductTranslation> = {
       },
       {
         q: "How far ahead should I order?",
-        a: "Production takes 3 to 5 business days after you approve your digital proof, plus shipping (2 to 5 days), or 1 more business day if you pick up at a Casa Blanca branch in Guadalajara. For Christmas, Children's Day or graduations, order at least two weeks ahead.",
+        a: `Production takes 3 to 5 business days after you approve your digital proof, plus shipping (2 to 5 days), or 1 more business day if you pick up at a Casa Blanca branch in Guadalajara. ${EVENT_LEAD.en}`,
       },
       {
         q: "Do you issue invoices?",

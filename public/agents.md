@@ -18,7 +18,7 @@ Instructions for AI agents interacting with this site programmatically (not huma
 3. Hand off, two ways:
    - `create_cart_link` → `https://studioyume.mx/carrito?add=slug:variantId:qty,...` opens the cart already filled; the customer enters shipping details and pays. Opening the link twice never doubles quantities.
    - `create_checkout` → only with the customer's consent and their real name, email, 10-digit Mexican phone and delivery details: creates a pending order and returns `checkoutUrl` (Mercado Pago: card, OXXO cash, SPEI, valid 3 days). The customer opens it and pays; the agent never sees card data. Rate limited to 10 per minute per client.
-4. Products marked `designFile: needs the customer's logo/design`: agents cannot upload files; the customer sends it by WhatsApp after paying. A digital proof arrives within 24 hours of payment (up to 2 rounds of changes) and nothing is printed without approval.
+4. Products marked `designFile: needs the customer's logo/design`: agents cannot upload files; the customer sends it by WhatsApp after paying. A digital proof arrives within 24 hours of payment (up to 2 rounds of changes) and nothing is printed without approval. Production takes 3-5 business days after proof approval. For event orders, order at least 3 to 4 weeks ahead so we have time to produce them. WhatsApp orders start production with a 50% deposit.
 5. Prices are re-validated server-side from `src/content/products.ts` on every checkout; never reuse a cached price. Coupons (`promoCode`) only apply inside their published date window. Yume does not issue invoices (CFDI).
 
 ## Rate limits
