@@ -7631,26 +7631,26 @@ export const blogPosts: BlogPost[] = [
       "¿Funciona la placa NFC con iPhone y Android? iPhone XS o posterior y Android con NFC activo leen sin app. Qué hacer si no lee y cómo probarla.",
     category: "Guías",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
-      "Antes de comprar una placa NFC, la duda más honesta es si funcionará con el teléfono de tus invitados o clientes. La respuesta corta: un iPhone XS o posterior y los Android con NFC activo la leen sin app, pero con condiciones que casi nadie explica. Aquí van, con una lista de revisión si no lee y la prueba que conviene hacer antes de ponerla a la vista.",
+      "Antes de comprar una placa NFC, la duda más honesta es si funcionará con el teléfono de tus clientes o invitados. La respuesta tiene condiciones. Aquí están para iPhone y Android, con una lista de revisión si no lee, la diferencia entre placa y stand, y la prueba que conviene hacer antes de usarla.",
     sections: [
       {
         heading: "¿La placa NFC funciona con iPhone y Android sin app?",
         body: [
-          "Sí. Un iPhone XS o posterior lee la placa en segundo plano sin abrir ninguna app, siempre que lleve un enlace https. En Android, la placa se lee con la pantalla encendida y el NFC activado. Ningún método cubre todos los teléfonos, por eso la placa lleva también un QR de respaldo.",
-          "Esto es justo lo que muchos vendedores simplifican con la frase funciona en todos los teléfonos. La respuesta real tiene condiciones, y conocerlas te ahorra sorpresas el día que la placa ya está a la vista.",
+          "Sí, con condiciones. Un iPhone XS o posterior lee la placa en segundo plano sin abrir ninguna app, siempre que lleve un enlace https. En Android, la placa se lee con la pantalla encendida y el NFC activado. Estas condiciones cambian según el teléfono, y cada caso se explica en las secciones siguientes.",
+          "Decir que funciona en todos los teléfonos simplifica demasiado, y conocer los límites te ahorra sorpresas el día que la placa ya está a la vista.",
         ],
       },
       {
-        heading: "Qué pasa en un iPhone al acercar la placa",
+        heading: "Qué pasa en un iPhone al acercar la placa NFC",
         body: [
           "En un iPhone aparece una notificación en la pantalla y la persona debe tocarla para abrir el enlace; no se abre sola. Apple documenta esta lectura en segundo plano desde el iPhone XS, y solo procesa etiquetas NDEF con un registro de URL. Si el enlace no tiene app asociada, se abre en Safari.",
           "Apple lee únicamente el primer registro URL del mensaje y no admite esquemas de URL personalizados, así que conviene usar enlaces https normales. Si tu placa lleva un enlace a Instagram, WhatsApp, Maps o un álbum de fotos, que sea un enlace https.",
         ],
       },
       {
-        heading: "Qué necesita un Android para leer la placa",
+        heading: "Qué necesita un Android para leer la placa NFC",
         body: [
           "Un Android con NFC lee la placa cuando la pantalla está encendida y el NFC está activado en los ajustes. Si la persona no ve respuesta, lo primero es revisar que el NFC esté activo. Para la máxima compatibilidad entre dispositivos, la documentación de Android recomienda el formato NDEF.",
           "Hay muchas marcas y modelos de Android, así que no damos medidas de alcance ni prometemos modelos exactos. Lo más útil es probar la placa con los teléfonos que usa tu público.",
@@ -7664,7 +7664,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Metal y estuches: qué puede interferir con la placa",
+        heading: "Metal y estuches: qué puede interferir con la placa NFC",
         body: [
           "El metal cercano distorsiona el campo del NFC, y una placa común pegada sobre una superficie metálica puede dejar de leer. Las placas para metal llevan una capa de ferrita que las aísla, por eso son más gruesas. Antes de pegar la tuya, pruébala sobre la superficie real.",
           "Los estuches con anillos metálicos, placas o ranuras para tarjetas pueden interferir, y los muy gruesos pueden reducir el alcance. Es un consejo práctico, no una medida: en tu primera prueba no quites el estuche, y si no responde, quítalo y repite.",
@@ -7672,17 +7672,24 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Por qué la placa lleva un QR de respaldo",
+        heading: "Por qué la placa NFC lleva un QR de respaldo",
         body: [
           "Porque ningún método de lectura funciona en todos los teléfonos. Apple indica que no todos los dispositivos admiten la lectura en segundo plano y recomienda ofrecer una alternativa. Por eso la placa de Yume lleva el QR ya impreso: si el NFC no responde, la persona abre la cámara y escanea.",
-          "La [placa de reseñas NFC](/productos/placa-resena-google-nfc) se entrega ya programada con el enlace de reseñas de tu negocio, sin app ni suscripción. Si quieres ver la comparación completa, revisa [placa NFC frente al QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas).",
+          "La [placa de reseñas NFC](/productos/placa-resena-google-nfc) reúne las dos vías de lectura en una sola pieza. Si quieres ver la comparación completa, revisa [placa NFC frente al QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas).",
         ],
       },
       {
-        heading: "Prueba rápida antes de ponerla a la vista",
+        heading: "Placa NFC o stand: cómo se coloca cada uno",
+        body: [
+          "La placa NFC de Yume lleva adhesivo para pegarla y el stand se sostiene de pie, sin pegar nada. Elige según prefieras dejar la pieza pegada en un lugar o simplemente apoyada. Ambos formatos están disponibles en blanco o negro, con o sin tu logo.",
+          "Puedes ver el [stand de reseñas NFC](/productos/stand-resena-google-nfc) o comparar formatos en la guía de [tarjeta o placa NFC](/blog/tarjeta-nfc-resenas-google-que-elegir). Si quieres tu marca en la pieza, revisa la [placa NFC con logo](/blog/placa-nfc-personalizada-con-logo). Sobre la forma de cobro, está la comparación de [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion).",
+        ],
+      },
+      {
+        heading: "Prueba rápida de la placa NFC antes de mostrarla",
         body: [
           "Haz la prueba con el teléfono real y en el lugar real donde vivirá la placa: la mesa, el mostrador o el soporte. Acerca la parte trasera del teléfono con la pantalla encendida; en iPhone toca la notificación. Si en unos segundos no pasa nada, escanea el QR con la cámara.",
-          "Si es para un evento, prueba con la placa ya montada en su soporte, no suelta sobre la mesa. Los proveedores recomiendan probar antes de pedir en volumen. Para decidir el lugar, revisa [cómo usar la placa](/blog/como-usar-placa-resenas-google-yume) y [dónde poner la placa](/blog/donde-poner-placa-resenas-google). Si trabajas con eventos, mira la [placa para planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos). Si prefieres algo de pie y sin pegar, mira el [stand de reseñas NFC](/productos/stand-resena-google-nfc).",
+          "Si es para un evento, prueba con la placa ya montada en su soporte, no suelta sobre la mesa. Para decidir el lugar, revisa [cómo usar la placa](/blog/como-usar-placa-resenas-google-yume) y [dónde poner la placa](/blog/donde-poner-placa-resenas-google). Si trabajas con eventos, mira la [placa para planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
         ],
       },
     ],
@@ -7696,32 +7703,28 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Mi cliente necesita instalar una app para usar la placa?",
-        a: "No en los iPhone XS y posteriores, ni en los Android con NFC activo. Con un enlace web basta la lectura del teléfono, y la placa de Yume no requiere app ni suscripción.",
+        q: "¿La placa NFC de reseñas tiene mensualidad?",
+        a: "No. La placa y el stand de Yume son de pago único, sin suscripción ni app.",
       },
       {
-        q: "¿Desde qué iPhone se lee la placa en segundo plano?",
-        a: "Apple documenta la lectura de etiquetas en segundo plano desde el iPhone XS. Solo procesa etiquetas NDEF con un registro URL.",
+        q: "¿La placa llega ya programada?",
+        a: "Sí. Yume la entrega programada con el enlace de reseñas de tu negocio, así que no tienes que configurar el NFC ni generar el código.",
       },
       {
-        q: "¿Qué hago si el iPhone es muy viejo?",
-        a: "Con un iPhone anterior al XS no se puede dar por hecho que la placa funcione sin app. En ese caso, la persona escanea el QR que ya viene impreso.",
+        q: "¿Puedo pedir una sola pieza?",
+        a: "Sí. Tanto la placa como el stand de reseñas se piden desde 1 pieza.",
       },
       {
-        q: "¿Qué hago si un Android no lee la placa?",
-        a: "Revisa que el NFC esté activado en los ajustes y que la pantalla esté encendida. Si sigue sin responder, escanea el QR con la cámara.",
+        q: "¿La placa garantiza más reseñas en Google?",
+        a: "No. Facilita el paso para dejar una reseña, pero no garantiza cuántas vas a recibir.",
       },
       {
-        q: "¿El estuche afecta la lectura?",
-        a: "Los estuches con anillos metálicos, placas o ranuras para tarjetas pueden interferir, y los muy gruesos pueden reducir el alcance. Si no responde, quita el estuche y vuelve a intentar, o usa el QR.",
+        q: "¿Cómo se paga el pedido?",
+        a: "Si pides por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
       },
       {
-        q: "¿Funciona la placa pegada sobre metal?",
-        a: "Puede fallar: el metal cercano distorsiona el campo del NFC y una placa común sobre una superficie metálica puede dejar de leer. Prueba siempre sobre la superficie real.",
-      },
-      {
-        q: "¿Por qué el iPhone pide tocar una notificación?",
-        a: "Porque así lo documenta Apple para la lectura en segundo plano: aparece una notificación y la persona la toca para abrir el contenido.",
+        q: "¿Qué pasa si mi placa llega con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; ese envío lo pagas tú.",
       },
     ],
   },

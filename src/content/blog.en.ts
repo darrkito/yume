@@ -7122,26 +7122,26 @@ export const blogPostsEn: BlogPost[] = [
       "Does an NFC plate work with iPhone and Android? iPhone XS or later and Android with NFC on read it without an app. What to do if it fails.",
     category: "Guides",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
-      "Before buying an NFC plate, the most honest question is whether it will work with your guests' or customers' phones. The short answer: an iPhone XS or later and Android phones with NFC on read it without an app, but with conditions few people explain. Here they are, with a checklist for when it does not read and the test worth running before you put it on display.",
+      "Before buying an NFC plate, the most honest question is whether it will work with your customers' or guests' phones. The answer comes with conditions. Here they are for iPhone and Android, with a checklist for when it does not read, the difference between plate and stand, and the test worth running before you use it.",
     sections: [
       {
         heading: "Does an NFC plate work with iPhone and Android without an app?",
         body: [
-          "Yes. An iPhone XS or later reads the plate in the background without opening any app, as long as it carries an https link. On Android, the plate reads with the screen on and NFC turned on. No method covers every phone, so the plate also carries a backup QR.",
-          "This is exactly what many sellers simplify with the line works on every phone. The real answer has conditions, and knowing them saves you surprises on the day the plate is already on display.",
+          "Yes, with conditions. An iPhone XS or later reads the plate in the background without opening any app, as long as it carries an https link. On Android, the plate reads with the screen on and NFC turned on. These conditions depend on the phone, and the following sections explain each case.",
+          "Saying it works on every phone oversimplifies things, and knowing the limits saves you surprises on the day the plate is already on display.",
         ],
       },
       {
-        heading: "What happens on an iPhone when you tap the plate",
+        heading: "What happens on an iPhone when you tap the NFC plate",
         body: [
           "On an iPhone, a notification appears on the screen and the person has to tap it to open the link; it does not open by itself. Apple documents this background reading from the iPhone XS onward, and it only processes NDEF tags with a URL record. If the link has no associated app, it opens in Safari.",
           "Apple reads only the first URL record in the message and does not support custom URL schemes, so regular https links are the safe choice. If your plate points to Instagram, WhatsApp, Maps or a photo album, make it an https link.",
         ],
       },
       {
-        heading: "What an Android phone needs to read the plate",
+        heading: "What an Android phone needs to read the NFC plate",
         body: [
           "An Android phone with NFC reads the plate when the screen is on and NFC is turned on in settings. If the person sees no response, first check that NFC is active. For the broadest compatibility across devices, the Android documentation recommends the NDEF format.",
           "There are many Android brands and models, so we do not give reading distances or promise exact models. The most useful step is to test the plate with the phones your audience actually uses.",
@@ -7155,7 +7155,7 @@ export const blogPostsEn: BlogPost[] = [
         ],
       },
       {
-        heading: "Metal and phone cases: what can interfere with the plate",
+        heading: "Metal and phone cases: what can interfere with the NFC plate",
         body: [
           "Nearby metal distorts the NFC field, and a standard plate stuck on a metal surface may stop reading. Plates made for metal include a ferrite layer that shields them, which is why they are thicker. Before sticking yours down, test it on the real surface.",
           "Cases with metal rings, plates or card slots can interfere, and very thick ones can reduce the reading range. This is practical advice, not a measurement: on your first test keep the case on, and if there is no response, remove it and try again.",
@@ -7163,17 +7163,24 @@ export const blogPostsEn: BlogPost[] = [
         ],
       },
       {
-        heading: "Why the plate has a backup QR",
+        heading: "Why the NFC plate has a backup QR",
         body: [
           "Because no reading method works on every phone. Apple notes that not all devices support background tag reading and recommends offering an alternative. That is why the Yume plate comes with the QR already printed: if NFC does not respond, the person opens the camera and scans.",
-          "The [Google review NFC plate](/en/products/google-review-nfc-plate) arrives already programmed with your business's review link, with no app and no subscription. For the full comparison, read [NFC plate vs printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews).",
+          "The [Google review NFC plate](/en/products/google-review-nfc-plate) brings both reading methods together in one piece. For the full comparison, read [NFC plate vs printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews).",
         ],
       },
       {
-        heading: "A quick test before you put it on display",
+        heading: "NFC plate or stand: how each one is placed",
+        body: [
+          "The Yume NFC plate has adhesive for sticking it down, and the stand sits upright with nothing to stick. Choose based on whether you prefer the piece fixed in one spot or simply set down. Both formats come in white or black, with or without your logo.",
+          "You can see the [Google review NFC stand](/en/products/google-review-nfc-stand) or compare formats in the [NFC card or plate](/en/blog/nfc-review-card-or-plate-which-to-choose) guide. If you want your brand on the piece, read about the [NFC plate with logo](/en/blog/custom-nfc-plate-with-your-logo). For billing models, there is a comparison of [one-time price or subscription](/en/blog/google-review-plates-one-time-price-vs-subscription).",
+        ],
+      },
+      {
+        heading: "A quick NFC plate test before you display it",
         body: [
           "Test with the real phone and in the real spot where the plate will live: the table, the counter or the stand. Hold the back of the phone to it with the screen on; on an iPhone, tap the notification. If nothing happens within a few seconds, scan the QR with the camera.",
-          "For an event, test with the plate already mounted in its holder, not loose on a table. Suppliers recommend testing before ordering in volume. To decide where to place it, read [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate) and [where to put your plate](/en/blog/where-to-put-your-google-review-plate). If you work in events, see the [plate for planners and venues](/en/blog/google-review-plate-for-event-planners-and-venues). If you prefer something free-standing with no sticking, see the [Google review NFC stand](/en/products/google-review-nfc-stand).",
+          "For an event, test with the plate already mounted in its holder, not loose on a table. To decide where to place it, read [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate) and [where to put your plate](/en/blog/where-to-put-your-google-review-plate). If you work in events, see the [plate for planners and venues](/en/blog/google-review-plate-for-event-planners-and-venues).",
         ],
       },
     ],
@@ -7187,32 +7194,28 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Does my customer need to install an app to use the plate?",
-        a: "Not on iPhone XS and later, nor on Android phones with NFC on. For a web link, the phone's own reading is enough, and the Yume plate needs no app or subscription.",
+        q: "Does the NFC review plate have a monthly fee?",
+        a: "No. The Yume plate and stand are a one-time payment, with no subscription and no app.",
       },
       {
-        q: "From which iPhone does background reading work?",
-        a: "Apple documents background tag reading from the iPhone XS onward. It only processes NDEF tags with a URL record.",
+        q: "Does the plate arrive already programmed?",
+        a: "Yes. Yume delivers it programmed with your business's review link, so you do not have to set up the NFC or generate the code.",
       },
       {
-        q: "What if the iPhone is very old?",
-        a: "With an iPhone older than the XS you cannot assume the plate works without an app. In that case, the person scans the QR that is already printed on it.",
+        q: "Can I order a single piece?",
+        a: "Yes. Both the review plate and the stand can be ordered from 1 piece.",
       },
       {
-        q: "What if an Android phone does not read the plate?",
-        a: "Check that NFC is turned on in settings and that the screen is on. If it still does not respond, scan the QR with the camera.",
+        q: "Does the plate guarantee more Google reviews?",
+        a: "No. It makes the step of leaving a review easier, but it does not guarantee how many you will receive.",
       },
       {
-        q: "Does the phone case affect reading?",
-        a: "Cases with metal rings, plates or card slots can interfere, and very thick ones can reduce the range. If there is no response, remove the case and try again, or use the QR.",
+        q: "How is the order paid?",
+        a: "If you order through WhatsApp, production starts with a 50% deposit. Online purchases charge the full amount.",
       },
       {
-        q: "Does the plate work stuck on metal?",
-        a: "It can fail: nearby metal distorts the NFC field, and a standard plate on a metal surface may stop reading. Always test on the real surface.",
-      },
-      {
-        q: "Why does the iPhone ask me to tap a notification?",
-        a: "Because that is how Apple documents background reading: a notification appears and the person taps it to open the content.",
+        q: "What if my plate arrives with a factory defect?",
+        a: "It is exchanged, with no refund. Report it within 48 hours of delivery with photos or video and send the item back; you pay that shipping.",
       },
     ],
   },
