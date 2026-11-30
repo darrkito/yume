@@ -6731,29 +6731,28 @@ export const blogPostsEn: BlogPost[] = [
       "Learn how to calculate how much wedding favors cost per guest: a simple formula, a sample budget and what moves the price, with no invented prices.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-30",
     intro:
-      "Wedding favors have no fixed price, and almost no guide explains how to work out yours. Here is a step-by-step method: set a limit per guest, decide how many pieces you need, add up what moves the price of each one and bring a clear number to request a quote.",
+      "Wedding favors have no fixed price. Here is a step-by-step method to work out yours: set a limit per guest, decide how many pieces you need, add up what moves the price of each one, check minimum orders and bring a clear number to request a quote.",
     sections: [
       {
         heading: "How much do wedding favors cost per guest in Mexico?",
         body: [
-          "There is no single price per guest, because it depends on the piece, the personalization and the packaging. We did not find a reliable national average of what is spent on favors in Mexico, so the most useful step is to calculate your own limit per guest with a simple method instead of copying someone else's number.",
-          "For context, a 2024 estimate puts an average wedding in Mexico at about $155,000 MXN for 146 guests, close to $1,062 MXN per guest for the whole event. That is the cost of the full wedding, not of the favor.",
+          "There is no single price for wedding favors per guest, because it depends on the piece, the personalization and the packaging. We did not find a reliable national average of what is spent on favors in Mexico, so the most useful step is to calculate your own limit with a simple method instead of copying someone else's number.",
         ],
       },
       {
         heading: "Step 1: set a limit from the spend per guest",
         body: [
-          "Divide the total cost of your wedding by your guest count to get the spend per guest. That number is your reference ceiling: the favor is only one part of that total. Decide what share you want to give it before asking for quotes, because without a limit per guest any quote looks reasonable.",
-          "Using the 2024 estimate of about $1,062 MXN per guest, a hypothetical $50 favor would be close to 5% of that spend. It is only an illustration, not a recommendation.",
+          "Divide the total cost of your wedding by your guest count to get the spend per guest. That number is your reference ceiling: the favor is only one part of that total. Decide what share you want to give it before asking for quotes, because without a limit per guest any quote looks reasonable and comparing is hard.",
+          "Your limit per guest is that spend multiplied by the share you choose.",
         ],
       },
       {
         heading: "Step 2: count pieces, not only guests",
         body: [
-          "Multiply your limit by the number of pieces, not always by the number of guests. If you give one favor per couple or family instead of one per person, the quantity drops and you can put more budget into each piece. Decide this before asking for a quote.",
-          "If you are unsure about quantity, the guide on [how many party favors to order per event](/en/blog/how-many-party-favors-to-order-per-event) can help you decide.",
+          "Calculate the budget with your guest count and then split it across the pieces you will give, because the two numbers can differ. If you give one favor per couple or family instead of one per person, the quantity drops and you can put more budget into each piece. Decide this before asking for a quote.",
+          "If you are unsure about quantity, see [how many favors to order](/en/blog/how-many-party-favors-to-order-per-event) or, for wedding boxes, [how many candy boxes](/en/blog/how-many-candy-boxes-to-order-for-a-wedding).",
         ],
       },
       {
@@ -6777,22 +6776,36 @@ export const blogPostsEn: BlogPost[] = [
         heading: "How to work out the real cost per guest of your favors",
         body: [
           "The real cost per guest is the total you pay for the favors divided by your guest count. It includes the cost of each piece, the packaging, the personalization, the shipping and any extra pieces you order. That way you can check whether the quote total fits your limit per guest.",
-          "Extra pieces add to the total and raise the cost per guest. In symbols: (cost per piece × number of pieces + packaging and shipping) ÷ number of guests = real cost per guest. The example with hypothetical numbers is further below.",
+          "In symbols: (cost per piece × number of pieces + packaging, personalization and shipping) ÷ number of guests = real cost per guest. The example with hypothetical numbers is further below.",
         ],
       },
       {
         heading: "Personalized favor or generic keepsake: what changes the cost",
         body: [
           "A personalized favor carries your names, your date or your wedding style, which is why it feels planned; a generic keepsake is the same for any event. Compare them by what they add to your table, not only by price, and ask for the full cost per piece in each case.",
-          "At Yume we make [personalized candy boxes](/en/products/personalized-party-favor-boxes), which arrive assembled and empty so you choose what goes inside, and [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), with a digital proof before printing. For current prices, see each product page.",
-          "For ideas on what goes inside, read [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box) and [personalized wedding favors with name and date](/en/blog/personalized-wedding-favors-with-name-and-date).",
+          "At Yume we make [personalized candy boxes](/en/products/personalized-party-favor-boxes) and [custom vinyl stickers](/en/products/waterproof-vinyl-stickers). For stickers, you get a digital proof before printing. For current prices, see each product page.",
+          "If you lean toward candy boxes, read [what goes inside](/en/blog/what-to-put-in-a-party-favor-box) and [candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). For ideas with your names and date, see [wedding favors with names](/en/blog/personalized-wedding-favors-with-name-and-date).",
         ],
+      },
+      {
+        heading: "Minimum order: how it affects your budget per guest",
+        body: [
+          "The minimum order sets the number of pieces your math starts from: at Yume it is 10 for personalized candy boxes and 40 for custom vinyl stickers. If you need fewer pieces than the minimum, work out the cost per guest with the total for the pieces you pay for, even if you give fewer.",
+          "Stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. The price per piece depends on the size, and the holographic finish adds an extra charge per piece.",
+        ],
+        table: {
+          headers: ["Product", "Minimum order", "What changes the total"],
+          rows: [
+            ["Personalized candy boxes", "10 pieces", "The number of pieces"],
+            ["Custom vinyl stickers", "40 pieces", "The number of pieces, the size and the holographic finish"],
+          ],
+        },
       },
       {
         heading: "Formula and example with hypothetical numbers",
         body: [
-          "The formula is: limit per piece × number of pieces + packaging and shipping = total favors budget. Below is an example with made-up figures, only to practice: they are not real prices and not Yume prices. Swap in your own numbers and the quotes you receive.",
-          "With one piece per guest, the same budget gives $60 MXN per piece; with 70 pieces (couples and families share), it gives about $85 MXN per piece. That limit per piece is the one you take to get quotes.",
+          "To get your limit per piece, subtract from the favors budget any packaging and shipping charged separately, then divide the result by the number of pieces. The example uses made-up figures only for practice, they are not real prices or Yume prices, and it assumes nothing is charged separately.",
+          "With one piece per guest, the same budget gives $60 MXN per piece; with 70 pieces (couples and families share), it gives about $85 MXN per piece. That limit per piece is the one you take to get quotes. Swap in your own numbers and the quotes you receive.",
         ],
         table: {
           headers: ["Item (hypothetical numbers)", "Value"],
@@ -6811,7 +6824,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "How to request a quote for wedding favors",
         body: [
           "To get a useful quote, bring three details: the number of guests or pieces, your wedding date and the style you want. With that we can guide you on which option from our catalog fits your limit per piece. Message us on WhatsApp and we will quote your case.",
-          "If you are a wedding planner, we quote per event, with the number of pieces each wedding needs. To know how early to order, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
+          "To know how early to order, see [when to order favors](/en/blog/when-to-order-wedding-favors).",
         ],
       },
     ],
@@ -6820,20 +6833,24 @@ export const blogPostsEn: BlogPost[] = [
     sources: [],
     faq: [
       {
-        q: "Is there an average spend on wedding favors in Mexico?",
-        a: "We did not find a reliable national average of spend on favors alone. That is why it helps to calculate your own limit per guest.",
-      },
-      {
         q: "What share of the budget should go to favors?",
-        a: "We did not find a source that sets a percentage. The figures in the example table are hypothetical, only for practice, and are not a rule.",
-      },
-      {
-        q: "One favor per guest or one per couple?",
-        a: "You can give one per couple or family. The quantity drops and you can put more budget into each piece.",
+        a: "We did not find a source that sets a percentage. It is your decision within the total cost of your wedding.",
       },
       {
         q: "Do the candy boxes come with candy?",
-        a: "No. The candy box arrives assembled and empty, ready to fill with the sweets or details you choose.",
+        a: "No. The candy box arrives assembled and empty, ready to fill with the sweets or details you choose. Add those contents to your cost per guest.",
+      },
+      {
+        q: "Are the stickers sold by sheet or by piece?",
+        a: "They are sold by number of pieces, not by sheet.",
+      },
+      {
+        q: "What are the vinyl stickers made of?",
+        a: "They are premium vinyl and all of them have BOPP lamination. They resist water, sun and scratches.",
+      },
+      {
+        q: "Can I order a sticker larger than 8 cm?",
+        a: "Yes. Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
       {
         q: "Do you quote per event for wedding planners?",

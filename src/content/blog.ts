@@ -7225,29 +7225,28 @@ export const blogPosts: BlogPost[] = [
       "Aprende a calcular cuánto cuestan los recuerdos de boda por invitado: fórmula, ejemplo y qué mueve el costo, sin inventar precios. Luego cotiza.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-11-30",
     intro:
-      "Los recuerdos de boda no tienen un precio fijo, y casi ninguna guía explica cómo calcular el tuyo. Aquí tienes un método en pasos: fijar un tope por invitado, decidir cuántas piezas necesitas, sumar lo que mueve el precio de cada una y llevar un número claro a cotizar.",
+      "Los recuerdos de boda no tienen un precio fijo. Aquí tienes un método en pasos para calcular el tuyo: fijar un tope por invitado, decidir cuántas piezas necesitas, sumar lo que mueve el precio de cada una, revisar los pedidos mínimos y llevar un número claro a cotizar.",
     sections: [
       {
         heading: "¿Cuánto cuestan los recuerdos de boda por invitado en México?",
         body: [
-          "No hay un precio único por invitado, porque depende de la pieza, la personalización y el empaque. No encontramos un promedio nacional confiable de lo que se gasta en recuerdos en México, así que lo más útil es calcular tu propio tope por invitado con un método sencillo, en lugar de copiar una cifra ajena.",
-          "Como referencia general, una estimación de 2024 sitúa el gasto de una boda promedio en México en unos $155,000 MXN para 146 invitados, cerca de $1,062 MXN por invitado en todo el evento. Es el gasto de la boda completa, no del recuerdo.",
+          "No hay un precio único de recuerdos de boda por invitado, porque depende de la pieza, la personalización y el empaque. No encontramos un promedio nacional confiable de lo que se gasta en recuerdos en México, así que lo más útil es calcular tu propio tope con un método sencillo, en lugar de copiar una cifra ajena.",
         ],
       },
       {
         heading: "Paso 1: fija un tope con el gasto por invitado",
         body: [
           "Divide el costo total de tu boda entre el número de invitados para obtener tu gasto por invitado. Ese número es el techo de referencia: el recuerdo es solo una parte de ese total. Decide qué parte quieres destinarle antes de cotizar, porque sin un tope por invitado cualquier cotización parece razonable y es difícil comparar.",
-          "Con la referencia general de unos $1,062 MXN por invitado, un recuerdo hipotético de $50 sería cerca del 5% de ese gasto. Es solo una ilustración, no una recomendación.",
+          "Tu tope por invitado es ese gasto multiplicado por el porcentaje que elijas.",
         ],
       },
       {
         heading: "Paso 2: cuenta piezas, no solo invitados",
         body: [
-          "Multiplica tu tope por el número de piezas, no siempre por el número de invitados. Si entregas un recuerdo por pareja o por familia en lugar de uno por persona, la cantidad baja y puedes destinar más presupuesto a cada pieza. Define este criterio antes de pedir cotización.",
-          "Si dudas sobre la cantidad, la guía de [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento) te ayuda a decidirlo.",
+          "Calcula el presupuesto con tus invitados y repártelo entre las piezas que vas a entregar, porque ambos números pueden ser distintos. Si das un recuerdo por pareja o por familia en lugar de uno por persona, la cantidad baja y puedes destinar más presupuesto a cada pieza. Define este criterio antes de pedir cotización.",
+          "Si dudas sobre la cantidad, revisa [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento) o, para dulceros de boda, [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda).",
         ],
       },
       {
@@ -7271,22 +7270,36 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo calcular el costo real por invitado de tus recuerdos",
         body: [
           "El costo real por invitado se obtiene dividiendo el total que pagas por los recuerdos entre el número de invitados. Incluye el costo de cada pieza, el empaque, la personalización, el envío y cualquier pieza extra que pidas. Así compruebas si tu tope por invitado se cumple con el total de la cotización.",
-          "Las piezas extra suman al total y suben el costo por invitado. En símbolos: (costo por pieza × número de piezas + empaque y envío) ÷ número de invitados = costo real por invitado. El ejemplo con cifras hipotéticas está más abajo.",
+          "En símbolos: (costo por pieza × número de piezas + empaque, personalización y envío) ÷ número de invitados = costo real por invitado. El ejemplo con cifras hipotéticas está más abajo.",
         ],
       },
       {
         heading: "Recuerdo personalizado o detalle genérico: qué cambia en el costo",
         body: [
           "Un recuerdo personalizado lleva el nombre, la fecha o el estilo de tu boda, y por eso se siente planeado; un detalle genérico es el mismo para cualquier evento. Compáralos por lo que aportan a tu mesa y no solo por el precio, y pide en cada caso el costo total por pieza.",
-          "En Yume trabajamos [dulceros personalizados](/productos/dulceros-personalizados), que llegan armados y vacíos para que tú elijas qué lleva dentro, y [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), con prueba digital antes de imprimir. Para ver los precios actuales, entra a la página de cada producto.",
+          "En Yume trabajamos [dulceros personalizados](/productos/dulceros-personalizados) y [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). En los stickers recibes una prueba digital antes de imprimir. Para ver los precios actuales, entra a la página de cada producto.",
           "Si te inclinas por dulceros, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Para ideas con el nombre y la fecha de tu boda, mira los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
         ],
       },
       {
+        heading: "Pedido mínimo: cómo afecta tu presupuesto por invitado",
+        body: [
+          "El pedido mínimo fija desde cuántas piezas empieza tu cuenta: en Yume son 10 para dulceros personalizados y 40 para stickers de vinil personalizados. Si necesitas menos piezas que el mínimo, calcula el costo por invitado con el total de las piezas que pagas, aunque entregues menos.",
+          "Los stickers tienen tres tamaños: chico, hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza depende del tamaño y el acabado holográfico suma un extra por pieza.",
+        ],
+        table: {
+          headers: ["Producto", "Pedido mínimo", "Qué cambia el total"],
+          rows: [
+            ["Dulceros personalizados", "10 piezas", "El número de piezas"],
+            ["Stickers de vinil personalizados", "40 piezas", "El número de piezas, el tamaño y el acabado holográfico"],
+          ],
+        },
+      },
+      {
         heading: "Fórmula y ejemplo con cifras hipotéticas",
         body: [
-          "La fórmula es: tope por pieza × número de piezas + empaque y envío = presupuesto total de recuerdos. Aquí tienes un ejemplo con cifras inventadas solo para practicar, no son precios reales ni de Yume. Cambia los números por los de tu boda y por las cotizaciones que recibas.",
-          "Con una pieza por invitado, el mismo presupuesto da $60 MXN por pieza; con 70 piezas (parejas y familias comparten), da unos $85 MXN por pieza. Ese tope por pieza es el que llevas a cotizar.",
+          "Para sacar tu tope por pieza, resta al presupuesto de recuerdos el empaque y el envío que se cobren aparte y divide el resultado entre el número de piezas. El ejemplo usa cifras inventadas solo para practicar, no son precios reales ni de Yume, y supone que nada se cobra aparte.",
+          "Con una pieza por invitado, el mismo presupuesto da $60 MXN por pieza; con 70 piezas (parejas y familias comparten), da unos $85 MXN por pieza. Ese tope por pieza es el que llevas a cotizar. Cambia los números por los de tu boda y por las cotizaciones que recibas.",
         ],
         table: {
           headers: ["Dato (cifras hipotéticas)", "Valor"],
@@ -7305,7 +7318,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo pedir una cotización de recuerdos de boda",
         body: [
           "Para cotizar bien, lleva tres datos: número de invitados o de piezas, fecha de tu boda y estilo que buscas. Con eso podemos orientarte sobre qué opción de nuestro catálogo cabe en tu tope por pieza. Escríbenos por WhatsApp y cotizamos tu caso.",
-          "Si eres wedding planner, cotizamos por evento, con el número de piezas que necesite cada boda. Para saber con cuánta anticipación pedir, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
+          "Para saber con cuánta anticipación pedir, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
     ],
@@ -7313,20 +7326,24 @@ export const blogPosts: BlogPost[] = [
     relatedBlogSlugs: ["dulceros-personalizados-guadalajara", "que-poner-en-un-dulcero", "cuantos-souvenirs-pedir-por-evento", "souvenirs-de-boda-personalizados", "cuando-pedir-souvenirs-de-boda"],
     faq: [
       {
-        q: "¿Hay un promedio de gasto en recuerdos de boda en México?",
-        a: "No encontramos un promedio nacional confiable de gasto solo en recuerdos. Por eso conviene calcular tu propio tope por invitado.",
-      },
-      {
         q: "¿Qué porcentaje del presupuesto va a los recuerdos?",
-        a: "No encontramos una fuente que fije un porcentaje. Las cifras de la tabla de ejemplo son hipotéticas, solo para practicar, y no son una norma.",
-      },
-      {
-        q: "¿Una pieza por invitado o una por pareja?",
-        a: "Puedes entregar una por pareja o por familia. La cantidad baja y puedes destinar más presupuesto a cada pieza.",
+        a: "No encontramos una fuente que fije un porcentaje. Es una decisión tuya dentro del costo total de tu boda.",
       },
       {
         q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
+        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas. Suma ese contenido a tu costo por invitado.",
+      },
+      {
+        q: "¿Los stickers se venden por planilla o por pieza?",
+        a: "Se venden por cantidad de piezas, no por planilla.",
+      },
+      {
+        q: "¿De qué material son los stickers de vinil?",
+        a: "Son de vinil premium y todos llevan laminado BOPP. Resisten el agua, el sol y los rayones.",
+      },
+      {
+        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
         q: "¿Cotizan por evento para wedding planners?",
