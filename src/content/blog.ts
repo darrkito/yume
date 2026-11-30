@@ -3604,29 +3604,26 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "stickers-para-empaques-de-negocio",
-    title: "Guía de stickers para empaques de negocio: cómo usarlos y qué pedir",
-    metaTitle: "Stickers para empaques de negocio: guía y qué pedir",
+    title: "Stickers para empaques de negocio: guía y qué pedir",
     description:
-      "Cómo usar stickers para empaques de negocio y de eventos: cierre de cajas y bolsas, qué pedir, qué archivo mandar y cómo pedir tu prueba digital.",
+      "Stickers para empaques de negocio y eventos: dónde pegarlos, tamaños, cortes, acabados, qué archivo mandar y cómo pedir tu prueba digital.",
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-05",
+    modifiedAt: "2026-11-30",
     intro:
-      "El empaque es uno de los puntos de contacto más fáciles de mejorar: no necesitas cambiar tu caja o tu bolsa, basta con cerrarla o decorarla con un sticker que lleve tu logo, tu nombre o el de los festejados. Esta guía cubre los usos más comunes de los stickers para empaques de negocio y de evento, qué pedir, qué archivo mandar y cómo cotizar.",
+      "El empaque es uno de los puntos de contacto más fáciles de mejorar: no necesitas cambiar tu caja o tu bolsa, basta con cerrarla o decorarla con un sticker que lleve tu logo, tu nombre o el de los festejados. Esta guía de stickers para empaques de negocio y de evento cubre usos, tamaños, opciones, archivos y cómo cotizar.",
     sections: [
       {
         heading: "Para qué sirven los stickers para empaques de negocio",
         body: [
-          "Los stickers para empaques de negocio sirven para cerrar una bolsa o una caja, identificar el producto y darle un detalle de marca sin cambiar el empaque. Se colocan en la solapa, la tapa o el frente, y funcionan igual en una tienda, un regalo de boda o un kit de bienvenida.",
-          "Los usos que más vemos: sellar la solapa de una bolsa de papel o kraft, cerrar una caja de cartón, etiquetar la tapa de un frasco o pegarlo directo en el producto, como velas, jabones o cosméticos. En todos los casos, el sticker cumple dos funciones a la vez: cierra el empaque y lo identifica como tuyo.",
-          "Nuestros stickers y etiquetas con logo son resistentes al agua, según la ficha del producto. Si tu empaque va a viajar o a manipularse mucho, confirma por WhatsApp el material que mejor se ajusta a tu caso antes de decidir."
+          "Los stickers para empaques de negocio sirven para cerrar una bolsa o una caja, identificar el producto y darle un detalle de marca sin cambiar el empaque. Se colocan en la solapa, la tapa o el frente, y pueden usarse igual en una tienda, un regalo de boda o un kit de bienvenida.",
+          "Algunos usos son sellar la solapa de una bolsa de papel o kraft, cerrar una caja de cartón, identificar la tapa de un frasco o pegarlo directo en el producto. Si vendes piezas artesanales, revisa las [etiquetas para velas y jabones](/blog/etiquetas-personalizadas-velas-jabones-productos-artesanales). Si vendes en bazares, revisa las [etiquetas para bazares](/blog/etiquetas-personalizadas-bazares-emprendedores-guadalajara).",
         ],
       },
       {
         heading: "Cómo colocar el sticker según el tipo de empaque",
         body: [
           "Cada empaque pide un lugar distinto: en una bolsa el sticker va en la solapa para sellarla, en una caja de regalo sobre la tapa o el cierre, y en una tarjeta o un detalle para invitados en una esquina o al centro. Elige el sitio antes de definir el tamaño.",
-          "Pensar primero en el lugar te evita pedir un sticker que tape el diseño de la caja o que se quede corto en la solapa. Si tienes el empaque a la mano, mídelo y mándanos la medida junto con tu logo."
         ],
         table: {
           headers: ["Empaque", "Dónde va el sticker", "Qué logra"],
@@ -3634,70 +3631,88 @@ export const blogPosts: BlogPost[] = [
             ["Bolsa de papel o kraft", "Sobre la solapa", "Sella la bolsa y muestra tu marca"],
             ["Caja de cartón o de regalo", "En la tapa o en el cierre", "Cierra la caja y la identifica"],
             ["Frasco o producto", "En la tapa o directo en el producto", "Etiqueta el producto"],
-            ["Tarjeta o detalle para invitados", "En una esquina o al centro", "Personaliza el detalle"]
+            ["Tarjeta o detalle para invitados", "En una esquina o al centro", "Personaliza el detalle"],
           ],
         },
       },
       {
         heading: "Stickers para empaques de eventos: bodas, regalos y kits",
         body: [
-          "En un evento, el sticker convierte un empaque simple en un detalle planeado: sella la bolsa de recuerdos, cierra la caja de regalo o identifica el kit de bienvenida con el nombre de los festejados o el logo de la empresa. Se pide por pieza, así que ajustas la cantidad al número de invitados.",
-          "Sirve para bodas, bautizos, XV años, baby showers, posadas y eventos de empresa. Si organizas eventos para otras personas, puedes pedir un diseño distinto para cada evento y aprobarlo en la prueba digital antes de producir.",
-          "Si además piensas en un detalle para la mesa de dulces, mira nuestros [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara): puedes repetir los colores y el nombre del sticker para que todo se vea coordinado."
+          "En un evento, el sticker convierte un empaque simple en un detalle planeado: sella la bolsa de recuerdos, cierra la caja de regalo o identifica el kit de bienvenida con el nombre de los festejados o el logo de la empresa. Así cada recuerdo llega identificado a manos de tus invitados.",
+          "Sirve para bodas, bautizos, XV años, baby showers, posadas y eventos de empresa. Si organizas eventos para otras personas, puedes pedir un diseño distinto para cada uno. Encuentra más ideas de [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "Si además piensas en un detalle para la mesa de dulces, mira nuestros [dulceros personalizados](/productos/dulceros-personalizados): puedes repetir los colores y el nombre del sticker para que todo se vea coordinado.",
+        ],
+      },
+      {
+        heading: "Qué tamaño de sticker elegir para tus empaques",
+        body: [
+          "En Yume puedes elegir entre tres tamaños de sticker: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza cambia según el tamaño: el chico es la base, y el mediano y el grande suman un monto a cada sticker.",
+          "El tamaño se elige en la página del producto, junto con el corte y el acabado. Para entender el presupuesto, consulta [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
+        ],
+        table: {
+          headers: ["Tamaño", "Medida"],
+          rows: [
+            ["Chico", "Hasta 4 cm"],
+            ["Mediano", "De 5 a 6 cm"],
+            ["Grande", "De 7 a 8 cm"],
+          ],
+        },
+      },
+      {
+        heading: "Stickers con logo o de vinil para tus empaques",
+        body: [
+          "Para el logo de tu negocio o de tu evento están los stickers y etiquetas con logo, que se piden desde 50 piezas. Para convertir un personaje, una mascota o una foto en sticker están los stickers de vinil personalizados, desde 40 piezas. La elección depende de tu diseño.",
+          "Conoce los [stickers con tu logo](/productos/stickers-logo-personalizado) y los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), o mira trabajos en nuestra [galería](/galeria). Si dudas entre materiales, está la comparación de [vinil contra papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
         heading: "Etiquetas personalizadas para empaques: qué pedir",
         body: [
-          "Al pedir define cuatro cosas: la forma de corte, el acabado, la cantidad y el tamaño. En Yume eliges corte troquelado o semitroquelado, y acabado mate, brillante u holográfico. Todos nuestros stickers llevan laminado BOPP de alta calidad. Se venden por pieza, no por planilla, y antes de imprimir recibes una prueba digital para aprobar.",
-          "Para el logo de tu negocio o de tu evento, revisa los [stickers con tu logo](/productos/stickers-logo-personalizado), que se piden desde 50 piezas. Si quieres convertir un personaje, una mascota o una foto en sticker, los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) se piden desde 40 piezas. El acabado holográfico tiene un costo extra por pieza.",
-          "Como pides la cantidad exacta, no compras de más solo para llenar una planilla. En los stickers de vinil, la prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Si dudas entre materiales, lee la comparación de [vinil contra papel](/blog/stickers-vinil-vs-papel-diferencias)."
+          "Al pedir define cuatro cosas: la forma de corte, el acabado, la cantidad y el tamaño. En Yume eliges corte troquelado o semitroquelado, y acabado mate, brillante u holográfico. La cantidad puede ser cualquier número entero a partir del mínimo del producto que elijas.",
+          "Para elegir el corte, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si todavía decides cuántas piezas necesita tu marca, revisa los [stickers según tu marca](/blog/stickers-para-marca-pequena-vs-grande).",
         ],
       },
       {
-        heading: "Qué archivo mandar y qué revisar antes de imprimir",
+        heading: "Qué archivo mandar y cómo funciona la prueba digital",
         body: [
-          "Manda tu logo en el mejor formato que tengas y revisa que nada importante quede pegado al borde. Como referencia general, algunos talleres piden arte vectorial o imágenes de al menos 300 PPI, y cada taller tiene su propia plantilla. Confirma las medidas con quien imprime tu pedido.",
-          "En Yume puedes mandar tu logo en PNG, PDF, AI o SVG con fondo transparente directo por WhatsApp. Si todavía no tienes un logo definido, también podemos ayudarte a construir uno simple para arrancar.",
-          "Sangrado: es el margen de diseño que se extiende más allá de la línea de corte. Como referencias generales, algunos proveedores usan 1/16 de pulgada y otros recomiendan 1/8 de pulgada (3 mm). No es una norma universal: varía según el proveedor.",
-          "Márgenes y texto: como referencia general, se sugiere dejar logotipos, códigos QR y texto clave al menos 1/8 de pulgada (3 mm) dentro del corte. Otra referencia indica que el cuerpo de texto debe superar los 6 pt y el nombre de marca o la información importante los 8 pt. Conviene ver el archivo al 100 %, que es el tamaño real de impresión.",
+          "Puedes mandar tu logo por WhatsApp en PNG, PDF, AI o SVG con fondo transparente. Antes de imprimir recibes una prueba digital para revisar el diseño, y nada se produce sin tu aprobación. Es el momento de confirmar que tu nombre, tu logo o la fecha aparezcan como los quieres.",
+          "En los stickers de vinil, la prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes.",
         ],
       },
       {
         heading: "Tiempos y cotización por WhatsApp",
         body: [
-          "Para cotizar, escríbenos por WhatsApp con tu logo, la cantidad y el tamaño que buscas. Te preparamos una prueba digital antes de imprimir y nada se produce sin tu aprobación. Producimos en Guadalajara y enviamos a todo México, así que el proceso es igual para un evento local o uno en otro estado.",
-          "Si tu empaque lleva fecha, como una boda o una posada, pide con tiempo y revisa cuánto tarda un pedido en la guía de [tiempos de un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
-          "Si todavía decides si tu marca necesita pocos o muchos stickers, la guía de [stickers para marca pequeña o grande](/blog/stickers-para-marca-pequena-vs-grande) te ayuda a pensar la cantidad."
+          "Para cotizar, escríbenos por WhatsApp con tu logo, la cantidad y el tamaño que buscas. Producimos en Guadalajara y enviamos a todo México, así que puedes pedir para un evento local o para uno en otro estado. Si tu empaque lleva fecha, pide con tiempo.",
+          "Antes de fijar tu fecha, revisa los [tiempos de un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados). Para otras dudas están las [preguntas frecuentes](/preguntas-frecuentes).",
         ],
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["stickers-para-marca-pequena-vs-grande", "stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados", "dulceros-personalizados-guadalajara"],
+    relatedBlogSlugs: ["stickers-para-marca-pequena-vs-grande", "stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados", "dulceros-personalizados-guadalajara", "troquelado-vs-semitroquelado-stickers"],
     faq: [
       {
         q: "¿Los stickers se venden por planilla?",
         a: "No. Se venden por cantidad de piezas, así que pides la cantidad exacta que necesitas.",
       },
       {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "Los stickers y etiquetas con tu logo se piden desde 50 piezas. Los stickers de vinil personalizados, para cualquier diseño, personaje o foto, desde 40 piezas.",
+        q: "¿Los stickers llevan laminado?",
+        a: "Sí. Todos nuestros stickers llevan laminado BOPP de alta calidad, incluido sin costo extra.",
       },
       {
-        q: "¿Qué cortes y acabados puedo elegir?",
-        a: "Corte troquelado o semitroquelado, y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza.",
+        q: "¿Los stickers para empaques resisten el agua?",
+        a: "Los stickers y etiquetas con tu logo son resistentes al agua. Los stickers de vinil personalizados resisten el agua, el sol y los rayones.",
       },
       {
-        q: "¿Qué formato de archivo puedo mandar?",
-        a: "Puedes mandar tu logo en PNG, PDF, AI o SVG con fondo transparente por WhatsApp. Como referencia general, algunos proveedores piden arte vectorial o imágenes de al menos 300 PPI.",
+        q: "¿El acabado holográfico cuesta más?",
+        a: "Sí. El acabado holográfico suma un costo extra por cada pieza.",
       },
       {
-        q: "¿Cuánto sangrado necesita el diseño?",
-        a: "Depende del proveedor: como referencias generales, algunos usan 1/16 de pulgada y otros recomiendan 1/8 de pulgada (3 mm). No son una norma universal, así que confirma con la plantilla de quien imprime.",
+        q: "¿Puedo pedir stickers de más de 8 cm?",
+        a: "En los stickers de vinil, si necesitas una medida más grande o algo específico, escríbenos por WhatsApp con la medida y la cantidad para cotizarlo aparte.",
       },
       {
-        q: "¿Veo el diseño antes de imprimir?",
-        a: "Sí. Te mandamos una prueba digital y no imprimimos nada sin tu aprobación. En los stickers de vinil llega normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes.",
+        q: "¿Qué pasa si todavía no tengo un logo?",
+        a: "Podemos ayudarte a construir uno simple para arrancar. Escríbenos por WhatsApp.",
       },
     ],
   },
