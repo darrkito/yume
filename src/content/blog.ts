@@ -6859,44 +6859,21 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "que-dulces-poner-en-dulcero-de-boda",
-    title: "Ideas de dulces para dulceros: boda, XV años y baby shower",
-    metaTitle: "Dulces para dulcero de boda: qué poner y cuántos",
+    title: "Qué dulces poner en un dulcero de boda: ideas y cuántos",
+    metaTitle: "Qué dulces poner en un dulcero de boda y cuántos",
     description:
-      "Qué dulces poner en un dulcero de boda: tipos, cuántos gramos por invitado, cómo presentarlos y cómo pedirlos personalizados con prueba digital.",
+      "Qué dulces poner en un dulcero de boda: ideas para adultos, cuántos tipos y gramos por invitado, cómo presentarlos y cómo pedirlo personalizado.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-11-30",
     intro:
-      "Las ideas de dulces para dulceros cambian según el evento: una boda pide elegancia, unos XV años piden color y un baby shower pide ternura. Esta guía es para ti, para tu pareja y para la wedding planner: qué dulces poner según la ocasión, cuántos tipos elegir, cuántos gramos calcular por invitado y cómo presentarlos.",
+      "Si te preguntas qué dulces poner en un dulcero de boda, aquí tienes ideas para invitados adultos por perfil de sabor, cuántos tipos elegir, cuántos kilos calcular y cómo presentarlos. Esta guía es para ti, para tu pareja y para la wedding planner, con opciones también para XV años y baby shower.",
     sections: [
-      {
-        heading: "Ideas de dulces para dulceros según el evento",
-        body: [
-          "Las mejores ideas de dulces para dulceros cambian con el evento. En una boda conviene algo elegante y discreto que combine con la paleta; en unos XV años, más color, tema y variedad; en un baby shower, dulces suaves con un detalle de bebé. Elige primero el estilo y luego las piezas.",
-          "Bodas.net propone macarons, trufas y pastelitos mini para un estilo más elegante, y gomitas, nubes, mini donuts, bombones, galletas decoradas y cake pops para uno más lúdico. También insiste en elegir dulces que, además de ricos, sean visuales y combinen con la temática del evento.",
-          "Para ver cada ocasión con más detalle, revisa nuestras ideas de [dulceros para XV años](/blog/dulceros-para-xv-anos-elegantes), los [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados) y la guía de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
-        ],
-        table: {
-          headers: ["Evento", "Estilo", "Ideas de dulces"],
-          rows: [
-            ["Boda", "Elegante y discreto", "Macarons, trufas y pastelitos mini"],
-            ["XV años", "Más color y variedad", "Gomitas, nubes, galletas decoradas y cake pops en los colores del tema"],
-            ["Baby shower", "Suave, con detalle de bebé", "Nubes, bombones y galletas decoradas en tonos suaves"],
-          ],
-        },
-      },
-      {
-        heading: "Dulcero individual o mesa de dulces: cuál elegir",
-        body: [
-          "Un dulcero individual es un envase por invitado, con su nombre; una mesa de dulces es una mesa central donde cada quien se sirve. Pueden convivir, pero resuelven cosas distintas: el dulcero es un recuerdo personal y la mesa es parte de la decoración.",
-          "Bodas.net recomienda recipientes transparentes y pinzas para servirse en una mesa de dulces. En un dulcero individual cada invitado recibe su envase listo, con el nombre y la temática del evento. Si te inclinas por la mesa, revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda).",
-        ],
-      },
       {
         heading: "Qué dulces poner en un dulcero de boda para adultos",
         body: [
           "Para invitados adultos conviene una selección corta y con carácter: chocolate amargo, frutos secos, cítricos, algún toque con licor y un dulce clásico para quien prefiere lo sencillo. Elige piezas que se coman en un bocado y que combinen con el menú, en lugar de llenar la mesa de golosinas infantiles.",
-          "Un dulcero es más pequeño que una mesa de dulces completa. Si quieres más ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Un dulcero es más pequeño que una mesa de dulces completa. Si quieres más ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Si también habrá niños, mira los [dulceros para niños invitados](/blog/dulceros-para-ninos-invitados-boda).",
         ],
       },
       {
@@ -6921,7 +6898,6 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Elige de 4 a 7 tipos de dulce: variedad, no cantidad. Como punto de partida, calcula de 150 a 200 g por invitado si hay otros postres. Son referencias aproximadas de calculadoras y guías, no una norma oficial, y se ajustan según el horario, el menú y si los dulces se llevan a casa.",
           "Una calculadora argentina baja a 80 a 100 g si la mesa es solo decorativa y sube a unos 300 g si sustituye a la mesa de postres. En inglés, otra calculadora propone de 2 a 4 oz (unos 50 a 113 g) por invitado si hay otros postres, y de 4 a 6 oz (113 a 170 g) si el dulce es lo principal. Una guía de un minorista habla de un tercio a media libra por invitado y recomienda pasarse un poco antes que quedarse corto.",
-          "Son guías de vendedores y calculadoras, no datos medidos. Como cuenta sobre esas referencias: para 100 invitados con otros postres, de 150 a 200 g por invitado suman de 15 a 20 kg en total.",
         ],
         table: {
           headers: ["Papel del dulcero", "Referencia aproximada"],
@@ -6934,32 +6910,69 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Cuántos kilos de dulce calcular según tus invitados",
+        body: [
+          "Para saber cuántos kilos comprar, multiplica los gramos por invitado por el número de asistentes y divide entre mil. Por ejemplo, 100 invitados con otros postres suman de 15 a 20 kg; con los dulces solo como decoración, de 8 a 10 kg en total.",
+          "La tabla aplica las referencias de la sección anterior. Son cuentas aritméticas, no una cantidad garantizada.",
+        ],
+        table: {
+          headers: ["Invitados", "Solo decorativo", "Con otros postres", "Sustituye la mesa de postres"],
+          rows: [
+            ["50", "4 a 5 kg", "7.5 a 10 kg", "Unos 15 kg"],
+            ["100", "8 a 10 kg", "15 a 20 kg", "Unos 30 kg"],
+            ["150", "12 a 15 kg", "22.5 a 30 kg", "Unos 45 kg"],
+          ],
+        },
+      },
+      {
         heading: "Cómo ajustar el dulcero al menú y al horario de la boda",
         body: [
           "Piensa en el dulcero como parte del banquete, no como un añadido. Si ya hay postre, el dulce pasa a ser un detalle y bastan cantidades menores; si sustituye al postre, necesitas más. Según una guía del sector, a mediodía se consume menos dulce que en una cena nupcial más ligera.",
-          "La misma guía señala que en un banquete clásico se sirve una ración de postre por invitado y que conviene reservar algo extra. Con ese dato, define primero el papel del dulcero y después elige la cantidad de la tabla anterior.",
-          "Pregunta a tu catering o a tu planner si ya hay postre y a qué hora se abrirá el dulcero.",
-        ],
-      },
-      {
-        heading: "Cómo presentar el dulcero: rótulos y personalización",
-        body: [
-          "Presenta pocas opciones bien cuidadas: una selección corta se ve ordenada y no saturada. Agrúpalos por perfil, rotula cada dulce con su nombre y deja que el dulcero lleve el nombre de los novios y la temática de tu boda, para que la mesa se vea coordinada con el resto del evento.",
-          "Nuestros [dulceros personalizados](/productos/dulceros-personalizados) llegan armados y vacíos, así que tú eliges lo que lleva dentro. La personalización incluye el nombre y la temática que elijas, y te enviamos una prueba digital antes de producir. Para calcular cuántos necesitas, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda) y escríbenos por WhatsApp para cotizar.",
+          "La misma guía señala que en un banquete clásico se sirve una ración de postre por invitado y que conviene reservar algo extra.",
+          "Antes de comprar, responde cuatro preguntas con tu catering o tu planner: ¿el dulcero sustituye al postre o lo acompaña?, ¿los invitados comerán los dulces en la boda o se los llevarán?, ¿a qué hora se abrirá el dulcero? y ¿cuántos adultos asisten?",
         ],
       },
       {
         heading: "Dulces para llevar a casa: cuántas bolsitas por invitado",
         body: [
           "Si los invitados se llevan dulces a casa, calcula de una a una y media bolsitas por invitado, según una calculadora argentina. El tamaño del envase condiciona cuánto dulce cabe por persona, y si la boda es sobre todo de adultos, las bolsitas más pequeñas ahorran dinero.",
-          "Si quieres que el detalle se vea igual de cuidado en casa, puedes sumar [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con tu diseño. Te enviamos una prueba digital antes de imprimir.",
+          "Si quieres que el detalle se vea igual de cuidado en casa, puedes sumar [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con tu diseño.",
         ],
       },
       {
-        heading: "Cómo decidir tu dulcero en cuatro preguntas",
+        heading: "Ideas de dulces para dulceros según el evento",
         body: [
-          "Antes de comprar, responde cuatro preguntas: ¿el dulcero sustituye al postre o lo acompaña?, ¿los invitados comerán los dulces en la boda o se los llevarán?, ¿a qué hora se abre la mesa? y ¿cuántos adultos asisten? Con esas respuestas, el rango de gramos y la variedad se definen casi solos.",
-          "Como ejemplo aritmético con esas referencias: para 100 invitados con una mesa solo decorativa, de 80 a 100 g suman de 8 a 10 kg. Son cuentas sobre referencias aproximadas, no una cantidad garantizada.",
+          "Las mejores ideas de dulces para dulceros cambian con el evento. En una boda conviene algo elegante y discreto que combine con la paleta; en unos XV años, más color, tema y variedad; en un baby shower, dulces suaves con un detalle de bebé. Elige primero el estilo y luego las piezas.",
+          "Bodas.net propone macarons, trufas y pastelitos mini para un estilo más elegante, y gomitas, nubes, mini donuts, bombones, galletas decoradas y cake pops para uno más lúdico. También insiste en elegir dulces que, además de ricos, sean visuales y combinen con la temática del evento.",
+          "Para ver cada ocasión con más detalle, revisa nuestras ideas de [dulceros para XV años](/blog/dulceros-para-xv-anos-elegantes), los [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados) y la guía de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
+        ],
+        table: {
+          headers: ["Evento", "Estilo", "Ideas de dulces"],
+          rows: [
+            ["Boda", "Elegante y discreto", "Macarons, trufas y pastelitos mini"],
+            ["XV años", "Más color y variedad", "Gomitas, nubes, galletas decoradas y cake pops en los colores del tema"],
+            ["Baby shower", "Suave, con detalle de bebé", "Nubes, bombones y galletas decoradas en tonos suaves"],
+          ],
+        },
+      },
+      {
+        heading: "Dulcero individual o mesa de dulces: cuál elegir",
+        body: [
+          "Un dulcero individual es un envase por invitado, con su nombre; una mesa de dulces es una mesa central donde cada quien se sirve. Pueden convivir, pero resuelven cosas distintas: el dulcero es un recuerdo personal y la mesa es parte de la decoración.",
+          "Bodas.net recomienda recipientes transparentes y pinzas para servirse en una mesa de dulces. Si te inclinas por la mesa, revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda). Para comparar el gasto, consulta el [presupuesto por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
+        ],
+      },
+      {
+        heading: "Cómo presentar el dulcero: rótulos y personalización",
+        body: [
+          "Presenta pocas opciones bien cuidadas: una selección corta se ve ordenada y no saturada. Agrúpalos por perfil, rotula cada dulce con su nombre y deja que el dulcero lleve el nombre de los novios y la temática de tu boda, para que la mesa se vea coordinada con el resto del evento.",
+        ],
+      },
+      {
+        heading: "Cómo pedir tu dulcero de boda personalizado",
+        body: [
+          "Pide tus [dulceros personalizados](/productos/dulceros-personalizados) con el nombre y la temática que elijas. Antes de producir te enviamos una prueba digital para que revises el diseño. Calcula primero cuántos invitados recibirán uno y, si quieres cotizar o resolver dudas, escríbenos por WhatsApp antes de confirmar.",
+          "Para definir el número, revisa [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda). Para organizar tu fecha, consulta [cuándo pedir souvenirs](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
     ],
@@ -6967,32 +6980,24 @@ export const blogPosts: BlogPost[] = [
     relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "mesa-de-dulces-para-boda", "cuantos-dulceros-pedir-para-una-boda", "dulceros-para-xv-anos-elegantes", "recuerdos-baby-shower-personalizados", "dulceros-para-eventos-sociales-boda-xv-baby-shower"],
     faq: [
       {
-        q: "¿Cuántos gramos de dulce calculo por invitado?",
-        a: "Como punto de partida, de 150 a 200 g por invitado si hay otros postres, según una calculadora argentina. Es una referencia aproximada, no una norma oficial.",
+        q: "¿Los dulceros de boda incluyen dulces?",
+        a: "No. El dulcero llega armado y vacío, así que tú eliges lo que lleva dentro.",
       },
       {
-        q: "¿Cuántos tipos de dulce conviene poner?",
-        a: "Un diario español recomienda de cuatro a siete opciones distintas: variedad y no cantidad.",
+        q: "¿Cuál es el pedido mínimo de dulceros personalizados?",
+        a: "El pedido mínimo es de 10 piezas.",
       },
       {
-        q: "¿Cuántas bolsitas para llevar calculo por invitado?",
-        a: "Una calculadora argentina recomienda de 1 a 1.5 bolsitas por invitado.",
-      },
-      {
-        q: "¿Qué dulces poner en un dulcero de XV años o baby shower?",
-        a: "Para un estilo más lúdico, Bodas.net propone gomitas, nubes, mini donuts, bombones, galletas decoradas y cake pops. Elige los colores según la temática del evento.",
+        q: "¿Puedo pedir la cantidad exacta de dulceros para mis invitados?",
+        a: "Sí. A partir del mínimo puedes elegir una cantidad de la lista o escribir el número entero que necesitas en la página del producto.",
       },
       {
         q: "¿Debo señalar los alérgenos de los dulces?",
         a: "Bodas.net aconseja etiquetar los sabores, señalar los alérgenos y ofrecer opciones sin gluten, sin azúcar o veganas.",
       },
       {
-        q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, así que tú eliges lo que lleva dentro.",
-      },
-      {
-        q: "¿Qué incluye la personalización del dulcero?",
-        a: "El nombre y la temática que elijas. Te mandamos una prueba digital antes de producir.",
+        q: "¿Envían los dulceros fuera de Guadalajara?",
+        a: "Sí, hacemos envíos a todo México.",
       },
     ],
     sources: [

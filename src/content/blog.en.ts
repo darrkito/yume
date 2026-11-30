@@ -6350,44 +6350,21 @@ export const blogPostsEn: BlogPost[] = [
   },
   {
     slug: "what-sweets-to-put-in-a-wedding-candy-dish",
-    title: "Candy dish ideas for weddings, XV años and baby showers",
-    metaTitle: "Wedding Favor Box Candy: What and How Much to Put In",
+    title: "What sweets to put in a wedding candy dish: ideas",
+    metaTitle: "What sweets to put in a wedding candy dish",
     description:
-      "Candy dish ideas for weddings, XV años and baby showers: what to put by event, how many kinds to pick, how much to plan and how to present them.",
+      "What sweets to put in a wedding candy dish: ideas for adults, how many kinds and grams per guest, how to present them and how to order it personalized.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-11-30",
     intro:
-      "Ideas for sweets to put in a candy dish change with the event: a wedding calls for elegance, XV años call for color and a baby shower calls for tenderness. This guide is for you, your partner and the wedding planner: which sweets to put by occasion, how many kinds to pick, how many grams to plan per guest and how to present them.",
+      "If you are wondering what sweets to put in a wedding candy dish, here are ideas for adult guests by flavor profile, how many kinds to pick, how many kilos to plan and how to present them. This guide is for you, your partner and the wedding planner, with options for XV años and baby showers too.",
     sections: [
-      {
-        heading: "Candy dish ideas by event",
-        body: [
-          "The best sweets for a candy dish change with the event. A wedding calls for something elegant and discreet that matches the palette; XV años call for more color, theme and variety; a baby shower calls for soft sweets with a baby touch. Pick the style first, then the pieces.",
-          "Bodas.net suggests macarons, truffles and mini pastries for a more elegant style, and gummies, marshmallows, mini donuts, chocolates, decorated cookies and cake pops for a more playful one. It also insists on choosing sweets that look good and match the theme of the event.",
-          "For more detail on each occasion, see our ideas for [elegant quinceañera candy boxes](/en/blog/elegant-quinceanera-candy-boxes), [baby shower favors](/en/blog/personalized-baby-shower-favors) and the guide to [wedding, XV and baby shower favor boxes](/en/blog/wedding-quinceanera-baby-shower-favor-boxes).",
-        ],
-        table: {
-          headers: ["Event", "Style", "Sweet ideas"],
-          rows: [
-            ["Wedding", "Elegant and discreet", "Macarons, truffles and mini pastries"],
-            ["XV años", "More color and variety", "Gummies, marshmallows, decorated cookies and cake pops in the theme colors"],
-            ["Baby shower", "Soft, with a baby touch", "Marshmallows, chocolates and decorated cookies in soft tones"],
-          ],
-        },
-      },
-      {
-        heading: "Individual candy dish or candy table: which to choose",
-        body: [
-          "An individual candy dish is one container per guest, with their name on it; a candy table is a central display where everyone serves themselves. They can coexist, but they solve different things: the candy dish is a personal keepsake and the table is part of the decor.",
-          "Bodas.net recommends transparent containers and tongs for self-service on a candy table. With an individual candy dish, each guest receives a ready container with the name and the theme of the event. If you lean toward a table, see our guide to the [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes).",
-        ],
-      },
       {
         heading: "What sweets to put in a wedding candy dish for adults",
         body: [
           "For adult guests, a short selection with character works best: dark chocolate, nuts, citrus, a touch of liqueur and one classic sweet for anyone who prefers something simple. Pick pieces that can be eaten in one bite and that go with the menu, instead of filling the table with children's candy.",
-          "A candy dish is smaller than a full candy table. For more filling ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box).",
+          "A candy dish is smaller than a full candy table. For more ideas, see these [party favor box fillings](/en/blog/what-to-put-in-a-party-favor-box). If children are coming too, see [wedding candy boxes for kids](/en/blog/wedding-candy-boxes-for-kids).",
         ],
       },
       {
@@ -6412,7 +6389,6 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "Choose four to seven kinds of sweets: variety, not quantity. As a starting point, plan 150 to 200 g per guest if there are other desserts. These are approximate references from calculators and guides, not an official rule, and they change with the time of day, the menu and whether guests take sweets home.",
           "An Argentine calculator drops to 80 to 100 g if the table is only decorative and rises to about 300 g if it replaces the dessert table. In English, another calculator suggests 2 to 4 oz (about 50 to 113 g) per guest if there are other desserts, and 4 to 6 oz (113 to 170 g) if the sweets are the main event. A candy retailer's guide speaks of one third to half a pound per guest and recommends going a little over rather than falling short.",
-          "These are seller guides and calculators, not measured data. As simple math on those references: for 100 guests with other desserts, 150 to 200 g per guest adds up to 15 to 20 kg in total.",
         ],
         table: {
           headers: ["Role of the candy dish", "Approximate reference"],
@@ -6425,32 +6401,69 @@ export const blogPostsEn: BlogPost[] = [
         },
       },
       {
+        heading: "How many kilos of sweets to plan for your guests",
+        body: [
+          "To work out how many kilos to buy, multiply the grams per guest by the number of people attending and divide by one thousand. For example, 100 guests with other desserts add up to 15 to 20 kg; with decorative-only sweets, 8 to 10 kg.",
+          "The table applies the references from the previous section. These are arithmetic calculations, not a guaranteed amount.",
+        ],
+        table: {
+          headers: ["Guests", "Decorative only", "With other desserts", "Replaces the dessert table"],
+          rows: [
+            ["50", "4 to 5 kg", "7.5 to 10 kg", "About 15 kg"],
+            ["100", "8 to 10 kg", "15 to 20 kg", "About 30 kg"],
+            ["150", "12 to 15 kg", "22.5 to 30 kg", "About 45 kg"],
+          ],
+        },
+      },
+      {
         heading: "How to match the candy dish to the menu and the time of day",
         body: [
           "Think of the candy dish as part of the banquet, not an add-on. If there is already dessert, the sweets become a small touch and smaller amounts are enough; if they replace dessert, you need more. According to an industry guide, less sweet is eaten at midday than at a lighter wedding dinner.",
-          "The same guide notes that a classic banquet serves one dessert portion per guest and that it is wise to keep something extra in reserve. With that in mind, define the role of the candy dish first and then pick the amount from the table above.",
-          "Ask your caterer or planner whether there is already dessert and what time the candy dish will open.",
-        ],
-      },
-      {
-        heading: "How to present the candy dish: labels and personalization",
-        body: [
-          "Present a few well-kept options: a short selection looks tidy rather than crowded. Group the sweets by profile, label each one with its name and let the candy dish carry the couple's names and your wedding theme, so the table feels coordinated with the rest of the event.",
-          "Our [custom candy boxes](/en/products/personalized-party-favor-boxes) arrive assembled and empty, so you choose what goes inside. Personalization includes the name and the theme you choose, and we send a digital proof before production. To work out how many you need, see [how many candy boxes to order for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) and message us on WhatsApp for a quote.",
+          "The same guide notes that a classic banquet serves one dessert portion per guest and that it is wise to keep something extra in reserve.",
+          "Before buying, answer four questions with your caterer or planner: do the sweets replace dessert or go with it, will guests eat them at the wedding or take them home, what time will the candy dish open, and how many adults are attending?",
         ],
       },
       {
         heading: "Sweets to take home: how many small bags per guest",
         body: [
           "If guests take sweets home, plan one to one and a half small bags per guest, according to an Argentine calculator. Container size limits how much candy fits per person, and if the wedding is mostly adults, smaller bags save money.",
-          "If you want the gift to look just as polished at home, you can add [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with your design. We send a digital proof before printing.",
+          "If you want the gift to look just as polished at home, you can add [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with your design.",
         ],
       },
       {
-        heading: "How to decide on your candy dish in four questions",
+        heading: "Candy dish ideas by event",
         body: [
-          "Before buying, answer four questions: do the sweets replace dessert or go with it, will guests eat them at the wedding or take them home, what time does the table open, and how many adults are attending? With those answers, the gram range and the variety almost decide themselves.",
-          "As simple math on those references: for 100 guests with a decorative-only table, 80 to 100 g adds up to 8 to 10 kg. These are calculations on approximate references, not a guaranteed amount.",
+          "The best sweets for a candy dish change with the event. A wedding calls for something elegant and discreet that matches the palette; XV años call for more color, theme and variety; a baby shower calls for soft sweets with a baby touch. Pick the style first, then the pieces.",
+          "Bodas.net suggests macarons, truffles and mini pastries for a more elegant style, and gummies, marshmallows, mini donuts, chocolates, decorated cookies and cake pops for a more playful one. It also insists on choosing sweets that look good and match the theme of the event.",
+          "For more detail on each occasion, see our ideas for [elegant quinceañera candy boxes](/en/blog/elegant-quinceanera-candy-boxes), [baby shower favors](/en/blog/personalized-baby-shower-favors) and the guide to [wedding, XV and baby shower favor boxes](/en/blog/wedding-quinceanera-baby-shower-favor-boxes).",
+        ],
+        table: {
+          headers: ["Event", "Style", "Sweet ideas"],
+          rows: [
+            ["Wedding", "Elegant and discreet", "Macarons, truffles and mini pastries"],
+            ["XV años", "More color and variety", "Gummies, marshmallows, decorated cookies and cake pops in the theme colors"],
+            ["Baby shower", "Soft, with a baby touch", "Marshmallows, chocolates and decorated cookies in soft tones"],
+          ],
+        },
+      },
+      {
+        heading: "Individual candy dish or candy table: which to choose",
+        body: [
+          "An individual candy dish is one container per guest, with their name on it; a candy table is a central display where everyone serves themselves. They can coexist, but they solve different things: the candy dish is a personal keepsake and the table is part of the decor.",
+          "Bodas.net recommends transparent containers and tongs for self-service on a candy table. If you lean toward a table, see our guide to the [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes). To compare spending, check the [wedding favor budget](/en/blog/wedding-favor-budget-per-guest).",
+        ],
+      },
+      {
+        heading: "How to present the candy dish: labels and personalization",
+        body: [
+          "Present a few well-kept options: a short selection looks tidy rather than crowded. Group the sweets by profile, label each one with its name and let the candy dish carry the couple's names and your wedding theme, so the table feels coordinated with the rest of the event.",
+        ],
+      },
+      {
+        heading: "How to order your personalized wedding candy dish",
+        body: [
+          "Order your [custom candy boxes](/en/products/personalized-party-favor-boxes) with the name and theme you choose. Before production we send a digital proof so you can check the design. First work out how many guests will receive one, and if you want a quote or have questions, message us on WhatsApp before confirming.",
+          "To settle the number, see [how many candy boxes](/en/blog/how-many-candy-boxes-to-order-for-a-wedding). To plan your date, check [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
         ],
       },
     ],
@@ -6458,32 +6471,24 @@ export const blogPostsEn: BlogPost[] = [
     relatedBlogSlugs: ["what-to-put-in-a-party-favor-box", "personalized-party-favor-boxes-guadalajara", "wedding-candy-table-custom-candy-boxes", "how-many-candy-boxes-to-order-for-a-wedding", "elegant-quinceanera-candy-boxes", "personalized-baby-shower-favors", "wedding-quinceanera-baby-shower-favor-boxes"],
     faq: [
       {
-        q: "How many grams of sweets should I plan per guest?",
-        a: "As a starting point, 150 to 200 g per guest if there are other desserts, according to an Argentine calculator. It is an approximate reference, not an official rule.",
+        q: "Do the wedding candy dishes come with sweets?",
+        a: "No. The candy dish arrives assembled and empty, so you choose what goes inside.",
       },
       {
-        q: "How many kinds of sweets should I put out?",
-        a: "A Spanish newspaper recommends four to seven different options: variety, not quantity.",
+        q: "What is the minimum order for custom candy boxes?",
+        a: "The minimum order is 10 pieces.",
       },
       {
-        q: "How many small bags to take home should I plan per guest?",
-        a: "An Argentine calculator recommends 1 to 1.5 small bags per guest.",
-      },
-      {
-        q: "What sweets can I put in a candy dish for XV años or a baby shower?",
-        a: "For a more playful style, Bodas.net suggests gummies, marshmallows, mini donuts, chocolates, decorated cookies and cake pops. Choose the colors to match the theme of the event.",
+        q: "Can I order the exact number of candy boxes for my guests?",
+        a: "Yes. From the minimum up, you can pick a quantity from the list or type the whole number you need on the product page.",
       },
       {
         q: "Should I flag allergens on the sweets?",
         a: "Bodas.net advises labeling flavors, flagging allergens and offering gluten-free, sugar-free or vegan options.",
       },
       {
-        q: "Do the candy dishes come with sweets?",
-        a: "No. The candy dish arrives assembled and empty, so you choose what goes inside.",
-      },
-      {
-        q: "What does personalization of the candy dish include?",
-        a: "The name and the theme you choose. We send a digital proof before production.",
+        q: "Do you ship candy boxes outside Guadalajara?",
+        a: "Yes, we ship all over Mexico.",
       },
     ],
     sources: [
