@@ -8176,7 +8176,7 @@ export const blogPosts: BlogPost[] = [
       "Guía de impresión de stickers para eventos y bodas: usos, vinil o papel, tamaños legibles, cantidades y cómo pedir con prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
       "La impresión de stickers para eventos y bodas no se decide como un pedido de catálogo: importa dónde va cada sticker, con qué material, qué tamaño se lee bien y cuántos necesitas. Esta guía te ayuda a decidir con calma y a pedir con la prueba digital en la mano.",
     sections: [
@@ -8197,15 +8197,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Vinil o papel? Cómo elegir el material según el uso",
         body: [
-          "Elige según dónde va a vivir el sticker. Si va en botellas con hielo o en un lugar con humedad, conviene vinil. Si es una pieza seca, como un sobre, una caja o una tarjeta, el material pesa menos. Aquí trabajamos vinil premium con laminado BOPP, resistente al agua, al sol y a rayones.",
-          "El acabado puede ser mate, brillante u holográfico, y el corte troquelado o semitroquelado: los eliges al pedir. Para comparar a fondo, lee [vinil vs papel en stickers](/blog/stickers-vinil-vs-papel-diferencias) y revisa [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) para elegir el corte.",
+          "Elige según dónde va a estar el sticker. Para botellas, laptops, patinetas o superficies que se mojan o reciben sol, nuestro vinil premium con laminado BOPP resiste el agua, el sol y los rayones. En Yume los stickers personalizados se hacen en ese vinil, también los que van en sobres, cajas o tarjetas.",
+          "Al pedir eliges el acabado, mate, brillante u holográfico, y el corte, troquelado o semitroquelado. Para comparar a fondo, lee [vinil vs papel en stickers](/blog/stickers-vinil-vs-papel-diferencias) y revisa [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) para elegir el corte.",
         ],
       },
       {
         heading: "Qué tamaño de sticker mantiene legibles nombres y fechas",
         body: [
-          "Nuestros stickers de vinil se hacen en tres tamaños: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Si el diseño lleva nombres, fecha o una frase, elige mediano o grande para que el texto se lea con comodidad. Para medidas mayores, cotizamos por WhatsApp.",
-          "El tamaño se elige en la ficha del producto junto con el corte y el acabado, y define el precio por pieza. Si dudas qué tamaño cabe en tu pieza, mándanos una foto por WhatsApp.",
+          "Nuestros stickers de vinil se hacen en tres tamaños: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Si el diseño lleva nombres, fecha o una frase, las medidas mediana y grande dan más espacio al texto que la chica.",
+          "El tamaño define el precio por pieza, que puedes consultar en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si dudas qué tamaño cabe en tu pieza, mándanos una foto por WhatsApp.",
         ],
         table: {
           headers: ["Tamaño", "Medida"],
@@ -8218,37 +8218,51 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Stickers con fotos, personajes o mascotas para tu fiesta",
+        body: [
+          "Para un cumpleaños, un baby shower o una sorpresa, tus stickers pueden llevar tu propio diseño, un personaje o una foto, no solo un logo. Mándanos la imagen o una referencia del personaje que quieres. Si es la foto de tu perro o gato, la convertimos en un sticker troquelado con su silueta.",
+          "Puedes ver ejemplos reales de trabajos anteriores en la [galería de Yume](/galeria). Si la sorpresa gira alrededor de un perro o un gato, revisa los [stickers personalizados para mascotas](/blog/stickers-personalizados-para-mascotas).",
+        ],
+      },
+      {
         heading: "Cómo coordinar los stickers con tu papelería y tu paleta",
         body: [
           "Parte de los colores y la tipografía de la invitación o del menú, y repítelos en el sticker. Así el sello del sobre, la etiqueta de la bolsita y la tarjeta de agradecimiento parecen una sola familia. Si ya tienes la papelería, mándanos una foto por WhatsApp para trabajar el diseño con esa paleta.",
-          "Si aún no tienes la papelería, empieza por [cómo pedir papelería personalizada en línea](/blog/como-pedir-papeleria-personalizada-en-linea) o por las [invitaciones personalizadas para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos), y después pide los stickers con los mismos colores. Para la mesa, mira los [detalles de mesa de boda personalizados](/blog/detalles-de-mesa-boda-personalizados) y el [menú de boda personalizado](/blog/menu-de-boda-personalizado). Si quieres un nombre distinto en cada sticker, pregunta por WhatsApp si es posible en tu pedido.",
+          "Si aún no tienes la papelería, empieza por [cómo pedir papelería personalizada en línea](/blog/como-pedir-papeleria-personalizada-en-linea) o por las [invitaciones personalizadas para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos). Para la mesa, mira los [detalles de mesa de boda personalizados](/blog/detalles-de-mesa-boda-personalizados) y el [menú de boda personalizado](/blog/menu-de-boda-personalizado). Si quieres un nombre distinto en cada sticker, pregunta por WhatsApp si es posible en tu pedido.",
         ],
       },
       {
         heading: "Qué revisar en la prueba digital antes de imprimir",
         body: [
-          "Antes de imprimir, te mandamos una prueba digital para que revises nombres, fechas y colores. Es el momento de confirmar que cada palabra esté bien escrita, que los colores combinen con tu papelería y que el corte y el acabado elegidos sean los que quieres. Puedes enviarnos tu diseño, un personaje o una foto.",
+          "Antes de imprimir, te mandamos una prueba digital para que revises nombres, fechas y colores. Es el momento de confirmar que cada palabra esté bien escrita, que los colores combinen con tu papelería y que el corte y el acabado elegidos sean los que quieres.",
           "Si tienes dudas sobre tu archivo, confírmalo con nosotros por WhatsApp antes de enviarlo.",
         ],
       },
       {
         heading: "Cuántos stickers pedir para tu evento",
         body: [
-          "Cuenta primero cuántas piezas vas a decorar: invitados, mesas y regalos. Nuestro pedido mínimo de stickers de vinil es de 40 piezas y puedes escribir la cantidad exacta que necesitas, no solo las opciones del menú. Eso te permite pedir justo el número de piezas que tu evento necesita.",
-          "El precio por pieza depende del tamaño y lo ves en la ficha de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si el sticker lleva el logo de tu marca o empresa, mira los [stickers con tu logo](/productos/stickers-logo-personalizado). Para calcular las piezas de otros detalles del evento, usa la guía de [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
+          "Cuenta primero cuántas piezas vas a decorar: invitados, mesas y regalos. Nuestro pedido mínimo de stickers de vinil es de 40 piezas, y puedes escribir la cantidad exacta que necesitas, no solo las opciones del menú, para pedir justo lo que tu evento requiere.",
+          "Para calcular las piezas de otros detalles del evento, usa la guía de [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
+        ],
+      },
+      {
+        heading: "Stickers con tu logo para eventos de empresa",
+        body: [
+          "Si el sticker lleva el logo de tu empresa para una posada, un aniversario o un lanzamiento, revisa los [stickers con tu logo](/productos/stickers-logo-personalizado), que parten de 50 piezas. Para cualquier otro diseño, personaje o foto están los stickers de vinil personalizados. Ambos usan el mismo tipo de vinil y cambian en pedido mínimo y precio.",
+          "Para planear otros regalos de la misma ocasión, mira los [detalles de posada para empresa](/blog/detalles-posada-empresa-personalizados) y los [detalles de aniversario de empresa](/blog/aniversario-empresa-detalles-personalizados).",
         ],
       },
       {
         heading: "Cómo trabajar con planners y familiares que organizan el pedido",
         body: [
-          "Si organizas el evento para otra persona, define quién aprueba el diseño y quién recibe el pedido, y usa la prueba digital como punto de acuerdo. Así la novia, la planner o el familiar ven los nombres, la fecha y los colores antes de imprimir, y el trato sigue directo por WhatsApp.",
+          "Si organizas el evento para otra persona, define quién aprueba el diseño y quién recibe el pedido, y usa la prueba digital como punto de acuerdo. Así la novia, la planner o el familiar revisan la misma versión antes de imprimir, y el trato sigue directo por WhatsApp.",
           "Si trabajas con clientes, revisa la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners), el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento) y la página para [planners](/planners).",
         ],
       },
       {
-        heading: "Cómo pedir: prueba digital y trato directo por WhatsApp",
+        heading: "Cómo pedir tus stickers para el evento",
         body: [
-          "Envías tu diseño, foto o idea y te mandamos una prueba digital antes de imprimir. Eliges tipo de corte, acabado y tamaño, y resolvemos dudas directo por WhatsApp. Es un proceso pensado para novias, familiares, planners y empresas que organizan un evento concreto.",
+          "En la ficha del producto armas tu pedido con las opciones que definiste, y adjuntas tu imagen o diseño en el chat de WhatsApp. Hacemos envíos a domicilio a todo México, así que puedes pedir desde Guadalajara, Zapopan o cualquier otra ciudad del país.",
           "Los tiempos de producción y envío los explicamos en [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados). Para comparar opciones de impresión, mira [dónde imprimir stickers personalizados en México](/blog/donde-imprimir-stickers-personalizados-mexico).",
         ],
       },
@@ -8269,24 +8283,20 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Los stickers aguantan en botellas con agua?",
-        a: "Sí. Son de vinil premium resistente al agua, al sol y a rayones, y aguantan bien en botellas o superficies que se mojan.",
+        q: "¿Los stickers se venden por planilla o por pieza?",
+        a: "Se venden por cantidad de piezas, no por planilla.",
+      },
+      {
+        q: "¿Qué es el laminado BOPP y tiene costo extra?",
+        a: "Es una película de alta calidad muy reconocida en la industria de las etiquetas. Todos nuestros stickers de vinil la llevan y va incluida sin costo extra.",
+      },
+      {
+        q: "¿El acabado holográfico cuesta más?",
+        a: "Sí. El acabado holográfico suma un costo extra por pieza sobre el precio que corresponde al tamaño.",
       },
       {
         q: "¿Puedo pedir una medida mayor a 8 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
-      },
-      {
-        q: "¿Puedo usar mi propio diseño o una foto?",
-        a: "Sí. Puedes enviarnos tu diseño, un personaje o una foto, y te preparamos una prueba digital antes de imprimir.",
-      },
-      {
-        q: "¿Qué acabados y tipos de corte hay?",
-        a: "El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Los eliges al hacer tu pedido.",
-      },
-      {
-        q: "¿Y si el sticker es para el logo de mi negocio?",
-        a: "Para el logo de tu negocio o marca hay stickers con tu logo desde 50 piezas. Para cualquier diseño, personaje o foto, los stickers de vinil personalizados parten de 40 piezas.",
       },
     ],
   },

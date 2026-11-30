@@ -7703,7 +7703,7 @@ export const blogPostsEn: BlogPost[] = [
       "A guide to sticker printing for events and weddings: where to use them, vinyl or paper, readable sizes, quantities and how to order with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-11-30",
     intro:
       "Sticker printing for events and weddings is not a catalog decision: what matters is where each sticker goes, which material, which size stays readable and how many you need. This guide helps you decide calmly and order with the digital proof in hand.",
     sections: [
@@ -7724,15 +7724,15 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Vinyl or paper? How to choose the material for the use",
         body: [
-          "Choose based on where the sticker will live. If it goes on bottles with ice or in a humid place, vinyl is the better fit. If it is a dry piece, like an envelope, a box or a card, the material matters less. We work with premium vinyl with BOPP lamination, water, sun and scratch resistant.",
-          "The finish can be matte, glossy or holographic, and the cut die cut or kiss cut: you choose them when you order. To compare in depth, read [vinyl vs paper stickers](/en/blog/vinyl-vs-paper-stickers-differences) and check [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers) to choose the cut.",
+          "Choose based on where the sticker will live. For bottles, laptops, skateboards or surfaces that get wet or sit in the sun, our premium vinyl with BOPP lamination resists water, sun and scratches. At Yume, custom stickers are made in that vinyl, including the ones for envelopes, boxes or cards.",
+          "When you order, you choose the finish, matte, glossy or holographic, and the cut, die cut or kiss cut. To compare in depth, read [vinyl vs paper stickers](/en/blog/vinyl-vs-paper-stickers-differences) and check [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers) to choose the cut.",
         ],
       },
       {
         heading: "What sticker size keeps names and dates readable",
         body: [
-          "Our vinyl stickers come in three sizes: small up to 4 cm, medium from 5 to 6 cm and large from 7 to 8 cm. If the design has names, a date or a phrase, choose medium or large so the text reads comfortably. For larger sizes, we quote by WhatsApp.",
-          "You choose the size on the product page along with the cut and the finish, and it sets the price per piece. If you are unsure which size fits your piece, send us a photo on WhatsApp.",
+          "Our vinyl stickers come in three sizes: small up to 4 cm, medium from 5 to 6 cm and large from 7 to 8 cm. If the design has names, a date or a phrase, the medium and large sizes give the text more room than the small one.",
+          "The size sets the price per piece, which you can check on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page. If you are unsure which size fits your piece, send us a photo on WhatsApp.",
         ],
         table: {
           headers: ["Size", "Measure"],
@@ -7745,37 +7745,51 @@ export const blogPostsEn: BlogPost[] = [
         },
       },
       {
+        heading: "Stickers with photos, characters or pets for your party",
+        body: [
+          "For a birthday, a baby shower or a surprise, your stickers can carry your own design, a character or a photo, not just a logo. Send us the image or a reference of the character you want. If it is a photo of your dog or cat, we turn it into a die cut sticker shaped to its silhouette.",
+          "You can see real examples of past work in the [Yume gallery](/en/gallery). If the surprise revolves around a dog or a cat, check [custom pet stickers](/en/blog/custom-pet-stickers).",
+        ],
+      },
+      {
         heading: "How to match stickers to your stationery and color palette",
         body: [
           "Start from the colors and typography of the invitation or menu, and repeat them on the sticker. That way the envelope seal, the favor bag label and the thank-you card look like one family. If you already have your stationery, send us a photo by WhatsApp so we can work the design with that palette.",
-          "If you do not have stationery yet, start with [how to order custom stationery online](/en/blog/how-to-order-custom-stationery-online) or [custom event invitations](/en/blog/how-to-order-custom-event-invitations), and then order the stickers in the same colors. For the table, see [personalized wedding table details](/en/blog/personalized-wedding-table-details) and [custom wedding menus](/en/blog/custom-wedding-menus). If you want a different name on each sticker, ask on WhatsApp whether it is possible for your order.",
+          "If you do not have stationery yet, start with [how to order custom stationery online](/en/blog/how-to-order-custom-stationery-online) or [custom event invitations](/en/blog/how-to-order-custom-event-invitations). For the table, see [personalized wedding table details](/en/blog/personalized-wedding-table-details) and [custom wedding menus](/en/blog/custom-wedding-menus). If you want a different name on each sticker, ask on WhatsApp whether it is possible for your order.",
         ],
       },
       {
         heading: "What to check in the digital proof before printing",
         body: [
-          "Before printing, we send a digital proof so you can review names, dates and colors. It is the moment to confirm every word is spelled right, the colors match your stationery, and the cut and finish you chose are the ones you want. You can send us your design, a character or a photo.",
+          "Before printing, we send a digital proof so you can review names, dates and colors. It is the moment to confirm every word is spelled right, the colors match your stationery, and the cut and finish you chose are the ones you want.",
           "If you have questions about your file, confirm it with us on WhatsApp before sending it.",
         ],
       },
       {
         heading: "How many stickers to order for your event",
         body: [
-          "First count how many pieces you will decorate: guests, tables and gifts. Our minimum order for vinyl stickers is 40 pieces and you can type the exact quantity you need, not just the menu options. That lets you order exactly the number of pieces your event needs.",
-          "The price per piece depends on the size and you can see it on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page. If the sticker carries your brand or company logo, see the [custom logo stickers](/en/products/custom-logo-stickers). To count the pieces for other event details, use the guide on [how many party favors to order per event](/en/blog/how-many-party-favors-to-order-per-event).",
+          "First count how many pieces you will decorate: guests, tables and gifts. Our minimum order for vinyl stickers is 40 pieces, and you can type the exact quantity you need, not just the menu options, so you order exactly what your event calls for.",
+          "To count the pieces for other event details, use the guide on [how many party favors to order per event](/en/blog/how-many-party-favors-to-order-per-event).",
+        ],
+      },
+      {
+        heading: "Logo stickers for company events",
+        body: [
+          "If the sticker carries your company logo for a holiday party, an anniversary or a launch, see the [custom logo stickers](/en/products/custom-logo-stickers), which start at 50 pieces. For any other design, character or photo there are custom vinyl stickers. Both use the same type of vinyl and differ in minimum order and price.",
+          "To plan other gifts for the same occasion, see [company posada favors](/en/blog/personalized-company-posada-favors) and [company anniversary details](/en/blog/company-anniversary-custom-details).",
         ],
       },
       {
         heading: "How to work with planners and family members who organize the order",
         body: [
-          "If you organize the event for someone else, decide who approves the design and who receives the order, and use the digital proof as the point of agreement. That way the bride, the planner or the relative sees names, date and colors before printing, and contact stays direct on WhatsApp.",
+          "If you organize the event for someone else, decide who approves the design and who receives the order, and use the digital proof as the point of agreement. That way the bride, the planner or the relative reviews the same version before printing, and contact stays direct on WhatsApp.",
           "If you work with clients, read the [digital proof for planners](/en/blog/digital-proof-event-order-planners), the [planner checklist for custom favors](/en/blog/planner-checklist-custom-favors-order-event) and the page for [planners](/en/planners).",
         ],
       },
       {
-        heading: "How to order: digital proof and direct WhatsApp contact",
+        heading: "How to order your event stickers",
         body: [
-          "You send your design, photo or idea and we send a digital proof before printing. You choose the cut type, finish and size, and we answer questions directly on WhatsApp. The process is built for brides, family members, planners and companies organizing a specific event.",
+          "On the product page you build your order with the options you settled on, and you attach your image or design in the WhatsApp chat. We ship to your door anywhere in Mexico, so you can order from Guadalajara, Zapopan or any other city in the country.",
           "We explain production and shipping times in [how long custom stickers take to arrive](/en/blog/how-long-do-custom-stickers-take-to-arrive). To compare printing options, see [where to print custom stickers in Mexico](/en/blog/where-to-print-custom-stickers-mexico).",
         ],
       },
@@ -7796,24 +7810,20 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Do the stickers hold up on bottles with water?",
-        a: "Yes. They are premium vinyl, resistant to water, sun and scratches, and hold up well on bottles or surfaces that get wet.",
+        q: "Are the stickers sold by the sheet or by the piece?",
+        a: "They are sold by number of pieces, not by the sheet.",
+      },
+      {
+        q: "What is BOPP lamination and does it cost extra?",
+        a: "It is a high quality film that is well recognized in the label industry. All our vinyl stickers have it and it is included at no extra cost.",
+      },
+      {
+        q: "Does the holographic finish cost more?",
+        a: "Yes. The holographic finish adds an extra cost per piece on top of the price for the size.",
       },
       {
         q: "Can I order a size larger than 8 cm?",
         a: "Yes. Write to us on WhatsApp with the size and quantity and we quote it separately.",
-      },
-      {
-        q: "Can I use my own design or a photo?",
-        a: "Yes. You can send us your design, a character or a photo, and we prepare a digital proof before printing.",
-      },
-      {
-        q: "Which finishes and cut types are available?",
-        a: "The cut can be die cut or kiss cut, and the finish matte, glossy or holographic. You choose them when you place your order.",
-      },
-      {
-        q: "What if the sticker is for my business logo?",
-        a: "For your business or brand logo there are logo stickers starting at 50 pieces. For any design, character or photo, custom vinyl stickers start at 40 pieces.",
       },
     ],
   },
