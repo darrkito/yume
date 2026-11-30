@@ -4082,14 +4082,14 @@ export const blogPosts: BlogPost[] = [
     description: "Dónde mandar hacer stickers personalizados para tu evento o regalo: compara plataformas, marketplaces y estudios con prueba digital.",
     category: "Guías",
     publishedAt: "2026-09-29",
-    modifiedAt: "2026-11-23",
+    modifiedAt: "2026-11-30",
     intro:
       "Si buscas dónde mandar hacer stickers personalizados para un evento o un regalo, tienes tres caminos: plataformas internacionales de impresión, marketplaces con catálogo y un estudio que diseña contigo. Esta guía los compara con criterios claros, explica qué stickers pedir para cada ocasión y cómo funciona el proceso para imprimirlos en línea en México, sin comprar equipo ni ir a una imprenta física.",
     sections: [
       {
         heading: "Dónde mandar hacer stickers personalizados: plataforma, marketplace o estudio",
         body: [
-          "Para un evento o un regalo con fecha, conviene mandar hacer los stickers donde te den prueba digital, tirada corta y producción en México. Las plataformas internacionales, los marketplaces y un estudio con diseño sirven para cosas distintas; esta tabla compara lo que sus páginas publican.",
+          "Para un evento o un regalo con fecha, conviene mandar hacer los stickers donde te den prueba digital, tirada corta y producción en México. Las plataformas internacionales, los marketplaces y un estudio con diseño sirven para cosas distintas; la tabla compara lo que sus páginas publican.",
           "En las páginas que revisamos, una plataforma internacional publica prueba digital gratis, 4 días de producción y tamaños de 25 a 100 mm o personalizado; otra ofrece formas estándar, troquelado con arte propio y servicio de diseño. Ninguna publica su precio en esas páginas.",
           "En los marketplaces hay muchos vendedores de stickers para vasos, dulceros y etiquetas temáticas. En las tiendas que revisamos el modelo es de catálogo y plantillas, con poca personalización real y sin trato directo de diseño. También hay tiendas de nicho con producción en México, como una tienda de Etsy ubicada en Mérida.",
           "Un estudio con diseño es la opción para cuando quieres que el sticker combine con la paleta de tu evento. En Yume mandas tu diseño o una referencia, recibes la prueba digital y pides ajustes antes de producir. Los pides en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
@@ -4107,76 +4107,83 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Cuánto cuesta imprimir stickers personalizados en México?",
         body: [
-          "Los stickers de vinil cuestan desde $3.50 c/u (mínimo 40) y las etiquetas con tu logo desde $3 c/u (mínimo 50), según el tamaño. Se venden por pieza, no por planilla. Para ver la tabla por cantidad, ejemplos y el envío, lee [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
+          "Primeras 100 piezas: los stickers de vinil cuestan desde $3.50 MXN por pieza y las etiquetas con tu logo desde $3 MXN por pieza. El precio depende del tamaño que elijas: mientras más grande es el sticker, más cuesta cada uno. Se venden por cantidad de piezas, no por planilla.",
+          "Para ver la tabla por cantidad, ejemplos y el envío, lee [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
+        ],
+      },
+      {
+        heading: "Tamaños de stickers personalizados: chico, mediano o grande",
+        body: [
+          "Hay tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Eliges uno al pedir. Si no estás seguro de cuál te conviene, dinos dónde vas a pegar el sticker y lo ajustamos contigo en la prueba digital.",
+          "Estos tamaños aplican tanto a los stickers de vinil como a las etiquetas con tu logo.",
         ],
       },
       {
         heading: "Stickers para imprimir en casa vs. mandarlos a imprimir",
         body: [
           "Si quieres stickers troquelados, resistentes al agua y en la cantidad que necesitas, lo más práctico es pedirlos ya impresos. Mandarlos a hacer evita comprar equipo de corte y recortar pieza por pieza. Imprimir en casa solo tiene sentido para pocas piezas, si ya tienes impresora y herramientas.",
-          "Muchas búsquedas empiezan con «stickers para imprimir» o «pegatinas personalizadas» (así les dicen en varias partes de México). Quien imprime en casa tiene que recortar pieza por pieza.",
-          "Para un pedido de 40, 50 o 100 piezas, lo más simple suele ser mandarlo a hacer: no hay que comprar ni aprender a usar una máquina. Puedes ver el producto en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
+          "Si buscabas stickers para imprimir o pegatinas personalizadas y prefieres recibirlos ya cortados, puedes ver el producto en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
         ],
       },
       {
         heading: "Cómo elegir dónde imprimir stickers personalizados sin equivocarte",
         body: [
           "Compara cinco cosas antes de elegir: si te mandan prueba digital antes de imprimir, qué tipo de corte ofrecen, el mínimo de piezas, si cobran por pieza o por planilla y cuánto cuesta el envío. Así comparas ofertas parecidas sin fijarte solo en el precio de lista.",
-          "En Yume te mandamos una prueba digital y no se produce nada hasta que la apruebas. Tú eliges troquelado o semitroquelado, el mínimo es de 40 piezas en vinil y 50 en etiquetas con logo, se vende por pieza y el envío es gratis desde $750 MXN.",
-          "Si quieres ver cómo se compara este proceso con otras opciones en línea, revisa [Yume vs imprentas online](/blog/yume-vs-imprentas-online-stickers).",
+          "Si quieres ver cómo se compara el proceso de Yume con otras opciones en línea, revisa [Yume vs imprentas online](/blog/yume-vs-imprentas-online-stickers).",
         ],
       },
       {
         heading: "Vinil o etiquetas con logo: cuál pedir",
         body: [
           "Stickers y Etiquetas con tu Logo está pensado para el logo de tu negocio y se pide desde 50 piezas. Stickers de Vinil Personalizados sirve para cualquier diseño, personaje, mascota o foto y se pide desde 40 piezas. Es el mismo tipo de vinil, con distinto mínimo y precio por pieza.",
-          "Si buscas un diseño propio, un personaje o la foto de tu mascota, entra a [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si lo que quieres es sellar o identificar con tu marca, mira [etiquetas con tu logo](/productos/stickers-logo-personalizado).",
+          "Si buscas un diseño propio, un personaje o la foto de tu mascota, elige el vinil personalizado. Si lo que quieres es sellar o identificar con tu marca, mira las [etiquetas con tu logo](/productos/stickers-logo-personalizado).",
         ],
       },
       {
         heading: "Qué necesitas tener listo antes de cotizar",
         body: [
           "Necesitas tres cosas: tu diseño, logo o foto, el tamaño aproximado que quieres y la cantidad de piezas. No tiene que estar terminado: con una referencia o un boceto ya podemos empezar a cotizar y ajustar antes de la prueba digital. Si es para un evento, suma la fecha.",
-          "Sobre el tamaño, no hace falta que sea exacto: si no estás seguro, dinos dónde lo vas a pegar y lo ajustamos en la prueba digital. Y sobre la cantidad, puedes escribir el número exacto que necesitas desde el mínimo.",
-          "Si tu diseño tiene una forma especial o un color clave, como el de la paleta de un evento, avísanos desde el inicio y lo revisamos contigo antes de producir. Con la fecha de tu evento revisamos contigo los tiempos antes de que apruebes la prueba digital.",
+          "Puedes escribir el número exacto de piezas que necesitas desde el mínimo.",
+          "Si tu diseño tiene una forma especial o un color clave, como el de la paleta de un evento, avísanos desde el inicio y lo revisamos contigo antes de producir.",
         ],
       },
       {
         heading: "Corte y acabado: cómo elegir tus stickers personalizados",
         body: [
-          "Al pedir eliges el tipo de corte (troquelado o semitroquelado) y el acabado (mate, brillante u holográfico). Todos nuestros stickers llevan laminado BOPP de alta calidad. Los dos cortes y los acabados mate y brillante cuestan lo mismo; el holográfico suma $0.50 por pieza.",
-          "El troquelado corta el material y el respaldo siguiendo la silueta del diseño: cada sticker queda individual, ideal para sellar una bolsita o pegarlo en una copa. El semitroquelado corta solo el material y deja el respaldo, útil si los vas a entregar en hoja o los vas a pegar uno por uno. Hay más detalle en [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
-          "El vinil es premium y resiste el agua, el sol y los rayones. Las etiquetas con tu logo también son resistentes al agua. Si dudas entre vinil y papel, revisa las [diferencias entre vinil y papel](/blog/stickers-vinil-vs-papel-diferencias).",
+          "Al pedir eliges el tipo de corte (troquelado o semitroquelado) y el acabado (mate, brillante u holográfico). Todos nuestros stickers llevan laminado BOPP de alta calidad, sin costo extra y sin importar el acabado que escojas, así que no tienes que pedirlo por separado.",
+          "El troquelado corta el material y el respaldo siguiendo la silueta del diseño, así que cada sticker queda individual. El semitroquelado corta solo el material y deja el respaldo, útil si los vas a entregar en hoja o los vas a pegar uno por uno. Hay más detalle en [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+          "Si dudas entre vinil y papel, revisa las [diferencias entre vinil y papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
         heading: "Cómo funciona pedir stickers personalizados en línea",
         body: [
           "Mandas tu diseño y la cantidad por WhatsApp o desde la tienda en línea, te confirmamos el precio y te enviamos una prueba digital antes de imprimir. Puedes pedir ajustes de tamaño o color; cuando la apruebas, se produce y se envía a cualquier parte de México.",
-          "La prueba digital llega normalmente en un máximo de 24 horas después de tu pago e incluye hasta 2 rondas de ajustes. Para saber cuándo te llega tu pedido, revisa [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
+          "Para saber cuándo te llega, revisa [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
         ],
       },
       {
         heading: "Qué stickers pedir para una boda, baby shower, posada o regalo",
         body: [
           "Para un evento, lo importante es que el sticker tenga un uso claro: sellar una bolsita, cerrar una caja de regalo, acompañar un detalle de mesa o pegar uno en una copa. Con ese uso defines el tamaño y la cantidad, que cuadras al número de invitados desde 40 piezas en vinil.",
-          "Por ejemplo, un diseño con los nombres y la fecha para los recuerdos de una boda o un bautizo, o el personaje favorito del festejado en un cumpleaños. Para un regalo, una foto de tu mascota o de un ser querido convertida en sticker troquelado. Más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas), [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados) y [stickers para mascotas](/blog/stickers-personalizados-para-mascotas).",
-          "Algunas plataformas muestran otros usos de evento, como reservas (save the date), invitaciones, tarjetas de agradecimiento y name tags, siguiendo la temática o los colores elegidos. Cuéntanos tu idea y la fecha por WhatsApp y revisamos contigo el diseño y los tiempos.",
-          "Si organizas el evento de otra persona, como wedding planner o planner de eventos, mándanos por WhatsApp el diseño que aprobó tu clienta, la cantidad y la fecha. Si es un evento de tu empresa, como una [posada con detalles personalizados](/blog/detalles-posada-empresa-personalizados), suma tu logo y la cantidad según los asistentes. Trabajamos con prueba digital y trato directo, así cada evento queda con su propio diseño y sin sorpresas.",
+          "Por ejemplo, un diseño con los nombres y la fecha para los recuerdos de una boda o un bautizo, o el personaje favorito del festejado en un cumpleaños. Para un regalo, la foto de un ser querido convertida en sticker troquelado. Más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas), [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados) y [stickers para mascotas](/blog/stickers-personalizados-para-mascotas).",
+          "Para sumar otros detalles a tu celebración, revisa los [souvenirs de boda](/blog/souvenirs-de-boda-personalizados) y los [dulceros personalizados](/productos/dulceros-personalizados).",
+          "Algunas plataformas muestran otros usos de evento, como reservas (save the date), invitaciones, tarjetas de agradecimiento y name tags, siguiendo la temática o los colores elegidos.",
+          "Si organizas el evento de otra persona, como wedding planner o planner de eventos, mándanos por WhatsApp el diseño que aprobó tu clienta, la cantidad y la fecha. Trabajamos con prueba digital y trato directo, así cada evento queda con su propio diseño. Conoce más en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Si es un evento de tu empresa, como una [posada con detalles personalizados](/blog/detalles-posada-empresa-personalizados), suma tu logo y la cantidad según los asistentes.",
         ],
       },
       {
         heading: "Impresión de stickers troquelados: qué incluye tu pedido",
         body: [
-          "Un pedido de stickers troquelados incluye el vinil premium con laminado BOPP de alta calidad, el corte a la silueta de tu diseño, el acabado que elijas (mate, brillante u holográfico) y una prueba digital antes de imprimir, con hasta 2 rondas de ajustes. Todo eso ya está en el precio por pieza.",
-          `Lo único que suma al total es el acabado holográfico ($0.50 por pieza) y el envío, que es gratis desde $${FREE_SHIPPING_THRESHOLD} MXN. El corte, ya sea troquelado o semitroquelado, cuesta lo mismo.`,
+          "Un pedido de stickers troquelados incluye el vinil premium, el corte a la silueta de tu diseño y la prueba digital con hasta 2 rondas de ajustes, todo dentro del precio por pieza. Se suman aparte dos conceptos: el acabado holográfico, si lo eliges, y el envío cuando tu compra no llega al monto de envío gratis.",
+          "El holográfico suma $0.50 MXN por pieza. Los acabados mate y brillante cuestan lo mismo, y el corte, ya sea troquelado o semitroquelado, tampoco cambia el precio.",
         ],
       },
       {
         heading: "Cómo es el proceso de impresión de stickers troquelados, paso a paso",
         body: [
           `Son seis pasos: eliges producto, tamaño y cantidad; mandas tu diseño, personaje o foto; recibes la prueba digital, normalmente en un máximo de 24 horas después del pago; la apruebas o pides ajustes; se produce en ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles desde que la apruebas; y se envía a todo México en ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
-          "No se imprime nada sin tu aprobación. Si prefieres entender primero la diferencia entre los cortes, lee [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+          "No se imprime nada sin tu aprobación.",
         ],
       },
       {
@@ -4188,15 +4195,16 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuánto antes pedir tus stickers personalizados",
         body: [
-          "Pide con margen: el pedido se produce sobre pedido y el reloj empieza cuando apruebas la prueba digital, no cuando pagas. Cuéntanos la fecha de tu evento por WhatsApp y revisamos contigo los tiempos de producción y envío antes de que apruebes.",
-          "Un orden que funciona: primero decide el diseño y la cantidad, luego envía tu diseño, revisa la prueba digital con calma (incluye hasta 2 rondas de ajustes) y solo entonces apruébala.",
+          "Pide con margen: cada orden se produce sobre pedido y el reloj empieza cuando apruebas la prueba digital, no cuando pagas. Cuéntanos la fecha de tu evento por WhatsApp y revisamos contigo los tiempos de producción y envío antes de que apruebes.",
+          "Si estás preparando una fiesta, conoce las opciones de [stickers para eventos](/blog/impresion-de-stickers-para-eventos).",
         ],
       },
       {
         heading: "Dónde imprimir stickers personalizados en Guadalajara y el resto de México",
         body: [
           "Producimos en Guadalajara, Jalisco, y enviamos a todo México; si estás en la zona metropolitana puedes recoger en una de las 11 sucursales Casa Blanca. Todo el proceso es a distancia, así que pedir desde otra ciudad es igual de fácil.",
-          "El envío a domicilio cuesta $199 MXN y la recolección en sucursal Casa Blanca cuesta $20 MXN; ambos son gratis desde $750 MXN.",
+          `El envío a domicilio cuesta $199 MXN y la recolección en sucursal Casa Blanca cuesta $20 MXN; ambos son gratis desde $${FREE_SHIPPING_THRESHOLD} MXN.`,
+          "También puedes revisar las opciones de [etiquetas y stickers en Guadalajara](/blog/etiquetas-stickers-personalizados-cerca-de-mi-guadalajara).",
         ],
       },
     ],
@@ -4210,72 +4218,28 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Dónde mandar hacer stickers personalizados para un evento?",
-        a: "Tienes tres opciones: plataformas internacionales de impresión, marketplaces con catálogo y un estudio que diseña contigo. Para un evento con fecha, compara el mínimo de piezas, si hay prueba digital y si el tiempo de producción está publicado. En Yume se producen en Guadalajara, con prueba digital y envío a todo México.",
-      },
-      {
-        q: "¿Qué mínimo piden las plataformas internacionales?",
-        a: "En las páginas que revisamos, una pide mínimo de 50 piezas y otra de 25. En Yume el mínimo es de 40 piezas en vinil y de 50 en etiquetas con tu logo.",
-      },
-      {
-        q: "¿Sirve un marketplace para stickers de un evento?",
-        a: "Hay muchos vendedores con stickers para vasos, dulceros y etiquetas temáticas. En las tiendas que revisamos el modelo es de catálogo y plantillas, con poca personalización real y sin trato directo de diseño. Si quieres tu propio diseño, conviene un estudio con prueba digital.",
-      },
-      {
-        q: "¿Trabajan con wedding planners y planners de eventos?",
-        a: "Sí. Mándanos por WhatsApp el diseño que aprobó tu clienta, la cantidad y la fecha. Trabajamos con prueba digital y trato directo, así cada evento queda con su propio diseño.",
-      },
-      {
-        q: "¿Qué incluye el precio de los stickers troquelados?",
-        a: "Incluye el vinil premium con laminado BOPP, el corte a la silueta, el acabado mate o brillante y la prueba digital con hasta 2 rondas de ajustes. Solo el acabado holográfico y el envío suman al total.",
-      },
-      {
-        q: "¿Cuánto tarda la impresión de stickers troquelados?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, la producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles y el envío a todo México ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max}.`,
-      },
-      {
-        q: "¿Puedo ver ejemplos de stickers troquelados ya hechos?",
-        a: "Sí, en la galería de Yume hay trabajos reales: planillas de personajes, mascotas hechas con fotos de clientes, laptops, termos y logos en bolsas.",
-      },
-      {
-        q: "¿Cuántos stickers mínimo puedo pedir?",
-        a: "El mínimo es de 40 piezas en stickers de vinil y de 50 piezas en etiquetas con tu logo. Se venden por cantidad de piezas, no por planilla, y puedes escribir la cantidad exacta que necesitas.",
-      },
-      {
         q: "¿Cuánto cuestan 100 stickers personalizados?",
-        a: "Stickers de vinil desde $3.50 c/u y etiquetas con tu logo desde $3 c/u, según el tamaño (chico hasta 4 cm, mediano de 5 a 6 cm, grande de 7 a 8 cm). Por ejemplo, 100 stickers de vinil chicos son $350 y 100 medianos son $500.",
+        a: "Primeras 100 piezas: 100 stickers de vinil chicos son $350 MXN y 100 medianos son $500 MXN.",
       },
       {
-        q: "¿Qué debo enviar para pedir mis stickers?",
-        a: "Tu diseño, logo, foto o una referencia, el tamaño aproximado y la cantidad. No tiene que estar terminado: con una referencia o un boceto podemos empezar a cotizar y ajustar en la prueba digital.",
+        q: "¿Y si necesito un sticker de más de 8 cm o una medida específica?",
+        a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
-        q: "¿Qué diferencia hay entre troquelado y semitroquelado?",
-        a: "El troquelado corta el material y el respaldo siguiendo la silueta, y deja cada sticker individual. El semitroquelado corta solo el material y deja el respaldo. En Yume eliges uno u otro al pedir y el precio es el mismo.",
+        q: "¿Qué es el laminado BOPP?",
+        a: "Es una película de alta calidad muy reconocida en la industria de las etiquetas.",
       },
       {
-        q: "¿Veo cómo quedan antes de imprimir?",
-        a: "Sí. Te mandamos una prueba digital, normalmente en un máximo de 24 horas después de tu pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
+        q: "¿Puedo hacer stickers con la foto de mi mascota?",
+        a: "Sí, envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
       },
       {
-        q: "¿Los stickers resisten el agua y el sol?",
-        a: "Los stickers de vinil son de vinil premium resistente al agua, al sol y a rayones. Las etiquetas con tu logo son resistentes al agua.",
+        q: "¿Puedo pedir stickers de mis personajes favoritos?",
+        a: "Sí, mándanos la referencia del personaje o diseño que quieras y te preparamos una prueba digital.",
       },
       {
-        q: "¿Puedo elegir troquelado o semitroquelado y el acabado?",
-        a: "Sí, eliges el tipo de corte (troquelado o semitroquelado) y el acabado (mate, brillante u holográfico) al pedir. El holográfico suma $0.50 por pieza; los demás no.",
-      },
-      {
-        q: "¿Puedo hacer stickers con la foto de mi mascota o un personaje?",
-        a: "Sí. Envíanos la foto o la referencia y te preparamos una prueba digital antes de imprimir. También puedes pedirlos con personajes o diseños propios.",
-      },
-      {
-        q: "¿Puedo pedir stickers para una boda o un evento?",
-        a: "Sí. Puedes pedirlos con los nombres de los festejados, una fecha o un diseño de la ocasión, desde 40 piezas en vinil. Cuéntanos la fecha de tu evento por WhatsApp y revisamos contigo los tiempos.",
-      },
-      {
-        q: "¿Cuánto cuesta el envío y hay recolección en Guadalajara?",
-        a: "El envío a domicilio a todo México cuesta $199 MXN y es gratis desde $750 MXN. Si estás en Guadalajara o su zona metropolitana, puedes recoger en una de las 11 sucursales Casa Blanca por $20 MXN, también gratis desde $750 MXN.",
+        q: "¿Los stickers sirven para botellas, laptops o patinetas?",
+        a: "Los de vinil son premium y resisten el agua, el sol y los rayones: aguantan bien en botellas, laptops, patinetas o superficies que se mojan o se exponen al sol. Las etiquetas con tu logo son resistentes al agua.",
       },
     ],
   },
