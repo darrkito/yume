@@ -21,14 +21,13 @@ const dulceroUnit = tieredPrice(getProduct(DULCERO)!.tiers!, 10) / 10;
 export const dulceroPosts: BlogPost[] = [
   {
     slug: "dulceros-personalizados-guadalajara",
-    title: "Dulceros personalizados en Guadalajara: precios y medidas",
-    metaTitle: "Dulceros personalizados en Guadalajara: precio y medidas",
-    description: `Dulceros personalizados en Guadalajara: primeras 100 piezas a $${dulceroUnit} c/u, mínimo 10. Medidas, material, tiempos y cómo pedirlos. Envío a todo México.`,
+    title: "Dulceros personalizados: precio y presupuesto por invitado",
+    description: `Presupuesto por invitado en dulceros personalizados: primeras 100 piezas a $${dulceroUnit} c/u, más relleno y envío. Ejemplos para 50 y 100 invitados.`,
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-01",
     intro:
-      "Un dulcero personalizado es la cajita que se lleva cada invitado al terminar la fiesta: con el nombre del festejado y la temática del evento, deja de ser una bolsa genérica y se vuelve parte de la decoración. En Yume los hacemos tipo lunch box, con asa, desde Guadalajara y con envío a todo México. Esta guía reúne lo que necesitas saber antes de pedirlos para un cumpleaños, un baby shower, una boda o un evento de tu empresa: precio, medidas, material, tiempos y cómo funciona el diseño.",
+      "Un dulcero personalizado es la cajita que se lleva cada invitado al terminar la fiesta: con el nombre del festejado y la temática del evento, deja de ser una bolsa genérica y se vuelve parte de la decoración. En Yume los hacemos tipo lunch box, con asa, desde Guadalajara y con envío a todo México. Esta guía reúne lo que necesitas saber antes de pedirlos para un cumpleaños, un baby shower, una boda o un evento de tu empresa: precio del dulcero, presupuesto por invitado con el relleno, medidas, material, tiempos y cómo funciona el diseño.",
     sections: [
       {
         heading: "Cuánto cuestan los dulceros personalizados en Guadalajara",
@@ -36,6 +35,49 @@ export const dulceroPosts: BlogPost[] = [
           `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas. Puedes pedir la cantidad exacta de invitados, sin paquetes cerrados. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
           `Por ejemplo, 10 dulceros son $${dulceroTotal(10)}, 12 son $${dulceroTotal(12)}, 20 son $${dulceroTotal(20)} y 30 son $${dulceroTotal(30)}. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
           "Es un precio por pieza de trabajo a medida: cada dulcero lleva el nombre y la temática de tu evento, no es un lote genérico de producción en serie.",
+        ],
+      },
+      {
+        heading: "Qué suma el presupuesto por invitado de tus dulceros",
+        body: [
+          `El presupuesto de dulces para dulceros suma tres partes: el dulcero, el relleno y el envío. Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con nombre y temática incluidos. El relleno lo eliges tú, así que su costo cambia según la marca y lo que prefieras. Por eso la cuenta final se hace por invitado.`,
+          "El dulcero llega armado y vacío, por eso el relleno es un gasto aparte que tú decides. Esta tabla separa quién define cada parte de la cuenta:",
+        ],
+        table: {
+          headers: ["Parte del presupuesto", "Quién la define", "Cómo se cobra"],
+          rows: [
+            ["Dulcero personalizado", "Yume", `Primeras 100 piezas: $${dulceroUnit} c/u, con nombre y temática`],
+            ["Relleno", "Tú", "Depende de los dulces que elijas"],
+            ["Envío nacional", "Yume", `Gratis desde $${FREE_SHIPPING_THRESHOLD} de compra`],
+          ],
+        },
+      },
+      {
+        heading: "Presupuesto por invitado: ejemplos para 50 y 100 personas",
+        body: [
+          `La fórmula es simple: dulcero personalizado más relleno es igual al costo por invitado. Con el dulcero a $${dulceroUnit} en las primeras 100 piezas, solo falta decidir cuánto gastarás en el relleno de cada uno. Multiplica por tus invitados y revisa si tu pedido alcanza el envío gratis.`,
+          `Como referencia, solo los dulceros cuestan $${dulceroTotal(50)} para 50 invitados y $${dulceroTotal(100)} para 100, sin envío. El relleno se suma aparte, según los dulces que elijas.`,
+        ],
+        table: {
+          headers: ["Invitados", "Costo de los dulceros, sin relleno ni envío"],
+          rows: [
+            ["50", `$${dulceroTotal(50)}`],
+            ["100", `$${dulceroTotal(100)}`],
+          ],
+        },
+      },
+      {
+        heading: "Dulcero personalizado o mesa de dulces: dos presupuestos distintos",
+        body: [
+          `Una mesa de dulces y un dulcero personalizado son opciones distintas. Cronoshare da un rango nacional de $30 a $80 MXN por persona para una mesa de dulces completa, con cifras indicativas de enero de 2026 que pueden no reflejar el mercado actual. No es el precio de un dulcero, por lo que no conviene tomarlo como equivalente.`,
+          `El dulcero cuesta $${dulceroUnit} por pieza en las primeras 100 piezas, sin contar el relleno. Si estás decidiendo para una boda, revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) y el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).`,
+        ],
+      },
+      {
+        heading: "Qué mueve el costo del relleno de cada dulcero",
+        body: [
+          "Según Cronoshare, el costo de una mesa de dulces cambia con el número de invitados, el tipo de dulces, la decoración y si está personalizada con el tema del evento. En un dulcero, el relleno lo eliges tú, así que el tipo de dulce y cuántas piezas lleva cada caja definen tu total.",
+          "No damos un precio por pieza de dulce porque varía según el proveedor y la marca. Ten presente que el relleno debe caber en un dulcero de 15.7 × 11.7 × 9.9 cm. Para decidir qué llevará, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y [qué dulces le puedo poner a un dulcero](/blog/que-dulces-le-puedo-poner-a-un-dulcero).",
         ],
       },
       {
@@ -107,8 +149,16 @@ export const dulceroPosts: BlogPost[] = [
       },
     ],
     relatedProductSlugs: [DULCERO],
-    relatedBlogSlugs: ["ideas-de-dulceros-para-fiesta-infantil", "que-poner-en-un-dulcero", "dulceros-para-eventos-empresariales", "dulceros-dia-de-muertos-noviembre", "dulceros-navidenos-personalizados", "cuantos-dulceros-pedir-para-una-boda", "dulceros-para-bautizo-y-primera-comunion", "dulceros-para-xv-anos-elegantes", "mesa-de-dulces-para-boda"],
+    relatedBlogSlugs: ["ideas-de-dulceros-para-fiesta-infantil", "que-poner-en-un-dulcero", "que-dulces-le-puedo-poner-a-un-dulcero", "presupuesto-recuerdos-de-boda-por-invitado", "dulceros-para-eventos-empresariales", "dulceros-dia-de-muertos-noviembre", "dulceros-navidenos-personalizados", "cuantos-dulceros-pedir-para-una-boda", "dulceros-para-bautizo-y-primera-comunion", "dulceros-para-xv-anos-elegantes", "mesa-de-dulces-para-boda"],
     faq: [
+      {
+        q: "¿Cuánto cuestan los dulces para llenar un dulcero?",
+        a: "El dulcero llega vacío y el relleno lo eliges tú, así que su costo depende de los dulces que compres. Súmalo al precio del dulcero para obtener el costo por invitado.",
+      },
+      {
+        q: "¿Cómo calculo el presupuesto por invitado?",
+        a: `Suma el precio del dulcero y el de tu relleno, y multiplica por tus invitados. Con el dulcero a $${dulceroUnit} en las primeras 100 piezas, 50 dulceros son $${dulceroTotal(50)} antes del relleno y 100 son $${dulceroTotal(100)}. Para más de 100 piezas, cotiza por WhatsApp.`,
+      },
       {
         q: "¿Cuánto cuesta un dulcero personalizado?",
         a: `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
@@ -149,6 +199,9 @@ export const dulceroPosts: BlogPost[] = [
         q: "¿Envían fuera de Guadalajara?",
         a: "Sí, enviamos a todo México por paquetería.",
       },
+    ],
+    sources: [
+      { label: "Cronoshare: cuánto cuesta una mesa de dulces", url: "https://www.cronoshare.com.mx/cuanto-cuesta/mesa-dulces" },
     ],
   },
   {
