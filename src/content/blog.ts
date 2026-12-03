@@ -5343,99 +5343,109 @@ export const blogPosts: BlogPost[] = [
   ...dulceroPosts,
   {
     slug: "detalles-posada-empresa-personalizados",
-    title: "Dulceros para posada de empresa personalizados",
-    metaTitle: "Dulceros para posada de empresa personalizados",
+    title: "Detalles para posada de empresa personalizados",
+    metaTitle: "Detalles para posada de empresa personalizados",
     description:
-      "Dulceros para posada de empresa personalizados: cuántos pedir, cómo poner tu logo, cuándo pedirlos y qué consultar con tu contador.",
+      "Detalles para posada de empresa personalizados: dulceros con logo, stickers, cuántos pedir, cuándo hacerlo y qué consultar con tu contador.",
     category: "Guías",
     publishedAt: "2026-11-04",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "Las posadas de empresa se acercan y con ellas la pregunta de qué entregar a tu equipo y a tus clientes. Los dulceros para posada de empresa personalizados, con el nombre de cada persona o tu logo, son una opción sencilla y se sienten pensados. Aquí tienes cuántos pedir, cómo se aplica el logo, ideas por tipo de invitado, una referencia de presupuesto por persona, un calendario para contar hacia atrás y lo que conviene consultar con tu contador.",
+      "Los detalles para posada de empresa personalizados, con el nombre de cada persona o tu logo, ayudan a que la celebración se sienta pensada para tu equipo y tus clientes. Aquí tienes opciones de dulceros y stickers, cuántos pedir, una referencia de presupuesto por persona, cómo contar hacia atrás desde la fecha y qué consultar con tu contador.",
     sections: [
       {
-        heading: "Regalos corporativos de Navidad personalizados: ideas elegantes y originales",
+        heading: "Detalles para posada de empresa personalizados: ideas para equipo y clientes",
         body: [
-          "Para una posada de empresa conviene elegir el detalle según quién lo recibe: el equipo, los clientes o ambos. Un dulcero con nombre y logo, o stickers con el diseño de la posada, son una opción sencilla. Lo importante es que el diseño se sienta hecho para ese evento y no un regalo genérico.",
-          "Muchas guías de regalos de fin de año se enfocan en despensas, kits, termos o tarjetas de regalo. Un detalle de evento va por otro lado: lleva el nombre de la persona o el diseño de tu posada, y por eso se siente parte de la celebración y no un obsequio genérico.",
-          "Nuestro [dulcero personalizado](/productos/dulceros-personalizados) es tipo lunch box, con asa, llega armado y vacío, y su personalización incluye nombre, temática y logo de tu marca. Si buscas ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero); para la temporada, mira los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
-          "Si prefieres algo que no sea comestible, los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) llevan el diseño que tú nos mandes, como el nombre de la posada o la ilustración del evento. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas.",
+          "Los detalles para una posada de empresa personalizados se eligen según quién los recibe: tu equipo, tus clientes o ambos. Un dulcero con nombre y logo, o stickers con el diseño de la posada, son opciones sencillas que se sienten hechas para esa celebración y no como un obsequio genérico.",
+          "Muchas guías de regalos de fin de año se enfocan en despensas, kits, termos o tarjetas de regalo. Un detalle de evento va por otro lado: lleva el nombre de la persona o el diseño de tu posada.",
+          "Nuestro [dulcero personalizado](/productos/dulceros-personalizados) es tipo lunch box, con asa. Para la temporada, mira los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados) y, para el relleno, [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
         ],
       },
       {
-        heading: "Dulceros para posada de empresa personalizados: cuántos pedir",
+        heading: "Dulceros para posada de empresa: cuántos pedir",
         body: [
-          "Para saber cuántos dulceros pedir, empieza por las personas confirmadas, separa equipo y clientes, y suma un margen para invitados de última hora, personal que se incorpore y reposición. Es una regla práctica de Yume, no un estándar. El pedido mínimo es de 10 piezas, así que puedes ajustar la cantidad a tu lista.",
-          "Cuenta cada grupo por separado: el equipo recibe un dulcero con su nombre o con el nombre del equipo, y los clientes uno con tu logo y el nombre de la posada. Si tu equipo está en varias ubicaciones, define la lista por ubicación antes de cotizar, porque enviamos a todo México.",
+          "Para saber cuántos dulceros pedir, parte de las personas confirmadas, separa equipo y clientes y suma un margen para invitados de última hora, personal que se incorpore y reposición. Es una regla práctica de Yume, no un estándar de la industria. El pedido mínimo es de 10 piezas.",
+          "Cuenta cada grupo por separado: el equipo recibe un dulcero con su nombre o con el nombre del equipo, y los clientes uno con tu logo y el nombre de la posada.",
         ],
       },
       {
         heading: "Cómo poner el logo de tu empresa en un dulcero",
         body: [
-          "Nuestro dulcero incluye en su personalización nombre, temática y el logo de tu marca. Envíanos tu logo por WhatsApp junto con el nombre de la posada; antes de producir te mandamos una prueba digital y nada se produce hasta que la apruebas.",
-          "Si quieres que el dulcero combine con la decoración o la invitación de tu posada, mándanos una foto y adaptamos el diseño a esos colores. Para el equipo puedes usar el nombre de cada persona y, para clientes, tu logo con el nombre de la posada. Revisa las opciones en la página del [dulcero personalizado](/productos/dulceros-personalizados).",
+          "Para poner tu logo en un dulcero, envíanoslo por WhatsApp junto con el nombre de la posada. La personalización incluye nombre, temática y el logo de tu marca. Antes de producir te mandamos una prueba digital, y nada se produce hasta que tú la apruebas.",
+          "Si quieres que combine con la decoración o la invitación de tu posada, mándanos una foto y adaptamos el diseño a esos colores.",
         ],
       },
       {
-        heading: "Un pedido para un evento concreto, no un pedido industrial",
+        heading: "Stickers para la posada de empresa: tamaños, corte y acabado",
         body: [
-          "Tu pedido es para un evento concreto: una posada con su fecha, su lista de invitados y su diseño. El dulcero llega armado y vacío, y tú decides qué lleva dentro. Puedes pedir la cantidad que necesitas para esa celebración, desde 10 piezas.",
-          "Para ideas de relleno revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Si tu lista combina equipo y clientes, escríbenos por WhatsApp con el número de invitados de cada grupo y la fecha de la posada.",
+          "Puedes llevar el diseño de tu posada en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), con mínimo de 40 piezas, o tu marca en [stickers con tu logo](/productos/stickers-logo-personalizado), desde 50 piezas. En los de vinil eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico.",
+          "Los stickers de vinil llevan laminado BOPP y son resistentes al agua, al sol y a rayones. El acabado holográfico tiene un costo extra por pieza. Si necesitas una medida más grande que las de la tabla, la cotizamos por WhatsApp.",
+          "Para elegir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
+        table: {
+          headers: ["Tamaño", "Medida"],
+          rows: [
+            ["Chico", "Hasta 4 cm"],
+            ["Mediano", "De 5 a 6 cm"],
+            ["Grande", "De 7 a 8 cm"],
+          ],
+        },
       },
       {
         heading: "Cuánto presupuestar por persona: equipo y clientes",
         body: [
-          "Como referencia, una guía del sector sugiere por persona: de $300 a $700 MXN para equipo operativo o masivo, de $700 a $1,500 para mandos medios y más de $1,500 para ejecutivos o clientes clave. Es una guía comercial, no una norma, y sirve para dividir tu lista.",
-          "Con esa referencia, la lista se ordena fácil. Para todo el equipo, piensa en un detalle uniforme con el nombre de cada persona o del equipo, como un dulcero personalizado. Para clientes clave, conviene una pieza con más diseño y tu logo.",
-          "El precio de nuestras piezas depende del producto y de la cantidad, y aparece en cada página: revisa el [dulcero personalizado](/productos/dulceros-personalizados) o los [stickers con tu logo](/productos/stickers-logo-personalizado) para ver el precio vigente. Si tu lista combina equipo y clientes, escríbenos por WhatsApp y te ayudamos a cotizar ambos grupos.",
+          "Como referencia, una guía del sector sugiere por persona de $300 a $700 MXN para equipo operativo o masivo, de $700 a $1,500 para mandos medios y más de $1,500 para ejecutivos o clientes clave. Es una guía comercial, no una norma ni un precio de Yume.",
+          "Con esa referencia puedes dividir tu lista: un detalle uniforme para todo el equipo y una pieza con más diseño y tu logo para clientes clave. El precio de nuestras piezas depende del producto y de la cantidad, y aparece en la página de cada uno.",
         ],
       },
       {
         heading: "Detalles para tu equipo: un extra que no sustituye el aguinaldo",
         body: [
-          "El detalle de posada para tu equipo es un extra y no reemplaza el aguinaldo. La Ley Federal del Trabajo, en su artículo 87, fija el aguinaldo en al menos 15 días de salario, pagado antes del 20 de diciembre. Piensa el detalle como un extra con nombre o diseño del equipo.",
-          "Para una posada en la oficina, un dulcero con el nombre de cada persona, o con el nombre del equipo y tu logo, es un detalle sencillo. Si tu equipo trabaja en varias ubicaciones, enviamos a todo México, así que conviene definir la lista de personas antes de cotizar.",
+          "El detalle de posada para tu equipo es un extra y no reemplaza el aguinaldo. El artículo 87 de la Ley Federal del Trabajo fija el aguinaldo en al menos 15 días de salario, pagado antes del 20 de diciembre. Piensa tu dulcero o tus stickers como un gesto adicional.",
           "Antes de entregar cualquier regalo a tu equipo, consulta con tu contador cómo se clasifica: como prestación, ingreso en especie u otro concepto. La forma de entrega y el nombre comercial no lo determinan.",
         ],
       },
       {
         heading: "La posada no es obligatoria: qué considerar si el costo se reparte",
         body: [
-          "La posada laboral no es obligatoria. Según una nota de El Imparcial, la empresa no puede imponer la asistencia ni la cooperación económica, ni descontar dinero, afectar la evaluación o condicionar prestaciones por no participar. Es una nota periodística, no el texto de la ley, así que ante dudas consulta a un especialista.",
-          "Si tu empresa paga los dulceros, no hay cooperación forzada del personal y el dulcero funciona como un detalle que da la empresa. Si piensas repartir el costo, la nota recuerda que la cooperación no se puede imponer.",
+          "La posada laboral no es obligatoria. Según una nota de El Imparcial, la empresa no puede imponer la asistencia ni la cooperación económica, ni descontar dinero, afectar la evaluación o condicionar prestaciones por no participar. Es una nota periodística, no el texto de la ley.",
+          "Si tienes dudas sobre tu caso, consulta a un especialista antes de pedir aportaciones al personal.",
         ],
       },
       {
         heading: "Detalles para clientes: qué considerar antes de regalar",
         body: [
-          "Para clientes, elige un detalle ligado a tu marca y al evento, no un regalo individual. Según referencias del sector, los obsequios a clientes en general no son deducibles, salvo los ligados a la venta de productos o con fin publicitario. Consulta a tu contador antes de decidir.",
-          "Un dulcero con tu logo y el nombre de la posada, o [stickers con tu logo](/productos/stickers-logo-personalizado), son detalles de marca que tus clientes se llevan del evento. Esto no promete que sean deducibles: los regalos individuales suelen tener restricciones fiscales, y tu contador valida cada caso.",
-          "Una referencia del sector también recomienda llevar un control de entrega con firma o sello de quien recibe. Pregunta a tu contador si te conviene en tu caso.",
-        ],
-      },
-      {
-        heading: "Otros eventos de empresa: aniversario y eventos con clientes",
-        body: [
-          "Una posada no es el único evento de empresa que pide detalles personalizados. Si celebras un aniversario o recibes a clientes, el mismo dulcero con logo funciona, y cada ocasión tiene su propia guía. Elige la que se parezca a tu evento y escríbenos por WhatsApp con la fecha y el número de invitados.",
-          "Para un aniversario, revisa el [aniversario de tu empresa](/blog/aniversario-empresa-detalles-personalizados). Para recibir invitados, mira los [eventos con clientes](/blog/detalles-evento-con-clientes-personalizados). Si organizas algo más grande, consulta los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales).",
+          "Para clientes, elige un detalle ligado a tu marca y al evento. Según referencias del sector, los obsequios a clientes en general no son deducibles, salvo los ligados a la venta de productos o con fin publicitario. Llevar tu logo no promete que lo sean: tu contador valida cada caso.",
+          "Un dulcero con tu logo y el nombre de la posada es un recuerdo de marca que tus clientes se llevan del evento.",
         ],
       },
       {
         heading: "Calendario inverso: cuándo pedir los detalles de tu posada",
         body: [
-          "Para que tus detalles lleguen a tiempo, cuenta hacia atrás desde la fecha de tu posada: primero la entrega, luego la producción, después la aprobación de la prueba digital y al inicio el diseño. Así ves cuándo debes escribirnos, sin depender de que los tiempos se junten en diciembre.",
-          "Una guía del sector recomienda planear los regalos varias semanas antes de la entrega, sobre todo si hay personalización, volumen o envíos a varias ubicaciones. Por eso conviene escribirnos cuando ya tengas la fecha y una lista aproximada de invitados, y no la semana de la posada.",
-          "La producción empieza cuando apruebas la prueba digital, así que esa aprobación es la fecha que más cuenta. La fecha estimada de entrega aparece en la página del producto y en el carrito.",
-          "Enviamos a todo México y, si estás en la zona metropolitana de Guadalajara, puedes recoger en una sucursal. Si quieres ver opciones desde Jalisco, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Escríbenos por WhatsApp con la fecha de tu posada y contamos hacia atrás contigo.",
+          "Para saber cuándo pedir, cuenta hacia atrás desde la fecha de tu posada: entrega, producción, aprobación de la prueba digital y diseño. La producción empieza cuando apruebas la prueba, así que esa aprobación es la fecha que más cuenta. Escríbenos en cuanto tengas fecha y lista aproximada.",
+          "Una guía del sector recomienda planear los regalos varias semanas antes de la entrega, sobre todo si hay personalización, volumen o envíos a varias ubicaciones. La fecha estimada de entrega aparece en la página del producto y en el carrito.",
+          "Enviamos a todo México y, si estás en la zona metropolitana de Guadalajara, puedes recoger en una sucursal. Para ver opciones desde Jalisco, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+        ],
+      },
+      {
+        heading: "Cómo pedir por WhatsApp: anticipo y cambios",
+        body: [
+          "Si pides por WhatsApp, cuéntanos cuántos invitados son, separando equipo y clientes, y la fecha de la posada. En esos pedidos la producción empieza con un anticipo del 50%, mientras que la compra en línea cobra el total. Así sabes cómo se paga antes de decidir.",
+          "Si una pieza tiene un defecto de fábrica, hacemos cambio, sin reembolso. Avísanos dentro de las 48 horas siguientes a la entrega, con fotos o video, y envía el artículo de regreso. Ese envío corre por tu cuenta.",
         ],
       },
       {
         heading: "Factura y contador: qué consultar antes de cotizar",
         body: [
-          "Antes de cotizar, consulta con tu contador si necesitas factura, porque un CFDI válido por sí solo no garantiza la deducción. También hay que acreditar la operación, que el gasto sea estrictamente indispensable y que el pago sea por un medio autorizado. Tu contador es quien decide qué aplica en tu caso.",
+          "Antes de cotizar, consulta con tu contador si necesitas factura, porque un CFDI válido por sí solo no garantiza la deducción. También hay que acreditar la operación, que el gasto sea estrictamente indispensable y que el pago sea por un medio autorizado. Tu contador decide qué aplica.",
           "Como referencia, una guía del sector menciona estos puntos de comprobación: pagos de más de $2,000 MXN por transferencia, cheque nominativo o tarjeta, CFDI, registro contable y una lista de beneficiarios como buena práctica. Es la guía de un proveedor, no asesoría fiscal.",
-          "Cuéntanos por WhatsApp cuántos invitados son, separando equipo y clientes, y la fecha de la posada, y te cotizamos tus detalles.",
+        ],
+      },
+      {
+        heading: "Otros eventos de empresa: aniversario y eventos con clientes",
+        body: [
+          "Los detalles personalizados también acompañan otros momentos de tu empresa, como un aniversario o una reunión con clientes. Cada ocasión tiene su propia guía, así que puedes elegir la que se parezca a tu evento y escribirnos por WhatsApp con la fecha y el número de invitados.",
+          "Revisa las ideas para el [aniversario de tu empresa](/blog/aniversario-empresa-detalles-personalizados), los [eventos con clientes](/blog/detalles-evento-con-clientes-personalizados), los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales), los [detalles de fin de año](/blog/detalles-fin-de-ano-clientes-colaboradores-personalizados) y el [intercambio navideño](/blog/detalles-personalizados-intercambio-navideno).",
         ],
       },
     ],
@@ -5443,48 +5453,24 @@ export const blogPosts: BlogPost[] = [
     relatedBlogSlugs: ["dulceros-navidenos-personalizados", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "dulceros-para-eventos-empresariales", "aniversario-empresa-detalles-personalizados", "detalles-evento-con-clientes-personalizados", "detalles-fin-de-ano-clientes-colaboradores-personalizados", "detalles-personalizados-intercambio-navideno"],
     faq: [
       {
-        q: "¿Cuántos dulceros debo pedir para una posada de empresa?",
-        a: "Cuenta las personas confirmadas, separa equipo y clientes y suma un margen para imprevistos. Es una regla práctica de Yume, no un estándar de la industria. El pedido mínimo es de 10 piezas.",
-      },
-      {
-        q: "¿Puedo poner el logo de mi empresa en el dulcero?",
-        a: "Sí. Envíanos tu logo por WhatsApp junto con el nombre de la posada y te mandamos una prueba digital antes de producir. Nada se produce hasta que la apruebas.",
-      },
-      {
-        q: "¿Es obligatorio participar o cooperar en la posada de la empresa?",
-        a: "Según una nota de El Imparcial, la empresa no puede imponer la asistencia ni la cooperación económica, ni descontar dinero o afectar la evaluación por no participar. Es una nota periodística, no el texto de la ley.",
-      },
-      {
-        q: "¿El detalle de posada sustituye el aguinaldo?",
-        a: "No. El artículo 87 de la Ley Federal del Trabajo fija el aguinaldo en al menos 15 días de salario, pagado antes del 20 de diciembre, y el patrón no puede alegar dificultades económicas para no pagarlo ni reducirlo. El detalle de posada es un extra.",
-      },
-      {
-        q: "¿Los detalles de una posada de empresa son deducibles?",
-        a: "No hay una deducción general y automática para posadas ni cenas navideñas. Depende de la finalidad, los beneficiarios y la documentación. Referencias del sector indican que los obsequios a clientes en general no son deducibles. Consulta a tu contador.",
-      },
-      {
-        q: "¿Cuánto presupuestar por persona en una posada de empresa?",
-        a: "Como referencia general: de $300 a $700 MXN para equipo operativo o masivo, de $700 a $1,500 para mandos medios y más de $1,500 para ejecutivos o clientes clave. Es una guía comercial de un proveedor, no una norma.",
-      },
-      {
-        q: "¿Cuándo debo pedir los detalles de mi posada?",
-        a: "Una guía del sector recomienda planear varias semanas antes, sobre todo con personalización, volumen o varias ubicaciones. Cuenta hacia atrás desde la fecha de la posada: entrega, producción, aprobación de la prueba digital y diseño. La fecha estimada aparece en la página del producto y en el carrito.",
-      },
-      {
         q: "¿Los dulceros incluyen dulces?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
       },
       {
-        q: "¿Qué incluye la personalización de un dulcero?",
-        a: "El nombre (de la persona, del equipo o de tu empresa) y la temática que elijas, incluido el logo de tu marca. Te mandamos una prueba digital antes de producir.",
+        q: "¿La posada o la cena navideña de la empresa es deducible?",
+        a: "No hay una deducción general y automática para posadas ni cenas navideñas. Depende de la finalidad, los beneficiarios y la documentación.",
       },
       {
-        q: "¿Qué comprobantes conviene guardar de los detalles de la posada?",
-        a: "Como referencia general: CFDI, registro contable, pago por medio autorizado (transferencia, cheque nominativo o tarjeta en pagos de más de $2,000 MXN) y una lista de beneficiarios como buena práctica. Tu contador confirma qué aplica en tu caso.",
+        q: "¿Hacen números de mesa para la cena de la posada?",
+        a: "Sí, hacemos números de mesa. Escríbenos por WhatsApp para cotizarlos junto con tus detalles.",
       },
       {
-        q: "¿Envían los detalles a todo México?",
-        a: "Sí, enviamos a todo México. Si estás en la zona metropolitana de Guadalajara, puedes recoger en una sucursal.",
+        q: "¿Los stickers se venden por planilla o por pieza?",
+        a: "Los stickers de vinil se venden por cantidad de piezas, no por planilla. Puedes elegir la cantidad o escribirla.",
+      },
+      {
+        q: "¿Qué diferencia hay entre los stickers de vinil y los stickers con logo?",
+        a: "Es el mismo tipo de vinil. Los stickers con tu logo están pensados para la marca de tu negocio, y los de vinil personalizados para cualquier diseño, personaje o foto, como la ilustración de tu posada.",
       },
     ],
     sources: [

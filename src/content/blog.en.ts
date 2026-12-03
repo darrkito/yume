@@ -4890,152 +4890,138 @@ export const blogPostsEn: BlogPost[] = [
   },
   {
     slug: "personalized-company-posada-favors",
-    title: "Personalized candy boxes for company posadas",
-    metaTitle: "Personalized candy boxes for company posadas",
+    title: "Personalized company posada favors with your logo",
+    metaTitle: "Personalized company posada favors with your logo",
     description:
-      "Personalized candy boxes for company posadas: how many to order, how to add your logo, when to order and what to check with your accountant.",
+      "Personalized company posada favors: candy boxes with your logo, stickers, how many to order, when to order and what to ask your accountant.",
     category: "Guías",
     publishedAt: "2026-11-04",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "Company posadas are coming, and with them the question of what to give your team and your clients. Personalized candy boxes for company posadas, with each person's name or your logo, are a simple option and feel thought out. Here is how many to order, how the logo is applied, ideas by type of guest, a budget reference per person, a calendar to count back from the date and what to check with your accountant.",
+      "Personalized company posada favors, with each person's name or your logo, help the celebration feel planned for your team and your clients. Here you have candy box and sticker options, how many to order, a budget reference per person, how to count back from the date and what to check with your accountant.",
     sections: [
       {
-        heading: "Personalized corporate Christmas gifts: elegant and original ideas",
+        heading: "Personalized company posada favors: ideas for team and clients",
         body: [
-          "For a company posada, choose the favor by who receives it: your team, your clients or both. A personalized candy box with a name and logo, or stickers with the posada design, are a simple option. What matters is that the design feels made for that event, not a generic gift.",
-          "Many year-end gift guides focus on grocery baskets, kits, tumblers or gift cards. An event favor goes another way: it carries the person's name or your posada design, so it feels like part of the celebration and not a generic present.",
-          "Our [personalized candy box](/en/products/personalized-party-favor-boxes) is a lunch box style with a handle, arrives assembled and empty, and its personalization includes a name, a theme and your brand logo. For filling ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box); for the season, see [personalized Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes).",
-          "If you prefer something that is not edible, [personalized vinyl stickers](/en/products/waterproof-vinyl-stickers) carry the design you send us, such as the posada name or the event illustration. Before production we send you a digital proof, and nothing is produced until you approve it.",
+          "Personalized company posada favors are chosen by who receives them: your team, your clients or both. A candy box with a name and logo, or stickers with the posada design, are simple options that feel made for that celebration rather than like a generic present.",
+          "Many year-end gift guides focus on grocery baskets, kits, tumblers or gift cards. An event favor goes another way: it carries the person's name or your posada design.",
+          "Our [personalized candy box](/en/products/personalized-party-favor-boxes) is a lunch box style with a handle. For the season, see [personalized Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes) and, for fillings, [what to put inside](/en/blog/what-to-put-in-a-party-favor-box).",
         ],
       },
       {
-        heading: "Personalized candy boxes for company posadas: how many to order",
+        heading: "Candy boxes for company posadas: how many to order",
         body: [
-          "To know how many candy boxes to order, start with the confirmed people, split team and clients, and add a margin for last-minute guests, new hires and replacements. It is a practical Yume rule, not a standard. The minimum order is 10 pieces, so you can fit the quantity to your list.",
-          "Count each group separately: the team gets a candy box with their name or the team name, and clients get one with your logo and the posada name. If your team works in several locations, define the list by location before quoting, because we ship across Mexico.",
+          "To know how many candy boxes to order, start with the confirmed people, split team and clients, and add a margin for last-minute guests, new hires and replacements. It is a practical Yume rule, not an industry standard. The minimum order is 10 pieces.",
+          "Count each group separately: the team gets a candy box with their name or the team name, and clients get one with your logo and the posada name.",
         ],
       },
       {
         heading: "How to put your company logo on a candy box",
         body: [
-          "Our candy box personalization includes a name, a theme and your brand logo. Just send us your logo on WhatsApp along with the posada name; before production we send you a digital proof, and nothing is produced until you approve it.",
-          "If you want the candy box to match the decoration or invitation of your posada, send us a photo and we adapt the design to those colors. For the team you can use each person's name and, for clients, your logo with the posada name. See the options on the [personalized candy box](/en/products/personalized-party-favor-boxes) page.",
+          "To put your logo on a candy box, send it to us on WhatsApp along with the posada name. Personalization includes a name, a theme and your brand logo. Before production we send you a digital proof, and nothing is produced until you approve it.",
+          "If you want it to match the decoration or invitation of your posada, send us a photo and we adapt the design to those colors.",
         ],
       },
       {
-        heading: "An order for a specific event, not an industrial order",
+        heading: "Stickers for a company posada: sizes, cut and finish",
         body: [
-          "Your order is for a specific event: a posada with its date, its guest list and its design. The candy box arrives assembled and empty, and you decide what goes inside. You can order the quantity you need for that celebration, starting at 10 pieces.",
-          "For filling ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box). If your list mixes team and clients, message us on WhatsApp with the number of guests in each group and the posada date.",
+          "You can carry your posada design on [personalized vinyl stickers](/en/products/waterproof-vinyl-stickers), with a minimum of 40 pieces, or your brand on [stickers with your logo](/en/products/custom-logo-stickers), starting at 50 pieces. On the vinyl ones you choose die cut or kiss cut and a matte, glossy or holographic finish.",
+          "Vinyl stickers have BOPP lamination and resist water, sun and scratches. The holographic finish has an extra cost per piece. If you need a size larger than those in the table, we quote it on WhatsApp.",
+          "To choose the cut, see the differences between [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
+        table: {
+          headers: ["Size", "Measurement"],
+          rows: [
+            ["Small", "Up to 4 cm"],
+            ["Medium", "5 to 6 cm"],
+            ["Large", "7 to 8 cm"],
+          ],
+        },
       },
       {
-        heading: "Budget per person: team and client company posada favors",
+        heading: "Budget per person: team and clients",
         body: [
-          "As a reference, an industry guide suggests per person: $300 to $700 MXN for operational or large-group staff, $700 to $1,500 for middle managers and over $1,500 for executives or key clients. It is a commercial guide, not a rule, and it helps you split your list.",
-          "With that reference, the list sorts itself out. For the whole team, think of a uniform favor with each person's name or the team name, such as a personalized candy box. For key clients, a piece with more design and your logo fits there.",
-          "The price of our pieces depends on the product and the quantity, and it appears on each page: see the [personalized candy box](/en/products/personalized-party-favor-boxes) or [stickers with your logo](/en/products/custom-logo-stickers) for the current price. If your list mixes team and clients, message us on WhatsApp and we help you quote both groups.",
+          "As a reference, an industry guide suggests per person $300 to $700 MXN for operational or large-group staff, $700 to $1,500 for middle managers and over $1,500 for executives or key clients. It is a commercial guide, not a rule or a Yume price.",
+          "With that reference you can split your list: a uniform favor for the whole team and a piece with more design and your logo for key clients. The price of our pieces depends on the product and the quantity, and it appears on each product page.",
         ],
       },
       {
         heading: "Favors for your team: an extra, not a replacement for the aguinaldo",
         body: [
-          "The posada favor for your team is an extra and does not replace the aguinaldo. Article 87 of Mexico's Federal Labor Law sets the aguinaldo at no less than 15 days of salary, paid before December 20. Think of the favor as an extra with a name or team design.",
-          "For an office posada, a candy box with each person's name, or with the team name and your logo, is a simple favor. If your team works in several locations, we ship across Mexico, so it helps to define the list of people before quoting.",
+          "The posada favor for your team is an extra and does not replace the aguinaldo. Article 87 of Mexico's Federal Labor Law sets the aguinaldo at no less than 15 days of salary, paid before December 20. Think of your candy box or stickers as an additional gesture.",
           "Before giving any gift to your team, check with your accountant how it is classified: as a benefit, income in kind or another concept. The way it is delivered and its commercial name do not determine it.",
         ],
       },
       {
         heading: "The posada is not mandatory: what to consider if the cost is shared",
         body: [
-          "A workplace posada is not mandatory. According to a note from El Imparcial, the company cannot impose attendance or financial contributions, nor deduct money, affect the evaluation or condition benefits for not taking part. It is a press note, not the text of the law, so ask a specialist if in doubt.",
-          "If your company pays for the candy boxes, there is no forced contribution from staff and the candy box works as a favor given by the company. If you plan to share the cost, the note reminds that a contribution cannot be imposed.",
+          "A workplace posada is not mandatory. According to a note from El Imparcial, the company cannot impose attendance or financial contributions, nor deduct money, affect the evaluation or condition benefits for not taking part. It is a press note, not the text of the law.",
+          "If you have doubts about your case, ask a specialist before requesting contributions from staff.",
         ],
       },
       {
         heading: "Favors for clients: what to consider before gifting",
         body: [
-          "For clients, choose a favor tied to your brand and the event, not an individual gift. According to external tax guides, gifts to clients in general are not deductible, except those tied to selling products or made for advertising. Check with your accountant before deciding.",
-          "A candy box with your logo and the posada name, or [stickers with your logo](/en/products/custom-logo-stickers), are brand favors your clients take home from the event. This does not promise they are deductible: individual gifts usually face tax restrictions, and your accountant validates each case.",
-          "An external tax guide also recommends keeping a delivery record signed or stamped by the person who receives the gift. Ask your accountant whether it suits your case.",
-        ],
-      },
-      {
-        heading: "Other company events: anniversaries and client events",
-        body: [
-          "A posada is not the only company event that calls for personalized favors. If you are celebrating an anniversary or hosting clients, the same candy box with your logo works, and each occasion has its own guide. Pick the one closest to your event and message us on WhatsApp with the date and guest count.",
-          "For an anniversary, see the [company anniversary](/en/blog/company-anniversary-custom-details) guide. For hosting guests, see [client events](/en/blog/custom-details-for-client-events). If you are planning something bigger, check the [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo).",
+          "For clients, choose a favor tied to your brand and the event. According to industry references, gifts to clients in general are not deductible, except those tied to selling products or made for advertising. Adding your logo does not promise they are: your accountant validates each case.",
+          "A candy box with your logo and the posada name is a brand keepsake your clients take home from the event.",
         ],
       },
       {
         heading: "Count back from the date: when to order your posada favors",
         body: [
-          "To get your favors on time, count back from the date of your posada: first delivery, then production, then approval of the digital proof, and at the start the design. That shows you when to write to us, instead of everything piling up in December.",
-          "An industry guide recommends planning gifts several weeks before delivery, especially with personalization, volume or shipments to several locations. That is why it helps to write to us once you have the date and a rough guest list, and not the week of the posada.",
-          "Production starts when you approve the digital proof, so that approval is the date that matters most. The estimated delivery date appears on the product page and in the cart.",
-          "We ship across Mexico and, if you are in the Guadalajara metro area, you can arrange pickup. For options from Jalisco, see [personalized party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). Message us on WhatsApp with your posada date and we count back with you.",
+          "To know when to order, count back from the date of your posada: delivery, production, approval of the digital proof and design. Production starts when you approve the proof, so that approval is the date that matters most. Write to us once you have a date and an approximate list.",
+          "An industry guide recommends planning gifts several weeks before delivery, especially with personalization, volume or shipments to several locations. The estimated delivery date appears on the product page and in the cart.",
+          "We ship across Mexico and, if you are in the Guadalajara metro area, you can pick up at a branch. For options from Jalisco, see [party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
+        ],
+      },
+      {
+        heading: "How to order on WhatsApp: deposit and exchanges",
+        body: [
+          "If you order on WhatsApp, tell us how many guests there are, split into team and clients, and the posada date. For those orders production starts with a 50% deposit, while an online purchase charges the full amount. That way you know how payment works before deciding.",
+          "If a piece has a factory defect, we exchange it, with no refund. Let us know within 48 hours of delivery, with photos or video, and send the item back. You pay for that shipment.",
         ],
       },
       {
         heading: "Invoice and accountant: what to check before quoting",
         body: [
-          "Before quoting, check with your accountant whether you need an invoice, because a valid CFDI alone does not guarantee the deduction. You also have to prove the transaction, that the expense is strictly necessary and that payment uses an authorized method. Your accountant decides what applies in your case.",
-          "As a general reference, an external guide lists these proof points: payments over $2,000 MXN by bank transfer, nominative check or card, a CFDI, accounting records and a list of recipients as good practice. It is a provider's guide, not tax advice.",
-          "Tell us on WhatsApp how many guests there are, splitting team and clients, and the posada date, and we will quote your favors.",
+          "Before quoting, check with your accountant whether you need an invoice, because a valid CFDI alone does not guarantee a deduction. You also need to prove the transaction, show the expense is strictly indispensable and pay by an authorized method. Your accountant decides what applies.",
+          "As a reference, an industry guide mentions these checkpoints: payments over $2,000 MXN by transfer, nominative check or card, a CFDI, an accounting record and a list of recipients as good practice. It is a supplier's guide, not tax advice.",
+        ],
+      },
+      {
+        heading: "Other company events: anniversaries and client events",
+        body: [
+          "Personalized favors also fit other moments in your company, such as an anniversary or a meeting with clients. Each occasion has its own guide, so you can pick the one closest to your event and message us on WhatsApp with the date and guest count.",
+          "See the ideas for a [company anniversary](/en/blog/company-anniversary-custom-details), [client events](/en/blog/custom-details-for-client-events), [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo), [year-end gifts](/en/blog/year-end-gifts-for-employees-and-clients-personalized) and the [Christmas gift exchange](/en/blog/custom-details-for-christmas-gift-exchange).",
         ],
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable", "stickers-logo-personalizado"],
-    relatedBlogSlugs: [BLOG_SLUG_EN["dulceros-navidenos-personalizados"], BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["dulceros-para-eventos-empresariales"], BLOG_SLUG_EN["aniversario-empresa-detalles-personalizados"], BLOG_SLUG_EN["detalles-evento-con-clientes-personalizados"], "year-end-gifts-for-employees-and-clients-personalized", "custom-details-for-christmas-gift-exchange"],
+    relatedBlogSlugs: ["personalized-christmas-treat-boxes", "what-to-put-in-a-party-favor-box", "personalized-party-favor-boxes-guadalajara", "corporate-event-favor-boxes-with-logo", "company-anniversary-custom-details", "custom-details-for-client-events", "year-end-gifts-for-employees-and-clients-personalized", "custom-details-for-christmas-gift-exchange"],
     faq: [
-      {
-        q: "How many candy boxes should I order for a company posada?",
-        a: "Count the confirmed people, split team and clients and add a margin for surprises. It is a practical Yume rule, not an industry standard. The minimum order is 10 pieces.",
-      },
-      {
-        q: "Can I put my company logo on the candy box?",
-        a: "Yes. Send us your logo on WhatsApp along with the posada name and we send you a digital proof before production. Nothing is produced until you approve it.",
-      },
-      {
-        q: "Is it mandatory to take part or chip in for the company posada?",
-        a: "According to a note from El Imparcial, the company cannot impose attendance or financial contributions, nor deduct money or affect the evaluation for not taking part. It is a press note, not the text of the law.",
-      },
-      {
-        q: "Does the posada favor replace the aguinaldo?",
-        a: "No. Article 87 of Mexico's Federal Labor Law sets the aguinaldo at no less than 15 days of salary, paid before December 20, and the employer cannot claim economic difficulty to skip or reduce it. The posada favor is an extra.",
-      },
-      {
-        q: "Are company posada favors tax deductible?",
-        a: "There is no general, automatic deduction for posadas or Christmas dinners. It depends on the purpose, the recipients and the documentation. Industry references say gifts to clients in general are not deductible. Check with your accountant.",
-      },
-      {
-        q: "How much should I budget per person for a company posada?",
-        a: "As a general reference: $300 to $700 MXN for operational or large-group staff, $700 to $1,500 for middle managers and over $1,500 for executives or key clients. It is a commercial guide from a provider, not a rule.",
-      },
-      {
-        q: "When should I order my posada favors?",
-        a: "An industry guide recommends planning several weeks ahead, especially with personalization, volume or several locations. Count back from the posada date: delivery, production, digital proof approval and design. The estimated date appears on the product page and in the cart.",
-      },
       {
         q: "Do the candy boxes include candy?",
         a: "No. The candy box arrives assembled and empty, ready to fill with the sweets or favors you choose.",
       },
       {
-        q: "What does candy box personalization include?",
-        a: "The name (of the person, the team or your company) and the theme you choose, including your brand logo. We send you a digital proof before production.",
+        q: "Is a company posada or Christmas dinner deductible?",
+        a: "There is no general, automatic deduction for posadas or Christmas dinners. It depends on the purpose, the recipients and the documentation.",
       },
       {
-        q: "Which documents should I keep for posada favors?",
-        a: "As a general reference: a CFDI, accounting records, payment by an authorized method (bank transfer, nominative check or card for payments over $2,000 MXN) and a list of recipients as good practice. Your accountant confirms what applies in your case.",
+        q: "Do you make table numbers for the posada dinner?",
+        a: "Yes, we make table numbers. Message us on WhatsApp to quote them along with your favors.",
       },
       {
-        q: "Do you ship the favors across Mexico?",
-        a: "Yes, we ship across Mexico. If you are in the Guadalajara metro area, you can arrange pickup.",
+        q: "Are stickers sold by sheet or by the piece?",
+        a: "Vinyl stickers are sold by number of pieces, not by sheet. You can pick the quantity or type it in.",
+      },
+      {
+        q: "What is the difference between vinyl stickers and logo stickers?",
+        a: "It is the same type of vinyl. Stickers with your logo are meant for your business brand, and personalized vinyl stickers for any design, character or photo, such as your posada illustration.",
       },
     ],
     sources: [
-      { label: "El Imparcial: can they force me to chip in for my workplace posada?", url: "https://www.elimparcial.com/mexico/2025/12/01/pueden-obligarme-a-cooperar-para-la-posada-de-mi-trabajo-esto-dice-la-lft/" },
+      { label: "El Imparcial: can I be forced to chip in for my workplace posada? (in Spanish)", url: "https://www.elimparcial.com/mexico/2025/12/01/pueden-obligarme-a-cooperar-para-la-posada-de-mi-trabajo-esto-dice-la-lft/" },
     ],
   },
   {
