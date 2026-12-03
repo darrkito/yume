@@ -4957,29 +4957,29 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "etiquetas-navidenas-personalizadas",
-    title: "Etiquetas para posada y fin de año personalizadas",
-    metaTitle: "Etiquetas para posada y navideñas: PDF gratis o vinil",
+    title: "Etiquetas navideñas personalizadas para posada",
+    metaTitle: "Etiquetas navideñas personalizadas: vinil y PDF gratis",
     description:
-      "Etiquetas para posada y fin de año: qué pedir para aguinaldos, bebidas e intercambio, con prueba digital y fechas. Vinil o PDF gratis.",
+      "Etiquetas navideñas personalizadas para regalos, botellas, aguinaldos y posadas: en vinil con tu diseño y prueba digital, o en PDF gratis.",
     category: "Guías",
     publishedAt: "2026-10-19",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "Una posada tiene varios momentos que piden un detalle con nombre: el aguinaldo, la mesa de bebidas, el intercambio y el recuerdo del invitado. Las etiquetas para posada de Yume se hacen en vinil, con tu diseño y en la forma que quieras, para la familia, la escuela o la empresa. Aquí va qué etiqueta va en cada momento, qué material elegir, cuánto cuestan y cuándo pedirlas para que lleguen a tiempo.",
+      "Una posada tiene varios momentos que piden un detalle con nombre: el aguinaldo, la mesa de bebidas, el intercambio y el recuerdo del invitado. Las etiquetas navideñas y para posada de Yume se hacen en vinil, con tu diseño y en la forma que quieras, para la familia, la escuela o la empresa. Aquí va qué etiqueta va en cada momento, qué material elegir, cuánto cuestan y cuándo pedirlas.",
     sections: [
       {
         heading: "Qué llevan las etiquetas navideñas personalizadas",
         body: [
-          "Las etiquetas navideñas personalizadas llevan un mensaje corto y un dibujo de temporada: un pino, una esfera, una estrella o un muñeco de nieve. También puedes sumar el nombre de cada persona, una foto o el logo de tu negocio con un toque navideño. Tú dices qué quieres decir y te mandamos una prueba digital.",
+          "Las etiquetas navideñas personalizadas llevan un mensaje corto y un dibujo de temporada, como un pino, una esfera, una estrella o un muñeco de nieve. También puedes sumar el nombre de cada persona, una foto o el logo de tu negocio. Tú dices qué quieres decir y te mandamos una prueba digital.",
           "Algunos mensajes que funcionan bien son “Feliz Navidad”, “Con cariño de la familia López” o “Felices fiestas 2026”.",
-          "La prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
+          "La prueba incluye hasta 2 rondas de ajustes y no imprimimos nada sin tu aprobación.",
         ],
       },
       {
         heading: "En qué se usan las etiquetas para regalos y botellas",
         body: [
-          "Las etiquetas navideñas se usan sobre todo en regalos, botellas, bolsitas de aguinaldo y dulceros de posada. También sirven para empaques y cajas de pedidos de diciembre. Como son de vinil, resistentes al agua, aguantan botellas que salen del refrigerador o bolsas que se mojan.",
-          "Para regalos van en la caja o la bolsa, en vez de la tarjetita de papel que se pierde. Para botellas de vino, ponche o licor que vas a regalar, una etiqueta con el nombre de quien la recibe cambia por completo la presentación. En las bolsitas de aguinaldo y en los dulceros de la posada, la misma etiqueta une todo el set. Si quieres dulceros, revisa los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
+          "Las etiquetas navideñas se usan en regalos, botellas, bolsitas de aguinaldo, dulceros de posada y cajas de pedidos de diciembre. En vinil son resistentes al agua, así que funcionan en superficies que se mojan. En cada uso puedes cambiar el texto: un saludo para la familia, una dedicatoria para una amistad o un agradecimiento para tus clientes.",
+          "Para botellas de vino, ponche o licor que vas a regalar, puedes poner el nombre de quien la recibe. En las bolsitas de aguinaldo y en los dulceros, un mismo diseño une todo el conjunto. Para las cajas de dulces, revisa los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
           "Si tienes un negocio, puedes ponerlas en los empaques, bolsas y cajas de tus pedidos de diciembre, o en los regalos para tus clientes. Aquí hay más ideas de [stickers para empaques](/blog/stickers-para-empaques-de-negocio).",
         ],
       },
@@ -4987,8 +4987,8 @@ export const blogPosts: BlogPost[] = [
         heading: "Etiquetas para posada: cuál va en cada momento",
         body: [
           "En una posada hay cuatro momentos naturales para una etiqueta: la bolsita de aguinaldo, la mesa de bebidas, el regalo del intercambio y el recuerdo que se lleva cada invitado. Con el mismo diseño y un texto distinto en cada una, toda la posada se ve planeada.",
-          "Según la guía de posadas de Pluxee, los aguinaldos suelen ser bolsitas con dulces, cacahuates, mandarinas, tejocotes o fruta, y la fiesta suma piñata, ponche, tamales, pozole, juegos e intercambio de regalos. Varios de esos elementos admiten su propia etiqueta.",
-          "Si en lugar de una fiesta grande haces una cena con invitados, el nombre de cada persona en su copa o en su regalo, con un mismo diseño en toda la mesa, logra el mismo efecto.",
+          "Según la guía de posadas de Pluxee, los aguinaldos suelen ser bolsitas con dulces, cacahuates, mandarinas, tejocotes o fruta, y la fiesta suma piñata, ponche, tamales, pozole, juegos e intercambio de regalos. Para el regalo, mira también los [detalles para intercambio navideño](/blog/detalles-personalizados-intercambio-navideno).",
+          "Si en lugar de una fiesta grande haces una cena con invitados, puedes poner el nombre de cada persona en su copa o en su regalo, con un mismo diseño en toda la mesa.",
         ],
         table: {
           headers: ["Momento", "Qué lleva la etiqueta", "Ejemplo de texto"],
@@ -5011,21 +5011,22 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué etiqueta elegir según dónde va a estar",
         body: [
-          "Si la etiqueta va en una botella con hielo o refrigerador, en una bolsa que se moja o en algo que se maneja mucho, elige vinil: es resistente al agua, al sol y a rayones. Si es una hoja para pocos regalos en interior, el PDF gratis puede bastar.",
-          "Para el logo de tu negocio, usa las [etiquetas con tu logo](/productos/stickers-logo-personalizado). Para nombres, personajes, mascotas o fotos, elige los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Es el mismo tipo de vinil, con distinto mínimo y escalón de precio.",
+          "Si la etiqueta va en una botella refrigerada, en una bolsa que puede mojarse o en algo expuesto al sol, elige vinil: los stickers de vinil personalizados resisten agua, sol y rayones. Para pocos regalos que quieras resolver en casa, tienes la hoja gratis en PDF.",
+          "Para el logo de tu negocio, usa las [etiquetas con tu logo](/productos/stickers-logo-personalizado). Para nombres, personajes, mascotas o fotos, elige los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
         ],
       },
       {
         heading: "Etiquetas navideñas para imprimir gratis",
         body: [
           "Descarga nuestra hoja gratis en PDF: trae 12 etiquetas por hoja con espacio para “Para” y “De”, en una versión a color y otra en blanco y negro para que los niños las coloreen. Imprímela en tamaño carta, en cartulina o en papel adhesivo y recórtala por la línea punteada.",
-          "Para muchos regalos, botellas o empaques, las de vinil impreso resisten el agua y llevan tu propio diseño, nombre o logo. Puedes ver trabajos reales en la [galería de trabajos](/galeria).",
+          "Si prefieres tu propio diseño, nombre o logo impreso en vinil, puedes ver ejemplos reales en la [galería de trabajos](/galeria).",
         ],
       },
       {
-        heading: "Forma, acabado y precio de las etiquetas en vinil",
+        heading: "Tamaños, forma, acabado y precio de las etiquetas en vinil",
         body: [
-          "El corte sigue la forma de tu diseño: redondas, de esfera, de estrella o cuadradas. Eliges troquelado o semitroquelado al pedir. El acabado puede ser mate, brillante u holográfico, y el holográfico tiene un costo extra por pieza. Todos nuestros stickers llevan laminado BOPP de alta calidad.",
+          "Las etiquetas en vinil se piden en tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza.",
+          "El corte sigue la forma de tu diseño: redondas, de esfera, de estrella o cuadradas. Todos nuestros stickers llevan laminado BOPP de alta calidad.",
           `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), con mínimo de 40 piezas, y $${priceOf("stickers-logo-personalizado", 100)} en las [etiquetas con tu logo](/productos/stickers-logo-personalizado), con mínimo de 50 piezas.`,
           "Si dudas entre los dos cortes, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
@@ -5050,47 +5051,35 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
-    relatedBlogSlugs: ["dulceros-navidenos-personalizados", "detalles-posada-empresa-personalizados", "guia-planners-proveedor-detalles-personalizados", "prueba-digital-pedido-evento-planners", "stickers-para-empaques-de-negocio", "cuanto-tarda-un-pedido-de-stickers-personalizados", "troquelado-vs-semitroquelado-stickers", "buen-fin-2026-stickers-y-dulceros-personalizados"],
+    relatedBlogSlugs: ["dulceros-navidenos-personalizados", "detalles-personalizados-intercambio-navideno", "detalles-posada-empresa-personalizados", "guia-planners-proveedor-detalles-personalizados", "prueba-digital-pedido-evento-planners", "stickers-para-empaques-de-negocio", "cuanto-tarda-un-pedido-de-stickers-personalizados", "troquelado-vs-semitroquelado-stickers", "buen-fin-2026-stickers-y-dulceros-personalizados"],
     faq: [
       {
         q: "¿Cuánto cuestan las etiquetas navideñas personalizadas?",
         a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil personalizados (mínimo 40 piezas) y $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo (mínimo 50 piezas).`,
       },
       {
-        q: "¿Hay etiquetas navideñas gratis para imprimir?",
-        a: "Sí. Puedes descargar una hoja en PDF con 12 etiquetas por hoja, con espacio para Para y De, en versión a color y en blanco y negro. Se imprime en tamaño carta.",
-      },
-      {
-        q: "¿Las etiquetas de vinil resisten el agua?",
-        a: "Sí. Los stickers de vinil personalizados son de vinil premium resistente al agua, al sol y a rayones, y las etiquetas con tu logo son resistentes al agua.",
-      },
-      {
-        q: "¿Qué formas y acabados puedo elegir?",
-        a: "El corte puede ser troquelado o semitroquelado, y lo eliges al pedir. El acabado puede ser mate, brillante u holográfico; el holográfico tiene un costo extra por pieza.",
-      },
-      {
         q: "¿Qué diferencia hay entre stickers de vinil y etiquetas con logo?",
         a: "Es el mismo tipo de vinil, con distinto mínimo y escalón de precio. Las etiquetas con tu logo están pensadas para el logo de tu negocio (desde 50 piezas); los stickers de vinil personalizados sirven para cualquier diseño, personaje, mascota o foto (desde 40 piezas).",
       },
       {
-        q: "¿Puedo ver el diseño antes de que se imprima?",
-        a: "Sí. Recibes una prueba digital con hasta 2 rondas de ajustes, y no imprimimos nada sin tu aprobación.",
+        q: "¿Puedo pedir una etiqueta navideña de más de 8 cm?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad que necesitas y la cotizamos aparte.",
       },
       {
-        q: "¿Cuánto tardan en llegar las etiquetas?",
-        a: `Desde que apruebas la prueba, el pedido tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en llegar a tu domicilio en México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si lo recoges en una sucursal Casa Blanca en Guadalajara.`,
+        q: "¿Puedo poner la foto de mi mascota en una etiqueta navideña?",
+        a: "Sí. Envíanos una foto de tu perro o gato y la convertimos en un sticker de vinil troquelado con su silueta.",
+      },
+      {
+        q: "¿Las etiquetas de vinil se venden por planilla o por pieza?",
+        a: "Los stickers de vinil personalizados se venden por cantidad de piezas, no por planilla.",
+      },
+      {
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "La producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
       },
       {
         q: "¿Hay envío gratis o recolección en Guadalajara?",
         a: `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Si estás en la zona metropolitana de Guadalajara, puedes recoger por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
-      },
-      {
-        q: "¿En qué fechas se hacen las posadas?",
-        a: "Según Pluxee, las posadas tradicionales van del 16 al 24 de diciembre, nueve noches. Hoy muchas familias, escuelas y empresas hacen una sola posada en diciembre.",
-      },
-      {
-        q: "¿Puedo pedir etiquetas para la posada de mi empresa con el nombre de cada colaborador?",
-        a: "Sí. Puedes sumar el nombre de la empresa, el del evento y el de cada persona, y te mandamos una prueba digital antes de imprimir. Escríbenos por WhatsApp con los detalles de tu evento.",
       },
     ],
     sources: [
