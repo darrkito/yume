@@ -8089,7 +8089,7 @@ export const blogPostsEn: BlogPost[] = [
       "New Year's Eve party favor ideas: grapes, candles, lentils and toasts turned into personalized details for your guests.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Year-end parties already come with their own rituals: the 12 grapes, colored candles and lentils. This guide shows you how to turn them into personalized favors for your guests, which 2026 trends you can adapt, what Yume can do for each one and how to order.",
     sections: [
@@ -8123,6 +8123,21 @@ export const blogPostsEn: BlogPost[] = [
         ],
       },
       {
+        heading: "Stickers for year-end party favors: sizes and finishes",
+        body: [
+          "Stickers for your year-end party favors are vinyl with a BOPP laminate, in three sizes and a matte, glossy or holographic finish. They are sold by the piece, and you choose die cut or kiss cut. The design can be your party theme, a character or a photo.",
+          "It is premium vinyl that resists water, sun and scratches. The price per piece depends on the size and the holographic finish has an extra cost: check it on the page for [waterproof vinyl stickers](/en/products/waterproof-vinyl-stickers). To learn how the cuts differ, see the comparison of [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+        ],
+        table: {
+          headers: ["Sticker size", "Measurement"],
+          rows: [
+            ["Small", "Up to 4 cm"],
+            ["Medium", "5 to 6 cm"],
+            ["Large", "7 to 8 cm"],
+          ],
+        },
+      },
+      {
         heading: "Which 2026 favor trends can you adapt to New Year's Eve",
         body: [
           "2026 wedding favor trends point to fewer pieces that are more intentional: something the guest will want to keep. This is an adaptation, not a year-end rule, but it works as a guide: choose a favor that is useful, lasting and meaningful, not a single-use object.",
@@ -8148,7 +8163,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "How to order your year-end party favors",
         body: [
           "To order your year-end favors, message us on WhatsApp with the number of guests, the theme and the colors. We send a digital proof before producing, and nothing is produced until you approve it. Current prices and timing are on each product page.",
-          "You can send us a photo of the invitation or the decoration and we adapt the design to those colors. Here is how the [digital proof for event orders](/en/blog/digital-proof-event-order-planners) works.",
+          "You can send us a photo of the invitation or the decoration and we adapt the design to those colors. Here is how the [digital proof for event orders](/en/blog/digital-proof-event-order-planners) works. If your order includes stickers, you can also check [how long stickers take](/en/blog/how-long-do-custom-stickers-take-to-arrive).",
         ],
       },
     ],
@@ -8163,6 +8178,18 @@ export const blogPostsEn: BlogPost[] = [
       {
         q: "Do the favor boxes include grapes, candles or lentils?",
         a: "No. The box arrives assembled and empty, ready to fill with whatever you choose.",
+      },
+      {
+        q: "What is the minimum order for favor boxes and stickers?",
+        a: "Favor boxes start at 10 pieces and vinyl stickers at 40. For both, you can order the exact quantity from the minimum up.",
+      },
+      {
+        q: "Can I order a sticker larger than 8 cm?",
+        a: "Yes. Message us on WhatsApp with the size and the quantity and we quote it separately.",
+      },
+      {
+        q: "Is the sticker laminate charged separately?",
+        a: "No. All vinyl stickers have a BOPP laminate at no extra cost.",
       },
       {
         q: "Do New Year rituals work?",

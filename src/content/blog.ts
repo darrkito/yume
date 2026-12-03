@@ -8531,7 +8531,7 @@ export const blogPosts: BlogPost[] = [
       "Ideas de souvenirs de fin de año para Año Nuevo: uvas, velas, lentejas y brindis convertidos en detalles personalizados para tus invitados.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Las fiestas de fin de año ya traen sus propios rituales: las 12 uvas, las velas de colores y las lentejas. Esta guía te muestra cómo convertirlos en detalles personalizados para tus invitados, qué tendencias de 2026 puedes adaptar, qué puede hacer Yume en cada uno y cómo pedirlos.",
     sections: [
@@ -8565,6 +8565,21 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Stickers para souvenirs de fin de año: tamaños y acabados",
+        body: [
+          "Los stickers para tus souvenirs de fin de año son de vinil con laminado BOPP, en tres tamaños y acabado mate, brillante u holográfico. Se venden por pieza y eliges corte troquelado o semitroquelado. El diseño puede ser el tema de tu fiesta, un personaje o una foto.",
+          "Es vinil premium resistente al agua, al sol y a rayones. El precio por pieza depende del tamaño y el acabado holográfico tiene un costo adicional: consúltalo en la ficha de [stickers de vinil impermeable](/productos/stickers-vinil-impermeable). Para conocer la diferencia entre cortes, está la comparación de [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+        ],
+        table: {
+          headers: ["Tamaño de sticker", "Medida"],
+          rows: [
+            ["Chico", "Hasta 4 cm"],
+            ["Mediano", "De 5 a 6 cm"],
+            ["Grande", "De 7 a 8 cm"],
+          ],
+        },
+      },
+      {
         heading: "Qué tendencias de 2026 puedes adaptar a fin de año",
         body: [
           "Las tendencias de souvenirs de boda 2026 apuntan a menos piezas pero más intencionales: algo que el invitado quiera conservar. Es una adaptación, no una regla de fin de año, pero sirve de guía: elige un detalle útil, duradero y con significado, no un objeto de un solo uso.",
@@ -8590,7 +8605,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo pedir tus souvenirs de fin de año",
         body: [
           "Para pedir tus souvenirs de fin de año, escríbenos por WhatsApp con la cantidad de invitados, el tema y los colores. Te mandamos una prueba digital antes de producir, y nada se produce hasta que la apruebas. Los precios y tiempos vigentes están en la ficha de cada producto.",
-          "Puedes mandarnos una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Aquí explicamos cómo funciona la [prueba digital del pedido](/blog/prueba-digital-pedido-evento-planners).",
+          "Puedes mandarnos una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Aquí explicamos cómo funciona la [prueba digital del pedido](/blog/prueba-digital-pedido-evento-planners). Si tu pedido lleva stickers, también puedes revisar [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
         ],
       },
     ],
@@ -8605,6 +8620,18 @@ export const blogPosts: BlogPost[] = [
       {
         q: "¿Los dulceros incluyen uvas, velas o lentejas?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con lo que tú elijas.",
+      },
+      {
+        q: "¿Cuál es el pedido mínimo de dulceros y stickers?",
+        a: "Los dulceros se piden desde 10 piezas y los stickers de vinil desde 40. En ambos puedes pedir la cantidad exacta a partir del mínimo.",
+      },
+      {
+        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
+      },
+      {
+        q: "¿El laminado de los stickers se cobra aparte?",
+        a: "No. Todos los stickers de vinil llevan laminado BOPP sin costo extra.",
       },
       {
         q: "¿Los rituales de Año Nuevo funcionan?",
