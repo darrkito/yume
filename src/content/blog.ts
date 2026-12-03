@@ -1479,13 +1479,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "papeleria-personalizada-para-negocios-jalisco",
-    title: "Papelería personalizada para negocios en Jalisco: por qué vale la pena",
+    title: "Papelería personalizada para negocios en Jalisco: guía",
     metaTitle: "Papelería personalizada para negocios en Jalisco",
     description:
       "Papelería personalizada para negocios en Jalisco: recetarios, etiquetas y stickers con tu marca, precios reales, prueba digital y envío a todo México.",
     category: "Negocio local",
     publishedAt: "2026-08-28",
-    modifiedAt: "2026-11-12",
+    modifiedAt: "2026-12-03",
     intro:
       "Ya sea que tengas un consultorio médico o un emprendimiento que vende en bazares de Guadalajara, la papelería personalizada que usas todos los días (recetarios, etiquetas) es una de las formas más sencillas de verse consistente. No es la parte más vistosa de un negocio, pero es la que el cliente o paciente tiene literalmente en la mano. Esta guía explica qué piezas puedes personalizar, cuánto cuestan, cómo se trabaja desde Guadalajara y por dónde conviene empezar.",
     sections: [
@@ -1510,14 +1510,13 @@ export const blogPosts: BlogPost[] = [
           "En Yume puedes pedir recetarios médicos, etiquetas con tu logo y stickers de vinil, todos con precio publicado en la tienda. Todos nuestros stickers llevan laminado BOPP de alta calidad. También cotizamos por WhatsApp invitaciones, menús y tatuajes temporales para eventos. Cada pedido pasa por una prueba digital antes de imprimirse.",
           "Para consultorios en Guadalajara, Zapopan o cualquier ciudad de Jalisco, el [recetario médico personalizado](/productos/recetario-medico-personalizado) se pide sin diseño, si ya traes el tuyo, o con diseño, si lo armamos contigo. Hay una guía completa de [recetarios médicos en Guadalajara](/blog/recetarios-medicos-personalizados-guadalajara) con los datos que lleva el membrete.",
           "Las [Etiquetas con tu Logo](/productos/stickers-logo-personalizado) y los [stickers de vinil](/productos/stickers-vinil-impermeable) sirven para cerrar empaques, identificar productos o dar un detalle de marca a tus clientes. Se venden por cantidad de piezas, no por hoja. Si vendes productos, también tenemos una guía de [stickers para negocios en Guadalajara](/blog/stickers-personalizados-para-negocios-guadalajara).",
-          "Piezas para eventos: invitaciones, menús y tatuajes temporales no tienen precio fijo en la tienda porque dependen del diseño y la cantidad. Se cotizan por WhatsApp, y el diseño pasa por la misma prueba digital que el resto de los pedidos.",
         ],
       },
       {
         heading: "Stickers de vinil: tamaño, corte y acabado a elegir",
         body: [
           "En los Stickers de Vinil Personalizados eliges tamaño, tipo de corte y acabado al pedir. Los tamaños son chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Todos llevan laminado BOPP.",
-          "Si dudas entre los dos cortes, revisa la guía de [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si necesitas una medida mayor a 8 cm o algo más específico, se cotiza por WhatsApp.",
+          "Son de vinil premium y el precio por pieza depende del tamaño; el acabado holográfico tiene un costo extra por pieza. Si dudas entre los dos cortes, revisa la guía de [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si necesitas una medida mayor a 8 cm o algo más específico, se cotiza por WhatsApp.",
         ],
       },
       {
@@ -1540,9 +1539,24 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Cómo se paga un pedido y qué pasa si hay un defecto",
+        body: [
+          "Si compras en la tienda en línea, pagas el total del pedido al comprar. Si lo pides por WhatsApp, la producción empieza con un anticipo del 50%. Ante un defecto de fábrica hacemos únicamente cambio, sin reembolso, siempre que avises dentro de las 48 horas posteriores a la entrega.",
+          "El aviso va con fotos o video, y el artículo se envía de regreso con el costo de ese envío por tu cuenta. Puedes revisar la [política de devoluciones](/politica-de-devoluciones) y las [preguntas frecuentes](/preguntas-frecuentes) antes de pedir.",
+        ],
+      },
+      {
+        heading: "Placa y stand NFC de reseñas para tu mostrador",
+        body: [
+          "Además de impresos, tu negocio puede sumar una placa o un stand NFC con código QR para pedir reseñas en Google. Se entregan ya programados con tu enlace de reseñas, en blanco o negro, desde una pieza, con pago único y sin suscripción ni aplicación.",
+          "La [placa NFC de reseñas](/productos/placa-resena-google-nfc) lleva adhesivo y el [stand NFC para reseñas](/productos/stand-resena-google-nfc) se sostiene de pie, sin pegar. Ambos pueden llevar tu logo y traen el QR de respaldo impreso. Facilitan el paso para dejar una reseña, pero no garantizan que recibas más. Aquí explicamos [cómo usar la placa](/blog/como-usar-placa-resenas-google-yume).",
+        ],
+      },
+      {
         heading: "Papelería para los eventos de tu negocio",
         body: [
           "Si tu negocio organiza una posada, un aniversario o un lanzamiento, puedes sumar piezas con el mismo diseño: stickers, invitaciones, menús o tatuajes temporales. Las invitaciones, los menús y los tatuajes se cotizan por WhatsApp según cantidad y diseño, así que escríbenos con la fecha y el número de invitados.",
+          "También puedes sumar [dulceros personalizados](/productos/dulceros-personalizados) tipo lunch box, con asa, con nombre y temática o el logo de tu empresa. Llegan armados y vacíos, con pedido mínimo de 10 piezas. Hay más ideas en la guía de [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales).",
           "La misma lógica de consistencia aplica a un evento: cuando la invitación, el menú y el detalle que se llevan los invitados comparten diseño, todo se ve planeado. Para ideas de cada pieza, revisa nuestras guías de [invitaciones personalizadas para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos), [menú de boda personalizado](/blog/menu-de-boda-personalizado) y [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
           "Si es una posada o un aniversario de tu empresa, tenemos guías de [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados) y de [detalles para aniversario de empresa](/blog/aniversario-empresa-detalles-personalizados).",
           "Si eres planner o coordinas eventos para otras personas, cuéntanos por WhatsApp la cantidad por evento y la fecha: así te decimos cómo armar la prueba digital con tiempo suficiente. Aquí tienes una [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
@@ -1552,7 +1566,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Por dónde empezar",
         body: [
           "Empieza por la pieza que más usas: el recetario si tienes consultorio, las etiquetas con tu logo si vendes un producto. Manda tus datos o tu logo por WhatsApp o desde la tienda, revisa la prueba digital y apruébala. No se imprime nada antes de tu aprobación.",
-          "Puedes cotizar directo por WhatsApp o ver el [catálogo de productos](/productos) completo: en ambos casos el siguiente paso es el mismo: mandarnos tus datos o tu logo para armar la prueba digital. Si quieres el paso a paso, lee cómo [pedir papelería personalizada en línea](/blog/como-pedir-papeleria-personalizada-en-linea).",
+          "Puedes ver el [catálogo de productos](/productos) completo o ir a la [página de contacto](/contacto). Si quieres el paso a paso, lee cómo [pedir papelería personalizada en línea](/blog/como-pedir-papeleria-personalizada-en-linea).",
           "Si todavía no tienes un logo terminado, dínoslo al cotizar: se puede trabajar en conjunto antes de llegar a la prueba digital, no es necesario llegar con todo resuelto.",
         ],
       },
@@ -1579,6 +1593,14 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. El acabado puede ser mate, brillante u holográfico, y el corte troquelado o semitroquelado. Todos llevan laminado BOPP.",
       },
       {
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí, son de vinil premium resistente al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Hacen números de mesa para eventos?",
+        a: "Sí hacemos números de mesa. Escríbenos por WhatsApp con la fecha y la cantidad que necesitas.",
+      },
+      {
         q: "¿Tienen tienda física en Guadalajara?",
         a: "No. Producimos en Guadalajara, pero el proceso es en línea: cotizas, apruebas la prueba digital y recibes por paquetería o recoges en una sucursal Casa Blanca de la zona metropolitana.",
       },
@@ -1599,8 +1621,8 @@ export const blogPosts: BlogPost[] = [
         a: "No emitimos factura (CFDI). Tu comprobante es el correo de confirmación del pedido. Si tu empresa necesita factura, escríbenos por WhatsApp antes de pagar.",
       },
     ],
-    relatedProductSlugs: ["recetario-medico-personalizado", "stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["como-pedir-papeleria-personalizada-en-linea", "papeleria-personalizada-vs-plantillas-genericas", "stickers-personalizados-para-negocios-guadalajara", "recetarios-medicos-personalizados-guadalajara", "como-pedir-invitaciones-personalizadas-para-eventos", "menu-de-boda-personalizado", "guia-planners-proveedor-detalles-personalizados"],
+    relatedProductSlugs: ["recetario-medico-personalizado", "stickers-logo-personalizado", "stickers-vinil-impermeable", "placa-resena-google-nfc", "dulceros-personalizados"],
+    relatedBlogSlugs: ["como-pedir-papeleria-personalizada-en-linea", "papeleria-personalizada-vs-plantillas-genericas", "stickers-personalizados-para-negocios-guadalajara", "recetarios-medicos-personalizados-guadalajara", "como-pedir-invitaciones-personalizadas-para-eventos", "menu-de-boda-personalizado", "guia-planners-proveedor-detalles-personalizados", "como-usar-placa-resenas-google-yume", "dulceros-para-eventos-empresariales"],
   },
   {
     slug: "como-pedir-papeleria-personalizada-en-linea",
