@@ -2100,9 +2100,9 @@ export const blogPosts: BlogPost[] = [
       "Stickers personalizados para mascotas con la foto de tu perro o gato: qué imagen enviar, cómo queda, precio por piezas y cuánto tarda tu pedido.",
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-12-03",
     intro:
-      "Los stickers personalizados para mascotas están entre los pedidos más comunes de Stickers de Vinil Personalizados: no llevan un logo ni un personaje de caricatura, sino la foto de tu perro o gato. Convertirlo en un sticker troquelado con su silueta es un pedido sencillo de cotizar. Esta guía te explica qué foto enviar, cómo se ve el resultado, cuánto cuesta, cuánto tarda y qué ideas funcionan para regalar o vender stickers de mascotas.",
+      "Los stickers personalizados para mascotas llevan como protagonista la foto de tu perro o gato, convertida en un sticker de vinil cortado a la forma de su silueta. Esta guía te explica qué foto enviar, cómo se ve el resultado, qué tamaños hay, cuánto cuesta, cómo pedirlos, cuánto tardan y qué ideas funcionan para regalarlos o usarlos en tu negocio.",
     sections: [
       {
         heading: "Qué foto enviar para stickers personalizados para mascotas",
@@ -2115,21 +2115,35 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo se ve el resultado",
         body: [
           "El sticker se corta a la forma exacta de la silueta de tu mascota, o de la foto completa si prefieres conservar un fondo o marco. No es un cuadrado ni un círculo genérico: por eso hablamos de vinil troquelado. Antes de imprimir recibes una prueba digital para confirmar corte y colores.",
-          "Puedes ver ejemplos reales de mascotas ya convertidas en sticker en [nuestra galería](/galeria). Funciona igual que con cualquier otro diseño que trabajamos: no se imprime hasta que apruebas la prueba.",
+          "Puedes ver ejemplos reales de mascotas ya convertidas en sticker en [nuestra galería](/galeria).",
           "Al pedir eliges el tipo de corte: troquelado o semitroquelado. Si dudas cuál te conviene para tu mascota, revisa la comparación de [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
           "También eliges el acabado: mate, brillante u holográfico. Todos nuestros stickers llevan laminado BOPP de alta calidad. El holográfico tiene un costo extra por pieza, que ves al elegirlo en la página del producto.",
         ],
       },
       {
+        heading: "Tamaños de los stickers de mascotas",
+        body: [
+          "Los stickers de tu mascota se piden en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza depende del tamaño que elijas. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
+          "Para cotizar una medida especial, escríbenos la medida y la cantidad que necesitas.",
+        ],
+      },
+      {
         heading: "Cantidad y precio de los stickers de tu mascota",
         body: [
-          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. Los stickers de vinil se venden por cantidad de piezas, no por planilla, con un mínimo de compra de 40 piezas. Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido.`,
-          `Como referencia: 150 piezas quedan en $${priceOf("stickers-vinil-impermeable", 150)} y 200 en $${priceOf("stickers-vinil-impermeable", 200)}. Puedes ver todas las opciones en la página de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).`,
-          "Es el mismo vinil premium resistente al agua, al sol y a rayones que usamos para cualquier otro diseño personalizado, así que aguanta bien en botellas de agua, laptops o donde quieras pegarlo. Si quieres comparar materiales, lee [vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias).",
+          `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. Los stickers de vinil se venden por cantidad de piezas, no por planilla, con un mínimo de compra de 40 piezas. Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido.`,
+          `Como referencia en tamaño chico: 150 piezas quedan en $${priceOf("stickers-vinil-impermeable", 150)} y 200 en $${priceOf("stickers-vinil-impermeable", 200)}. Puedes ver todas las opciones en la página de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).`,
+          "Es el mismo vinil premium resistente al agua, al sol y a rayones que usamos para cualquier otro diseño personalizado. Si quieres comparar materiales, lee [vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias), y para ampliar el tema de precios revisa [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
         table: {
           ...sizeTable(["stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
         },
+      },
+      {
+        heading: "Cómo pedir tus stickers de mascota",
+        body: [
+          "Entra a la página del producto, elige cantidad, tamaño, corte y acabado, y selecciona la foto de tu perro o gato para ver una vista previa. Después adjunta esa misma imagen en el chat de WhatsApp. Antes de imprimir te enviamos una prueba digital para que la apruebes.",
+          "Puedes empezar en la ficha de [stickers de vinil](/productos/stickers-vinil-impermeable). La compra en línea cobra el total. Si haces tu pedido por WhatsApp, la producción empieza con un anticipo del 50%.",
+        ],
       },
       {
         heading: "Cuánto tarda y cómo se entrega",
@@ -2142,10 +2156,10 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Ideas para usar stickers de mascotas",
         body: [
-          "Un sticker de mascota funciona como regalo, como recuerdo y como producto para vender. Lo más práctico es pensar en quién lo va a recibir y dónde lo va a pegar, porque de eso depende el tamaño y la cantidad que te conviene pedir. Aquí van ideas por tipo de uso.",
-          "Para uso personal, pide pocas piezas con la foto de tu perro o gato y pégalas en tu botella, tu laptop o tu casco. Para regalo, una mascota recortada es un detalle fácil de personalizar para cumpleaños o para quien acaba de adoptar. Si tu mascota ya falleció, un sticker con su silueta es una forma sencilla de conservar su imagen.",
-          "Para negocios del ramo, como estéticas caninas, veterinarias, guarderías o tiendas de mascotas, puedes usar la foto de las mascotas de tus clientes (con su permiso) o tu propia mascota como imagen de marca.",
-          "Si organizas un evento, como una boda donde la mascota es parte de la familia, también puedes incluir un sticker con su silueta entre los detalles. Mira más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "Un sticker de mascota funciona como regalo de cumpleaños, como detalle para quien acaba de adoptar, como recuerdo de una mascota que ya falleció o como parte de los detalles de una boda. También sirve a estéticas caninas, veterinarias, guarderías y tiendas de mascotas como imagen de marca.",
+          "Para uso personal, la foto de tu perro o gato puede acompañarte en tu botella o tu laptop.",
+          "En un negocio del ramo puedes usar tu propia mascota o las mascotas de tus clientes, siempre con su permiso.",
+          "Si la mascota es parte de la familia que celebra, mira más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
     ],
@@ -2160,15 +2174,23 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuestan los stickers de mi mascota?",
-        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. El mínimo de compra es de 40 piezas.`,
+        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. El mínimo de compra es de 40 piezas.`,
       },
       {
         q: "¿Qué corte y acabado puedo elegir?",
         a: "Puedes elegir corte troquelado o semitroquelado, y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza, que ves al elegirlo en la página del producto.",
       },
       {
+        q: "¿El laminado tiene costo extra?",
+        a: "No. El laminado BOPP va incluido en todos los stickers. Lo que eliges es el acabado.",
+      },
+      {
         q: "¿Los stickers resisten el agua y el sol?",
         a: "Sí. Se imprimen en vinil premium resistente al agua, al sol y a rayones, según la ficha del producto.",
+      },
+      {
+        q: "¿En qué se diferencian de los stickers con logo?",
+        a: "Es el mismo tipo de vinil. Los [stickers con tu logo](/productos/stickers-logo-personalizado) están pensados para el logo de un negocio y parten de 50 piezas. Los de vinil personalizados sirven para la foto de tu mascota y parten de 40.",
       },
       {
         q: "¿Puedo pedir ajustes a la prueba digital?",
@@ -2184,7 +2206,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "troquelado-vs-semitroquelado-stickers", "stickers-para-bodas-eventos-y-fiestas", "cuanto-tarda-un-pedido-de-stickers-personalizados"],
+    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "troquelado-vs-semitroquelado-stickers", "stickers-para-bodas-eventos-y-fiestas", "cuanto-tarda-un-pedido-de-stickers-personalizados", "cuanto-cuesta-imprimir-stickers"],
   },
   {
     slug: "recetario-medico-con-diseno-vs-sin-diseno",
