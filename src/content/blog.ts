@@ -8936,26 +8936,24 @@ export const blogPosts: BlogPost[] = [
     slug: "dulceros-detalles-fin-de-ano-escolar",
     title: "Dulceros fin de año escolar: detalles y cuándo pedir",
     description:
-      "Dulceros fin de año escolar: qué detalle va con cada nivel, cómo personalizarlo y cuándo pedir según el calendario SEP 2026-2027.",
+      "Dulceros fin de año escolar personalizados: qué detalle va con cada nivel, cómo pedirlos y fechas del calendario SEP 2026-2027.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "Cuando el ciclo escolar se acerca a su cierre, llegan las preguntas: qué darle a tu hijo o a su grupo, a las maestras y a los invitados de la ceremonia. Un dulcero con nombre, generación o tema convierte los dulces de siempre en un detalle que se ve pensado. Aquí encuentras la línea de tiempo según el calendario SEP, qué va con cada nivel y qué confirmar con la escuela.",
+      "Cuando el ciclo escolar se acerca a su cierre, llegan las preguntas: qué darle a tu hijo o a su grupo, a las maestras y a los invitados de la ceremonia. Un dulcero con nombre, generación o tema convierte los dulces de siempre en un detalle que se ve pensado. Aquí encuentras las fechas del calendario SEP, ideas por destinatario, cómo hacer tu pedido y qué confirmar con la escuela.",
     sections: [
       {
         heading: "Cuándo pedir dulceros para el cierre del ciclo escolar 2026-2027",
         body: [
-          "Según el calendario de la SEP 2026-2027, el último día de clases de educación básica es el viernes 9 de julio de 2027, con 185 días efectivos de clase. Para pedir con calma, cuenta hacia atrás desde esa fecha y confirma con tu escuela, porque cada estado o plantel puede ajustarla.",
-          "El 9 de julio de 2027 es la fecha de la SEP para educación básica. Si el grupo es de preparatoria, confirma el calendario con su plantel. Las ceremonias y convivios de despedida suelen caer en las últimas semanas, que suelen tener menos carga académica, aunque esa es una inferencia y no una fecha oficial.",
-          "Para los tiempos de producción y envío de tu pedido, escríbenos por WhatsApp desde la [página de contacto](/contacto) con la fecha de la ceremonia y te confirmamos. Si aún comparas opciones, mira los [dulceros personalizados](/productos/dulceros-personalizados).",
+          "Según el calendario de la SEP 2026-2027 para educación básica, el último día de clases es el viernes 9 de julio de 2027 y el ciclo suma 185 días efectivos. Toma esa fecha como referencia y confirma la de tu ceremonia, porque cada estado o plantel puede ajustar el calendario.",
+          "Si el grupo es de preparatoria, revisa el calendario con su plantel. Cuando tengas la fecha, compártela desde la [página de contacto](/contacto) junto con la cantidad de dulceros que necesitas.",
         ],
       },
       {
         heading: "Línea de tiempo para pedir sin prisa antes de las vacaciones",
         body: [
-          "Una línea de tiempo simple: define ahora el grupo y el diseño, aprueba la prueba digital antes de las vacaciones de invierno (21 de diciembre de 2026 al 5 de enero de 2027) o de Semana Santa (22 de marzo al 2 de abril de 2027), y deja la entrega lista antes del 9 de julio de 2027.",
-          "Pedir antes de esos cortes evita que el diseño y la aprobación se retrasen. Los tiempos de producción y envío de tu pedido te los confirmamos por WhatsApp según la fecha de tu ceremonia.",
+          "Una línea de tiempo sencilla tiene tres pasos: define ahora el grupo y el diseño, aprueba la prueba digital antes de las vacaciones de invierno o de Semana Santa, y deja la entrega prevista antes del cierre de julio. La tabla reúne las fechas del calendario SEP.",
         ],
         table: {
           headers: ["Fecha del calendario SEP 2026-2027", "Qué marca"],
@@ -8970,30 +8968,45 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Dulceros fin de año escolar: qué detalle va con cada nivel",
         body: [
-          "Se gradúan cuatro niveles: preescolar, primaria, secundaria y preparatoria. En todos funciona la misma lógica: un dulcero con el nombre de cada persona y la generación o el tema del grupo. Lo que cambia es quién lo recibe: alumnos, maestras o invitados a la ceremonia.",
-          "En el dulcero de las maestras puedes usar el nombre de cada una, y en el de los invitados el nombre de la generación o del grupo. La fecha de la ceremonia de cada nivel la confirma la escuela.",
+          "Preescolar, primaria, secundaria y preparatoria son niveles con graduación, y en los cuatro puedes partir de la misma idea: un dulcero con el nombre de cada persona y la generación o el tema del grupo. Lo que cambia es quién lo recibe: alumnos, maestras o invitados.",
+          "Si el festejo es de egreso, encuentra más ideas en los [dulceros para graduación](/blog/dulceros-para-graduacion).",
         ],
+        table: {
+          headers: ["Quién lo recibe", "Idea de personalización"],
+          rows: [
+            ["Alumnos", "Nombre de cada alumno y generación"],
+            ["Maestras", "Nombre de cada maestra y tema del grupo"],
+            ["Invitados a la ceremonia", "Nombre de la generación o del grupo"],
+          ],
+        },
       },
       {
         heading: "Cómo personalizar el dulcero: nombre, generación o tema",
         body: [
-          "El dulcero se personaliza con nombre, temática y logo. Llega armado y vacío, así que tú eliges qué lleva dentro. Con eso el detalle se ve hecho para el grupo que lo recibe. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas.",
-          "Un kínder de Monterrey entregó a cada alumno un obsequio con foto, dulces, botella personalizada y rompecabezas, según una nota que resume un video viral. Es un ejemplo anecdótico, no una cifra. Si quieres algo parecido, puedes sumar [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con el mismo diseño del dulcero.",
-          "Si prefieres un detalle sin nombre individual, un diseño con la generación o el tema del grupo sirve para todos por igual.",
+          "El dulcero de Yume es tipo lunch box, con asa, y se personaliza con nombre, temática y logo. Antes de producir recibes una prueba digital, y nada se produce hasta que la apruebas. Si prefieres no usar nombres individuales, la generación o el tema sirve para todos.",
+          "Un kínder de Monterrey entregó a cada alumno un obsequio con foto, dulces, botella personalizada y rompecabezas, según una nota que resume un video viral. Es un ejemplo anecdótico, no una cifra.",
+          "Para acompañar el dulcero puedes sumar [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con el mismo diseño. Se venden por pieza, desde 40 piezas, en troquelado o semitroquelado, con acabado mate, brillante u holográfico (el holográfico tiene costo adicional).",
+        ],
+      },
+      {
+        heading: "Cómo hacer tu pedido de dulceros: cantidad y pago",
+        body: [
+          "El pedido mínimo es de 10 dulceros y puedes pedir la cantidad exacta a partir de ahí. La compra en línea cobra el total; en pedidos por WhatsApp, la producción empieza con un anticipo del 50%. El precio vigente está en la ficha de [dulceros personalizados](/productos/dulceros-personalizados).",
+          "Para calcular la cantidad de tu grupo, apóyate en [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
         ],
       },
       {
         heading: "Qué confirmar con la escuela antes de pedir",
         body: [
-          "Confirma con la escuela tres cosas: la fecha real de cierre y de la ceremonia, cuántos alumnos y maestras reciben detalle, y qué se permite entregar. La fecha del 9 de julio es la de la SEP para educación básica y puede cambiar por estado o escuela.",
-          "Pregunta también si la escuela tiene reglas sobre lo que se puede entregar en el plantel, porque no las verificamos y pueden variar. Para ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero), y para calcular cantidades, [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
+          "Confirma tres cosas con la escuela: la fecha real del cierre y de la ceremonia de cada nivel, cuántos alumnos y maestras reciben detalle, y qué se permite entregar en el plantel. No verificamos reglas escolares, así que la respuesta válida es la de tu escuela.",
+          "Cuando tengas claro qué se puede entregar, encuentra ideas de relleno en [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
         ],
       },
       {
         heading: "Pedidos para planners, escuelas y empresas",
         body: [
-          "Yume trabaja pedidos por evento, no producción industrial: piezas para una ceremonia, una fiesta de graduación o un grupo concreto. Si organizas como planner, escuela o empresa, manda la fecha, la cantidad y una referencia del diseño por WhatsApp, y te respondemos con una prueba digital antes de producir.",
-          "Si buscas una guía por ocasión, revisa los [dulceros para graduación](/blog/dulceros-para-graduacion). Si coordinas varios pedidos, el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento) te ayuda a ordenar la información, y la [página de planners](/planners) explica cómo trabajamos. Para el precio vigente, consulta la ficha de los [dulceros personalizados](/productos/dulceros-personalizados).",
+          "Yume trabaja pedidos por evento, como una ceremonia, una fiesta de graduación o un grupo concreto, para Guadalajara, Zapopan y con envío a todo México. Si organizas como planner, escuela o empresa, manda por WhatsApp la fecha, la cantidad y una referencia del diseño.",
+          "Si coordinas varios pedidos, el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento) ayuda a ordenar la información y la [página de planners](/planners) explica cómo trabajamos. Si estás en la ciudad, conoce también los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
     ],
@@ -9006,24 +9019,16 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Cuántos días de clases tiene el ciclo escolar 2026-2027?",
-        a: "Según el calendario de la SEP para educación básica, el ciclo tiene 185 días efectivos de clase.",
-      },
-      {
-        q: "¿La fecha de cierre es igual en todas las escuelas?",
-        a: "Cada estado o escuela puede ajustar las fechas del calendario SEP. Confirma con la tuya la fecha de cierre y la de la ceremonia antes de fijar tu pedido.",
-      },
-      {
-        q: "¿Cuándo son las vacaciones de invierno del ciclo 2026-2027?",
-        a: "Según el calendario de la SEP, van del 21 de diciembre de 2026 al 5 de enero de 2027.",
-      },
-      {
         q: "¿Los dulceros incluyen dulces?",
         a: "No. El dulcero llega armado y vacío, para que tú elijas qué lleva dentro.",
       },
       {
         q: "¿Cuánto tarda mi pedido si la ceremonia es en julio?",
         a: "Escríbenos por WhatsApp con la fecha de la ceremonia y la cantidad, y te confirmamos los tiempos de producción y envío para tu caso.",
+      },
+      {
+        q: "¿Qué pasa si un dulcero llega con defecto de fábrica?",
+        a: "Aplica solo cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; ese envío lo paga el cliente.",
       },
     ],
   },

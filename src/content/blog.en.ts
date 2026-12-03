@@ -8453,26 +8453,24 @@ export const blogPostsEn: BlogPost[] = [
     title: "End-of-school-year favor boxes: details and when to order",
     metaTitle: "End-of-school-year favor boxes: when to order",
     description:
-      "End-of-school-year favor boxes: which detail fits each level, how to personalize it and when to order based on the 2026-2027 SEP calendar.",
+      "End-of-school-year favor boxes: which detail fits each level, how to personalize and order them, and 2026-2027 SEP calendar dates.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "When the school year nears its close, the questions start: what to give your child or their group, the teachers and the guests at the ceremony. A favor box with a name, graduating class or theme turns everyday candy into a detail that looks planned. Here you will find a timeline based on the SEP calendar, what fits each level and what to confirm with the school.",
+      "When the school year nears its close, the questions start: what to give your child or their group, the teachers and the guests at the ceremony. A favor box with a name, graduating class or theme turns everyday candy into a detail that looks planned. Here you will find the SEP calendar dates, ideas by recipient, how to place your order and what to confirm with the school.",
     sections: [
       {
         heading: "When to order favor boxes for the 2026-2027 school year close",
         body: [
-          "According to the 2026-2027 SEP calendar, the last day of classes for basic education is Friday, July 9, 2027, with 185 effective class days. To order without rushing, count backwards from that date and confirm with your school, because each state or school can adjust it.",
-          "July 9, 2027 is the SEP date for basic education. If the group is in high school, confirm the calendar with its campus. Farewell ceremonies and parties tend to fall in the last weeks, which tend to have a lighter academic load, although that is an inference and not an official date.",
-          "For production and shipping times on your order, message us on WhatsApp from the [contact page](/en/contact) with your ceremony date and we will confirm. If you are still comparing options, see the [personalized party favor boxes](/en/products/personalized-party-favor-boxes).",
+          "According to the 2026-2027 SEP calendar for basic education, the last day of classes is Friday, July 9, 2027, and the school year has 185 effective days. Use that date as a reference and confirm your ceremony date, because each state or school can adjust the calendar.",
+          "If the group is in high school, check the calendar with its campus. Once you have the date, share it through the [contact page](/en/contact) along with the number of favor boxes you need.",
         ],
       },
       {
         heading: "A timeline to order without rushing before the breaks",
         body: [
-          "A simple timeline: define the group and the design now, approve the digital proof before winter break (December 21, 2026 to January 5, 2027) or before Holy Week (March 22 to April 2, 2027), and have delivery settled well before July 9, 2027.",
-          "Ordering before those breaks keeps the design and the approval from slipping. We confirm production and shipping times for your order on WhatsApp based on your ceremony date.",
+          "A simple timeline has three steps: define the group and the design now, approve the digital proof before winter break or Holy Week, and plan delivery before the July close. The table below gathers the SEP calendar dates that matter for planning your group's order.",
         ],
         table: {
           headers: ["2026-2027 SEP calendar date", "What it marks"],
@@ -8487,30 +8485,45 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "End-of-school-year favor boxes: which detail fits each level",
         body: [
-          "Four levels graduate: preschool, elementary, middle school and high school. The same logic works for all of them: a favor box with each person's name and the graduating class or group theme. What changes is who receives it: students, teachers or ceremony guests.",
-          "On the teachers' favor boxes you can use each teacher's name, and on the guests' boxes the name of the graduating class or group. The school confirms the ceremony date for each level.",
+          "Preschool, elementary, middle school and high school are levels with graduations, and all four can start from the same idea: a favor box with each person's name and the graduating class or group theme. What changes is who receives it: students, teachers or guests.",
+          "If the celebration marks a graduation, find more ideas in [graduation favor boxes](/en/blog/graduation-favor-boxes).",
         ],
+        table: {
+          headers: ["Who receives it", "Personalization idea"],
+          rows: [
+            ["Students", "Each student's name and graduating class"],
+            ["Teachers", "Each teacher's name and group theme"],
+            ["Ceremony guests", "Name of the graduating class or group"],
+          ],
+        },
       },
       {
         heading: "How to personalize the favor box: name, class or theme",
         body: [
-          "The favor box is personalized with a name, a theme and a logo. It arrives assembled and empty, so you choose what goes inside. That way the detail looks made for the group that receives it. Before production we send a digital proof, and nothing is produced until you approve it.",
-          "A kindergarten in Monterrey gave each student a keepsake with a photo, candy, a personalized bottle and a puzzle, according to an article summarizing a viral video. It is an anecdotal example, not a statistic. For something similar, you can add [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with the same design as the favor box.",
-          "If you prefer a detail without an individual name, a design with the graduating class or the group theme works equally for everyone.",
+          "Yume's favor box is a lunch box style with a handle, personalized with a name, theme and logo. Before production you receive a digital proof, and nothing is produced until you approve it. If you prefer no individual names, the class or theme works for everyone.",
+          "A kindergarten in Monterrey gave each student a keepsake with a photo, candy, a personalized bottle and a puzzle, according to an article summarizing a viral video. It is an anecdotal example, not a statistic.",
+          "To go with the favor box you can add [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with the same design. They are sold by the piece, from 40 pieces, die cut or kiss cut, with a matte, glossy or holographic finish (holographic has an extra cost).",
+        ],
+      },
+      {
+        heading: "How to place your favor box order: quantity and payment",
+        body: [
+          "The minimum order is 10 favor boxes, and from there you can order the exact quantity you need. Online checkout charges the full amount; for WhatsApp orders, production starts with a 50% deposit. The current price is on the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) page.",
+          "To work out the quantity for your group, use [how many party favors to order per event](/en/blog/how-many-party-favors-to-order-per-event).",
         ],
       },
       {
         heading: "What to confirm with the school before ordering",
         body: [
-          "Confirm three things with the school: the real closing date and ceremony date, how many students and teachers will receive a detail, and what is allowed to be handed out. July 9 is the SEP date for basic education and it can change by state or school.",
-          "Also ask whether the school has rules about what can be handed out on campus, because we have not verified them and they can vary. For filling ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box), and to work out quantities, [how many party favors to order per event](/en/blog/how-many-party-favors-to-order-per-event).",
+          "Confirm three things with the school: the real closing date and ceremony date for each level, how many students and teachers will receive a detail, and what may be handed out on campus. We have not verified school rules, so your school's answer is what counts.",
+          "Once you know what can be handed out, find filling ideas in [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box).",
         ],
       },
       {
         heading: "Orders for planners, schools and companies",
         body: [
-          "Yume works on event-based orders, not industrial production: pieces for a ceremony, a graduation party or a specific group. If you organize as a planner, school or company, send the date, the quantity and a design reference by WhatsApp, and we reply with a digital proof before producing.",
-          "If you want a guide by occasion, see the [graduation favor boxes](/en/blog/graduation-favor-boxes). If you coordinate several orders, the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event) helps you organize the information, and the [planners page](/en/planners) explains how we work. For the current price, see the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) page.",
+          "Yume works on event-based orders, such as a ceremony, a graduation party or a specific group, for Guadalajara, Zapopan and with shipping across Mexico. If you organize as a planner, school or company, send the date, the quantity and a design reference by WhatsApp.",
+          "If you coordinate several orders, the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event) helps you organize the information and the [planners page](/en/planners) explains how we work. If you are in the city, see also [favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
         ],
       },
     ],
@@ -8523,24 +8536,16 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "How many class days does the 2026-2027 school year have?",
-        a: "According to the SEP calendar for basic education, the school year has 185 effective class days.",
-      },
-      {
-        q: "Is the closing date the same at every school?",
-        a: "Each state or school can adjust the dates of the SEP calendar. Confirm the closing date and the ceremony date with yours before you set your order.",
-      },
-      {
-        q: "When is winter break in the 2026-2027 school year?",
-        a: "According to the SEP calendar, it runs from December 21, 2026 to January 5, 2027.",
-      },
-      {
         q: "Do the favor boxes come with candy?",
         a: "No. The favor box arrives assembled and empty, so you choose what goes inside.",
       },
       {
         q: "How long will my order take if the ceremony is in July?",
         a: "Message us on WhatsApp with your ceremony date and quantity, and we will confirm production and shipping times for your case.",
+      },
+      {
+        q: "What happens if a favor box arrives with a factory defect?",
+        a: "It is exchange only, with no refund. Let us know within 48 hours of delivery with photos or video and send the item back; the customer pays that shipping.",
       },
     ],
   },
