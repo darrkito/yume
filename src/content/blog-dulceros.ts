@@ -907,98 +907,101 @@ export const dulceroPosts: BlogPost[] = [
   },
   {
     slug: "dulceros-para-eventos-empresariales",
-    title: "Dulceros para eventos empresariales: detalles con el logo de tu empresa",
+    title: "Dulceros para eventos empresariales con el logo de tu marca",
     metaTitle: "Dulceros para eventos empresariales con tu logo",
     description:
       "Dulceros para eventos empresariales con el logo de tu empresa: ocasiones, diseño, cantidades, precio y tiempos de entrega para posadas y aniversarios.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-03",
     intro:
       "Los dulceros no son solo para fiestas infantiles. Con el logo y los colores de tu empresa, una cajita tipo lunch box es un detalle corporativo que se ve cuidado: para la posada de fin de año, el aniversario de la empresa, la bienvenida de nuevos colaboradores o un evento con clientes. Esta guía explica cómo pedir dulceros para eventos empresariales en Guadalajara o con envío a todo México: ocasiones, diseño, qué meter dentro, cantidades, precio y tiempos.",
     sections: [
       {
         heading: "Dulceros para eventos empresariales: cuándo tienen sentido",
         body: [
-          "Los dulceros para eventos empresariales funcionan cuando quieres que cada persona se lleve un detalle con tu marca: posadas, aniversarios, kits de bienvenida, lanzamientos y eventos con clientes. Cada caja lleva el logo y los colores de tu empresa, así que el recuerdo llega a casa o al escritorio.",
-          "Estas son las ocasiones donde más sentido tienen: la [posada o el convivio de fin de año](/blog/detalles-posada-empresa-personalizados), el [aniversario de la empresa](/blog/aniversario-empresa-detalles-personalizados), el kit de bienvenida para nuevos colaboradores, un lanzamiento de producto, un evento con clientes o proveedores, el Día del Niño para los hijos de los empleados y los stands en ferias o expos.",
-          "A diferencia de una bolsa genérica, una caja con el nombre de tu empresa y un mensaje propio hace que el evento se vea planeado. Si el evento es para un equipo grande, puedes dar un dulcero por persona. Si es una cena con clientes, uno por lugar en la mesa se ve como parte del montaje.",
+          "Los dulceros para eventos empresariales tienen sentido cuando quieres que cada persona se lleve un detalle con tu marca: una posada, un aniversario, la bienvenida de nuevos colaboradores, un lanzamiento o un evento con clientes. Cada caja puede llevar el logo y los colores de tu empresa, así el recuerdo continúa después del evento.",
+          "Cada ocasión pide su propio tono. Puedes revisar ideas para la [posada de empresa](/blog/detalles-posada-empresa-personalizados), el [aniversario de la empresa](/blog/aniversario-empresa-detalles-personalizados), un [evento con clientes](/blog/detalles-evento-con-clientes-personalizados) o los [detalles de fin de año](/blog/detalles-fin-de-ano-clientes-colaboradores-personalizados). También funcionan para el Día del Niño con los hijos de los empleados y para stands en ferias o expos.",
+          "A diferencia de una bolsa genérica, una caja con el nombre de tu empresa y un mensaje propio hace que el evento se vea planeado.",
         ],
       },
       {
         heading: "Cómo se ve el dulcero con el logo de tu empresa",
         body: [
-          "Diseñamos el dulcero con tu logo, los colores de tu identidad y, si quieres, un mensaje corto. Antes de producir te mandamos una prueba digital y nada se produce hasta que la apruebas. Cada dulcero es una caja tipo lunch box con asa, de cartulina opalina, y mide 15.7 × 11.7 × 9.9 cm.",
-          "La personalización incluye el nombre y la temática, que en un evento de empresa son tu logo y tus colores, con un mensaje como Gracias por un gran año o Bienvenido al equipo. Cuando mandes el logo, incluye también los colores de la marca y el texto exacto que quieres.",
-          "Para cerrar o complementar el detalle, también puedes pedir [stickers con logo](/productos/stickers-logo-personalizado) y usarlos para sellar bolsitas o decorar lo que va dentro.",
+          "El dulcero es una caja tipo lunch box con asa, personalizada con tu logo, los colores de tu identidad y, si quieres, un mensaje corto. Antes de producir recibes una prueba digital para revisar el diseño, y nada se produce hasta que la apruebas.",
+          "El mensaje puede ser algo como Gracias por un gran año o Bienvenido al equipo. Para acompañar el detalle, también puedes pedir [stickers con logo](/productos/stickers-logo-personalizado) y usarlos para sellar bolsitas o decorar lo que va dentro.",
         ],
       },
       {
         heading: "Qué meter en un dulcero para un evento de empresa",
         body: [
-          "El dulcero llega armado y vacío, así que tú decides qué lleva dentro: dulces, un chocolate, galletas o un detalle de tu marca, como unos [stickers con tu logo](/productos/stickers-logo-personalizado). Como mide 15.7 × 11.7 × 9.9 cm, conviene armar uno de prueba antes de comprar el relleno de todos.",
-          "Algunas ideas: chocolates, galletas, dulces tradicionales mexicanos o botanas, más algo que no sea dulce, como una tarjeta de agradecimiento. Pregunta por alergias al equipo o a los invitados (cacahuate y chocolate son las más comunes) y, si hay dudas, prepara también una opción sin esos ingredientes. Para más ideas por tipo de dulce, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "En un dulcero para un evento de empresa puedes meter chocolates, galletas, dulces tradicionales mexicanos o botanas, y sumar algo que no se coma, como una tarjeta de agradecimiento o stickers de tu marca. Tú eliges la combinación según la ocasión, tu equipo o tus invitados.",
+          "Para más ideas por tipo de dulce, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). El día del evento solo queda llenarlos y acomodarlos.",
         ],
       },
       {
         heading: "Cuántos dulceros pedir y cuánto cuestan",
         body: [
-          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas y sin paquetes cerrados. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Pides el número exacto de invitados o colaboradores.`,
-          `Por ejemplo, 18 dulceros para un equipo pequeño son $${dulceroTotal(18)}, 40 son $${dulceroTotal(40)} y 100 son $${dulceroTotal(100)}. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca; en pedidos menores a $${FREE_SHIPPING_THRESHOLD} la recolección cuesta $${CASABLANCA_PRICE}.`,
-          "Cuenta a los asistentes confirmados para pedir la cantidad exacta. Puedes ver el producto y armar tu pedido en la página de [dulceros personalizados](/productos/dulceros-personalizados), o revisar la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas y sin paquetes cerrados, así que pides la cantidad exacta de asistentes confirmados. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis.`,
+          "La tabla muestra el total de los dulceros para distintos tamaños de grupo, sin contar el envío. Puedes armar tu pedido en la página de [dulceros personalizados](/productos/dulceros-personalizados) y, para estimar cantidades, revisar la guía de [souvenirs por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
         ],
+        table: {
+          headers: ["Dulceros", "Total en MXN"],
+          rows: [
+            ["10", `$${dulceroTotal(10)}`],
+            ["18", `$${dulceroTotal(18)}`],
+            ["40", `$${dulceroTotal(40)}`],
+            ["60", `$${dulceroTotal(60)}`],
+            ["100", `$${dulceroTotal(100)}`],
+          ],
+        },
       },
       {
-        heading: "Qué incluye el pedido, pago y factura",
+        heading: "Cómo pedir dulceros con logo para tu empresa",
         body: [
-          "Cada dulcero llega armado y vacío, con tu logo, tus colores y, si quieres, un mensaje corto, además de una prueba digital que apruebas antes de producir. No incluye dulces ni relleno. Puedes pagar con tarjeta, OXXO o SPEI. No emitimos factura (CFDI); si tu empresa la necesita, escríbenos antes de pedir.",
-          "Para pedidos grandes, escríbenos por WhatsApp antes de pagar: así confirmamos fechas y cualquier detalle de tu evento.",
+          "Para pedir dulceros con logo, ten a la mano la fecha del evento, el número de asistentes, tu logo, los colores de la marca y el texto exacto del mensaje. Con eso preparamos el diseño, revisas la prueba digital con quien deba autorizarla y confirmas la cantidad final de tu pedido.",
+          "Para pedidos grandes, escríbenos por WhatsApp antes de pagar y así confirmamos fechas y cualquier detalle de tu evento. También puedes visitar nuestra [página de contacto](/contacto).",
         ],
       },
       {
         heading: "Tiempos de entrega para un evento corporativo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
-          `Sumando el máximo de producción y envío nacional son ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, sin contar lo que tarde tu equipo en aprobar la prueba. Los dulceros te llegan armados, así que el día del evento solo tienes que llenarlos y acomodarlos. Si tu evento es una posada con tema navideño, revisa la guía de [dulceros navideños](/blog/dulceros-navidenos-personalizados).`,
+          `La producción de tus dulceros toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital. Luego se suman ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. El tiempo de aprobación de tu equipo va aparte.`,
+          `En el escenario más largo, producción y envío nacional suman ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles. Si tu evento es una posada con tema navideño, revisa la guía de [dulceros navideños](/blog/dulceros-navidenos-personalizados).`,
         ],
       },
       {
         heading: "Si organizas eventos para empresas: cómo trabajar con nosotros",
         body: [
-          "Si organizas eventos para empresas o clientes, puedes pedir por evento: la cantidad exacta, un diseño con la identidad de cada cliente y una prueba digital que se aprueba antes de producir. Para coordinar fechas y detalles, escríbenos por WhatsApp antes de pagar.",
-          "Un flujo que funciona: mándanos la fecha del evento, el número de asistentes y el logo; revisa la prueba digital con tu cliente; confirma la cantidad final; y haz el pedido con margen para el envío.",
-          "Además de dulceros, cotizamos stickers con logo, [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos) e [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos), para que todo el evento tenga un mismo estilo visual.",
+          "Si organizas eventos para empresas, puedes pedir dulceros por evento: la cantidad exacta de cada uno y un diseño con la identidad de cada cliente. Revisa la prueba digital con tu cliente antes de autorizarla y haz el pedido con margen para el envío.",
+          "Conoce más en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Además de dulceros, cotizamos stickers con logo, [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos) e [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos), para que todo el evento tenga un mismo estilo visual.",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Puedo poner el logo de mi empresa en los dulceros?",
-        a: "Sí. La personalización incluye nombre y temática: tu logo, tus colores y, si quieres, un mensaje corto. Te mandamos una prueba digital para que la apruebes antes de producir.",
-      },
-      {
-        q: "¿Cuántos dulceros mínimo puedo pedir?",
-        a: "El pedido mínimo es de 10 piezas, sin paquetes cerrados: pides la cantidad exacta de tu evento.",
-      },
-      {
-        q: "¿Cuánto cuestan los dulceros para una empresa?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
-      },
-      {
         q: "¿Los dulceros incluyen dulces?",
         a: "No. Llegan armados y vacíos, listos para que los llenes con lo que elijas.",
       },
       {
-        q: "¿Con cuánta anticipación pido los dulceros para una posada?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. ${EVENT_LEAD.es}`,
+        q: "¿Cuánto mide el dulcero y de qué es?",
+        a: "Mide 15.7 × 11.7 × 9.9 cm y es de cartulina opalina.",
       },
       {
-        q: "¿Puedo recoger mi pedido en Guadalajara?",
-        a: `Sí, en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca de la zona metropolitana. En pedidos menores a $${FREE_SHIPPING_THRESHOLD} la recolección cuesta $${CASABLANCA_PRICE}.`,
+        q: "¿Con cuánta anticipación pido los dulceros para una posada?",
+        a: `${EVENT_LEAD.es}`,
+      },
+      {
+        q: "¿Cómo puedo pagar el pedido?",
+        a: "Puedes pagar con tarjeta, OXXO o SPEI.",
       },
       {
         q: "¿Emiten factura?",
         a: "No emitimos factura (CFDI). Si tu empresa la necesita, escríbenos antes de pedir.",
+      },
+      {
+        q: "¿Puedo recoger mi pedido en Guadalajara?",
+        a: `Sí, en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca de la zona metropolitana. En pedidos menores a $${FREE_SHIPPING_THRESHOLD} la recolección cuesta $${CASABLANCA_PRICE}.`,
       },
     ],
     relatedProductSlugs: [DULCERO, "stickers-logo-personalizado"],
@@ -1011,6 +1014,8 @@ export const dulceroPosts: BlogPost[] = [
       "detalles-posada-empresa-personalizados",
       "aniversario-empresa-detalles-personalizados",
       "dulceros-personalizados-guadalajara",
+      "detalles-evento-con-clientes-personalizados",
+      "detalles-fin-de-ano-clientes-colaboradores-personalizados",
     ],
   },
   {
