@@ -8951,90 +8951,90 @@ export const blogPostsEn: BlogPost[] = [
   },
   {
     slug: "custom-labels-for-bazaars-and-entrepreneurs-guadalajara",
-    title: "Custom labels for bazaars and entrepreneurs",
+    title: "Custom labels for bazaars in Guadalajara",
     description:
-      "Custom labels for bazaars in Guadalajara: which material, size and quantity to order, and when a brand label is not enough.",
+      "Custom labels for bazaars in Guadalajara: choose product, material, size, cut and quantity, and see when legal labeling is still required.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "If you sell at bazaars in Guadalajara, your label is part of your brand: it is the first thing customers see and what they take home. Here is a guide to decide which material, size and quantity of labels to order, when a brand label is not enough and how to use the same pieces as an event detail, for small runs and with the real data of our products.",
+      "If you sell at bazaars in Guadalajara, your label is part of your brand: it goes with your product and goes home with whoever buys it. This guide to custom labels for entrepreneurs covers which product, material, size, cut and quantity to order, when a brand label is not enough and how to take them to an event.",
     sections: [
       {
-        heading: "Custom labels for bazaars: what to order first",
+        heading: "Custom labels for bazaars: which product to choose",
         body: [
-          "For a bazaar stall, order a vinyl label with BOPP laminate and your logo. Choose the size to fit your packaging, the cut to fit your brand's shape and the finish to match the style of your table. BOPP laminate is included in every Yume sticker.",
-          "There are two products for this. [Stickers and Labels with your Logo](/en/products/custom-logo-stickers) is for your business logo, from 50 pieces. [Custom Vinyl Stickers](/en/products/waterproof-vinyl-stickers) works for any design, character or photo, from 40 pieces.",
+          "For a bazaar stall in Guadalajara there are two options: [Stickers and Labels with your Logo](/en/products/custom-logo-stickers), designed for your business brand, and [Custom Vinyl Stickers](/en/products/waterproof-vinyl-stickers), for any design, character or photo. It is the same type of vinyl; what changes is the use and the minimum order.",
           "Emprendedor.com recommends treating the label and packaging as a brand tool: it catches the eye on the shelf, communicates the personality of the product and builds trust. For a bazaar stall, that idea applies directly to your label.",
         ],
+        table: {
+          headers: ["What you compare", "Labels with your Logo", "Vinyl Stickers"],
+          rows: [
+            ["Designed for", "Your business logo", "Any design, character, pet or photo"],
+            ["Minimum order", "50 pieces", "40 pieces"],
+            ["BOPP laminate", "Included", "Included"],
+          ],
+        },
       },
       {
         heading: "Which material to choose for your bazaar product",
         body: [
-          "Choose the material by where the label will live. According to COSMOS, paper suits temporary or indoor use and is inexpensive, while vinyl is the right pick when you need resistance to water and abrasion. Yume works with premium vinyl, resistant to water, sun and scratches, with BOPP laminate included.",
-          "As a practical rule derived from that guide: paper for dry packaging, and vinyl when there is moisture, refrigeration or rubbing. At Yume, labels are vinyl. To see the difference in more detail, read [vinyl vs paper](/en/blog/vinyl-vs-paper-stickers-differences).",
+          "Choose by where the label will live. According to COSMOS, paper suits temporary or indoor use and is inexpensive, while vinyl is the right pick when you need resistance to water and abrasion. At Yume, labels are premium vinyl, resistant to water, sun and scratches.",
+          "All our stickers also carry BOPP laminate at no extra cost. To see the differences between materials in more detail, read the [vinyl vs paper](/en/blog/vinyl-vs-paper-stickers-differences) comparison.",
         ],
       },
       {
         heading: "What label size to order for your product",
         body: [
-          "Yume stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. The price per piece changes with the size, and you can see the exact amount on each product page. If you need a larger size, we quote it on WhatsApp.",
-          "Before printing we send you a digital proof, so you see the size and design before production. If you need a different size, message us the size and quantity and we'll quote it separately.",
+          "Yume stickers come in three sizes: small, up to 4 cm; medium, from 5 to 6 cm; and large, from 7 to 8 cm. The price per piece changes with the size you choose, and you can check the current amount on each product page.",
+          "See the amounts on the page for [labels with your logo](/en/products/custom-logo-stickers) or the one for [vinyl stickers](/en/products/waterproof-vinyl-stickers).",
         ],
       },
       {
         heading: "Die cut, kiss cut and finish: how to decide",
         body: [
-          "When you order, you choose two things: the cut and the finish. The cut can be die cut or kiss cut, and the finish can be matte, glossy or holographic. Holographic has an extra cost per piece, shown on the product page. BOPP laminate is always included at no extra cost.",
-          "To understand the difference between the two cuts, read the guide to [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+          "When you order, you choose the cut and the finish. The cut can be die cut or kiss cut, and the finish can be matte, glossy or holographic. Of the three finishes, holographic is the one with an extra cost per piece, shown on the product page.",
+          "To understand the difference between the two cuts before choosing, read the guide to [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
       {
         heading: "How many pieces to order for a bazaar",
         body: [
-          "The minimums are clear: 50 pieces for Stickers and Labels with your Logo and 40 pieces for Custom Vinyl Stickers. Beyond the minimum you can choose the exact quantity you need, in any whole number. For a small bazaar run, that lets you order what you will really use.",
-          "Emprendedor.com notes that digital printing suits short runs, such as market tests, seasonal products and limited editions. If you want to test a new design at a bazaar, you can order the minimum.",
-          "To see the price per piece for each size, go to the page for [labels with your logo](/en/products/custom-logo-stickers) or the one for [vinyl stickers](/en/products/waterproof-vinyl-stickers).",
-        ],
-      },
-      {
-        heading: "Are labels sold by sheet or by piece?",
-        body: [
-          "At Yume, labels are sold by number of pieces, not by sheet. That fits a small bazaar run, because you order the number of labels you need and not a full sheet with more pieces than you will use, and the minimum depends on the product you choose.",
+          "At Yume, labels are sold by number of pieces, not by sheet. Once you meet the product's minimum order, you can pick a quantity from the list or type the whole number you need, so your bazaar run matches what you plan to use.",
+          "Emprendedor.com notes that digital printing suits short runs, such as market tests, seasonal products and limited editions. If you want to test a new design at a bazaar, you can start with the minimum.",
           "To compare formats, read the guide to [labels on a roll, sheet or by the piece](/en/blog/label-printing-roll-sheet-or-by-the-piece).",
         ],
       },
       {
         heading: "Brand label or legal labeling: when it is not enough",
         body: [
-          "A decorative brand label does not replace a product's legal labeling. In Mexico, NOM-050-SCFI-2004 covers commercial information and general product labeling, and prepackaged food and non-alcoholic beverages are also covered by NOM-051-SCFI/SSA1-2010. Check which standard applies to what you sell before you print.",
-          "The exact requirements are in the official text: consult it on the PLATIICA page of Mexico's Secretaría de Economía. A brand label can accompany that labeling, but it does not replace it. If you sell [candles, soaps or other handmade products](/en/blog/custom-labels-for-candles-soaps-and-handmade-products), read that guide too.",
+          "A decorative brand label is not enough to comply, because it does not replace a product's legal labeling. In Mexico, NOM-050-SCFI-2004 covers commercial information and general product labeling, and prepackaged food and non-alcoholic beverages are also covered by the standard NOM-051-SCFI/SSA1-2010.",
+          "Check which standard applies to what you sell before you print. The exact requirements are in the official text. If you sell [candles, soaps or other handmade products](/en/blog/custom-labels-for-candles-soaps-and-handmade-products), read that guide too.",
         ],
       },
       {
         heading: "What to send us to start your order",
         body: [
-          "To start you only need your logo or design. On the product page you choose quantity, size, cut and finish, and then you attach your file in the WhatsApp chat. With your design we send a digital proof before printing, so you can review it calmly.",
-          "If your brand does not have a defined logo yet, [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) accept any design, character or photo. To see how they are used on business packaging, read [stickers for business packaging](/en/blog/stickers-for-business-packaging).",
+          "To start you only need your logo or design. On the product page you choose quantity, size, cut and finish, and then you attach your file in the WhatsApp chat. With that material we send you a digital proof before printing, so you can review it.",
+          "If your brand does not have a defined logo yet, you can start from another design, a character or a photo. See [examples of our work](/en/gallery) or ideas for [stickers for business packaging](/en/blog/stickers-for-business-packaging).",
         ],
       },
       {
         heading: "Labels as an event detail: planners and companies",
         body: [
-          "The same labels can be an event detail: for a wedding, a posada or a launch. They are ordered per event, with the exact quantity you need and a digital proof before production, in small runs. Planners and companies can order them with the event name or a logo.",
-          "For ideas by occasion, see [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties) and [sticker printing for events](/en/blog/sticker-printing-for-events). If you work as an organizer, visit the [planners page](/en/planners).",
+          "The same labels can become an event detail for a wedding, a posada or a launch. They are ordered per event, with the event name or your logo, in the quantity that matches your guests or attendees, and both planners and companies hosting their own celebrations can order them.",
+          "For ideas by occasion, see [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties) and [sticker printing for events](/en/blog/sticker-printing-for-events). If you organize events for your clients, visit the [planners page](/en/planners).",
         ],
       },
       {
         heading: "Labels for Guadalajara bazaars: ordering and delivery",
         body: [
-          "If you are in Guadalajara or Zapopan, you can order online or on WhatsApp and get a digital proof before printing. If the bazaar is outside the city, we ship across Mexico. Check the production and shipping timelines before your event date.",
-          "You can see the timelines in the guide to [how long a sticker order takes](/en/blog/how-long-do-custom-stickers-take-to-arrive). For more ideas, see [custom stickers for businesses in Guadalajara](/en/blog/custom-stickers-for-businesses-guadalajara) or [contact us](/en/contact).",
+          "If you are in Guadalajara or Zapopan, you can order your labels online or on WhatsApp. If your bazaar is outside the city, we ship across Mexico. Before you commit to a date, check the production and shipping timelines, because they are separate periods that add up.",
+          "Check [how long a sticker order takes](/en/blog/how-long-do-custom-stickers-take-to-arrive). You can also see ideas for [stickers for businesses in Guadalajara](/en/blog/custom-stickers-for-businesses-guadalajara) or [contact us](/en/contact).",
         ],
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["custom-stickers-for-businesses-guadalajara", "stickers-for-business-packaging", "die-cut-vs-kiss-cut-stickers", "label-printing-roll-sheet-or-by-the-piece", "vinyl-vs-paper-stickers-differences", "sticker-printing-for-events"],
+    relatedBlogSlugs: ["custom-stickers-for-businesses-guadalajara", "stickers-for-business-packaging", "die-cut-vs-kiss-cut-stickers", "label-printing-roll-sheet-or-by-the-piece", "vinyl-vs-paper-stickers-differences", "sticker-printing-for-events", "custom-labels-for-candles-soaps-and-handmade-products"],
     sources: [
       {
         label: "Emprendedor.com: Packaging, improve your sales from the packaging without breaking the budget (in Spanish)",
@@ -9055,28 +9055,24 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Can I see the design before it is printed?",
-        a: "Yes, we send you a digital proof before printing.",
-      },
-      {
         q: "What if I need a label larger than 8 cm?",
         a: "Message us on WhatsApp with the size and quantity and we'll quote it separately.",
       },
       {
-        q: "Are the logo labels and the vinyl stickers the same material?",
-        a: "It is the same type of vinyl, with a different minimum: from 50 pieces for your business logo and from 40 pieces for any other design.",
+        q: "Do the vinyl stickers work on bottles or laptops?",
+        a: "Yes. Our Custom Vinyl Stickers hold up well on bottles, laptops, skateboards or surfaces that get wet or are exposed to the sun.",
       },
       {
-        q: "Does a custom label meet Mexico's labeling standard?",
-        a: "Not by itself. NOM-050-SCFI-2004 covers general product labeling, and prepackaged food and non-alcoholic beverages are also covered by NOM-051-SCFI/SSA1-2010. Check the official text to see what applies to your product.",
+        q: "Can I make stickers with a photo of my pet?",
+        a: "Yes. Send us a photo of your dog or cat and we turn it into a die-cut sticker with its silhouette.",
       },
       {
-        q: "Which material suits a product that gets wet or rubbed?",
-        a: "According to COSMOS, vinyl is the right pick when you need resistance to water and abrasion. Yume stickers are premium vinyl, resistant to water, sun and scratches.",
+        q: "How do I pay for a label order?",
+        a: "If you order on WhatsApp, production starts with a 50% deposit. If you buy online, the full amount is charged.",
       },
       {
-        q: "Can I order these labels for an event instead of a bazaar?",
-        a: "Yes. They are sold by number of pieces, so you order the exact quantity you need, and you get a digital proof before printing.",
+        q: "What happens if my labels have a manufacturing defect?",
+        a: "We exchange them, with no refund. Tell us within 48 hours of delivery with photos or video and send the item back; you pay that return shipping.",
       },
     ],
   },
