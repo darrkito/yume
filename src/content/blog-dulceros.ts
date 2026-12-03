@@ -1513,14 +1513,14 @@ export const dulceroPosts: BlogPost[] = [
       "Cuántos souvenirs pedir por evento: cómo contar en bodas, XV años, bautizos y fiestas infantiles, qué margen usar y cuándo cerrar la cifra final.",
     category: "Guías",
     publishedAt: "2026-11-07",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-03",
     intro:
-      "Si organizas un evento, o varios a la vez, la pregunta de cuántos souvenirs pedir aparece siempre antes de cerrar el pedido. Pedir de menos deja a un invitado sin su recuerdo, y pedir de más sube el costo sin necesidad. Aquí tienes cómo contar según el tipo de fiesta, una fórmula para tu hoja de cálculo y el momento de cerrar la cifra final.",
+      "Si organizas un evento, o varios a la vez, la pregunta de cuántos souvenirs pedir aparece siempre antes de cerrar el pedido. Pedir de menos deja a un invitado sin su recuerdo, y pedir de más sube el costo sin necesidad. Aquí tienes cómo contar según el tipo de fiesta, una fórmula para tu hoja de cálculo, ejemplos con total en dulceros y el momento de cerrar la cifra final.",
     sections: [
       {
         heading: "Cuántos souvenirs pedir por evento: la regla base",
         body: [
-          "Parte de los invitados confirmados y súmale un margen pequeño. Una referencia general es calcular 1.1 souvenirs por invitado en eventos de adultos, es decir, 10% extra, para cubrir a un acompañante no anotado o una pieza que se rompe. En cumpleaños infantiles cuenta 1 por niño y suma dos o tres a mano.",
+          "Parte de los invitados confirmados y súmale un margen pequeño. Como referencia general, en eventos de adultos calcula 1.1 souvenirs por invitado, es decir, 10% extra, para cubrir a un acompañante no anotado o una pieza que se rompe. En cumpleaños infantiles cuenta 1 por niño y suma dos o tres.",
           "Estas referencias cubren dos casos: eventos de adultos y cumpleaños infantiles. Para bodas, XV años, bautizos, baby showers y eventos de empresa no encontramos una regla verificable en fuentes abiertas, así que no te damos una cifra inventada. En esos casos la decisión es de tu evento: qué unidad cuentas y cuánto margen te da tranquilidad.",
           "El margen de 10% tiene una lógica fácil de entender: cubre a alguien que llega sin haber avisado o una pieza que no sale como esperabas. Si tu lista ya está cerrada y confirmada, el margen puede ser pequeño. Si todavía faltan respuestas, conviene tenerlas antes de calcular.",
         ],
@@ -1528,7 +1528,7 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Invitados confirmados o invitados totales: cuál contar",
         body: [
-          "Cuenta los invitados confirmados, no la lista total de invitaciones enviadas. Una lista total incluye a quienes tal vez no asistan, y producir de más sube el costo sin necesidad. Guarda dos cifras separadas en tu hoja: invitados confirmados y piezas a producir, y calcula la segunda a partir de la primera.",
+          "Cuenta los invitados confirmados, no la lista total de invitaciones enviadas. La lista total incluye a quienes tal vez no asistan, y producir de más sube el costo sin necesidad. Guarda dos cifras separadas en tu hoja: invitados confirmados y piezas a producir, calculada a partir de la primera.",
           "Imagina una boda con 120 invitaciones enviadas y 90 confirmaciones. Tu punto de partida son los 90, no los 120. Con la referencia de 1.1 para adultos, 90 por 1.1 son 99 piezas. Si después llegan más confirmaciones, actualizas la primera cifra y recalculas la segunda, sin tocar el resto de tu hoja.",
           "Separar las dos cifras también ayuda a hablar con tu cliente. Él piensa en personas y tú piensas en piezas. Cuando ambos ven cuántos son los confirmados y cuántas son las piezas, es más fácil explicar por qué el pedido no coincide exactamente con la lista.",
         ],
@@ -1539,6 +1539,7 @@ export const dulceroPosts: BlogPost[] = [
           "La tabla indica qué unidad conviene contar en cada tipo de evento. Como referencia general, se indican cifras de margen para adultos y cumpleaños infantiles. En bodas, XV años, bautizos, baby showers y eventos de empresa, la unidad y el margen los acuerdas con tu cliente antes de producir.",
           "En un cumpleaños infantil la unidad es el niño. Con 25 niños confirmados, la referencia da 25 más dos o tres, es decir, entre 27 y 28 piezas.",
           "En una boda, un XV años o un bautizo suelen llegar familias completas. Por eso la pregunta no es solo cuántas personas asisten, sino si un recuerdo alcanza para toda la familia o cada persona recibirá el suyo. Esa decisión depende del estilo del evento y del presupuesto, y la tomas con tu cliente.",
+          "Si tu evento es una boda, también tienes la guía de [dulceros para tu boda](/blog/cuantos-dulceros-pedir-para-una-boda) y la de [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
         ],
         table: {
           headers: ["Tipo de fiesta", "Cómo contar", "Margen de referencia"],
@@ -1557,7 +1558,7 @@ export const dulceroPosts: BlogPost[] = [
         body: [
           "Piezas a producir es igual a las unidades confirmadas por el factor de margen. La unidad puede ser invitado, pareja, familia o niño. Con 80 invitados adultos confirmados y el factor de 1.1 salen 88 piezas. Usa una fila por evento en tu hoja, con su propio tipo de fiesta, unidad y factor.",
           "Así cada evento tiene su propia cifra y no arrastras el margen de uno a otro. Las columnas mínimas son cuatro: tipo de fiesta, unidad de conteo, confirmados y factor. La quinta, piezas a producir, se calcula sola.",
-          `Para decidir qué lleva cada pieza, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Si tu cliente prefiere otro detalle, como [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), la fórmula es la misma: cuenta primero y aplica el margen después. También puedes ver [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).`,
+          "Para decidir qué lleva cada pieza, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Si tu cliente prefiere otro detalle, como [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), la fórmula es la misma: cuenta primero y aplica el margen después. También puedes ver [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
       {
@@ -1565,46 +1566,69 @@ export const dulceroPosts: BlogPost[] = [
         body: [
           "Acuerda por escrito tres cosas: qué unidad se cuenta (invitado, pareja, familia o niño), cuál es la fecha de cierre de la lista de confirmados y quién aprueba la prueba digital. Con esas tres decisiones, la cifra de piezas deja de cambiar y tu cliente sabe qué esperar.",
           "En un evento de empresa, define también si los asistentes incluyen a invitados de clientes y si habrá registro previo, porque de ahí sale la lista confirmada. En una boda o un XV años, aclara si el recuerdo es para cada persona o para cada familia.",
-          "Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas. Por eso la cifra final de piezas se cierra junto con esa aprobación y no antes.",
+          "Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas. Si coordinas pedidos para tus clientes, revisa cómo funciona la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners) y el [checklist de pedido](/blog/checklist-planners-pedido-detalles-evento).",
         ],
       },
       {
         heading: "¿Cuándo cerrar la cifra final de piezas?",
         body: [
           "Cierra la cifra final cuando tu cliente tenga la lista de confirmados definitiva y apruebe la prueba digital, porque los días de producción se cuentan desde esa aprobación. Antes de eso, sigue ajustando tu hoja y confirma por WhatsApp cualquier duda.",
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. Con esos plazos, deja la lista de confirmados cerrada con margen antes de la fecha del evento. ${EVENT_LEAD.es}`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. Con esos plazos, deja la lista de confirmados cerrada con margen antes de la fecha del evento. ${EVENT_LEAD.es}`,
+          "Para bodas, puedes planear la fecha con la guía de [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
       {
         heading: "Precio de los dulceros según tu cantidad",
         body: [
           `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas, así que puedes pedir la cantidad que calculaste. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos. Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis.`,
-          `Siguiendo los ejemplos de arriba, 88 dulceros son $${dulceroTotal(88)} y 99 son $${dulceroTotal(99)}. Puedes ver el detalle de los [dulceros personalizados](/productos/${DULCERO}) y elegir la cantidad exacta que salió de tu fórmula.`,
+          `La tabla convierte varios ejemplos de conteo en un total, con la referencia de 1.1 para adultos y de 2 o 3 extra para niños. Puedes ver el detalle de los [dulceros personalizados](/productos/${DULCERO}) y elegir la cantidad exacta que salió de tu fórmula.`,
+        ],
+        table: {
+          headers: ["Confirmados", "Piezas a producir", "Total en dulceros"],
+          rows: [
+            ["25 niños", "27 a 28", `$${dulceroTotal(27)} a $${dulceroTotal(28)} MXN`],
+            ["30 adultos", "33", `$${dulceroTotal(33)} MXN`],
+            ["50 adultos", "55", `$${dulceroTotal(55)} MXN`],
+            ["80 adultos", "88", `$${dulceroTotal(88)} MXN`],
+            ["90 adultos", "99", `$${dulceroTotal(99)} MXN`],
+          ],
+        },
+      },
+      {
+        heading: "Cómo pedir tus souvenirs: prueba, pago y entrega",
+        body: [
+          "Para pedir, elige la cantidad que calculaste y revisa la prueba digital antes de que se produzca. Si pides por WhatsApp, la producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total. La personalización del dulcero incluye el nombre y la temática que elijas.",
+          `El dulcero es tipo lunch box, con asa. Si estás en la zona metropolitana de Guadalajara, puedes recoger tu pedido por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
+          "En caso de un defecto de fábrica, solo hay cambio, sin reembolso. Avisa dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso, con el envío a tu cargo. Consulta la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "dulceros-navidenos-personalizados"],
+    relatedBlogSlugs: ["que-poner-en-un-dulcero", "cuantos-dulceros-pedir-para-una-boda", "cuando-pedir-souvenirs-de-boda", "dulceros-personalizados-guadalajara"],
     faq: [
       {
-        q: "¿Cuántos souvenirs pedir por invitado?",
-        a: "Como referencia general, calcula 1.1 por invitado en eventos de adultos, es decir, 10% extra. En cumpleaños infantiles cuenta 1 por niño y suma 2 o 3 a mano.",
+        q: "¿Cuántos souvenirs pido para 60 invitados adultos confirmados?",
+        a: "Con la referencia general de 1.1 por invitado adulto, 60 confirmados dan 66 piezas.",
       },
       {
-        q: "¿Cuento los invitados confirmados o la lista total?",
-        a: "Los confirmados. Calcula las piezas a producir a partir de esa cifra y actualízala si llegan más confirmaciones antes de aprobar la prueba digital.",
+        q: "¿Cuántos souvenirs pido para una fiesta de 15 niños?",
+        a: "Con la referencia de 1 por niño y 2 o 3 extra, salen entre 17 y 18 piezas.",
       },
       {
-        q: "¿Hay una regla para bodas, XV años o bautizos?",
-        a: "No encontramos una regla verificable en fuentes abiertas para esos eventos. La unidad de conteo y el margen se acuerdan con tu cliente antes de producir.",
+        q: "¿Puedo pedir una cantidad de dulceros como 33 o 66?",
+        a: "Sí. A partir del pedido mínimo puedes escribir cualquier número entero de piezas, sin ajustarlo a paquetes cerrados.",
       },
       {
-        q: "¿Cuál es el pedido mínimo de dulceros y cuánto cuestan?",
-        a: `El pedido mínimo es de 10 piezas. Primeras 100 piezas: $${dulceroUnit} MXN por dulcero. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp.`,
+        q: "¿Los dulceros incluyen dulces?",
+        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
       },
       {
-        q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. ${EVENT_LEAD.es}`,
+        q: "¿Puedo poner el logo de mi empresa en los dulceros?",
+        a: "Sí. Para un evento de empresa, la personalización puede llevar el nombre de tu negocio y tu logo.",
+      },
+      {
+        q: "¿Los stickers de vinil sirven si prefiero otro recuerdo?",
+        a: "Puedes pedirlos con tu diseño, personaje o foto. El mínimo es de 40 piezas y el precio depende del tamaño.",
       },
     ],
   },
