@@ -4502,10 +4502,10 @@ export const blogPosts: BlogPost[] = [
     title: "¿Cuánto duran los tatuajes temporales y cómo se quitan?",
     metaTitle: "Cuánto duran los tatuajes temporales y cómo quitarlos",
     description:
-      "Cuánto duran los tatuajes temporales, de qué depende, cómo aplicarlos y quitarlos con aceite, y por qué conviene evitar la henna negra.",
+      "¿Cuánto duran los tatuajes temporales? De 1 a 7 días según tipo y zona. Mira la tabla, cómo quitarlos con aceite y la alerta de henna negra.",
     category: "Guías",
     publishedAt: "2026-10-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Cuánto duran los tatuajes temporales es la duda más común antes de una fiesta, una boda o una activación. La respuesta corta: de 1 a 7 días, según el tipo de producto, la zona del cuerpo y cuánto se froten. Aquí encuentras una tabla por zona y tipo, qué los borra antes, cuándo aplicarlos antes de un evento, cómo quitarlos con calma y una alerta sobre la henna negra.",
     sections: [
@@ -4550,9 +4550,9 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Cómo se aplican, paso a paso",
+        heading: "Cómo se aplican los tatuajes temporales, paso a paso",
         body: [
-          "Se aplican en cuatro pasos: retira la película de plástico, coloca el tatuaje con el diseño hacia la piel limpia y seca, humedece bien el papel con agua y presiona 20 a 30 segundos, y retira el papel con suavidad. Espera unos segundos a que seque antes de tocar el tatuaje.",
+          "Para saber cómo se aplican los tatuajes temporales, conviene seguir el proceso en orden: preparar la zona de la piel donde irá el diseño, colocarlo y cuidarlo después. Antes de empezar, evita los productos con aceite y la exfoliación. Se aplican en cuatro pasos: retira la película de plástico, coloca el tatuaje con el diseño hacia la piel limpia y seca, humedece bien el papel con agua y presiona 20 a 30 segundos, y retira el papel con suavidad. Espera unos segundos a que seque antes de tocar el tatuaje.",
           "Ese es el procedimiento de la tarjeta de instrucciones que usamos en Yume. Dos detalles ayudan a que quede mejor: piel limpia, seca y sin crema antes de aplicar, y no mover el papel mientras lo presionas.",
         ],
       },
@@ -4567,16 +4567,22 @@ export const blogPosts: BlogPost[] = [
         heading: "Cuándo aplicarlo antes de una fiesta, boda o posada",
         body: [
           "Aplícalo el mismo día del evento o el anterior, sobre piel limpia, seca y sin crema. Ink-Bond recomienda esperar de 6 a 8 horas antes de bañarse, y estima 1 a 3 días para un transfer estándar. Con esos tiempos, un evento de una noche debería quedar cubierto.",
-          "Evita los productos con aceite y la exfoliación antes de aplicarlo, y si se moja, seca a toques sin frotar.",
+          "Evita los productos con aceite y la exfoliación antes de aplicarlo, y si se moja, seca a toques sin frotar. Si estás planeando la celebración, revisa estas ideas de [tatuajes para bodas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas).",
         ],
       },
       {
         heading: "Cómo se quitan los tatuajes temporales",
         body: [
           "Para quitarlo, lo habitual es usar aceite de bebé, de coco o de oliva: se aplica sobre el tatuaje, se deja actuar un momento, se frota suave con algodón y se lava con agua y jabón. No hace falta raspar ni usar objetos.",
-          "El alcohol isopropílico es más fuerte y reseca la piel. Úsalo con moderación, pruébalo antes en una zona pequeña, no lo acerques a los ojos ni a mucosas y no lo uses sobre piel irritada.",
-          "Después de quitar el tatuaje, conviene hidratar la piel. Repite el paso con aceite si todavía queda diseño.",
+          "La tabla resume las dos opciones para quitar tus tatuajes temporales y los cuidados de cada una.",
         ],
+        table: {
+          headers: ["Método", "Cómo usarlo", "Cuidado"],
+          rows: [
+            ["Aceite de bebé, de coco o de oliva", "Aplica, deja actuar, frota suave con algodón y lava con agua y jabón. Repite si queda diseño", "Hidrata la piel después"],
+            ["Alcohol isopropílico", "Con moderación, porque es más fuerte y reseca la piel", "Pruébalo antes en una zona pequeña, no lo acerques a los ojos ni a mucosas y no lo uses sobre piel irritada"],
+          ],
+        },
       },
       {
         heading: "Henna negra: por qué no es lo mismo que un tatuaje temporal",
@@ -4598,7 +4604,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "En Yume hacemos tatuajes temporales a la medida con tu logo, tu diseño o tus fotos: estampillas, personajes, fotos de pareja o de infancia. Se cotizan por WhatsApp según diseño, tamaño y cantidad. La producción toma 2 a 3 días hábiles después del anticipo del 50% y enviamos a todo México o puedes recogerlos en Guadalajara.",
           "Puedes ver el servicio en [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados).",
-          "Más ideas: [tatuajes para eventos](/blog/tatuajes-temporales-personalizados-para-eventos), [tatuajes para bodas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas) y [stickers de vinil](/productos/stickers-vinil-impermeable) con el mismo diseño.",
+          "Más ideas: [tatuajes para eventos](/blog/tatuajes-temporales-personalizados-para-eventos), [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas) y [stickers de vinil](/productos/stickers-vinil-impermeable) con el mismo diseño.",
         ],
       },
     ],
@@ -4636,6 +4642,10 @@ export const blogPosts: BlogPost[] = [
       {
         q: "¿Se pueden poner a niños?",
         a: "Son de uso externo. Si hay piel sensible o alergias, prueba primero con uno pequeño, y en niños que un adulto los aplique y supervise. El fabricante del papel no indica una edad mínima.",
+      },
+      {
+        q: "¿Dura más un tatuaje temporal resistente al agua que un transfer estándar?",
+        a: "Según las estimaciones de Ink-Bond, un vendedor, el resistente al agua dura unos 3 a 5 días si no se frota, y el transfer estándar unos 1 a 3 días.",
       },
       {
         q: "¿Puedo personalizar tatuajes temporales con mi logo?",
