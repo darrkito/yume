@@ -9082,7 +9082,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas y stickers personalizados cerca de mí en Guadalajara: sin tienda física, con prueba digital, recolección en Casa Blanca o envío nacional.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Si buscaste etiquetas personalizadas cerca de mí en Guadalajara, la respuesta honesta es esta: Yume no tiene tienda física, pero produce aquí, ofrece recolección en Casa Blanca y envía a todo el país. Esta guía explica cómo pedir paso a paso, qué material elegir y qué revisar antes de decidir, para que tus etiquetas y stickers lleguen listos para tu boda, baby shower, cumpleaños o evento de empresa.",
     sections: [
@@ -9099,16 +9099,38 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Escribes por WhatsApp con tu idea o tu diseño, eliges tipo de producto, corte y acabado, recibes una prueba digital y, cuando la apruebas, se produce en Guadalajara. Después eliges recoger en Casa Blanca o recibirlo por envío nacional. Nada se imprime hasta que tú aceptas la prueba.",
           "Paso 1: nos mandas tu diseño, personaje, foto o logo, o nos cuentas la idea. Paso 2: eliges el corte y el acabado. Paso 3: recibes la prueba digital. Paso 4: la apruebas y se produce en Guadalajara. Paso 5: eliges recolección en Casa Blanca o envío nacional.",
-          "El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Si dudas entre los dos cortes, revisa la guía de [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
         heading: "Qué puedes pedir: stickers de vinil, etiquetas con logo y más",
         body: [
-          "Para un evento, lo más práctico son los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con tu diseño, personaje o foto, que llevan laminado BOPP y resisten agua, sol y rayones. Si necesitas el logo de una marca, existen los [stickers con tu logo](/productos/stickers-logo-personalizado). Tamaños y mínimos están en cada ficha de producto.",
-          "Los stickers de vinil se venden por pieza, no por planilla, con mínimo de 40 piezas; los stickers con tu logo, con mínimo de 50. En vinil hay tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Si necesitas algo más grande o una medida específica, se cotiza por WhatsApp.",
-          "Si buscas ideas para una ocasión concreta, mira la guía de [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas). Y si lo tuyo son los útiles escolares, hay una guía de [etiquetas escolares en Guadalajara](/blog/etiquetas-escolares-personalizadas-guadalajara).",
+          "Para un evento, lo más práctico son los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con tu diseño, personaje o foto, que llevan laminado BOPP. Si necesitas el logo de una marca, existen los [stickers con tu logo](/productos/stickers-logo-personalizado). Tamaños y mínimos están en cada ficha de producto.",
+          "Los dos usan el mismo tipo de vinil, con distinto mínimo y distinto precio. La tabla resume para qué está pensado cada uno.",
+          "Si quieres sumar otro detalle al evento, también hay [dulceros personalizados](/productos/dulceros-personalizados) y [tatuajes temporales](/productos/tatuajes-temporales-personalizados). Para ideas por ocasión, mira la guía de [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas), y para útiles, la de [etiquetas escolares en Guadalajara](/blog/etiquetas-escolares-personalizadas-guadalajara).",
         ],
+        table: {
+          headers: ["Producto", "Pensado para", "Mínimo"],
+          rows: [
+            ["Stickers de vinil personalizados", "Cualquier diseño, personaje, mascota o foto", "40 piezas"],
+            ["Stickers y etiquetas con tu logo", "El logo de tu negocio", "50 piezas"],
+          ],
+        },
+      },
+      {
+        heading: "Tamaños, cortes y acabados de tus stickers personalizados",
+        body: [
+          "En stickers personalizados eliges tres cosas: tamaño, corte y acabado. Hay tamaño chico, mediano y grande; el corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Eliges las tres opciones en la ficha de stickers de vinil, junto con la cantidad de piezas que necesitas.",
+          "El corte sigue la forma de tu diseño. Si dudas entre las dos opciones, revisa la comparación de [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+          "El tamaño cambia el precio por pieza, y el monto vigente aparece en la ficha del producto. Estas son las medidas de cada tamaño en stickers de vinil.",
+        ],
+        table: {
+          headers: ["Tamaño", "Medida"],
+          rows: [
+            ["Chico", "Hasta 4 cm"],
+            ["Mediano", "De 5 a 6 cm"],
+            ["Grande", "De 7 a 8 cm"],
+          ],
+        },
       },
       {
         heading: "Vinil o papel: qué material conviene según el uso",
@@ -9123,20 +9145,22 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Sirven para bodas, baby showers, cumpleaños, bautizos, XV años y eventos de empresa, siempre como un detalle pensado para esa ocasión. Como cada evento tiene sus colores y su fecha, lo mejor es escribirnos por WhatsApp con tu idea, y te enviamos una prueba digital antes de producir. Nada se imprime sin tu aprobación.",
           "Si eres planner y coordinas varios eventos, la guía de [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners) explica cómo revisar y aprobar cada pieza antes de producir.",
+          "Para la temporada, hay guías de [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas) y de [etiquetas para regalos de Reyes](/blog/etiquetas-stickers-regalos-reyes-magos-rosca). También puedes ver ejemplos reales de nuestro trabajo en la [galería de Yume](/galeria).",
         ],
       },
       {
         heading: "Recolección en Casa Blanca o envío: cómo recibes tu pedido",
         body: [
-          "Si estás en Guadalajara o su zona, puedes elegir recolección en una sucursal de paquetería Casa Blanca. Si estás en otra ciudad, el pedido sale por envío nacional a todo México. Los costos y plazos vigentes están en la ficha del producto y en la guía de tiempos.",
+          "Si estás en Guadalajara o su zona, puedes elegir recolección en una sucursal de paquetería Casa Blanca. Si estás en otra ciudad, el pedido sale por envío nacional a todo México. Los costos y plazos vigentes están en la ficha del producto.",
           "La sucursal es de la paquetería, no una tienda de Yume. Para calcular fechas con un evento en mente, lee [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados) de stickers personalizados.",
+          "Para otras dudas están las [preguntas frecuentes](/preguntas-frecuentes), y las condiciones de cambio están en la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
       {
         heading: "Qué conviene revisar antes de elegir proveedor, más que la cercanía",
         body: [
           "Antes de la distancia, revisa cuatro cosas: si te dan prueba digital antes de producir, quién produce y dónde, qué acabado tendrá la etiqueta y qué plazo te dan frente a la fecha de tu evento. Con eso claro, pedir a distancia es una decisión informada.",
-          "La página de vinil de MOO, una tienda en línea, vende por hojas y sin tamaños personalizados, y no menciona prueba digital ni tiempos de entrega. En Yume, la prueba digital va antes de imprimir, la producción es en Guadalajara y el acabado lo eliges tú.",
+          "La página de vinil de MOO, una tienda en línea, vende por hojas y sin tamaños personalizados, y no menciona prueba digital ni tiempos de entrega.",
           "Si comparas opciones, revisa [Yume frente a imprentas online](/blog/yume-vs-imprentas-online-stickers), [dónde imprimir stickers en México](/blog/donde-imprimir-stickers-personalizados-mexico) y [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
       },
@@ -9150,28 +9174,24 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Tienen tienda física en Guadalajara?",
-        a: "No. Producimos en Guadalajara, ofrecemos recolección en paquetería Casa Blanca y enviamos a todo México.",
-      },
-      {
-        q: "¿Puedo ver mi diseño antes de que se imprima?",
-        a: "Sí. Te enviamos una prueba digital antes de imprimir y nada se produce hasta que la apruebas.",
-      },
-      {
-        q: "¿Qué acabados y cortes puedo elegir?",
-        a: "El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico.",
-      },
-      {
-        q: "¿Pueden enviarme el pedido si vivo fuera de Guadalajara?",
-        a: "Sí, el envío nacional llega a todo México. Los costos y plazos vigentes están en la ficha del producto.",
-      },
-      {
         q: "¿Los stickers se venden por planilla o por pieza?",
-        a: "Se venden por cantidad de piezas, no por planilla. En stickers de vinil el mínimo es de 40 piezas.",
+        a: "Se venden por cantidad de piezas, no por planilla. En la ficha de stickers de vinil puedes elegir una cantidad o escribir la que necesitas.",
       },
       {
-        q: "¿El vinil resiste el agua y el sol?",
-        a: "Sí. Según la ficha del producto, el vinil premium resiste el agua, el sol y los rayones.",
+        q: "¿El laminado BOPP tiene costo extra?",
+        a: "No. El laminado BOPP va incluido en todos nuestros stickers, sin costo extra.",
+      },
+      {
+        q: "¿El acabado holográfico cuesta lo mismo que el mate o el brillante?",
+        a: "No. El holográfico suma un costo extra por pieza, y el monto vigente está en la ficha del producto.",
+      },
+      {
+        q: "¿Puedo hacer stickers con la foto de mi mascota?",
+        a: "Sí. Envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
+      },
+      {
+        q: "¿Puedo pedir stickers de mis personajes favoritos?",
+        a: "Sí. Mándanos una referencia del personaje o diseño que quieres y te preparamos la prueba.",
       },
       {
         q: "¿Qué pasa si necesito una medida más grande de 8 cm?",

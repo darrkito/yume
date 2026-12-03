@@ -8578,7 +8578,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom labels and stickers near me in Guadalajara: no physical store, digital proof, pickup at Casa Blanca or shipping across Mexico.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "If you searched for custom labels near me in Guadalajara, here is the honest answer: Yume has no physical store, but it produces here, offers pickup at Casa Blanca and ships across the country. This guide explains how to order step by step, which material to choose and what to check before deciding, so your labels and stickers arrive ready for your wedding, baby shower, birthday or company event.",
     sections: [
@@ -8595,16 +8595,38 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "You message us on WhatsApp with your idea or design, choose the product, cut and finish, get a digital proof and, once you approve it, it is produced in Guadalajara. Then you choose pickup at Casa Blanca or national shipping. Nothing is printed until you accept the proof.",
           "Step 1: send us your design, character, photo or logo, or tell us the idea. Step 2: choose the cut and the finish. Step 3: receive the digital proof. Step 4: approve it and it is produced in Guadalajara. Step 5: choose pickup at Casa Blanca or national shipping.",
-          "The cut can be die cut or kiss cut, and the finish matte, glossy or holographic. If you are unsure between the two cuts, read the guide on [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
       {
         heading: "What you can order: vinyl stickers, logo labels and more",
         body: [
-          "For an event, the most practical choice is [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with your design, character or photo, which carry BOPP lamination and resist water, sun and scratches. If you need a brand logo, there are [logo stickers](/en/products/custom-logo-stickers). Sizes and minimums are listed on each product page.",
-          "Vinyl stickers are sold by the piece, not by the sheet, with a minimum of 40 pieces; logo stickers have a minimum of 50. Vinyl comes in three sizes: small (up to 4 cm), medium (5 to 6 cm) and large (7 to 8 cm). If you need something bigger or a specific size, we quote it on WhatsApp.",
-          "For ideas for a specific occasion, see the guide to [stickers for weddings and parties](/en/blog/stickers-for-weddings-events-and-parties). If you are shopping for school supplies, there is a guide to [school labels in Guadalajara](/en/blog/custom-school-labels-guadalajara).",
+          "For an event, the most practical choice is [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with your design, character or photo, which carry BOPP lamination. If you need a brand logo, there are [logo stickers](/en/products/custom-logo-stickers). Sizes and minimums are listed on each Yume product page.",
+          "Both use the same type of vinyl, with a different minimum and a different price. The table sums up what each one is meant for.",
+          "If you want to add another detail to your event, there are also [personalized party favor boxes](/en/products/personalized-party-favor-boxes) and [custom temporary tattoos](/en/products/custom-temporary-tattoos). For ideas by occasion, see the guide to [stickers for weddings and parties](/en/blog/stickers-for-weddings-events-and-parties), and for school supplies, the one on [school labels in Guadalajara](/en/blog/custom-school-labels-guadalajara).",
         ],
+        table: {
+          headers: ["Product", "Meant for", "Minimum"],
+          rows: [
+            ["Custom vinyl stickers", "Any design, character, pet or photo", "40 pieces"],
+            ["Stickers and labels with your logo", "Your business logo", "50 pieces"],
+          ],
+        },
+      },
+      {
+        heading: "Sizes, cuts and finishes for your custom stickers",
+        body: [
+          "With custom stickers you choose three things: size, cut and finish. Sizes are small, medium and large; the cut can be die cut or kiss cut, and the finish matte, glossy or holographic. You pick all three on the vinyl sticker page, along with the number of pieces you need for your event.",
+          "The cut follows the shape of your design. If you are unsure between the two options, read the comparison of [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+          "Size changes the price per piece, and the current amount is shown on the product page. These are the measurements for each vinyl sticker size.",
+        ],
+        table: {
+          headers: ["Size", "Measurement"],
+          rows: [
+            ["Small", "Up to 4 cm"],
+            ["Medium", "5 to 6 cm"],
+            ["Large", "7 to 8 cm"],
+          ],
+        },
       },
       {
         heading: "Vinyl or paper: which material fits your use",
@@ -8619,20 +8641,22 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "They suit weddings, baby showers, birthdays, christenings, quinceañeras and company events, always as a detail made for that occasion. Since every event has its own colors and date, the best step is to message us on WhatsApp with your idea. We send a digital proof before producing, and nothing is printed without your approval.",
           "If you are a planner coordinating several events, the guide to the [digital proof for planners](/en/blog/digital-proof-event-order-planners) explains how to review and approve each piece before production.",
+          "For the season, there are guides to [custom Christmas labels](/en/blog/custom-christmas-labels) and [Three Kings gift labels](/en/blog/three-kings-gift-labels-stickers-rosca). You can also see real examples of our work in the [Yume gallery](/en/gallery).",
         ],
       },
       {
         heading: "Casa Blanca pickup or shipping: how you receive your order",
         body: [
-          "If you are in Guadalajara or nearby, you can choose pickup at a Casa Blanca parcel service branch. If you are in another city, the order ships across Mexico. Current costs and lead times are on the product page and in our timing guide.",
+          "If you are in Guadalajara or nearby, you can choose pickup at a Casa Blanca parcel service branch. If you are in another city, the order ships across Mexico. Current costs and lead times are listed on the page of each product.",
           "The branch belongs to the parcel service, not to a Yume store. To work out dates with an event in mind, read [how long an order takes](/en/blog/how-long-do-custom-stickers-take-to-arrive) for custom stickers.",
+          "For other questions there is the [frequently asked questions](/en/faq) page, and exchange conditions are in the [returns policy](/en/returns-policy).",
         ],
       },
       {
         heading: "What to check before choosing a supplier, more than distance",
         body: [
           "Before distance, check four things: whether you get a digital proof before production, who produces and where, what finish the label will have, and what lead time you get against your event date. With that clear, ordering remotely is an informed decision.",
-          "The MOO vinyl page, an online shop, sells by the sheet and without custom sizes, and does not mention a digital proof or delivery times. At Yume, the digital proof comes before printing, production is in Guadalajara and you choose the finish.",
+          "The MOO vinyl page, an online shop, sells by the sheet and without custom sizes, and does not mention a digital proof or delivery times.",
           "If you are comparing options, see [Yume vs online print shops](/en/blog/yume-vs-online-sticker-print-shops), [where to print custom stickers in Mexico](/en/blog/where-to-print-custom-stickers-mexico) and [how much it costs to print stickers](/en/blog/how-much-does-it-cost-to-print-stickers).",
         ],
       },
@@ -8646,28 +8670,24 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Do you have a physical store in Guadalajara?",
-        a: "No. We produce in Guadalajara, offer pickup at Casa Blanca parcel service and ship across Mexico.",
-      },
-      {
-        q: "Can I see my design before it is printed?",
-        a: "Yes. We send a digital proof before printing and nothing is produced until you approve it.",
-      },
-      {
-        q: "Which cuts and finishes can I choose?",
-        a: "The cut can be die cut or kiss cut, and the finish matte, glossy or holographic.",
-      },
-      {
-        q: "Can you ship my order if I live outside Guadalajara?",
-        a: "Yes, national shipping reaches all of Mexico. Current costs and lead times are on the product page.",
-      },
-      {
         q: "Are stickers sold by the sheet or by the piece?",
-        a: "They are sold by the number of pieces, not by the sheet. For vinyl stickers the minimum is 40 pieces.",
+        a: "They are sold by the number of pieces, not by the sheet. On the vinyl sticker page you can pick a quantity or type the one you need.",
       },
       {
-        q: "Does the vinyl resist water and sun?",
-        a: "Yes. According to the product page, the premium vinyl resists water, sun and scratches.",
+        q: "Does BOPP lamination cost extra?",
+        a: "No. BOPP lamination is included on all our stickers at no extra cost.",
+      },
+      {
+        q: "Does the holographic finish cost the same as matte or glossy?",
+        a: "No. Holographic adds an extra cost per piece, and the current amount is on the product page.",
+      },
+      {
+        q: "Can I make stickers with a photo of my pet?",
+        a: "Yes. Send us a photo of your dog or cat and we turn it into a die-cut sticker with its silhouette.",
+      },
+      {
+        q: "Can I order stickers of my favorite characters?",
+        a: "Yes. Send us a reference of the character or design you want and we prepare the proof.",
       },
       {
         q: "What if I need a size larger than 8 cm?",
