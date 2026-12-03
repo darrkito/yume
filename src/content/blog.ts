@@ -8267,42 +8267,58 @@ export const blogPosts: BlogPost[] = [
       "Qué dulces ponerle a un dulcero según la ocasión y la edad: ideas para niños, adultos, boda, XV años y bautizo, cantidades y aviso de alérgenos.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-24",
+    modifiedAt: "2026-12-03",
     intro:
       "Un dulcero se ve bien cuando el relleno combina con la edad de quien lo recibe, con la ocasión y con los colores del evento. Aquí tienes qué dulces ponerle a un dulcero para niños pequeños, niños mayores, adolescentes y adultos, y para boda, XV años, baby shower, bautizo, posada, cumpleaños y graduación. Incluye una referencia de cantidad por invitado, una nota para avisar de alérgenos y cómo coordinar colores y empaque.",
     sections: [
       {
-        heading: "Qué dulces ponerle a un dulcero: la regla general",
+        heading: "Qué dulces le puedo poner a un dulcero: la regla general",
         body: [
-          "Lo que le pongas a un dulcero depende de tres cosas: quién lo recibe, la ocasión y los colores del evento. Piensa primero en la edad de tus invitados y después en el estilo de la fiesta. El dulcero de Yume llega armado y vacío, así que tú decides el relleno.",
-          "Piensa en el relleno como parte del regalo: que se vea cuidado, que combine con el diseño y que cada dulce se distinga bien al abrir el dulcero. Para más ideas, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Puedes poner chocolate, gomitas, galletas, bombones o dulces tradicionales mexicanos, según tres cosas: quién lo recibe, la ocasión y los colores del evento. Piensa primero en la edad de tus invitados y después en el estilo de la fiesta, para que el relleno se vea parte del mismo detalle.",
+          "La tabla resume las ideas de esta guía por edad y ocasión, como inspiración y no como norma. Para más opciones, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y conoce los [dulceros personalizados](/productos/dulceros-personalizados) de Yume.",
         ],
+        table: {
+          headers: ["Edad u ocasión", "Ideas de relleno"],
+          rows: [
+            ["Niños pequeños", "Sabores suaves en porciones seguras"],
+            ["Niños mayores", "Más variedad, según la temática"],
+            ["Adolescentes", "Mezcla de texturas y chocolate"],
+            ["Adultos", "Chocolate, texturas variadas y un toque salado o picante"],
+            ["Boda", "Dulces clásicos, macarons o trufas"],
+            ["XV años", "Galletas decoradas, bombones o trufas en el color de la fiesta"],
+            ["Baby shower", "Gomitas, nubes o galletas decoradas"],
+            ["Bautizo", "Pocas variedades en colores coordinados"],
+            ["Posada o fiesta mexicana", "Mazapanes, dulces de tamarindo y mango deshidratado"],
+            ["Cumpleaños o graduación", "Dulces que le gusten a quien celebra"],
+          ],
+        },
       },
       {
         heading: "Qué dulces ponerles a los niños según la edad",
         body: [
-          "Para niños pequeños conviene elegir piezas pequeñas de sabor suave y porciones seguras, y revisar que no haya piezas sueltas que sean un riesgo. Es un criterio práctico que sugiere una tienda en línea, no una norma. Con niños mayores puedes subir la variedad y seguir la temática de la fiesta.",
-          "Si el dulcero es para una fiesta infantil, mira las [ideas de dulceros para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil) y los [dulceros para el Día del Niño](/blog/dulceros-para-dia-del-nino). Para adolescentes, una mezcla de texturas y chocolate suele funcionar; es una sugerencia de la misma tienda, no una regla.",
+          "Para niños pequeños conviene elegir sabores suaves y porciones seguras, y evitar dulces duros o piezas chicas que se puedan tragar. Con niños mayores puedes subir la variedad y seguir la temática de la fiesta. Para adolescentes, una mezcla de texturas y chocolate suele funcionar como punto de partida.",
+          "Los sabores suaves, las porciones seguras y la mezcla para adolescentes son sugerencias de una tienda en línea: criterios prácticos, no normas.",
+          "Si el dulcero es para una fiesta infantil, mira las [ideas de dulceros para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil) y los [dulceros para el Día del Niño](/blog/dulceros-para-dia-del-nino).",
         ],
       },
       {
         heading: "Qué dulces poner en un dulcero para adultos",
         body: [
-          "Una guía de manualidades señala que los dulceros se reparten tanto a niños como a adultos, y que para los adultos se incluyen dulces que pican. Más allá de eso, funcionan el chocolate, las texturas variadas y un toque salado o picante para tus invitados, como sugerencia editorial de Yume.",
+          "Para adultos funcionan el chocolate, las texturas variadas y un toque salado o picante. Una guía de manualidades señala que los dulceros se reparten tanto a niños como a adultos, y que en el caso de los adultos se incluyen dulces que pican. El toque salado es sugerencia de Yume.",
           "Si es un cumpleaños, revisa los [detalles de cumpleaños para adultos](/blog/detalles-cumpleanos-adultos-personalizados).",
         ],
       },
       {
         heading: "Qué dulces poner en un dulcero de boda",
         body: [
-          "Para boda conviene una paleta sobria y una mezcla de dulces clásicos con algunos más especiales y visuales, como macarons o trufas. Si hay invitados que no pueden comer azúcar, suma opciones sin azúcar. Es una sugerencia editorial de Yume: lo importante es que el relleno siga la línea de estilo de la boda.",
-          "Mantén una sola línea, romántica, vintage o minimalista, y que el diseño del dulcero la siga. Si quieres más ideas, revisa el [dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda), [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda) y los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
+          "Para un dulcero de boda conviene una paleta sobria y una mezcla de dulces clásicos con algunos más especiales y visuales, como macarons o trufas. Si hay invitados que no pueden comer azúcar, suma opciones sin azúcar. Es una sugerencia editorial de Yume para seguir el estilo de la boda.",
+          "Mantén una sola línea, romántica, vintage o minimalista, y que el diseño del dulcero la siga. Si quieres más ideas, revisa el [dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda) y los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
         ],
       },
       {
         heading: "Qué dulces poner en un dulcero de XV años",
         body: [
-          "Para XV años conviene que el relleno siga el color de la fiesta: galletas decoradas, bombones o trufas en la paleta elegida se ven como parte del mismo evento. Es una sugerencia editorial de Yume, no una norma. Lo importante es que el dulcero y los dulces cuenten una sola historia visual.",
+          "Para XV años conviene que el relleno siga el color de la fiesta: galletas decoradas, bombones o trufas en la paleta elegida se ven como parte del mismo evento. Es una sugerencia editorial de Yume, no una norma. Busca que el dulcero y los dulces cuenten una sola historia visual.",
           "Encuentra más ideas en [dulceros para XV años](/blog/dulceros-para-xv-anos-elegantes).",
         ],
       },
@@ -8316,15 +8332,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué dulces poner en un dulcero de bautizo",
         body: [
-          "Para un bautizo conviene una paleta sobria, por ejemplo blanco y dorado, con pocas variedades y colores coordinados, porque suele ser un evento íntimo. Unas galletas sencillas con la inicial del bebé son una idea editorial de Yume. Si el dulcero lleva el nombre del bautizado, se vuelve un recuerdo.",
+          "Para un bautizo conviene una paleta sobria, por ejemplo blanco y dorado, con pocas variedades y colores coordinados, porque suele ser un evento íntimo. Unas galletas sencillas con la inicial del bebé son una idea editorial de Yume. Con el nombre del bautizado, el dulcero se vuelve un recuerdo.",
           "Para más ideas, revisa los [dulceros para bautizo](/blog/dulceros-para-bautizo-y-primera-comunion).",
         ],
       },
       {
         heading: "Qué dulces poner en un dulcero para posada o fiesta mexicana",
         body: [
-          "Para una fiesta mexicana o una posada puedes apostar por dulces tradicionales, como mazapanes, dulces de tamarindo y mango deshidratado. Combinarlos con el diseño del dulcero y los colores de tu evento es una sugerencia editorial de Yume, no una norma. Así el relleno también se siente de la ocasión.",
-          "Si organizas una posada o un evento con clientes, revisa los [detalles de posada para empresa](/blog/detalles-posada-empresa-personalizados) y los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales).",
+          "Para una posada o fiesta mexicana puedes apostar por dulces tradicionales, como mazapanes, dulces de tamarindo y mango deshidratado. Combinarlos con el diseño del dulcero y los colores de tu evento es una sugerencia editorial de Yume, no una norma. Así el relleno también se siente de la ocasión.",
+          "Si organizas una posada o un evento con clientes, revisa los [detalles de posada para empresa](/blog/detalles-posada-empresa-personalizados), los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales) y los [dulceros navideños](/blog/dulceros-navidenos-personalizados).",
         ],
       },
       {
@@ -8344,29 +8360,30 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo avisar de alérgenos en el dulcero",
         body: [
-          "Una tienda en línea sugiere separar los dulces que llevan frutos secos u otros alérgenos del resto. Es un criterio práctico, no una norma. Si tu evento tiene invitados con alergias, avisa a las familias qué lleva el dulcero antes de la fiesta, para que cada quien decida con tranquilidad.",
-          "Como el dulcero de Yume llega vacío, tú decides cada ingrediente que entra y puedes dejar fuera los que preocupen a tus invitados.",
+          "Para avisar de alérgenos, separa los dulces que llevan frutos secos u otros alérgenos del resto, como sugiere una tienda en línea. Es un criterio práctico, no una norma. Si hay invitados con alergias, avisa a las familias qué lleva el dulcero antes de la fiesta para que decidan con tranquilidad.",
+          "Como tú eliges el relleno, puedes dejar fuera los ingredientes que preocupen a tus invitados.",
         ],
       },
       {
         heading: "Cuánto dulce calcular por invitado",
         body: [
-          "No hay una cifra única. Bodas.net, un sitio de España, menciona unos 100 gramos de dulces por persona como orientación para una candy bar. Úsala solo como referencia aproximada y ajústala según si el dulcero es un recuerdo pequeño o parte de una mesa de postres.",
-          "El pedido mínimo es de 10 piezas. Para bodas, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
+          "No hay una cifra única de dulce por invitado. Bodas.net, un sitio de España, menciona unos 100 gramos de dulces por persona como orientación para una candy bar. Úsala solo como referencia aproximada y ajústala según si el dulcero es un recuerdo pequeño o parte de una mesa de postres.",
+          "Si lo que quieres calcular es el número de piezas, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
         ],
       },
       {
         heading: "Cómo coordinar colores y empaque con tu evento",
         body: [
-          "Para que el dulcero y el relleno se vean como un solo detalle, elige una paleta del evento y repítela en el diseño del dulcero y en los dulces. Si hay tema, como bautizo en blanco y dorado, mantén la misma línea en todo. Es un criterio editorial de Yume, pensado para que el evento se vea planeado.",
+          "Para que el dulcero y el relleno se vean como un solo detalle, elige una paleta del evento y repítela en el diseño del dulcero y en los dulces. Si hay tema, mantén la misma línea en todo. Es un criterio editorial de Yume, pensado para que el evento se vea planeado.",
           "Si además armarás una mesa, revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda). Si organizas eventos para otras personas, la página de [planners](/planners) y el [checklist de pedido para planners](/blog/checklist-planners-pedido-detalles-evento) te ayudan a coordinar el pedido.",
         ],
       },
       {
         heading: "Cómo pedir tu dulcero personalizado",
         body: [
-          "El dulcero de Yume llega armado y vacío, con el nombre de quien lo recibe y la temática que elijas, para que tú decidas el relleno. El pedido mínimo es de 10 piezas. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas.",
-          "Conoce nuestros [dulceros personalizados](/productos/dulceros-personalizados) o escríbenos desde [contacto](/contacto) para cotizar tu evento.",
+          "Pide tu dulcero personalizado con el nombre de quien lo recibe y la temática que elijas. Es tipo lunch box, con asa, y llega armado y vacío para que tú decidas el relleno. El pedido mínimo es de 10 piezas y antes de producir te enviamos una prueba digital.",
+          "Mándanos una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Nada se produce hasta que apruebas la prueba.",
+          "Conoce el [dulcero personalizado](/productos/dulceros-personalizados), revisa la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara) o escríbenos desde [contacto](/contacto) para cotizar tu evento.",
         ],
       },
     ],
@@ -8396,8 +8413,16 @@ export const blogPosts: BlogPost[] = [
         a: "El pedido mínimo es de 10 piezas. Te enviamos una prueba digital antes de producir.",
       },
       {
+        q: "¿Puedo pedir una cantidad exacta, como 37 dulceros?",
+        a: "Sí. A partir de 10 piezas puedes pedir cualquier cantidad entera, así la ajustas a tu lista de invitados.",
+      },
+      {
+        q: "¿El dulcero puede llevar el logo de mi empresa?",
+        a: "Sí. La personalización puede incluir el logo de tu marca, además del nombre y la temática que elijas.",
+      },
+      {
         q: "¿Qué dulces ponerle a un dulcero para niños pequeños?",
-        a: "Piezas pequeñas, de sabor suave y en porciones seguras, sin piezas sueltas que sean un riesgo. Es un criterio práctico que sugiere una tienda en línea, no una norma.",
+        a: "Sabores suaves en porciones seguras. Deja fuera los dulces duros y las piezas chicas que se puedan tragar.",
       },
       {
         q: "¿Qué dulces ponerle a un dulcero para adultos?",
@@ -8417,7 +8442,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cómo aviso a las familias de los alérgenos?",
-        a: "Una tienda en línea sugiere separar los dulces con frutos secos u otros alérgenos. Avisa qué lleva el dulcero antes de la fiesta para que cada familia decida.",
+        a: "Dile a cada familia, antes de la fiesta, qué lleva el dulcero. Una tienda en línea sugiere además separar los dulces con frutos secos u otros alérgenos.",
       },
     ],
   },

@@ -7825,42 +7825,58 @@ export const blogPostsEn: BlogPost[] = [
       "What sweets to put in a candy box by occasion and age: ideas for kids, adults, weddings, quinceañeras and baptisms, amounts and an allergen note.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-24",
+    modifiedAt: "2026-12-03",
     intro:
       "A candy box looks its best when the filling matches the age of the person receiving it, the occasion and the event colors. Here is what sweets to put in a candy box for young children, older kids, teenagers and adults, and for a wedding, quinceañera, baby shower, baptism, posada, birthday or graduation. It includes a per-guest amount reference, an allergen note and how to match colors and packaging.",
     sections: [
       {
         heading: "What sweets to put in a candy box: the general rule",
         body: [
-          "What you put in a candy box depends on three things: who receives it, the occasion and the event colors. Think first about the age of your guests and then about the style of the party. The Yume candy box arrives assembled and empty, so you choose the filling.",
-          "Think of the filling as part of the gift: it should look polished, match the design and let each sweet stand out when the box is opened. For more ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box).",
+          "You can fill it with chocolate, gummies, cookies, bonbons or traditional Mexican sweets, depending on three things: who receives it, the occasion and the event colors. Think first about the age of your guests and then about the style of the party, so the filling looks like part of the same detail.",
+          "The table sums up the ideas in this guide by age and occasion, as inspiration and not as a rule. For more options, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box) and discover Yume's [personalized party favor boxes](/en/products/personalized-party-favor-boxes).",
         ],
+        table: {
+          headers: ["Age or occasion", "Filling ideas"],
+          rows: [
+            ["Young children", "Mild flavors in safe portions"],
+            ["Older kids", "More variety, following the theme"],
+            ["Teenagers", "A mix of textures and chocolate"],
+            ["Adults", "Chocolate, varied textures and a salty or spicy touch"],
+            ["Wedding", "Classic sweets, macarons or truffles"],
+            ["Quinceañera", "Decorated cookies, bonbons or truffles in the party color"],
+            ["Baby shower", "Gummies, marshmallows or decorated cookies"],
+            ["Baptism", "Few varieties in coordinated colors"],
+            ["Posada or Mexican-style party", "Mazapanes, tamarind candies and dried mango"],
+            ["Birthday or graduation", "Sweets the guest of honor enjoys"],
+          ],
+        },
       },
       {
         heading: "What sweets to put in a candy box for kids by age",
         body: [
-          "For young children, choose small pieces with a mild flavor and safe portions, and check that there are no loose pieces that could be a risk. This is a practical criterion suggested by an online store, not a rule. With older kids you can add variety and follow the party theme.",
-          "For a kids' party, see the [kids birthday favor box ideas](/en/blog/kids-birthday-party-favor-box-ideas) and the [Children's Day favor boxes](/en/blog/childrens-day-party-favor-boxes). For teenagers, a mix of textures and chocolate tends to work; that is the same store's suggestion, not a rule.",
+          "For young children, choose mild flavors and safe portions, and avoid hard sweets or small pieces they could swallow. With older kids you can add variety and follow the party theme. For teenagers, a mix of textures and chocolate tends to work as a starting point.",
+          "Mild flavors, safe portions and the mix for teenagers are suggestions from an online store: practical criteria, not rules.",
+          "For a kids' party, see the [kids birthday favor box ideas](/en/blog/kids-birthday-party-favor-box-ideas) and the [Children's Day favor boxes](/en/blog/childrens-day-party-favor-boxes).",
         ],
       },
       {
         heading: "What sweets to put in a candy box for adults",
         body: [
-          "A craft guide notes that candy boxes are given to both children and adults, and that for adults they include spicy sweets. Beyond that, chocolate, varied textures and a salty or spicy touch work well for your guests, as an editorial suggestion from Yume.",
+          "For adults, chocolate, varied textures and a salty or spicy touch work well. A craft guide notes that candy boxes are given to both children and adults, and that for adults they include spicy sweets. The salty touch is a suggestion from Yume.",
           "For more ideas, see the [adult birthday favors](/en/blog/personalized-adult-birthday-favors).",
         ],
       },
       {
         heading: "What sweets to put in a wedding candy box",
         body: [
-          "For a wedding, a sober palette and a mix of classic sweets with a few more special, eye-catching ones, such as macarons or truffles, works well. If any guests cannot have sugar, add sugar-free options. This is an editorial suggestion from Yume: the filling should follow the wedding's style line.",
-          "Keep one style line, romantic, vintage or minimalist, and let the candy box design follow it. For more ideas, see the [wedding candy dish](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish) guide, [how many candy boxes](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) to order and [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date).",
+          "For a wedding candy box, a sober palette and a mix of classic sweets with a few more special, eye-catching ones, such as macarons or truffles, works well. If any guests cannot have sugar, add sugar-free options. This is an editorial suggestion from Yume to follow the wedding style.",
+          "Keep one style line, romantic, vintage or minimalist, and let the candy box design follow it. For more ideas, see the [wedding candy dish](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish) guide and [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date).",
         ],
       },
       {
         heading: "What sweets to put in a quinceañera candy box",
         body: [
-          "For a quinceañera, let the filling follow the party color: decorated cookies, bonbons or truffles in the chosen palette look like part of the same event. This is an editorial suggestion from Yume, not a rule. What matters is that the candy box and the sweets tell one visual story.",
+          "For a quinceañera, let the filling follow the party color: decorated cookies, bonbons or truffles in the chosen palette look like part of the same event. This is an editorial suggestion from Yume, not a rule. Aim for a candy box and sweets that tell one visual story.",
           "Find more ideas in [elegant quinceañera candy boxes](/en/blog/elegant-quinceanera-candy-boxes).",
         ],
       },
@@ -7882,7 +7898,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What sweets to put in a candy box for a posada or Mexican-style party",
         body: [
           "For a Mexican-style party or a posada, you can go for traditional sweets such as mazapanes, tamarind candies and dried mango. Matching them to the candy box design and your event colors is an editorial suggestion from Yume, not a rule. That way the filling also feels right for the occasion.",
-          "If you are planning a posada or a client event, see the [company posada favors](/en/blog/personalized-company-posada-favors) and [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo).",
+          "If you are planning a posada or a client event, see the [company posada favors](/en/blog/personalized-company-posada-favors), [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo) and [Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes).",
         ],
       },
       {
@@ -7902,29 +7918,30 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How to flag allergens on a candy box",
         body: [
-          "An online store suggests keeping sweets with nuts or other allergens separate from the rest. This is a practical criterion, not a rule. If your event has guests with allergies, tell families what the candy box contains before the party, so everyone can decide with peace of mind.",
-          "Since the Yume candy box arrives empty, you decide every ingredient that goes in and can leave out any that worry your guests.",
+          "To flag allergens, keep sweets with nuts or other allergens separate from the rest, as an online store suggests. This is a practical criterion, not a rule. If some guests have allergies, tell families what the candy box contains before the party so they can decide with peace of mind.",
+          "Since you choose the filling, you can leave out any ingredients that worry your guests.",
         ],
       },
       {
         heading: "How much candy to plan per guest",
         body: [
-          "There is no single figure. Bodas.net, a Spanish site, mentions about 100 grams of sweets per person as guidance for a candy bar. Use it only as a rough reference and adjust it depending on whether the candy box is a small keepsake or part of a dessert table.",
-          "The minimum order is 10 pieces. For weddings, see [how many candy boxes to order](/en/blog/how-many-candy-boxes-to-order-for-a-wedding).",
+          "There is no single figure for candy per guest. Bodas.net, a Spanish site, mentions about 100 grams of sweets per person as guidance for a candy bar. Use it only as a rough reference and adjust it depending on whether the candy box is a small keepsake or part of a dessert table.",
+          "If what you need to work out is the number of pieces, see [how many candy boxes to order](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) for a wedding.",
         ],
       },
       {
         heading: "How to match colors and packaging to your event",
         body: [
-          "To make the candy box and the filling look like one detail, pick one event palette and repeat it in the candy box design and in the sweets. If there is a theme, such as a baptism in white and gold, keep the same line throughout. This is an editorial criterion from Yume, so the event looks planned.",
+          "To make the candy box and the filling look like one detail, pick one event palette and repeat it in the candy box design and in the sweets. If there is a theme, keep the same line throughout. This is an editorial criterion from Yume, so the event looks planned.",
           "If you are also planning a table, see the [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes) guide. If you organize events for other people, the [planners](/en/planners) page and the [planner checklist for custom favors](/en/blog/planner-checklist-custom-favors-order-event) help you coordinate the order.",
         ],
       },
       {
         heading: "How to order your personalized candy box",
         body: [
-          "The Yume candy box arrives assembled and empty, with the name of the person receiving it and the theme you choose, so you decide the filling. The minimum order is 10 pieces. Before production we send a digital proof, and nothing is produced until you approve it.",
-          "See our [personalized party favor boxes](/en/products/personalized-party-favor-boxes) or write to us from [contact](/en/contact) to get a quote for your event.",
+          "Order your personalized candy box with the name of the person receiving it and the theme you choose. It is a lunch box style box with a handle, and it arrives assembled and empty so you pick the filling. The minimum is 10 pieces, with a digital proof before production.",
+          "Send us a photo of the invitation or the decor and we adapt the design to those colors. Nothing is produced until you approve the proof.",
+          "See the [personalized candy box](/en/products/personalized-party-favor-boxes), read the guide to [favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara) or write to us from [contact](/en/contact) to get a quote for your event.",
         ],
       },
     ],
@@ -7954,8 +7971,16 @@ export const blogPostsEn: BlogPost[] = [
         a: "The minimum order is 10 pieces. We send a digital proof before production.",
       },
       {
+        q: "Can I order an exact quantity, such as 37 candy boxes?",
+        a: "Yes. From 10 pieces up you can order any whole number, so you can match it to your guest list.",
+      },
+      {
+        q: "Can the candy box carry my company logo?",
+        a: "Yes. Personalization can include your brand logo, along with the name and theme you choose.",
+      },
+      {
         q: "What sweets should I put in a candy box for young children?",
-        a: "Small pieces with a mild flavor and safe portions, with no loose pieces that could be a risk. This is a practical criterion suggested by an online store, not a rule.",
+        a: "Mild flavors in safe portions. Leave out hard sweets and small pieces they could swallow.",
       },
       {
         q: "What sweets should I put in a candy box for adults?",
@@ -7970,12 +7995,12 @@ export const blogPostsEn: BlogPost[] = [
         a: "There is no standard. Bodas.net, from Spain, mentions about 100 grams per person as a rough reference.",
       },
       {
-        q: "What Mexican sweets can I put in a candy box for a posada?",
+        q: "What Mexican sweets go in a posada candy box?",
         a: "Mazapanes, tamarind candies and dried mango are traditional options we suggest for a posada or Mexican-style party.",
       },
       {
         q: "How do I tell families about allergens?",
-        a: "An online store suggests keeping sweets with nuts or other allergens separate. Say what the candy box contains before the party so each family can decide.",
+        a: "Tell each family what the candy box contains before the party. An online store also suggests keeping sweets with nuts or other allergens separate.",
       },
     ],
   },
