@@ -7644,14 +7644,14 @@ export const blogPosts: BlogPost[] = [
       "Dónde poner el QR de reseñas de Google en tu negocio: caja, mesa o recepción, a qué altura, qué texto llevar y qué errores evitar con una sola placa.",
     category: "Guías",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-12-03",
     intro:
       "Una placa de reseñas solo sirve si el cliente la ve y sabe qué hacer: un QR escondido no se usa. Esta guía te dice dónde ponerla según tu tipo de negocio (caja, mesa o recepción), cómo dejarla a la altura de los ojos, qué texto llevar y qué errores evitar. Está pensada para un negocio con una sola placa.",
     sections: [
       {
         heading: "Dónde poner el QR de reseñas de Google si solo tienes una placa",
         body: [
-          "Pon la placa donde el cliente ya está parado o sentado, a la altura de los ojos: junto a la terminal de pago, en la mesa o en la recepción después del servicio. Elige un solo lugar principal y complétalo con uno más solo si hace falta.",
+          "Pon la placa donde el cliente ya está parado o sentado, a la altura de los ojos: junto a la terminal de pago, en la mesa o en la recepción después del servicio. Elige un solo lugar principal y suma otro solo si de verdad hace falta.",
           "La tabla resume la regla: el lugar depende de cuándo termina la atención en tu negocio.",
           "Si aún no tienes placa, mira la [placa de reseñas NFC](/productos/placa-resena-google-nfc) de Yume.",
         ],
@@ -7667,57 +7667,73 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Caja: junto a la terminal de pago",
         body: [
-          "La caja es una de las ubicaciones que las guías de proveedores de QR señalan como de mejor rendimiento. Colócala junto a la terminal de pago, a la altura de los ojos, de frente y sin nada que la tape. Una de esas guías sugiere un soporte un poco por encima del lector de tarjetas.",
-          "Como referencia general, una guía cita una cifra de 15 a 20% para la zona de pago. Tómala como orientativa: viene de un proveedor de QR, no de un estudio independiente, y tu resultado depende de tu flujo de clientes. Un QR escondido detrás de la caja o bajo el nivel del mostrador no se escanea.",
+          "En una tienda o local con caja, coloca la placa junto a la terminal de pago, a la altura de los ojos, de frente al cliente y sin nada que la tape. Así la ve justo al pagar, mientras sigue frente al mostrador, sin tener que buscarla en otra parte del local.",
+          "Si quieres que además identifique a tu negocio, mira la guía de la [placa NFC con logo](/blog/placa-nfc-personalizada-con-logo).",
         ],
       },
       {
         heading: "Mesa: a la vista durante la visita",
         body: [
-          "En restaurantes y cafeterías, la placa de mesa funciona cuando queda en la línea de visión de quien está sentado, sin estorbar la conversación ni la comida. Si el cliente tiene que mover platos o vasos para verla, ya quedó en mal lugar. Para mesas, un stand de pie evita pegar nada.",
-          "Como referencia general, la misma guía atribuye 12% a los porta-carteles de mesa en restaurantes, una cifra orientativa. Si tu negocio es un restaurante, revisa la guía de [placa de reseñas para restaurantes](/blog/placa-resenas-google-para-restaurantes).",
+          "En restaurantes y cafeterías, la placa de mesa funciona cuando queda en la línea de visión de quien está sentado, sin estorbar la conversación ni la comida. Si el cliente tiene que mover platos o vasos para verla, ya quedó en mal lugar y conviene cambiarla.",
+          "Si tu negocio es de comida o café, revisa la guía de [placa de reseñas para restaurantes](/blog/placa-resenas-google-para-restaurantes).",
         ],
       },
       {
         heading: "Recepción: después del servicio, nunca antes",
         body: [
-          "En consultorios, salones y otros negocios con recepción, la placa va en el mostrador o en la zona de espera posterior al servicio, cuando el cliente ya vivió la atención. Pedir la reseña antes del servicio es prematuro, según la guía de proveedor consultada, y además no tiene sentido: aún no hay experiencia que opinar.",
-          "Si atiendes en consultorio, tienes una guía específica para [placa de reseñas para consultorios](/blog/placa-resenas-google-para-consultorios), y si tienes salón o barbería, la de [salones, estéticas y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias). En ambos casos la placa va a la vista de todos, no solo de quien parece conforme.",
+          "En consultorios, salones y otros negocios con recepción, la placa va en el mostrador o en la zona de espera posterior al servicio, cuando el cliente ya vivió la atención. Pedir la reseña antes es prematuro: todavía no hay una experiencia completa que opinar.",
+          "Si atiendes pacientes, tienes la guía de [placa de reseñas para consultorios](/blog/placa-resenas-google-para-consultorios), y si tienes salón o barbería, la [guía para salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias). En ambos casos la placa va a la vista de todos, no solo de quien parece conforme.",
+          "Si tu trabajo son las bodas o las celebraciones, mira las [reseñas para planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
+        ],
+      },
+      {
+        heading: "Salida, ticket o empaque: cuándo sumar un segundo punto",
+        body: [
+          "Suma un segundo punto solo si tu cliente no siempre pasa por el lugar principal. La salida es una opción cuando ya terminó la atención, y el ticket o el empaque pueden llevar también tu QR de reseñas. Piensa en pocos puntos bien visibles: dos o tres ubicaciones bastan.",
+          "Para combinar la placa con otras formas de pedir opiniones, revisa [cómo conseguir más reseñas](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
         ],
       },
       {
         heading: "Qué texto poner junto a la placa",
         body: [
-          "Pon una frase corta y clara que diga qué hacer: sin un texto explicativo, una guía de proveedor reporta que el escaneo baja de 73% a 39%. Tus clientes necesitan saber que es para dejar una reseña y que basta con acercar el celular o escanear.",
-          "Dos ejemplos de textos cortos que sugiere esa guía: en el mostrador, «¿Qué tal tu visita? Escanea para dejar una reseña rápida», y a la salida, «Gracias por venir. Escanea y cuéntanos cómo nos fue». Si además mencionas la placa en voz alta, la guía estima hasta 40% más de escaneos, otra cifra de proveedor.",
+          "Junto a la placa pon una frase corta y clara que diga qué hacer. Tus clientes necesitan saber que es para dejar una reseña de tu negocio en Google y que basta con acercar el celular o escanear el código QR. Usa un tono neutral para todos.",
+          "Dos ejemplos de textos cortos: en el mostrador, «¿Qué tal tu visita? Escanea para dejar una reseña rápida», y a la salida, «Gracias por venir. Escanea y cuéntanos cómo nos fue».",
+          "Tu equipo también puede mencionarla en voz alta, con la misma invitación para cada cliente: «Nos ayuda mucho tu opinión, puedes acercar tu celular a la placa».",
         ],
       },
       {
         heading: "Errores que hacen que nadie la use",
         body: [
-          "Los errores más comunes son esconder la placa detrás de la caja o bajo el nivel del mostrador, dejarla sin texto, llenar el local de códigos distintos y pedir la reseña antes de atender. Cualquiera de ellos basta para que el cliente ni la vea ni sepa qué hacer con ella.",
-          "Más placas no es mejor: varios códigos en el mismo local confunden, y bastan dos o tres ubicaciones. Para decidir entre NFC y QR impreso, mira la comparación de [placa NFC o QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas).",
+          "Los errores más comunes son esconder la placa detrás de la caja o bajo el nivel del mostrador, dejarla sin texto, llenar el local de códigos distintos y cubrirla con metal, que interfiere con el NFC. Revisa estos cuatro puntos antes de darla por instalada.",
+          "Para decidir entre las dos tecnologías, mira la comparación de [placa NFC o QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas).",
         ],
       },
       {
         heading: "Cómo pedirla sin incentivos y a todos los clientes",
         body: [
-          "Google prohíbe ofrecer pagos, descuentos o bienes y servicios gratis a cambio de reseñas, y también pedir reseñas positivas solo a ciertos clientes. Por eso la placa debe estar a la vista de todos, con un texto neutral, y sin promoción atada a la reseña. Pedir reseñas auténticas sin incentivo sí está permitido.",
-          "Una placa fija en un lugar visible ayuda a que las reseñas lleguen de forma constante, en lugar de en un solo día. Si quieres ver cómo se prepara el perfil, revisa [cómo pedir reseñas de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas).",
+          "Google prohíbe ofrecer pagos, descuentos o bienes y servicios gratis a cambio de reseñas, y también pedir reseñas positivas solo a ciertos clientes. Por eso la placa debe estar a la vista de todos, con un texto neutral y sin promociones atadas a la reseña.",
+          "Pedir reseñas auténticas sin incentivo sí está permitido. Puedes repasar [qué permite Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas) y, para preparar tu perfil, [cómo pedir reseñas de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas).",
         ],
       },
       {
         heading: "Placa o stand: cuál va en cada lugar",
         body: [
-          "Si el lugar es una caja o un mostrador donde puedes pegar, la placa con adhesivo es la opción natural. Si es una mesa donde no quieres pegar nada, el stand se para solo. Ambos se entregan programados con el enlace de reseñas de tu negocio, así que eliges según la superficie y no según la función.",
-          "Mira la [placa de reseñas NFC](/productos/placa-resena-google-nfc) para caja o recepción y el [stand de reseñas NFC](/productos/stand-resena-google-nfc) para mesas.",
+          "Elige la placa con adhesivo si el lugar es una caja o un mostrador donde puedes pegar, y el stand si es una mesa donde prefieres no pegar nada. Ambos se entregan programados con el enlace de reseñas de tu negocio, así que decides según la superficie.",
+          "Mira la [placa de reseñas NFC](/productos/placa-resena-google-nfc) para caja o recepción y el [stand de reseñas NFC](/productos/stand-resena-google-nfc) para mesas. Si también estás considerando otro formato, revisa [tarjeta o placa NFC](/blog/tarjeta-nfc-resenas-google-que-elegir).",
         ],
+        table: {
+          headers: ["Lugar", "Opción", "Cómo se coloca"],
+          rows: [
+            ["Caja, mostrador o recepción", "Placa", "Se pega con su adhesivo"],
+            ["Mesa", "Stand", "Se para solo, sin pegar"],
+          ],
+        },
       },
       {
         heading: "Elegido el lugar: qué incluye la placa de Yume",
         body: [
-          "La placa de Yume llega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso, así que el cliente puede acercar el celular o escanear el QR desde el mismo lugar. Es pago único, sin suscripción ni app.",
-          "Para comparar el costo con otras opciones, revisa [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion). Si dudas de si el celular de tus clientes la lee, mira [si la placa NFC funciona en iPhone y Android](/blog/placa-nfc-funciona-iphone-android). Cuando recibas la tuya, sigue [cómo usar tu placa de Yume](/blog/como-usar-placa-resenas-google-yume).",
+          "La placa de Yume llega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso, así que el cliente puede acercar el celular o escanear desde el mismo lugar. Se pide desde 1 pieza, con pago único, sin suscripción ni app.",
+          "Al recibirla, pruébala antes de pegarla siguiendo [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume). Para comparar modelos de cobro, lee [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion), y si te preocupan los teléfonos de tus clientes, revisa la [compatibilidad con iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
         ],
       },
     ],
@@ -7729,27 +7745,31 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Dónde pongo la placa si solo tengo una?",
-        a: "Donde el cliente ya está parado o sentado, a la altura de los ojos: junto a la terminal de pago en una tienda, en la mesa en un restaurante o en la recepción en un consultorio, salón o barbería.",
+        a: "En el punto donde tu cliente vive el final de la atención: la caja en una tienda, la mesa en un restaurante o la recepción en un consultorio, salón o barbería.",
       },
       {
         q: "¿Puedo pedir la reseña antes del servicio?",
-        a: "No conviene: aún no hay experiencia que opinar. Lo mejor es que el cliente vea la placa al terminar la atención.",
+        a: "No conviene. Espera a que el cliente termine de ser atendido para que tenga algo real que contar.",
       },
       {
         q: "¿Placa o stand para una mesa?",
-        a: "Para mesas conviene el stand, que se para solo y no se pega. La placa lleva adhesivo y va mejor en una caja o un mostrador.",
+        a: "El stand, porque se sostiene de pie y no deja nada pegado en la mesa.",
       },
       {
         q: "¿Puedo dar un descuento a quien deje una reseña?",
-        a: "No. Según la política de Google, está prohibido ofrecer pagos, descuentos o bienes y servicios gratis a cambio de reseñas. Tampoco puedes pedirla solo a clientes selectos.",
+        a: "No. La política de Google no permite incentivos a cambio de reseñas, y un descuento es uno de ellos.",
       },
       {
-        q: "¿Las cifras de rendimiento por ubicación son seguras?",
-        a: "No. Vienen de una guía de un proveedor de QR, no de un estudio independiente. Úsalas solo como referencia.",
+        q: "¿Qué pasa si un cliente no puede usar el NFC?",
+        a: "Puede escanear con la cámara el código QR de respaldo que va impreso en la placa de Yume.",
+      },
+      {
+        q: "¿En qué colores está la placa de Yume?",
+        a: "En blanco o negro, y también puedes pedirla con tu logo.",
       },
       {
         q: "¿La placa de Yume necesita suscripción?",
-        a: "No. Es pago único, sin suscripción ni app, y se entrega programada con el enlace de reseñas de tu negocio.",
+        a: "No. Se paga una sola vez y no hay mensualidades.",
       },
     ],
   },

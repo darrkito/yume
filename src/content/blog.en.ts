@@ -7237,14 +7237,14 @@ export const blogPostsEn: BlogPost[] = [
       "Where to put your Google review QR plate: checkout, table or reception, at what height, what text to add and which mistakes to avoid.",
     category: "Guides",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-12-03",
     intro:
       "A review plate only works if the customer sees it and knows what to do: a hidden QR does not get used. This guide tells you where to put it depending on your type of business (checkout, table or reception), how to place it at eye level, what text to add and which mistakes to avoid. It is written for a business with a single plate.",
     sections: [
       {
         heading: "Where to put your Google review QR if you only have one plate",
         body: [
-          "Put the plate where the customer already is, standing or seated, at eye level: next to the card terminal, on the table or at reception after the service. Choose one main spot and add a second only if you need it.",
+          "Put the plate where the customer already is, standing or seated, at eye level: next to the card terminal, on the table or at reception after the service. Choose one main spot and add another only if you really need it.",
           "The table sums up the rule: the right spot depends on when the service ends in your business.",
           "If you do not have a plate yet, see Yume's [NFC review plate](/en/products/google-review-nfc-plate).",
         ],
@@ -7260,57 +7260,73 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Checkout: next to the card terminal",
         body: [
-          "Checkout is one of the spots that QR vendor guides single out as top performing. Place the plate next to the card terminal, at eye level, facing the customer and with nothing covering it. One of those guides suggests a holder slightly above the card reader.",
-          "As a general reference, a guide cites a figure of 15 to 20% for the payment area. Treat it as a rough reference: it comes from a QR vendor, not an independent study, and your result depends on your customer flow. A QR hidden behind the register or below counter level does not get scanned.",
+          "In a shop or store with a register, place the plate next to the card terminal, at eye level, facing the customer and with nothing covering it. That way people see it right when paying, while still at the counter, without having to look for it elsewhere.",
+          "If you also want it to identify your business, see the guide to the [NFC plate with logo](/en/blog/custom-nfc-plate-with-your-logo).",
         ],
       },
       {
         heading: "Table: in view during the visit",
         body: [
-          "At restaurants and cafes, a table plate works when it sits in the line of sight of whoever is seated, without getting in the way of conversation or food. If the customer has to move plates or glasses to see it, it is in the wrong spot. For tables, a free-standing stand means nothing gets stuck down.",
-          "As a general reference, the same guide attributes 12% to table holders at restaurants, also a rough figure. If your business is a restaurant, see our guide to the [Google review plate for restaurants](/en/blog/google-review-plate-for-restaurants).",
+          "At restaurants and cafes, a table plate works when it sits in the line of sight of whoever is seated, without getting in the way of conversation or food. If the customer has to move plates or glasses to see it, it is in the wrong spot.",
+          "If you serve food or coffee, read our guide to the [review plate for restaurants](/en/blog/google-review-plate-for-restaurants).",
         ],
       },
       {
         heading: "Reception: after the service, never before",
         body: [
-          "At clinics, salons and other businesses with a front desk, the plate goes on the counter or in the waiting area after the service, once the customer has lived the experience. Asking for a review before the service is premature, according to the vendor guide consulted, and there is nothing to review yet.",
-          "If you run a practice, we have a specific guide for the [Google review plate for medical practices](/en/blog/google-review-plate-for-medical-practices), and for salons or barbershops, the one on [salons and barbershops](/en/blog/google-review-plate-for-salons-and-barbershops). In both cases the plate goes in view of everyone, not only of those who seem satisfied.",
+          "At clinics, salons and other businesses with a front desk, the plate goes on the counter or in the waiting area after the service, once the customer has lived the experience. Asking for a review earlier is premature: there is no complete experience to review yet.",
+          "If you see patients, we have a guide to the [review plate for medical practices](/en/blog/google-review-plate-for-medical-practices), and if you run a salon or barbershop, the [guide for salons and barbershops](/en/blog/google-review-plate-for-salons-and-barbershops). In both cases the plate goes in view of everyone, not only of those who seem satisfied.",
+          "If your work is weddings or celebrations, see [reviews for planners and venues](/en/blog/google-review-plate-for-event-planners-and-venues).",
+        ],
+      },
+      {
+        heading: "Exit, receipt or packaging: when to add a second spot",
+        body: [
+          "Add a second spot only if your customers do not always pass by the main one. The exit is an option once the service is over, and the receipt or packaging can also carry your review QR. Keep to a few visible points: two or three are enough.",
+          "To combine the plate with other ways of asking for feedback, read [how to get more reviews](/en/blog/how-to-get-more-google-reviews-nfc-qr).",
         ],
       },
       {
         heading: "What text to put next to the plate",
         body: [
-          "Add one short line that says what to do. Without explanatory text, one vendor guide reports that scanning drops from 73% to 39%. Customers need to know it is for leaving a review and that they only need to tap their phone or scan.",
-          "Two short texts that guide suggests: at the counter, “How was your visit? Scan to leave a quick review”, and at the exit, “Thanks for coming. Scan and tell us how we did”. If you also mention the plate out loud, the guide estimates up to 40% more scans, another vendor figure.",
+          "Next to the plate, add one short, clear line that says what to do. Customers need to know it is for leaving a review of your business on Google and that they only need to tap their phone or scan the QR code. Keep the tone neutral for everyone.",
+          "Two short examples: at the counter, “How was your visit? Scan to leave a quick review”, and at the exit, “Thanks for coming. Scan and tell us how we did”.",
+          "Your team can also mention it out loud, with the same invitation for every customer: “Your opinion helps us a lot, you can tap your phone on the plate”.",
         ],
       },
       {
         heading: "Mistakes that make nobody use it",
         body: [
-          "The most common mistakes are hiding the plate behind the register or below counter level, leaving it without text, filling the place with different codes, and asking for the review before serving. Any of them is enough for the customer to not see it or not know what to do with it.",
-          "More plates is not better: several codes in the same place confuse people, and two or three spots are enough. To choose between NFC and a printed QR, see the comparison of an [NFC plate vs printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews).",
+          "The most common mistakes are hiding the plate behind the register or below counter level, leaving it without text, filling the place with different codes and covering it with metal, which interferes with NFC. Check these four points before you consider it installed.",
+          "To choose between the two technologies, see the comparison of an [NFC plate vs printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews).",
         ],
       },
       {
         heading: "How to ask without incentives and from every customer",
         body: [
-          "Google prohibits offering payments, discounts, or free goods and services in exchange for reviews, and also asking only certain customers for positive reviews. So the plate should be visible to everyone, with neutral text and no promotion tied to the review. Asking for authentic reviews without an incentive is allowed.",
-          "A fixed plate in a visible spot helps reviews arrive steadily instead of all in one day. To see how to prepare your profile, read [how to ask for Google reviews](/en/blog/set-up-google-business-profile-and-ask-for-reviews).",
+          "Google prohibits offering payments, discounts, or free goods and services in exchange for reviews, and also asking only certain customers for positive reviews. So the plate should be visible to everyone, with neutral text and no promotion tied to leaving a review.",
+          "Asking for authentic reviews without an incentive is allowed. You can go over [what Google allows](/en/blog/google-review-policies-what-you-can-and-cannot-do) and, to prepare your profile, [how to ask for Google reviews](/en/blog/set-up-google-business-profile-and-ask-for-reviews).",
         ],
       },
       {
         heading: "Plate or stand: which one fits each spot",
         body: [
-          "If the spot is a counter or register where you can stick things, the plate with adhesive is the natural choice. If it is a table where you do not want to stick anything, the stand stands on its own. Both arrive programmed with your business's review link, so you choose by surface, not by function.",
-          "See the [NFC review plate](/en/products/google-review-nfc-plate) for checkout or reception and the [NFC review stand](/en/products/google-review-nfc-stand) for tables.",
+          "Choose the plate with adhesive if the spot is a counter or register where you can stick things, and the stand if it is a table where you prefer not to stick anything. Both arrive programmed with your business's review link, so you choose by surface.",
+          "See the [NFC review plate](/en/products/google-review-nfc-plate) for checkout or reception and the [NFC review stand](/en/products/google-review-nfc-stand) for tables. If you are also considering another format, read [NFC card or plate](/en/blog/nfc-review-card-or-plate-which-to-choose).",
         ],
+        table: {
+          headers: ["Spot", "Option", "How it is placed"],
+          rows: [
+            ["Checkout, counter or reception", "Plate", "Sticks with its adhesive"],
+            ["Table", "Stand", "Stands on its own, nothing stuck down"],
+          ],
+        },
       },
       {
         heading: "After choosing the spot: what Yume's plate includes",
         body: [
-          "Yume's plate arrives already programmed with your business's review link and with the backup QR printed on it, so the customer can tap their phone or scan the QR from the same spot. It is a one-time payment, with no subscription and no app.",
-          "To compare the cost with other options, read [one-time price vs subscription](/en/blog/google-review-plates-one-time-price-vs-subscription). If you wonder whether your customers' phones can read it, see [whether an NFC plate works on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android). When yours arrives, follow [how to use your Yume plate](/en/blog/how-to-use-your-yume-google-review-plate).",
+          "Yume's plate arrives already programmed with your business's review link and with the backup QR printed on it, so the customer can tap their phone or scan from the same spot. You can order from 1 piece, with a one-time payment, no subscription and no app.",
+          "When it arrives, test it before sticking it down by following [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate). To compare pricing models, read [one-time price vs subscription](/en/blog/google-review-plates-one-time-price-vs-subscription), and if you wonder about your customers' phones, check [iPhone and Android compatibility](/en/blog/does-nfc-plate-work-iphone-android).",
         ],
       },
     ],
@@ -7322,27 +7338,31 @@ export const blogPostsEn: BlogPost[] = [
     faq: [
       {
         q: "Where do I put the plate if I only have one?",
-        a: "Where the customer already is, standing or seated, at eye level: next to the card terminal in a shop, on the table in a restaurant, or at reception in a clinic, salon or barbershop.",
+        a: "At the point where your customer reaches the end of the service: the register in a shop, the table in a restaurant, or reception in a clinic, salon or barbershop.",
       },
       {
         q: "Can I ask for the review before the service?",
-        a: "It is not a good idea: there is nothing to review yet. It is better for the customer to see the plate when the service ends.",
+        a: "It is not a good idea. Wait until the customer has been served so they have something real to tell.",
       },
       {
         q: "Plate or stand for a table?",
-        a: "For tables, the stand: it stands on its own and nothing gets stuck down. The plate has adhesive and fits better at a register or counter.",
+        a: "The stand, because it stays upright and leaves nothing stuck on the table.",
       },
       {
         q: "Can I give a discount to anyone who leaves a review?",
-        a: "No. Under Google's policy, offering payments, discounts or free goods and services in exchange for reviews is prohibited. You also cannot ask only selected customers.",
+        a: "No. Google's policy does not allow incentives in exchange for reviews, and a discount is one of them.",
       },
       {
-        q: "Are the performance figures by location reliable?",
-        a: "No. They come from a QR vendor's guide, not from an independent study. Use them only as a reference.",
+        q: "What if a customer cannot use NFC?",
+        a: "They can use their camera to scan the backup QR code printed on Yume's plate.",
+      },
+      {
+        q: "What colors does Yume's plate come in?",
+        a: "White or black, and you can also order it with your logo.",
       },
       {
         q: "Does Yume's plate need a subscription?",
-        a: "No. It is a one-time payment, with no subscription and no app, and it arrives programmed with your business's review link.",
+        a: "No. You pay once and there are no monthly fees.",
       },
     ],
   },
