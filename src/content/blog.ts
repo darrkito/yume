@@ -2193,16 +2193,16 @@ export const blogPosts: BlogPost[] = [
     description: `Recetario médico con diseño vs sin diseño: qué incluye cada uno, cuánto cuesta ($${recetarioPrice("sin-diseno")} sin diseño, $${recetarioPrice("con-diseno")} con diseño) y cuál te conviene.`,
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-12-03",
     intro:
-      "Al cotizar el recetario médico personalizado en Yume vas a ver dos opciones con precio distinto: \"sin diseño\" y \"con diseño\". No es solo una diferencia de precio: es una diferencia real en el trabajo que hacemos por ti. Aquí comparamos el recetario médico con diseño vs sin diseño: qué incluye cada opción, qué necesitas tener listo, cómo es el proceso y cuánto tarda, para que elijas la que te conviene sin dar vueltas.",
+      "Al cotizar el recetario médico personalizado en Yume vas a ver dos opciones con precio distinto: \"sin diseño\" y \"con diseño\". La diferencia está en el trabajo que hacemos por ti. Aquí comparamos el recetario médico con diseño vs sin diseño: qué incluye cada opción, qué necesitas tener listo, cómo se aprueba y cuánto tarda, para que elijas sin dar vueltas.",
     sections: [
       {
         heading: "Recetario médico con diseño vs sin diseño: qué incluye cada opción",
         body: [
-          `La opción sin diseño ($${recetarioPrice("sin-diseno")}) es para quien ya tiene su membrete en un archivo editable y solo necesita imprimirlo. La opción con diseño ($${recetarioPrice("con-diseno")}) incluye que armemos el membrete contigo desde cero. En ambos casos recibes un recetario de 100 hojas Media Carta en papel Bond 90 gr, con prueba digital antes de imprimir.`,
-          `Para la opción con diseño nos das tus datos (nombre, cédula profesional, especialidad, dirección del consultorio) y armamos una propuesta visual que ajustamos contigo hasta que quede como quieres, antes de imprimir.`,
-          `La diferencia de precio entre una y otra es de $${recetarioPrice("con-diseno") - recetarioPrice("sin-diseno")}: es lo que cuesta que alguien arme y afine el diseño de tu membrete en lugar de que tú lo traigas resuelto.`,
+          `La opción sin diseño ($${recetarioPrice("sin-diseno")}) imprime el membrete que tú envías en un archivo editable. La opción con diseño ($${recetarioPrice("con-diseno")}) incluye que armemos ese membrete contigo desde cero. Las dos entregan un recetario de 100 hojas Media Carta en papel Bond 90 gr, con prueba digital antes de imprimir.`,
+          `Para la opción con diseño nos das tus datos (nombre, cédula profesional, especialidad y dirección del consultorio) y armamos una propuesta visual que ajustamos contigo hasta que quede como quieres.`,
+          `La diferencia de precio entre una y otra es de $${recetarioPrice("con-diseno") - recetarioPrice("sin-diseno")}: es lo que cuesta que armemos y afinemos el diseño de tu membrete en lugar de que tú lo traigas resuelto.`,
         ],
         table: {
           headers: ["", "Sin diseño", "Con diseño"],
@@ -2218,67 +2218,57 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuándo conviene el recetario con diseño y cuándo sin diseño",
         body: [
-          `Elige "sin diseño" si ya tienes tu membrete en un archivo editable y solo necesitas imprimirlo; elige "con diseño" si es tu primer recetario personalizado, si el que tenías se ve anticuado o si no tienes el archivo a la mano. La decisión depende de qué tan resuelto esté tu membrete hoy, no del tamaño de tu consultorio.`,
-          `Si ya trabajaste tu membrete con un diseñador o lo tienes de una imprenta anterior en formato editable, "sin diseño" es la opción más rápida y económica: nosotros solo producimos lo que ya tienes resuelto.`,
-          `Si es tu primer recetario personalizado, si el que tenías se ve anticuado, o simplemente no tienes el archivo editable a la mano, "con diseño" te ahorra tener que resolver esa parte por tu cuenta o contratar a alguien más antes de poder imprimir.`,
-          `Un caso intermedio: tienes tu logo pero no el membrete completo armado. Ahí también conviene "con diseño", porque el trabajo está en acomodar tu logo y tus datos en la hoja, no solo en imprimirlos.`,
+          `Elige sin diseño si ya tienes tu membrete en un archivo editable y solo necesitas imprimirlo. Elige con diseño si es tu primer recetario personalizado, si el que tenías se ve anticuado o si no tienes el archivo a la mano. Depende de tu membrete, no del tamaño de tu consultorio.`,
+          `Si ya trabajaste tu membrete con un diseñador o lo conservas editable de una imprenta anterior, la opción sin diseño es la económica: producimos lo que ya tienes resuelto. En el otro caso, la opción con diseño te ahorra contratar a alguien más antes de poder imprimir.`,
         ],
+        table: {
+          headers: ["Tu situación", "Opción que te conviene"],
+          rows: [
+            ["Tienes tu membrete en un archivo editable", "Sin diseño"],
+            ["Es tu primer recetario personalizado", "Con diseño"],
+            ["Tu recetario anterior se ve anticuado", "Con diseño"],
+            ["No tienes el archivo editable a la mano", "Con diseño"],
+          ],
+        },
       },
       {
         heading: "Qué necesitas tener listo para empezar",
         body: [
-          `Para "sin diseño" necesitas tu membrete en un archivo editable; para "con diseño" solo necesitas tus datos profesionales y, si lo tienes, tu logo. En ambos casos conviene revisar tus datos antes de cotizar, porque son lo que va a quedar impreso en las 100 hojas.`,
-          `Los datos que normalmente van en el membrete son tu nombre completo, especialidad, número de cédula profesional (y cédula de especialidad si aplica), dirección del consultorio, teléfono y, si quieres, horario de consulta. Si tienes dudas sobre qué incluir, revisa [qué datos lleva una receta médica en México](/blog/datos-obligatorios-receta-medica-mexico).`,
-          `Si trabajas en más de un consultorio, dilo desde la cotización: lo más limpio suele ser un membrete por ubicación. Cuéntanos cuántos necesitas por WhatsApp y lo cotizamos contigo.`,
+          `Para la opción sin diseño necesitas tu membrete en un archivo editable, con tu logo y tus datos. Para la opción con diseño necesitas tus datos profesionales y, si lo tienes, tu logo. En ambos casos revísalos antes de cotizar, porque quedan impresos en las 100 hojas.`,
+          `Los datos que normalmente van en el membrete son tu nombre completo, especialidad, número de cédula profesional (y cédula de especialidad si aplica), dirección del consultorio, teléfono y, si quieres, horario de consulta. Si tienes dudas sobre qué incluir, revisa los [datos de la receta médica](/blog/datos-obligatorios-receta-medica-mexico) en México.`,
         ],
       },
       {
         heading: "El proceso es el mismo en ambos casos",
         body: [
-          `Elijas la opción que elijas, el paso de aprobación es igual: antes de mandar a producción te enviamos una prueba digital del membrete final. Nada se imprime hasta que tú la apruebas, así confirmas que la cédula, el teléfono y el resto de tus datos estén correctos.`,
-          `Puedes cambiar de opción durante la cotización si al ver el proceso decides que prefieres que lo diseñemos nosotros: solo dínoslo por WhatsApp antes de aprobar la prueba digital.`,
-          `Revisa la prueba con calma y dato por dato: la cédula, el número telefónico y la dirección son los que más importa que salgan exactos, porque después de la aprobación se manda a producción.`,
+          `Elijas la opción que elijas, antes de mandar a producción te enviamos una prueba digital del membrete final. Nada se imprime hasta que tú la apruebas. Ese es el momento de confirmar que la cédula, el teléfono, la dirección y el resto de tus datos estén correctos.`,
+          `Revisa la prueba con calma y dato por dato: después de tu aprobación el recetario pasa a producción.`,
         ],
       },
       {
         heading: "Cuánto tarda y cuánto cuesta el envío",
         body: [
-          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, el recetario llega a tu domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. Los plazos son iguales con o sin diseño.`,
-          `El envío a cualquier parte de México cuesta $${NATIONAL_SHIPPING_PRICE}, y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Todo el diseño se aprueba a distancia, así que el proceso es el mismo vivas en Guadalajara o en cualquier otra ciudad de México.`,
+          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, el recetario llega a tu domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          `El envío a cualquier parte de México cuesta $${NATIONAL_SHIPPING_PRICE}, y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. El diseño se aprueba a distancia, así que puedes pedirlo desde cualquier ciudad. Si estás en la zona, tenemos una página sobre [recetarios médicos en Guadalajara](/blog/recetarios-medicos-personalizados-guadalajara).`,
         ],
       },
       {
         heading: "Cómo decidir en un minuto",
         body: [
-          `Hazte tres preguntas: ¿tengo mi membrete en un archivo que pueda editar?, ¿me gusta cómo se ve?, ¿tengo todos mis datos a la mano? Si respondes sí a las tres, "sin diseño" es suficiente. Si alguna respuesta es no, "con diseño" te resuelve ese pendiente dentro del mismo pedido.`,
-          `Y si ya tienes el recetario resuelto, el mismo membrete te sirve de base para otras piezas del consultorio, como tus [tarjetas de presentación para consultorio](/blog/tarjetas-de-presentacion-consultorio), sin empezar de cero cada vez.`,
-          `Si no estás seguro, escríbenos por WhatsApp con tu archivo o tu logo y te decimos cuál opción aplica a tu caso antes de que pagues. Cuando estés listo, elige tu opción en el [recetario médico personalizado](/productos/recetario-medico-personalizado).`,
-        ],
-      },
-      {
-        heading: "Más guías para tu recetario médico personalizado",
-        body: [
-          `Si todavía comparas opciones para tu consultorio, estas guías te ayudan a decidir antes de pagar: ve el [recetario médico personalizado](/productos/recetario-medico-personalizado) con su precio y opciones, compara [recetario impreso vs digital](/blog/recetario-medico-impreso-vs-digital) y revisa cómo [Yume se compara con otras imprentas de recetarios](/blog/yume-vs-imprentas-recetarios-medicos).`,
-          `Si tu consultorio está en Guadalajara, también tienes la guía de [recetarios médicos personalizados en Guadalajara](/blog/recetarios-medicos-personalizados-guadalajara).`,
+          `Hazte tres preguntas: ¿tengo mi membrete en un archivo que pueda editar?, ¿me gusta cómo se ve?, ¿tengo todos mis datos a la mano? Si respondes sí a las tres, sin diseño es suficiente. Si alguna respuesta es no, con diseño resuelve ese pendiente.`,
+          `Cuando estés listo, elige tu opción en el [recetario médico personalizado](/productos/recetario-medico-personalizado). Si todavía estás comparando, tenemos la comparación de [recetario impreso vs digital](/blog/recetario-medico-impreso-vs-digital) y la de [Yume frente a otras imprentas](/blog/yume-vs-imprentas-recetarios-medicos).`,
+          `El mismo membrete te puede servir de base para tus [tarjetas de presentación para consultorio](/blog/tarjetas-de-presentacion-consultorio), sin empezar de cero.`,
         ],
       },
     ],
     faq: [
       {
-        q: "¿Cuánto cuesta el recetario médico con y sin diseño?",
-        a: `El recetario de 100 hojas cuesta $${recetarioPrice("sin-diseno")} si ya tienes tu diseño y $${recetarioPrice("con-diseno")} si lo diseñamos contigo.`,
-      },
-      {
-        q: "¿Qué tamaño y papel tiene el recetario?",
-        a: "Es Media Carta (14 × 21.5 cm), de 100 hojas, en papel Bond 90 gr blanco. Es igual en las dos opciones.",
+        q: "Solo tengo mi logo, ¿qué opción elijo?",
+        a: "Con diseño. Si tienes tu logo pero no el membrete completo armado, el trabajo está en acomodar tu logo y tus datos en la hoja, no solo en imprimirlos.",
       },
       {
         q: "¿Qué formato de archivo necesito para la opción sin diseño?",
-        a: "Un archivo editable de tu membrete, con tu logo, tus datos y el layout que quieres. Si no lo tienes, la opción con diseño lo resuelve.",
-      },
-      {
-        q: "¿Se imprime algo antes de que yo apruebe?",
-        a: "No. Antes de producir te enviamos una prueba digital del membrete y nada se manda a producción hasta que la apruebas.",
+        a: "Un archivo editable de tu membrete, con tu logo, tus datos y la distribución que quieres. Si no lo tienes, la opción con diseño lo resuelve.",
       },
       {
         q: "¿Puedo cambiar de sin diseño a con diseño?",
@@ -2289,12 +2279,12 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Dilo desde la cotización y cuéntanos por WhatsApp cuántos necesitas: lo más limpio suele ser un membrete por ubicación.",
       },
       {
-        q: "¿Cuánto tarda en llegar?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+        q: "¿Los plazos cambian si pido el recetario con diseño?",
+        a: "No. Los plazos de entrega, contados desde que apruebas la prueba digital, son iguales con o sin diseño.",
       },
       {
-        q: "¿Envían fuera de Guadalajara?",
-        a: `Sí, enviamos a todo México por $${NATIONAL_SHIPPING_PRICE}, gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
+        q: "¿Me pueden decir cuál opción aplica antes de pagar?",
+        a: "Sí. Escríbenos por WhatsApp con tu archivo o tu logo y te decimos cuál opción corresponde a tu caso antes de que pagues.",
       },
     ],
     relatedProductSlugs: ["recetario-medico-personalizado"],
