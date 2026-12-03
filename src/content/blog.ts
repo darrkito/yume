@@ -2279,24 +2279,24 @@ export const blogPosts: BlogPost[] = [
     slug: "datos-obligatorios-receta-medica-mexico",
     title: "Datos obligatorios de una receta médica en México",
     metaTitle: "Datos obligatorios de una receta médica en México",
-    description: "Qué datos lleva una receta médica en México, los tipos de receta del artículo 226 de la LGS, su vigencia y qué conviene preimprimir en tu recetario.",
+    description: "Datos obligatorios de una receta médica en México: tipos de receta del artículo 226 de la LGS, vigencia y qué preimprimir en tu recetario.",
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-12-03",
     intro:
       "Si estás por pedir tu primer recetario personalizado, es normal preguntarte cuáles son los datos obligatorios de una receta médica en México. Esta es información general basada en la Ley General de Salud, la NOM-004-SSA3-2012 del expediente clínico y lo que se acostumbra en consultorios (las fuentes están al final): no sustituye lo que tu colegio de médicos, tu estado o tu institución exijan, así que confírmalo antes de mandar a imprimir. Aquí separamos los tipos de receta, lo que va fijo en el membrete y lo que escribes con cada paciente.",
     sections: [
       {
-        heading: "Qué datos debe llevar una receta médica en México",
+        heading: "Cuáles son los datos obligatorios de una receta médica",
         body: [
-          "Una receta médica en México lleva los datos de quien prescribe (nombre, domicilio completo y cédula profesional), la fecha, la firma autógrafa y las indicaciones del tratamiento: dosis, presentación, vía, frecuencia y duración. Estos datos se atribuyen a la normativa sanitaria y conviene confirmarlos con tu colegio o institución.",
-          "Del lado de quien prescribe van el nombre, el domicilio completo y la cédula profesional. Del lado del tratamiento van la dosis, la presentación, la vía, la frecuencia y la duración. La fecha y la firma autógrafa cierran la receta. En un recetario personalizado, lo fijo va en el membrete y lo demás lo escribes tú.",
+          "Los datos obligatorios de una receta médica en México incluyen, del lado de quien prescribe, nombre, domicilio completo y cédula profesional. La receta también lleva fecha y firma autógrafa, además del tratamiento indicado: dosis, presentación, vía de administración, frecuencia y duración. Conviene confirmarlo con tu colegio o institución.",
+          "En un recetario personalizado, los datos de quien prescribe pueden ir impresos en el membrete, y el resto lo escribes en cada consulta.",
         ],
       },
       {
         heading: "Tipos de receta según el artículo 226 de la LGS",
         body: [
-          "El artículo 226 de la Ley General de Salud divide los medicamentos en seis fracciones según la receta que exigen: especial, retenida, surtible hasta tres veces, resurtible, y dos grupos que se venden sin receta. Por eso no todas las recetas funcionan igual ni duran lo mismo.",
+          "El artículo 226 de la Ley General de Salud divide los medicamentos en seis fracciones según cómo se venden: con receta o permiso especial, con receta retenida, con receta surtible hasta tres veces, con receta resurtible, y dos grupos sin receta. Por eso no todas las recetas funcionan igual.",
           "La fracción de un medicamento no depende del diseño de tu recetario. Para saber cuál aplica a un medicamento concreto, consulta a tu médico o a la farmacia.",
         ],
         table: {
@@ -2314,14 +2314,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuánto dura una receta médica: vigencia y surtido",
         body: [
-          "Los 30 días de vigencia que se mencionan mucho corresponden a la receta retenida de la fracción II del artículo 226, no a todas las recetas. Cuenta desde que el médico la elabora. Para otros tipos de receta y casos particulares, pregunta a tu médico o a la farmacia.",
+          "La vigencia de 30 días que se menciona con frecuencia corresponde a la receta retenida de la fracción II del artículo 226, no a todas las recetas, y cuenta desde que el médico la elabora. Para otros tipos de receta y casos particulares, pregunta a tu médico o a la farmacia.",
           "La receta de la fracción II puede incluir hasta dos presentaciones del mismo producto. La de la fracción III se surte hasta 3 veces, se sella en cada surtido y la farmacia la retiene en el tercero.",
         ],
       },
       {
         heading: "Nombre genérico o marca: cómo se indica el medicamento",
         body: [
-          "El artículo 226 de la LGS indica que el médico prescribe por denominación genérica. Puede añadir una marca de su preferencia, siempre que informe al paciente sobre las opciones terapéuticas. Ante cualquier duda sobre el medicamento indicado, pregunta a tu médico o a la farmacia.",
+          "Según el artículo 226 de la Ley General de Salud, el médico prescribe los medicamentos por su denominación genérica. También puede añadir una marca de su preferencia, siempre que informe al paciente sobre las opciones terapéuticas. Si tienes dudas sobre el medicamento indicado, pregunta a tu médico o a la farmacia.",
           "Esto aplica a lo que escribe quien prescribe en cada receta; no cambia lo que va preimpreso en el membrete.",
         ],
       },
@@ -2335,23 +2335,31 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué dice la NOM-004-SSA3-2012 sobre lo que escribes",
         body: [
-          "La NOM-004-SSA3-2012 regula el expediente clínico, no la receta como formato aparte. Pide que las notas médicas lleven fecha, hora, nombre completo y firma de quien las elabora, que los medicamentos indiquen dosis, vía de administración y periodicidad, y que se escriban con letra legible, sin enmendaduras ni tachaduras.",
-          "Esos puntos están en los apartados 5.10, 5.11 y 6.2.6 de la norma. El apartado 5.9 agrega que las notas llevan el nombre completo, la edad y el sexo del paciente. En las partes de la norma que revisamos no hay una sección dedicada a la receta, así que para el formato exacto confirma con tu colegio, tu estado o tu institución.",
+          "La NOM-004-SSA3-2012 regula el expediente clínico, no la receta como formato aparte. Para las notas médicas pide fecha, hora, nombre completo y firma de quien las elabora, que los medicamentos indiquen dosis, vía de administración y periodicidad, y letra legible, sin enmendaduras ni tachaduras.",
+          "Estos puntos están en los apartados 5.9, 5.10, 5.11 y 6.2.6 de la norma. En las partes que revisamos no hay una sección dedicada a la receta, así que para el formato exacto confirma con tu colegio, tu estado o tu institución.",
         ],
+        table: {
+          headers: ["En las notas médicas", "Qué pide la NOM-004-SSA3-2012"],
+          rows: [
+            ["Registro de la nota", "Fecha, hora, nombre completo y firma de quien la elabora"],
+            ["Paciente", "Nombre completo, edad y sexo"],
+            ["Medicamentos", "Dosis, vía de administración y periodicidad"],
+            ["Escritura", "Letra legible, sin abreviaturas, enmendaduras ni tachaduras"],
+          ],
+        },
       },
       {
         heading: "Datos de tu membrete",
         body: [
-          "El membrete es la parte fija de la receta: tu nombre completo, especialidad, número de cédula profesional (y cédula de especialidad si aplica) y los datos de contacto del consultorio, como dirección, teléfono y, si quieres, horario de consulta. Son datos que no cambian de un paciente a otro.",
-          "Estos son justo los datos que van preimpresos en el membrete cuando pides un recetario personalizado: así no tienes que escribirlos a mano en cada receta, solo lo que cambia con cada paciente.",
-          "Si trabajas en más de un consultorio, lo más limpio es un membrete por ubicación, cada uno con su dirección y teléfono, en lugar de juntar todo en un solo diseño.",
+          "El membrete es la parte fija de la receta: tu nombre completo, especialidad, número de cédula profesional, cédula de especialidad si aplica y los datos de contacto del consultorio, como dirección, teléfono y, si quieres, horario de consulta. Son datos que no cambian de un paciente a otro.",
+          "Estos son los datos que van preimpresos cuando pides un recetario personalizado.",
         ],
       },
       {
         heading: "Datos que se llenan por paciente",
         body: [
-          "Con cada paciente se escribe su nombre completo, la fecha de la consulta, el medicamento con dosis y duración del tratamiento y tu firma. El diagnóstico, la edad o el peso dependen de tu forma de trabajar y de la dosis. Son los datos que cambian en cada receta, por eso no se preimprimen.",
-          "Algunos consultorios agregan también la edad o el peso del paciente cuando es relevante para la dosis, sobre todo en consultorios pediátricos. Si quieres ahorrarte tiempo, puedes pedir que el diseño deje renglones o espacios marcados para esos datos.",
+          "Con cada paciente se escribe su nombre completo, la fecha de la consulta, el medicamento con dosis y duración del tratamiento, y tu firma. El diagnóstico, la edad o el peso dependen de tu forma de trabajar y de la dosis. Como cambian en cada receta, no se preimprimen.",
+          "Puedes pedir que el diseño deje renglones o espacios marcados para esos datos.",
         ],
         table: {
           headers: ["Dato", "Va preimpreso en el membrete", "Lo escribes con cada paciente"],
@@ -2368,31 +2376,37 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Por qué conviene preimprimir lo fijo",
         body: [
-          "Preimprimir el membrete evita errores y letra ilegible en los datos que se repiten en cada receta: tu cédula, tu especialidad y el teléfono del consultorio. Apruebas el diseño una sola vez y cada receta que llenas a mano ya sale con esos datos correctos y legibles.",
-          "Cada vez que escribes a mano tu cédula profesional o el teléfono del consultorio hay una oportunidad de error o de que el dato salga ilegible: algo que puede causar problemas si el paciente lleva la receta a una farmacia que valida esos datos.",
-          "Además, como la norma pide letra legible y sin tachaduras en las notas médicas, cada dato fijo que ya viene impreso es un dato menos que puede quedar con una enmienda.",
+          "Conviene preimprimir lo fijo porque tu cédula, tu especialidad y el teléfono del consultorio se repiten en cada receta. Al venir impresos, no los escribes a mano cada vez: apruebas el diseño en una prueba digital y después solo llenas los datos que cambian con cada paciente.",
+          "Además, cada dato que ya viene impreso es texto que no tienes que escribir ni corregir a mano durante la consulta.",
         ],
       },
       {
         heading: "Qué incluye el recetario de Yume y cuánto tarda",
         body: [
-          `El [Recetario Médico Personalizado](/productos/recetario-medico-personalizado) trae 100 hojas tamaño Media Carta (14 × 21.5 cm) en papel Bond de 90 gr, color blanco, con tu membrete preimpreso. Cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo, y apruebas una prueba digital antes de imprimir.`,
+          "El recetario médico personalizado de Yume incluye 100 hojas tamaño Media Carta (14 × 21.5 cm), en papel Bond de 90 gr color blanco, con tu membrete preimpreso. Antes de imprimir apruebas una prueba digital, y desde esa aprobación se cuentan los días de producción y entrega que ves abajo.",
+          `El [recetario médico personalizado](/productos/recetario-medico-personalizado) cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo.`,
           `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, recoger en una sucursal Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, en cualquier parte de México.`,
-          "Si todavía no tienes logo o membrete, la opción con diseño sirve para armarlo desde cero con tus datos profesionales. Si ya lo tienes en formato editable, la opción sin diseño es suficiente.",
+          "Si todavía no tienes logo o membrete, la opción con diseño sirve para armarlo desde cero con tus datos profesionales. Si ya tienes tu diseño, elige la opción sin diseño.",
         ],
       },
       {
         heading: "Qué revisar antes de mandar a imprimir",
         body: [
           "Antes de aprobar revisa cuatro cosas: que tu nombre y tu cédula coincidan con tu documento, que el teléfono y la dirección estén vigentes, que tu colegio o institución no pida otro formato, y que todo se lea bien en la prueba digital. Un error preimpreso se repite en las 100 hojas.",
-          "Pídele a alguien más que lea la prueba digital contigo, sobre todo los números de cédula y de teléfono: es fácil no ver un dígito cambiado en tus propios datos.",
         ],
       },
       {
         heading: "Qué revisar en una receta antes de ir a la farmacia",
         body: [
           "Antes de salir del consultorio, revisa que la receta traiga los datos de quien prescribe, la fecha, la firma y el medicamento con dosis, vía, frecuencia y duración, todo con letra legible. Si algo falta o no se entiende, pídele a tu médico que lo aclare antes de ir a la farmacia.",
-          "Si estás por pedir tu recetario, compara [recetario impreso o digital](/blog/recetario-medico-impreso-vs-digital) y [con diseño o sin diseño](/blog/recetario-medico-con-diseno-vs-sin-diseno). Si trabajas en Guadalajara, revisa los [recetarios médicos personalizados en Guadalajara](/blog/recetarios-medicos-personalizados-guadalajara).",
+        ],
+      },
+      {
+        heading: "Recetario médico personalizado y otros apoyos para tu consultorio",
+        body: [
+          "Si ya tienes claros los datos de tu receta, el siguiente paso es decidir cómo será tu recetario médico personalizado. Estas guías comparan formatos y opciones de diseño, y también hay información para quienes consultan en Guadalajara o quieren cuidar la presentación y las reseñas de su consultorio.",
+          "Compara el [recetario impreso o digital](/blog/recetario-medico-impreso-vs-digital), las opciones [con diseño o sin diseño](/blog/recetario-medico-con-diseno-vs-sin-diseno) y [Yume frente a imprentas](/blog/yume-vs-imprentas-recetarios-medicos). Si trabajas en Guadalajara, revisa los [recetarios médicos en Guadalajara](/blog/recetarios-medicos-personalizados-guadalajara).",
+          "Para la presentación de tu práctica están las [tarjetas para consultorio](/blog/tarjetas-de-presentacion-consultorio). Para pedir opiniones está la [placa de reseñas Google](/productos/placa-resena-google-nfc), con NFC y QR, de pago único, sin suscripción ni app.",
         ],
       },
     ],
@@ -2401,39 +2415,23 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿La NOM-004-SSA3-2012 dice qué datos lleva una receta?",
-        a: "La norma regula el expediente clínico, no la receta como formato aparte. Para las notas médicas pide fecha, hora, nombre completo y firma de quien las elabora, y que los medicamentos indiquen dosis, vía de administración y periodicidad.",
-      },
-      {
-        q: "¿Debo escribir la receta con letra legible?",
-        a: "Sí. El apartado 5.11 de la NOM-004-SSA3-2012 pide que las notas se escriban con letra legible, sin abreviaturas, sin enmendaduras ni tachaduras. Preimprimir los datos fijos te deja menos texto que escribir a mano.",
-      },
-      {
-        q: "¿Qué datos van preimpresos y cuáles se escriben a mano?",
-        a: "Preimpresos van los datos fijos del membrete: nombre, especialidad, cédula y datos del consultorio. A mano se escribe lo que cambia con cada paciente: su nombre, la fecha, el medicamento con dosis y duración, y tu firma.",
+        a: "No como formato aparte: es la norma del expediente clínico, y lo que detalla se refiere a sus notas y documentos.",
       },
       {
         q: "¿Toda receta médica vale 30 días?",
-        a: "No. Según el artículo 226 de la Ley General de Salud, los 30 días desde su elaboración corresponden a la receta retenida de la fracción II. Para otros casos, consulta a tu médico o a la farmacia.",
+        a: "No. Ese plazo es propio de la receta retenida, la de la fracción II del artículo 226 de la Ley General de Salud.",
       },
       {
         q: "¿Cuántas veces se puede surtir una receta?",
-        a: "Depende de la fracción del medicamento. La de la fracción III se surte hasta 3 veces, se sella en cada surtido y se retiene en el tercero; la de la fracción IV se resurte las veces que indique el médico.",
+        a: "Depende de la fracción del medicamento: en la fracción III el límite es de 3 surtidos y en la fracción IV lo marca el médico.",
       },
       {
         q: "¿La receta debe ir con el nombre genérico del medicamento?",
-        a: "Sí. El artículo 226 de la LGS indica que se prescribe por denominación genérica, y el médico puede indicar una marca de su preferencia informando al paciente sobre las opciones terapéuticas.",
+        a: "Sí. La denominación genérica es la base de la prescripción; la marca es una indicación adicional que el médico puede hacer.",
       },
       {
-        q: "¿Qué tamaño y cuántas hojas tiene el recetario de Yume?",
-        a: "100 hojas tamaño Media Carta (14 × 21.5 cm), en papel Bond de 90 gr, color blanco.",
-      },
-      {
-        q: "¿Cuánto cuesta un recetario médico personalizado?",
-        a: `El recetario de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo.`,
-      },
-      {
-        q: "¿Cuánto tarda mi recetario?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, recoger en Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
+        q: "¿El recetario de Yume sirve para recetar estupefacientes?",
+        a: "No. Está pensado para la receta común; los estupefacientes requieren el recetario especial que se tramita ante la autoridad sanitaria.",
       },
       {
         q: "¿Se imprime algo antes de que yo apruebe el diseño?",
