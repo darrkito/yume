@@ -1599,110 +1599,119 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "como-pedir-papeleria-personalizada-en-linea",
-    title: "Cómo hacer un pedido de papelería personalizada en línea",
-    metaTitle: "Cómo cotizar y pedir papelería personalizada en línea",
+    title: "Papelería personalizada en línea: cómo hacer tu pedido",
+    metaTitle: "Papelería personalizada en línea: cómo pedirla",
     description:
-      "Cómo pedir papelería personalizada en línea en México: qué preparar, cómo funciona la prueba digital, cuánto cuesta y cuánto tarda tu pedido.",
+      "Papelería personalizada en línea en México: qué preparar, cómo funciona la prueba digital, cuánto cuesta y cuánto tarda tu pedido.",
     category: "Guías",
     publishedAt: "2026-08-31",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "No necesitas visitar una imprenta física para tener papelería con tu marca: en Yume funcionamos como una imprenta online en Guadalajara, con todo el proceso a distancia y envíos a cualquier ciudad de México. Esta guía explica paso a paso cómo cotizar papelería personalizada y pedirla en línea, para que sepas qué preparar antes de escribirnos.",
     sections: [
       {
-        heading: "El proceso paso a paso",
+        heading: "Cómo pedir papelería personalizada en línea paso a paso",
         body: [
-          "Pedir papelería personalizada en línea toma cinco pasos y casi todo se hace a distancia: cotizas por WhatsApp o en la tienda, nos mandas tus datos o tu logo, revisas una prueba digital, la apruebas y recibes tu pedido por paquetería o en una sucursal Casa Blanca. No se imprime nada antes de tu aprobación.",
-          `1) Cotizas por WhatsApp o desde la tienda en línea, indicando qué producto necesitas y la cantidad. 2) Nos mandas tus datos o tu logo/diseño, según el producto. 3) Te enviamos una prueba digital para que revises que todo esté correcto. 4) Apruebas el diseño y hasta ese momento se manda a producción. 5) Recibes tu pedido por paquetería a la dirección que nos des, en cualquier parte de México, o, si estás en la zona metropolitana de Guadalajara, lo recoges en la sucursal Casa Blanca que elijas ($${CASABLANCA_PRICE} MXN, gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más).`,
-          "El único paso presencial que existe es recibir el paquete (o recogerlo en tu sucursal Casa Blanca): todo lo demás, incluida cotizar papelería personalizada y aprobar el diseño, se hace a distancia por WhatsApp o correo.",
+          "Para pedir papelería personalizada en línea sigue cinco pasos: cotiza por WhatsApp o en la tienda, envía tus datos o tu logo según el producto, revisa la prueba digital, apruébala y recibe tu pedido. Es un proceso a distancia pensado para que cotices desde cualquier ciudad de México.",
+          "Puedes empezar en el [catálogo de productos](/productos) o escribirnos desde la [página de contacto](/contacto). Al cotizar, indica qué producto necesitas y la cantidad.",
         ],
       },
       {
         heading: "Qué producto de papelería conviene pedir en línea",
         body: [
           "Entre lo que puedes pedir en línea están el recetario médico personalizado, las etiquetas con tu logo y los stickers de vinil personalizados. Elige según lo que necesitas: el recetario para tu consultorio, las etiquetas para el logo de tu negocio y los stickers para cualquier diseño, personaje o foto que quieras.",
-          "Puedes ver cada producto en su ficha: [recetario médico personalizado](/productos/recetario-medico-personalizado), [etiquetas con tu logo](/productos/stickers-logo-personalizado) y [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si dudas entre un diseño propio y una plantilla, lee [papelería personalizada vs plantillas genéricas](/blog/papeleria-personalizada-vs-plantillas-genericas).",
+          "Puedes ver cada producto en su ficha: [recetario médico personalizado](/productos/recetario-medico-personalizado), [etiquetas con tu logo](/productos/stickers-logo-personalizado) y [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si dudas entre un diseño propio y una plantilla, revisa la comparación de [papelería personalizada vs plantillas genéricas](/blog/papeleria-personalizada-vs-plantillas-genericas).",
         ],
       },
       {
         heading: "Qué necesitas tener listo antes de cotizar",
         body: [
-          "Para cotizar rápido, ten a la mano los datos de tu pieza y la cantidad que quieres. En un recetario médico son tu nombre, especialidad, cédula y datos del consultorio; en etiquetas, el archivo de tu logo o diseño. Si algo te falta, dínoslo al cotizar y lo resolvemos juntos.",
-          "Para un recetario médico: tu nombre completo, especialidad, número de cédula profesional y los datos de contacto de tu consultorio. Para etiquetas con tu logo: el archivo de tu diseño (idealmente PNG, PDF, AI o SVG con fondo transparente) y la cantidad que quieres.",
-          "Si todavía no tienes un logo o diseño terminado, dínoslo al cotizar de todas formas: se puede trabajar en conjunto antes de llegar a la prueba digital, no es necesario llegar con todo resuelto. En el recetario esto se refleja en el precio: tienes la opción sin diseño (ya traes tu diseño listo) y la opción con diseño (lo diseñamos contigo).",
-          "Si quieres profundizar en esa decisión, lee nuestra guía de [recetario médico con diseño vs. sin diseño](/blog/recetario-medico-con-diseno-vs-sin-diseno).",
+          "Antes de cotizar, ten a la mano la cantidad que quieres y los datos o archivos de tu pieza. En un recetario médico son tu nombre, especialidad, cédula y datos del consultorio; en etiquetas, el archivo de tu logo o diseño. Si algo falta, dínoslo al cotizar.",
+          "En el recetario puedes elegir entre la opción sin diseño, si ya traes el tuyo listo, y la opción con diseño, en la que lo diseñamos contigo. Las diferencias están en [recetario con o sin diseño](/blog/recetario-medico-con-diseno-vs-sin-diseno).",
+        ],
+      },
+      {
+        heading: "Qué opciones eliges al pedir stickers de vinil",
+        body: [
+          "Al pedir stickers de vinil eliges la cantidad, el tamaño, el tipo de corte y el acabado. Los tamaños son chico, hasta 4 cm; mediano, de 5 a 6 cm, y grande, de 7 a 8 cm. El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico.",
+          "El acabado holográfico tiene un costo extra por pieza. Las diferencias entre ambos cortes están explicadas en [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
         heading: "Cuánto cuesta pedir papelería personalizada",
         body: [
           `El precio depende del producto. El recetario médico de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo. Las etiquetas y los stickers se venden por pieza, con mínimo de 50 y 40 piezas, y el precio cambia según el tamaño que elijas.`,
-          "Pides la cantidad que de verdad necesitas, no por hoja. Todos nuestros stickers llevan laminado BOPP de alta calidad. Esta tabla muestra cuánto cuesta cada cantidad:",
+          "Todos nuestros stickers llevan laminado BOPP de alta calidad. Esta tabla muestra cuánto cuesta cada cantidad:",
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
         },
       },
       {
+        heading: "Cómo se paga un pedido en línea o por WhatsApp",
+        body: [
+          "La forma de pago de tu papelería depende del canal que uses. Si compras en la tienda en línea, se cobra el total del pedido al momento de la compra. Si haces tu pedido por WhatsApp, la producción empieza con un anticipo del 50% del pedido.",
+          "Para otras dudas sobre tu compra, consulta las [preguntas frecuentes](/preguntas-frecuentes).",
+        ],
+      },
+      {
         heading: "Cuánto tarda y cómo recibes tu pedido",
         body: [
           `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, recoger en Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles. Esos plazos cuentan solo días hábiles.`,
           `El envío a cualquier parte de México cuesta $${NATIONAL_SHIPPING_PRICE} MXN y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más. Si estás en Guadalajara o su zona metropolitana, puedes recoger en una de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca (${casablancaBranchNames}) por $${CASABLANCA_PRICE} MXN, también gratis desde $${FREE_SHIPPING_THRESHOLD} MXN. Eliges la sucursal al pagar.`,
-          "Como el tiempo corre desde que apruebas la prueba digital, responder rápido es la forma más efectiva de recibir tu pedido antes. Más detalle sobre plazos en nuestra guía de [cuánto tarda un pedido de stickers personalizados](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
+          "Hay más detalle sobre plazos en la guía de [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
         ],
       },
       {
         heading: "Cómo revisar la prueba digital sin errores",
         body: [
           "La prueba digital es tu momento para corregir antes de imprimir. Revisa ortografía, teléfono, número de cédula, colores y tamaño del logo con calma, porque una vez impresa la pieza ya no se puede cambiar. No mandamos nada a producción hasta que la apruebas.",
-          "En etiquetas y stickers, la prueba incluye hasta 2 rondas de ajustes. Un buen hábito es pedir que otra persona la lea contigo: los errores en un número de teléfono o en una cédula son los más fáciles de pasar por alto cuando ya llevas rato mirando el diseño.",
+          "Si tu pedido es un recetario, puedes cotejar la prueba con la guía de [datos de la receta médica](/blog/datos-obligatorios-receta-medica-mexico).",
+        ],
+      },
+      {
+        heading: "Qué pasa si tu pedido llega con un defecto de fábrica",
+        body: [
+          "Si tu pedido llega con un defecto de fábrica, la solución es un cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega, con fotos o video, y envía el artículo de regreso. El costo de ese envío corre por cuenta del cliente.",
+          "Puedes consultar las condiciones en la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
       {
         heading: "Por qué no hace falta una imprenta física en Guadalajara",
         body: [
           "No, no necesitas una imprenta física para pedir papelería personalizada. Yume produce en Guadalajara, pero opera en línea: cotizas, apruebas el diseño y recibes tu pedido sin ir a un mostrador ni llevar archivos en USB, desde cualquier ciudad de México.",
-          "Aunque producimos en Guadalajara, Jalisco, no operamos como una imprenta de mostrador: somos una imprenta online en Guadalajara. Tu pedido llega a tu domicilio o, dentro de la zona metropolitana, a la sucursal Casa Blanca que te quede más cerca. Todo el proceso, desde cotizar hasta aprobar el diseño final, pasa por WhatsApp o correo, así que el servicio funciona igual si estás en la ciudad o en cualquier otro estado de México.",
-          "Eso sí: si estás en la zona metropolitana de Guadalajara el tiempo de entrega suele ser un poco más corto por cercanía, aunque el proceso de cotización y aprobación es idéntico para todo el país. Si tienes un negocio en Jalisco, revisa también la guía de [papelería personalizada para negocios en Jalisco](/blog/papeleria-personalizada-para-negocios-jalisco) y la de [dónde imprimir stickers personalizados](/blog/donde-imprimir-stickers-personalizados-mexico).",
+          "Todo el proceso, desde cotizar hasta aprobar el diseño final, pasa por WhatsApp o correo. Si tienes un negocio en el estado, está la guía de [papelería para negocios en Jalisco](/blog/papeleria-personalizada-para-negocios-jalisco), y si buscas etiquetas, la de [dónde imprimir stickers personalizados](/blog/donde-imprimir-stickers-personalizados-mexico).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Cómo hago un pedido de papelería personalizada en línea?",
-        a: "Cotizas por WhatsApp o en la tienda en línea, nos mandas tus datos o tu logo, revisas la prueba digital y, cuando la apruebas, tu pedido pasa a producción. Después lo recibes por paquetería o lo recoges en una sucursal Casa Blanca.",
-      },
-      {
-        q: "¿Cuánto cuesta un recetario médico personalizado?",
-        a: `El recetario de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo.`,
-      },
-      {
         q: "¿Cuánto cuestan 100 etiquetas con mi logo?",
         a: `Las 100 piezas (tamaño chico) cuestan $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
       },
       {
-        q: "¿Cuál es el pedido mínimo de etiquetas y stickers?",
-        a: "50 piezas en las Etiquetas con tu Logo y 40 piezas en los Stickers de Vinil Personalizados.",
-      },
-      {
-        q: "¿Cuánto tarda mi pedido?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, recoger en Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
-      },
-      {
-        q: "¿Cuánto cuesta el envío?",
-        a: `$${NATIONAL_SHIPPING_PRICE} MXN a cualquier parte de México, o $${CASABLANCA_PRICE} MXN si recoges en una sucursal Casa Blanca de la zona metropolitana de Guadalajara. Las dos opciones son gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más.`,
-      },
-      {
-        q: "¿Se imprime algo antes de que yo apruebe el diseño?",
-        a: "No. Todo pedido pasa primero por una prueba digital y no se manda a producción hasta que la apruebas.",
-      },
-      {
         q: "¿Puedo pedir si todavía no tengo logo o diseño?",
-        a: "Sí. Dínoslo al cotizar y se puede trabajar en conjunto antes de llegar a la prueba digital. En el recetario existe la opción con diseño, en la que lo diseñamos contigo.",
+        a: "Sí. Dínoslo al cotizar y se puede trabajar en conjunto antes de llegar a la prueba digital.",
       },
       {
         q: "¿Cuántas rondas de ajustes incluye la prueba de etiquetas y stickers?",
         a: "La prueba de etiquetas y stickers incluye hasta 2 rondas de ajustes.",
+      },
+      {
+        q: "¿Los stickers se venden por planilla o por pieza?",
+        a: "Se venden por cantidad de piezas, no por planilla.",
+      },
+      {
+        q: "¿El vinil resiste el agua y el sol?",
+        a: "Sí, los Stickers de Vinil Personalizados son de vinil premium resistente al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Puedo hacer stickers con la foto de mi mascota?",
+        a: "Sí, envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
+      },
+      {
+        q: "¿Qué hago si necesito un sticker de más de 8 cm?",
+        a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
         q: "¿Emiten factura?",
