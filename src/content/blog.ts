@@ -8687,15 +8687,15 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas Reyes Magos para regalos, rosca y Candelaria: qué texto poner, qué tamaño elegir y cuándo pedirlas con prueba digital antes de imprimir.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "Enero llega con los regalos de Reyes, la rosca y, semanas después, la Candelaria. Una etiqueta o un sticker con nombre y mensaje convierte un regalo cualquiera en un detalle que se ve planeado. Aquí tienes qué poner en las etiquetas Reyes Magos para regalos, rosca y tamales, cómo elegir tamaño y acabado, y cuándo pedirlas para llegar a tiempo.",
+      "Enero llega con los regalos de Reyes, la rosca y, semanas después, la Candelaria. Una etiqueta o un sticker con nombre y mensaje convierte un regalo cualquiera en un detalle que se ve planeado. Aquí tienes qué poner en las etiquetas Reyes Magos para regalos, rosca y tamales, cómo elegir producto, tamaño y acabado, y cuándo pedirlas para llegar a tiempo.",
     sections: [
       {
         heading: "Etiquetas Reyes Magos para regalos: qué poner en ellas",
         body: [
           "Una etiqueta de Reyes Magos funciona mejor cuando lleva el nombre de quien recibe el regalo y un mensaje corto, como «De parte de los Reyes» o una frase de la familia. Con esos dos datos el regalo se ve pensado, sin saturar el diseño ni competir con el papel.",
-          "Puedes usar frases como «Para Sofía, de los Reyes Magos» o «Con cariño, tu familia». Si el regalo sale de tu negocio, suma tu logo: para eso existen los [stickers con tu logo](/productos/stickers-logo-personalizado).",
+          "Puedes usar frases como «Para Sofía, de los Reyes Magos» o «Con cariño, tu familia».",
         ],
       },
       {
@@ -8710,7 +8710,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué texto poner en cada etiqueta: regalo, rosca y tamales",
         body: [
           "Piensa en tres piezas: la etiqueta del regalo con el nombre y «De parte de los Reyes», la de la caja o bolsa de la rosca con un mensaje de enero, y la de los tamales de la Candelaria. Cada una lleva el nombre o un mensaje corto para que el conjunto se vea parejo.",
-          "Para la etiqueta de los tamales, el nombre de quien invita y una frase como «Hoy toca tamales» bastan. La tabla resume las tres piezas.",
+          "La tabla resume cuándo se usa cada pieza y qué texto puede llevar.",
         ],
         table: {
           headers: ["Pieza", "Cuándo se usa", "Qué texto llevar"],
@@ -8726,40 +8726,51 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Las etiquetas de Reyes sirven a familias que quieren regalos bien presentados, a planners que preparan un evento de enero y a empresas que mandan rosca o regalos a clientes y equipo. Cada caso pide un mensaje distinto, pero comparten la lógica: nombre, mensaje y un diseño sencillo.",
           "Si trabajas con clientes, revisa los [detalles para eventos con clientes](/blog/detalles-evento-con-clientes-personalizados) y la página de [planners](/planners). Para equipos de trabajo, la guía de [posadas de empresa](/blog/detalles-posada-empresa-personalizados) también aplica en enero, y los [detalles de fin de año para clientes y colaboradores](/blog/detalles-fin-de-ano-clientes-colaboradores-personalizados) te dan más ideas.",
+          "Si además quieres entregar dulces, los [dulceros personalizados](/productos/dulceros-personalizados) llevan nombre y temática, llegan armados y vacíos y tienen pedido mínimo de 10 piezas. Para los regalos de diciembre están las [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas).",
         ],
+      },
+      {
+        heading: "Etiquetas Reyes Magos: stickers de vinil o con tu logo",
+        body: [
+          "Para tus etiquetas Reyes Magos, elige stickers de vinil personalizados si quieres convertir en sticker cualquier diseño, personaje, mascota o foto. Elige stickers y etiquetas con tu logo si la pieza lleva la marca de tu negocio. Es el mismo tipo de vinil, con distinto pedido mínimo y escalón de precio.",
+          "Revisa las fichas de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y de [stickers con tu logo](/productos/stickers-logo-personalizado).",
+        ],
+        table: {
+          headers: ["Producto", "Para qué está pensado", "Pedido mínimo"],
+          rows: [
+            ["Stickers de vinil personalizados", "Cualquier diseño, personaje, mascota o foto", "40 piezas"],
+            ["Stickers y etiquetas con tu logo", "El logo de tu negocio", "50 piezas"],
+          ],
+        },
       },
       {
         heading: "Tamaño, corte y acabado: cómo elegir tu sticker",
         body: [
           "En los stickers de vinil eliges tamaño, corte y acabado. Hay tres tamaños: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. El corte es troquelado o semitroquelado, y el acabado es mate, brillante u holográfico.",
-          "Los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) son resistentes al agua, al sol y a rayones, llevan laminado BOPP y el pedido mínimo es de 40 piezas. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
-          "Para decidir el corte, lee [troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+          "Todos los stickers de vinil llevan laminado BOPP, sin importar el acabado que elijas. Para decidir el corte, lee [troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
-        heading: "Qué te da un pedido personalizado frente a un pack genérico",
+        heading: "Qué incluye un pedido personalizado de etiquetas de Reyes",
         body: [
-          "Los sets que se venden en línea suelen ser stickers genéricos con coronas de Reyes, iguales para todos. En Yume el diseño lleva tu nombre y tu mensaje, recibes una prueba digital antes de imprimir y nada se produce hasta que la apruebas. Es la diferencia entre un adorno y un detalle tuyo.",
-          "Si tu idea es para un evento o un regalo de empresa, escríbenos por WhatsApp y te cotizamos. Los precios y las cantidades los ves en la ficha de cada producto.",
+          "Un pedido personalizado en Yume se diseña con tu nombre y tu mensaje, o con la imagen que nos envíes. Antes de imprimir recibes una prueba digital y nada se produce hasta que la apruebas. Así revisas nombres, texto y diseño antes de que existan las piezas.",
+          "Puedes ver ejemplos reales de nuestro trabajo en la [galería de trabajos](/galeria). Si tu idea es para un evento o un regalo de empresa, escríbenos por WhatsApp y te cotizamos. Los precios y las cantidades los ves en la ficha de cada producto.",
         ],
       },
       {
         heading: "Cuándo pedir tus etiquetas Reyes Magos para llegar a enero",
         body: [
-          "Pide con tiempo, porque el Día de Reyes es el 6 de enero y antes de producir debes aprobar una prueba digital. Nada se imprime hasta que la apruebas. Los días exactos de producción y envío están en la [guía de tiempos de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados), con la que puedes contar hacia atrás desde tu fecha.",
+          "Pide tus etiquetas con tiempo y cuenta hacia atrás desde la fecha en que las vas a usar: 6 de enero para regalos y rosca, 2 de febrero para los tamales. Considera la aprobación del diseño, la producción y el envío antes de elegir el día de tu pedido.",
+          "Los días de producción y envío están en la [guía de tiempos de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
     relatedBlogSlugs: ["etiquetas-navidenas-personalizadas", "detalles-posada-empresa-personalizados", "troquelado-vs-semitroquelado-stickers", "cuanto-tarda-un-pedido-de-stickers-personalizados", "detalles-evento-con-clientes-personalizados"],
     sources: [
       {
         label: "UnoTV: Día de la Candelaria, por qué se comen tamales el 2 de febrero",
         url: "https://www.unotv.com/nacional/dia-de-la-candelaria-por-que-se-comen-tamales-2-febrero/",
-      },
-      {
-        label: "Pepa Paper: set de stickers de Reyes Magos (ejemplo de pack genérico)",
-        url: "https://pepapaper.com/en/products/set-de-8-stickers-reyes-magos",
       },
     ],
     faq: [
@@ -8769,19 +8780,19 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Los stickers de vinil resisten el agua y el sol?",
-        a: "Sí, el vinil de nuestros stickers es resistente al agua, al sol y a rayones.",
+        a: "Sí, el vinil premium de nuestros stickers es resistente al agua, al sol y a rayones.",
       },
       {
-        q: "¿Cuál es el pedido mínimo de stickers de vinil?",
-        a: "El mínimo es de 40 piezas.",
+        q: "¿Los stickers de vinil se venden por planilla o por pieza?",
+        a: "Se venden por cantidad de piezas, no por planilla.",
       },
       {
         q: "¿Puedo pedir una medida especial?",
         a: "Sí. Si necesitas algo más grande o específico, escríbenos por WhatsApp y lo cotizamos.",
       },
       {
-        q: "¿Veo mi etiqueta antes de que se imprima?",
-        a: "Sí. Te enviamos una prueba digital y nada se produce hasta que la apruebas.",
+        q: "¿El acabado holográfico tiene costo extra?",
+        a: "Sí, el acabado holográfico suma un costo por pieza. Lo puedes consultar en la ficha del producto.",
       },
     ],
   },

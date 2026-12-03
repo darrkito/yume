@@ -8245,15 +8245,15 @@ export const blogPostsEn: BlogPost[] = [
       "Three Kings gift labels for gifts, rosca and Candlemas: what text to print, which size to pick and when to order with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "January brings the Three Kings gifts, the rosca and, a few weeks later, Candlemas. A label or sticker with a name and a message turns an ordinary gift into a detail that looks planned. Here is what to put on Three Kings gift labels for gifts, rosca and tamales, how to pick size and finish, and when to order so they arrive on time.",
+      "January brings the Three Kings gifts, the rosca and, a few weeks later, Candlemas. A label or sticker with a name and a message turns an ordinary gift into a detail that looks planned. Here is what to put on Three Kings gift labels for gifts, rosca and tamales, how to pick product, size and finish, and when to order so they arrive on time.",
     sections: [
       {
         heading: "Three Kings gift labels: what to put on them",
         body: [
           "A Three Kings label works best when it carries the recipient's name and a short message, such as «From the Three Kings» or a family line. With those two details the gift looks thought out, without crowding the design or competing with the wrapping.",
-          "You can use lines like «For Sofía, from the Three Kings» or «With love, your family». If the gift comes from your business, add your logo: that is what the [stickers with your logo](/en/products/custom-logo-stickers) are for.",
+          "You can use lines like «For Sofía, from the Three Kings» or «With love, your family».",
         ],
       },
       {
@@ -8268,7 +8268,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What text to put on each label: gift, rosca and tamales",
         body: [
           "Think of three pieces: the gift label with the name and «From the Three Kings», the one for the rosca box or bag with a January message, and the one for the Candlemas tamales. Each carries a name or a short message so the set looks consistent.",
-          "For the tamales label, the name of whoever invites plus a line such as «Today it's tamales» is enough. The table sums up the three pieces.",
+          "The table sums up when each piece is used and what text it can carry.",
         ],
         table: {
           headers: ["Piece", "When it is used", "What text to print"],
@@ -8284,40 +8284,51 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "Three Kings labels suit families who want well presented gifts, planners preparing a January event and companies sending rosca or gifts to clients and teams. Each case needs a different message, but they share the same logic: a name, a message and a simple design.",
           "If you work with clients, see the [custom details for client events](/en/blog/custom-details-for-client-events) and the [planners](/en/planners) page. For teams, the [company posada favors](/en/blog/personalized-company-posada-favors) guide also applies in January, and the [year-end gifts for employees and clients](/en/blog/year-end-gifts-for-employees-and-clients-personalized) give you more ideas.",
+          "If you also want to hand out sweets, [personalized party favor boxes](/en/products/personalized-party-favor-boxes) carry a name and theme, arrive assembled and empty and have a minimum order of 10 pieces. For December gifts there are [custom Christmas labels](/en/blog/custom-christmas-labels).",
         ],
+      },
+      {
+        heading: "Three Kings gift labels: vinyl stickers or logo stickers",
+        body: [
+          "For your Three Kings gift labels, choose custom vinyl stickers if you want to turn any design, character, pet or photo into a sticker. Choose stickers and labels with your logo if the piece carries your business brand. It is the same type of vinyl, with a different minimum order and price tier.",
+          "See the product pages for [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and [stickers with your logo](/en/products/custom-logo-stickers).",
+        ],
+        table: {
+          headers: ["Product", "What it is meant for", "Minimum order"],
+          rows: [
+            ["Custom vinyl stickers", "Any design, character, pet or photo", "40 pieces"],
+            ["Stickers and labels with your logo", "Your business logo", "50 pieces"],
+          ],
+        },
       },
       {
         heading: "Size, cut and finish: how to choose your sticker",
         body: [
           "With vinyl stickers you choose size, cut and finish. There are three sizes: small up to 4 cm, medium 5 to 6 cm and large 7 to 8 cm. The cut is die cut or kiss cut, and the finish is matte, glossy or holographic.",
-          "[Custom vinyl stickers](/en/products/waterproof-vinyl-stickers) are resistant to water, sun and scratches, carry a BOPP laminate and the minimum order is 40 pieces. If you need a larger size or something specific, we quote it on WhatsApp.",
-          "To decide the cut, read [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+          "All vinyl stickers carry a BOPP laminate, whichever finish you choose. To decide the cut, read [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
       {
-        heading: "What a custom order gives you over a generic pack",
+        heading: "What a custom Three Kings label order includes",
         body: [
-          "Online sets are usually generic stickers with Three Kings crowns, the same for everyone. At Yume the design carries your name and your message, you get a digital proof before printing and nothing is produced until you approve it. That is the difference between decoration and a detail that is yours.",
-          "If your idea is for an event or a company gift, message us on WhatsApp and we will quote it. Prices and quantities are on each product page.",
+          "A custom order at Yume is designed with your name and your message, or with the image you send us. Before printing you get a digital proof and nothing is produced until you approve it. That way you check names, text and design before the pieces exist.",
+          "You can see real examples of our work in the [work gallery](/en/gallery). If your idea is for an event or a company gift, message us on WhatsApp and we will quote it. Prices and quantities are on each product page.",
         ],
       },
       {
         heading: "When to order your Three Kings labels to arrive for January",
         body: [
-          "Order early, because Three Kings Day is January 6 and you must approve a digital proof before production. Nothing is printed until you approve it. Exact production and shipping days are in the [sticker timing guide](/en/blog/how-long-do-custom-stickers-take-to-arrive), so you can count back from your date.",
+          "Order your labels early and count back from the day you will use them: January 6 for gifts and rosca, February 2 for the tamales. Allow time for design approval, production and shipping before you choose the day you place your order.",
+          "Production and shipping days are in the [sticker timing guide](/en/blog/how-long-do-custom-stickers-take-to-arrive).",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
+    relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
     relatedBlogSlugs: ["custom-christmas-labels", "personalized-company-posada-favors", "die-cut-vs-kiss-cut-stickers", "how-long-do-custom-stickers-take-to-arrive", "custom-details-for-client-events"],
     sources: [
       {
         label: "UnoTV: Candlemas Day, why tamales are eaten on February 2 (in Spanish)",
         url: "https://www.unotv.com/nacional/dia-de-la-candelaria-por-que-se-comen-tamales-2-febrero/",
-      },
-      {
-        label: "Pepa Paper: Three Kings sticker set (example of a generic pack)",
-        url: "https://pepapaper.com/en/products/set-de-8-stickers-reyes-magos",
       },
     ],
     faq: [
@@ -8327,19 +8338,19 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "Do vinyl stickers resist water and sun?",
-        a: "Yes, our sticker vinyl is resistant to water, sun and scratches.",
+        a: "Yes, the premium vinyl of our stickers is resistant to water, sun and scratches.",
       },
       {
-        q: "What is the minimum order for vinyl stickers?",
-        a: "The minimum is 40 pieces.",
+        q: "Are vinyl stickers sold by sheet or by piece?",
+        a: "They are sold by number of pieces, not by sheet.",
       },
       {
         q: "Can I ask for a special size?",
         a: "Yes. If you need something larger or more specific, message us on WhatsApp and we will quote it.",
       },
       {
-        q: "Do I see my label before it is printed?",
-        a: "Yes. We send you a digital proof and nothing is produced until you approve it.",
+        q: "Does the holographic finish cost extra?",
+        a: "Yes, the holographic finish adds a cost per piece. You can check it on the product page.",
       },
     ],
   },
