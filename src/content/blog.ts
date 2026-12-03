@@ -3771,57 +3771,67 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "stickers-para-bodas-eventos-y-fiestas",
     title: "Stickers personalizados para bodas, eventos y fiestas",
-    description: `Stickers personalizados para bodas, eventos y fiestas: bolsitas, cajas y botellas. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
+    description: `Stickers personalizados para bodas, eventos y fiestas: bolsitas, cajas y botellas. Primeras 100 piezas chicas: $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-03",
     intro:
-      "Un sticker con el nombre de los novios, la fecha o el tema de la fiesta convierte una bolsita o una caja de recuerdo en un detalle que se ve planeado. Esta guía explica cómo usar stickers para bodas, eventos y fiestas en bolsitas de recuerdo, cajas, sobres y botellas, qué formato pedir, cuántos encargar y con qué anticipación hacerlo, para bodas, XV años, bautizos y fiestas.",
+      "Un sticker con el nombre de los novios, la fecha o el tema de la fiesta convierte una bolsita o una caja de recuerdo en un detalle que se ve planeado. Esta guía explica cómo usar stickers para bodas, eventos y fiestas en bolsitas de recuerdo, cajas, sobres y botellas, qué formato y tamaño pedir, cuánto cuestan y con qué anticipación encargarlos.",
     sections: [
       {
         heading: "Stickers para bodas, eventos y fiestas: por qué hacen especial un recuerdo",
         body: [
-          "Un sticker personalizado con nombres, fecha o tema convierte un recuerdo genérico en un detalle hecho para tu evento. Se ve en las fotos, sella bolsitas, cajas y botellas, y mantiene una sola estética en toda la mesa. Sirve para bodas, XV años, bautizos y fiestas infantiles.",
+          "Un sticker personalizado con nombres, fecha o tema convierte un recuerdo genérico en un detalle hecho para tu evento. Sirve como sello o etiqueta en bolsitas, cajas, sobres, frascos y botellas, y se pide por pieza para bodas, XV años, bautizos, baby showers, graduaciones y fiestas infantiles.",
           "Crónica describe una tendencia hacia recuerdos de autor, funcionales y con estética propia, donde una etiqueta sobria personaliza el detalle. Un sticker con nombres o fecha cumple ese papel.",
+          "Si todavía estás eligiendo el recuerdo que llevará tu sticker, mira estas [ideas de souvenirs de boda](/blog/souvenirs-de-boda-personalizados).",
         ],
       },
       {
         heading: "Stickers personalizados para bolsitas de recuerdo",
         body: [
-          "Para sellar una bolsita de recuerdo, pide un sticker con las iniciales de los novios, la fecha o el nombre de la festejada. Se pide por pieza, así que puedes encargar casi el mismo número que invitados, y recibes una prueba digital antes de imprimir.",
-          "Estas ideas sirven según el tipo de celebración:",
-          "Boda: iniciales de los novios y fecha para bolsitas de detalle, sobres de invitación o frascos de la mesa de dulces. XV años: el nombre de la festejada o el tema de la fiesta en bolsitas, botellas y recuerdos.",
-          "Baby shower, bautizo o primera comunión: el nombre del festejado o un ícono del tema en cajitas y bolsas de recuerdo. Fiesta infantil: el personaje o diseño del tema en dulceros y bolsitas sorpresa. Despedida de soltera o evento de empresa: una frase, un logo o el nombre del evento en botellas y regalos para los asistentes.",
+          "Para sellar una bolsita de recuerdo puedes pedir un sticker con las iniciales de los novios, la fecha o el nombre de la festejada. Se vende por cantidad de piezas, no por planilla, y antes de imprimir recibes una prueba digital para revisar tu diseño.",
+          "Boda: iniciales de los novios y fecha para bolsitas de detalle, sobres de invitación o frascos de la mesa de dulces.",
+          "XV años: el nombre de la festejada o el tema de la fiesta en bolsitas, botellas y recuerdos.",
+          "Baby shower, bautizo o primera comunión: el nombre del festejado o un ícono del tema en cajitas y bolsas de recuerdo.",
+          "Fiesta infantil: el personaje o diseño del tema en dulceros y bolsitas sorpresa.",
+          "Despedida de soltera o evento de empresa: una frase, un logo o el nombre del evento en botellas y regalos para los asistentes.",
         ],
       },
       {
         heading: "Cajas de recuerdo y otros empaques",
         body: [
-          "En una caja de recuerdo, el sticker sirve de sello o de etiqueta con el nombre del evento. También se usa en sobres de invitación, frascos de la mesa de dulces y botellas del brindis. Elige vinil si el empaque puede mojarse, porque el vinil de Yume resiste agua, sol y rayones.",
-          "Si dudas entre vinil y papel, revisa la guía de [stickers de vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias). Y si el recuerdo es un dulcero, mira los [dulceros para bodas](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower), que combinan muy bien con un sticker del mismo diseño.",
+          "En una caja de recuerdo, el sticker funciona como sello o como etiqueta con el nombre del evento. También se usa en sobres de invitación, frascos de la mesa de dulces y botellas del brindis. El vinil de Yume resiste agua, sol y rayones.",
+          "Para comparar materiales, revisa la guía de [stickers de vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias). Si el recuerdo es un dulcero, mira los [dulceros para bodas](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower), y si el sticker irá en los frascos, las ideas de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda).",
         ],
       },
       {
         heading: "Qué formato pedir según el empaque",
         body: [
-          "Al pedir eliges el corte: troquelado, que sigue la forma exacta de tu diseño, o semitroquelado. También eliges el acabado: mate, brillante u holográfico, este último con un costo extra por pieza. Todos nuestros stickers llevan laminado BOPP de alta calidad. Mándanos qué vas a sellar y verás el resultado en la prueba digital.",
-          "Para entender mejor la diferencia entre cortes, lee [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
-          "Para un logo o un monograma de los novios, las [etiquetas con tu logo](/productos/stickers-logo-personalizado) son resistentes al agua. Para cualquier otro diseño, personaje o ilustración del tema, pide los [stickers de vinil](/productos/stickers-vinil-impermeable). En Yume se venden por cantidad de piezas, no por planilla.",
+          "Al pedir eliges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico, este último con costo extra por pieza. Todos llevan laminado BOPP de alta calidad sin importar el acabado. Para un monograma usa etiquetas con logo; para ilustraciones o fotos, stickers de vinil.",
+          "Para entender la diferencia entre cortes, lee [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+          "Puedes pedir tu monograma como [etiquetas con tu logo](/productos/stickers-logo-personalizado) y tus personajes, fotos o ilustraciones como [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). En la [galería de trabajos](/galeria) hay ejemplos reales.",
+        ],
+      },
+      {
+        heading: "Tamaños de stickers para bodas y fiestas",
+        body: [
+          "Hay tres tamaños de stickers para bodas y fiestas: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza cambia según el tamaño. Si necesitas en vinil una medida mayor o algo específico, se cotiza por WhatsApp.",
+          "El tamaño se elige al pedir, junto con el corte y el acabado, tanto en etiquetas con logo como en stickers de vinil.",
         ],
       },
       {
         heading: "Cómo cuadrar el sticker con la paleta del evento",
         body: [
-          "Usa la misma paleta, tipografía e iniciales en el sticker, la invitación y el menú, y el evento se ve como una sola pieza. Define el diseño una vez y pídelo con el mismo archivo en cada pieza, así colores y estilo coinciden en toda la papelería del evento.",
-          "Si todavía no tienes la papelería, empieza por las [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos) y el [menú de boda personalizado](/blog/menu-de-boda-personalizado), y deja los stickers para el final: ya tendrás el diseño definido. Para los invitados más pequeños, también hay [tatuajes temporales para fiestas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas).",
-          "Si organizas el evento de una clienta, mándanos el diseño del evento y la cantidad: trabajamos con prueba digital y trato directo por WhatsApp.",
+          "Para que el sticker combine con tu evento, usa la misma paleta, tipografía e iniciales de la invitación y el menú. Mándanos tu diseño armado, o los nombres, la fecha y los colores, y revisa en la prueba digital cómo queda antes de imprimir.",
+          "Estas guías te ayudan con el resto de las piezas: [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos), [menú de boda personalizado](/blog/menu-de-boda-personalizado) y [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados). Para los invitados, también hay [tatuajes temporales para fiestas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas).",
+          "Si organizas el evento de una clienta, mándanos el diseño y la cantidad: trabajamos con prueba digital y trato directo por WhatsApp. También tenemos una [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
         ],
       },
       {
         heading: "Cuántos stickers pedir y cuánto cuestan",
         body: [
-          `100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil. El mínimo de compra es de 50 piezas en etiquetas con logo y de 40 en vinil, así que pides cerca del número real de invitados o mesas de tu evento.`,
-          "Precio por cantidad:",
+          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil. El mínimo es de 50 piezas en etiquetas con logo y de 40 en vinil, así que puedes pedir una cantidad cercana a tus invitados o mesas.`,
+          "Para planear el total de recuerdos, revisa [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento). Esta es la tabla de precio por cantidad y tamaño:",
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
@@ -3830,54 +3840,43 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuánto tarda y con cuánta anticipación pedirlo",
         body: [
-          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. ${EVENT_LEAD.es}`,
-          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis. Para ver el proceso completo, lee [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
+          `La producción y entrega a domicilio toman de ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles desde que apruebas la prueba digital, en cualquier parte de México. La prueba llega normalmente en un máximo de 24 horas después del pago. Para recoger en una sucursal Casa Blanca de Guadalajara son de ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          `${EVENT_LEAD.es} Para organizar tus fechas, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda) y [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
+          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis.`,
         ],
       },
       {
         heading: "Dónde imprimir tus stickers y cómo cotizar",
         body: [
-          "Para cotizar, mándanos nombres, fecha, estilo o colores (o tu diseño ya armado) y la cantidad que necesitas. Te preparamos una prueba digital antes de imprimir, y no se produce nada hasta que la apruebas. Producimos en Guadalajara y enviamos a todo México.",
-          "Si comparas opciones, revisa [dónde imprimir stickers personalizados](/blog/donde-imprimir-stickers-personalizados-mexico). Si tu evento ya tiene invitaciones o un menú personalizado, cuéntanos: podemos alinear el sticker al mismo diseño. El proceso es el mismo sin importar dónde sea tu boda, evento o fiesta.",
+          "Puedes pedir tus stickers a Yume: producimos en Guadalajara y enviamos a todo México. Para cotizar, mándanos por WhatsApp los nombres, la fecha, el estilo o los colores, o tu diseño ya armado, junto con la cantidad. No se produce nada hasta que apruebas la prueba digital.",
+          "Si quieres revisar qué considerar antes de elegir proveedor, lee [dónde imprimir stickers personalizados](/blog/donde-imprimir-stickers-personalizados-mexico).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Qué sticker conviene para sellar bolsitas de recuerdo?",
-        a: "Puedes pedirlo troquelado o semitroquelado, en acabado mate, brillante u holográfico. Mándanos el diseño, los nombres y la fecha, y ves la prueba digital antes de imprimir.",
+        q: "¿Puedo pedir stickers con una foto o un personaje para la fiesta?",
+        a: "Sí, en stickers de vinil. Mándanos la referencia del personaje y preparamos una prueba digital. Con la foto de tu perro o gato podemos hacer un sticker troquelado con su silueta.",
       },
       {
-        q: "¿Cuánto cuestan los stickers para mi evento?",
-        a: `100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil.`,
+        q: "¿En qué se diferencian las etiquetas con logo y los stickers de vinil?",
+        a: "Usan el mismo tipo de vinil, con distinto mínimo y precio. Las etiquetas con logo están pensadas para un logo; los stickers de vinil, para cualquier diseño, personaje, mascota o foto.",
       },
       {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "50 piezas en etiquetas con tu logo y 40 piezas en stickers de vinil. Se venden por cantidad de piezas, no por planilla.",
+        q: "¿También hacen números de mesa para boda?",
+        a: "Sí, hacemos números de mesa. Escríbenos por WhatsApp para cotizarlos junto con tus stickers.",
       },
       {
-        q: "¿Puedo pedir stickers con los nombres y la fecha de mi boda?",
-        a: "Sí. Mándanos los nombres, la fecha y el estilo o colores que quieres, o tu diseño ya armado, y te enviamos una prueba digital antes de imprimir.",
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "En pedidos por WhatsApp, la producción empieza con un anticipo del 50%. En la compra en línea se cobra el total.",
       },
       {
-        q: "¿Puedo alinear el sticker con mis invitaciones o mi menú?",
-        a: "Sí. Si tu evento ya tiene invitaciones o un menú personalizado, cuéntanos y alineamos el sticker al mismo diseño.",
-      },
-      {
-        q: "¿Resisten el agua los stickers para botellas y hieleras?",
-        a: "Los stickers de vinil se imprimen en vinil premium resistente al agua, al sol y a rayones, según la ficha del producto. Para algo que se moja, pídelos en vinil.",
-      },
-      {
-        q: "¿Cuánto tarda el pedido?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. ${EVENT_LEAD.es}`,
-      },
-      {
-        q: "¿Envían fuera de Guadalajara?",
-        a: `Sí, enviamos a todo México por $${NATIONAL_SHIPPING_PRICE}, gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
+        q: "¿Qué pasa si mi pedido llega con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; el envío lo paga el cliente.",
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["tatuajes-temporales-para-boda-eventos-y-fiestas", "menu-de-boda-personalizado", "como-pedir-invitaciones-personalizadas-para-eventos", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados", "troquelado-vs-semitroquelado-stickers", "donde-imprimir-stickers-personalizados-mexico"],
+    relatedBlogSlugs: ["souvenirs-de-boda-personalizados", "mesa-de-dulces-para-boda", "cuando-pedir-souvenirs-de-boda", "tatuajes-temporales-para-boda-eventos-y-fiestas", "menu-de-boda-personalizado", "como-pedir-invitaciones-personalizadas-para-eventos", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados", "troquelado-vs-semitroquelado-stickers", "donde-imprimir-stickers-personalizados-mexico"],
     sources: [
       {
         label: "Crónica: recuerdos de boda que sí se quedan tus invitados en 2026",
