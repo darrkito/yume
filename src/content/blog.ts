@@ -2592,63 +2592,73 @@ export const blogPosts: BlogPost[] = [
     description: `Stickers de vinil vs papel para bodas y fiestas: qué cambia con agua y sol. Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-11-13",
+    modifiedAt: "2026-12-03",
     intro:
-      "Si vas a regalar o a preparar un detalle para una boda, unos XV años, un bautizo o un baby shower, elegir entre stickers de vinil y de papel cambia cómo aguanta la pieza en la mesa, en la copa o en la bolsita. Aquí te explicamos la diferencia, qué pasa con el agua y el hielo, cuándo conviene cada material, cuánto cuesta y por qué en Yume trabajamos solo vinil.",
+      "Si vas a regalar o a preparar un detalle para una boda, unos XV años, un bautizo o un baby shower, elegir entre stickers de vinil y de papel cambia cómo aguanta la pieza en la mesa, en la copa o en la bolsita. Aquí te explicamos la diferencia, qué pasa con el agua y el hielo, cuándo conviene el vinil, cuánto cuesta y por qué en Yume trabajamos solo ese material.",
     sections: [
       {
         heading: "Stickers de vinil vs papel: la diferencia que importa",
         body: [
-          "La diferencia principal entre stickers de vinil y de papel es el material. Según la ficha de nuestros stickers, el vinil premium resiste el agua, el sol y los rayones, por eso lo usamos en piezas que se manipulan, se mojan o se exponen a la luz, como botellas y laptops.",
-          "Del papel no te damos cifras de duración: Yume no lo produce y no tenemos pruebas propias. Cuando compares cotizaciones, pregunta siempre el material exacto y el acabado, porque ahí está la diferencia real de lo que vas a recibir.",
+          "La diferencia entre stickers de vinil vs papel empieza en el material. Según la ficha de nuestros stickers, el vinil premium resiste el agua, el sol y los rayones, por eso es lo que usamos para detalles que se manipulan en la mesa, se guardan en una bolsita o acompañan una botella.",
+          "Del papel no te damos cifras de duración: Yume no lo produce y no tenemos pruebas propias. Lo que describimos en esta guía corresponde al vinil que sí entregamos.",
         ],
       },
       {
         heading: "¿Qué pasa con una copa, un vaso o un frasco con hielo?",
         body: [
-          "Los stickers de vinil de Yume son resistentes al agua, según la ficha del producto, así que una copa, un vaso o un frasco con hielo es un uso razonable como detalle de mesa. No los prometemos para remojo prolongado ni lavado intenso. Si tienes un caso especial, escríbenos por WhatsApp y lo revisamos antes de producir.",
-          "Para bodas, XV años, bautizos o baby showers, estos stickers suelen ir en copas, vasos, bolsitas o frascos de recuerdo. Cuéntanos dónde va a ir el tuyo, por ejemplo una copa con bebida fría o un frasco con hielo, y te decimos con honestidad qué esperar antes de producir.",
-          "Para más ideas de uso en celebraciones, revisa la guía de [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "Usar un sticker de vinil de Yume en una copa, un vaso o un frasco con hielo es razonable como detalle de mesa, porque la ficha del producto lo marca como resistente al agua. No lo prometemos para remojo prolongado ni lavado intenso. Si tu caso es especial, lo revisamos por WhatsApp antes de producir.",
+          "Para más ideas en celebraciones, revisa la guía de [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas) y la de [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados).",
         ],
       },
       {
         heading: "Cuándo conviene vinil y cuándo otro material",
         body: [
-          "Conviene vinil cuando el sticker se moja, le da la luz o lo toca mucha gente, como en copas, botellas, laptops o empaques. Si es una invitación interior de un solo uso, otro material puede alcanzar, pero en Yume solo hacemos vinil. Hazte tres preguntas: ¿se moja, le da el sol, lo toca mucha gente?",
-          "Si contestas que sí a cualquiera de las tres, pide vinil. Si las tres son no y la pieza es de un solo uso, la decisión es tuya, y te contamos con claridad que nosotros no producimos otro material.",
+          "Conviene vinil cuando quieres un sticker con resistencia al agua, al sol y a rayones, como pide una botella, un termo, una laptop o una patineta. Si buscas otro material, en Yume no lo producimos: nuestros stickers son de vinil, y la tabla resume dónde encaja según esa ficha.",
         ],
         table: {
-          headers: ["Situación", "Qué conviene"],
+          headers: ["Dónde va el sticker", "Qué aporta el vinil de Yume"],
           rows: [
-            ["Copa, vaso o frasco de recuerdo", "Vinil, por el contacto con agua o hielo"],
-            ["Botella de agua, termo o hielera", "Vinil, por el contacto con agua"],
-            ["Laptop, maleta o patineta", "Vinil, por el roce y los rayones"],
-            ["Carro o ventana", "Vinil, por la exposición al sol"],
-            ["Empaque o bolsita de regalo", "Vinil, para que llegue y dure igual"],
-            ["Invitación interior de un solo uso", "Otro material puede alcanzar; en Yume solo hacemos vinil"],
+            ["Copa, vaso o frasco de recuerdo", "Resistencia al agua"],
+            ["Botella de agua o termo", "Resistencia al agua y a rayones"],
+            ["Laptop o patineta", "Resistencia a rayones"],
+            ["Superficie expuesta al sol", "Resistencia al sol"],
           ],
         },
       },
       {
         heading: "Por qué en Yume trabajamos solo vinil",
         body: [
-          "En Yume trabajamos solo vinil porque preferimos ofrecer un material que sabemos que aguanta. Nuestros dos productos de sticker, [Stickers de Vinil Personalizados](/productos/stickers-vinil-impermeable) y [Stickers y Etiquetas con tu Logo](/productos/stickers-logo-personalizado), se hacen en vinil premium con corte troquelado o semitroquelado, y siempre recibes prueba digital antes de producir.",
-          "Para un detalle de boda, de XV años o de baby shower, el producto es Stickers de Vinil Personalizados: cualquier diseño, personaje o foto. Si es el logo de tu negocio, es Stickers y Etiquetas con tu Logo. Ambos se venden por cantidad de piezas, no por planilla.",
+          "En Yume trabajamos solo vinil porque preferimos ofrecer un material que sabemos que aguanta. Lo encuentras en dos productos: uno para cualquier diseño, personaje o foto, y otro pensado para el logo de tu negocio. Los dos se piden por cantidad de piezas y reciben prueba digital antes de producirse.",
+          "Para un detalle de boda, de XV años, de bautizo o de baby shower, el indicado es [Stickers de Vinil Personalizados](/productos/stickers-vinil-impermeable). Para la marca de tu empresa en un evento, mira [Stickers y Etiquetas con tu Logo](/productos/stickers-logo-personalizado).",
+        ],
+      },
+      {
+        heading: "Qué puedes convertir en un sticker de vinil para tu evento",
+        body: [
+          "Puedes convertir en sticker de vinil cualquier diseño, personaje o foto: la foto de tu mascota, el personaje favorito de quien cumple años o el diseño de tu celebración. Envíanos tu imagen, logo o idea en el formato que tengas, aunque no sea el ideal, y partimos de ahí para preparar tu pedido.",
+          "Con la foto de tu perro o gato hacemos un sticker troquelado con su silueta. Para un personaje, mándanos la referencia. Puedes ver trabajos reales en nuestra [galería de stickers](/galeria) y conocer más sobre los [stickers personalizados para mascotas](/blog/stickers-personalizados-para-mascotas).",
         ],
       },
       {
         heading: "Corte y acabado: lo que sí puedes elegir",
         body: [
-          "Con el vinil eliges dos cosas al pedir: el corte, que puede ser troquelado o semitroquelado, y el acabado, que puede ser mate, brillante u holográfico. Todos nuestros stickers llevan laminado BOPP de alta calidad. El holográfico tiene un costo extra por pieza.",
-          "El material no cambia: sigue siendo el mismo vinil premium, así que son decisiones de diseño. Si dudas cuál corte te conviene, lee la comparación de [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Antes de imprimir recibes una prueba digital para confirmar cómo se ve el diseño.",
-          "También eliges el tamaño: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Si necesitas una medida más grande o algo específico, lo cotizamos por WhatsApp.",
+          "Al pedir stickers de vinil eliges el corte, troquelado o semitroquelado, el acabado, mate, brillante u holográfico, y el tamaño, chico, mediano o grande. El holográfico tiene un costo extra por pieza. El material no cambia con estas opciones: sigue siendo el mismo vinil premium.",
+          "Si dudas entre los dos cortes, lee la comparación de [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
+        table: {
+          headers: ["Qué eliges", "Opciones"],
+          rows: [
+            ["Corte", "Troquelado o semitroquelado"],
+            ["Acabado", "Mate, brillante u holográfico"],
+            ["Tamaño", "Chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm)"],
+          ],
+        },
       },
       {
         heading: "Cuánto cuestan los stickers de vinil",
         body: [
-          `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo. El mínimo es de 40 piezas en vinil y de 50 en etiquetas con logo, y pides la cantidad exacta que necesitas, porque se venden por pieza.`,
-          `Arriba de 100 piezas es precio mayoreo: 150 piezas de vinil cuestan $${priceOf("stickers-vinil-impermeable", 150)} y 200 piezas cuestan $${priceOf("stickers-vinil-impermeable", 200)}. Puedes ver todas las opciones en la página de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).`,
+          `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} en Stickers y Etiquetas con tu Logo. El mínimo es de 40 piezas en el primero y de 50 en el segundo. El precio cambia según el tamaño, y arriba de 100 piezas es precio mayoreo.`,
+          `En tamaño chico, 150 piezas de Stickers de Vinil Personalizados cuestan $${priceOf("stickers-vinil-impermeable", 150)} y 200 piezas cuestan $${priceOf("stickers-vinil-impermeable", 200)}. La tabla compara ambos productos, y en la guía de [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers) puedes seguir leyendo sobre precios.`,
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 150, 200, 300], "es"),
@@ -2657,52 +2667,36 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo pedirlos y cuándo llegan",
         body: [
-          `Mándanos tu diseño por WhatsApp o desde la tienda y te enviamos una prueba digital, normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. Desde que la apruebas, llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
-          `Si estás en Guadalajara, tu pedido puede estar listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. Puedes enviarnos tu logo, personaje, foto o idea en el formato que tengas, aunque no sea el ideal. Producimos en Guadalajara y enviamos a todo México.`,
-          "Para ver el detalle de plazos, lee [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados). Si quieres comparar Yume con otras opciones, revisa la [comparación con imprentas online](/blog/yume-vs-imprentas-online-stickers) o la guía de [dónde imprimir stickers en México](/blog/donde-imprimir-stickers-personalizados-mexico).",
+          `Mándanos tu diseño por WhatsApp o pídelo desde la tienda. Te enviamos una prueba digital, normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. Desde que la apruebas, el pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
+          `Si estás en Guadalajara, tu pedido puede estar listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. Producimos en Guadalajara y enviamos a todo México.`,
+          "Consulta el detalle de [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados), la [comparación con imprentas online](/blog/yume-vs-imprentas-online-stickers) y la guía sobre [dónde imprimir stickers en México](/blog/donde-imprimir-stickers-personalizados-mexico).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Los stickers de vinil resisten el agua y el sol?",
-        a: "Sí. Se imprimen en vinil premium resistente al agua, al sol y a rayones, según la ficha del producto. No los prometemos para remojo prolongado ni lavado intenso.",
-      },
-      {
-        q: "¿Puedo poner un sticker en una copa, un vaso o un frasco con hielo?",
-        a: "El vinil de Yume es resistente al agua, según la ficha del producto, así que es un uso razonable como detalle de mesa. Para remojo prolongado o lavado intenso no lo prometemos. Si tienes un caso especial, escríbenos por WhatsApp.",
-      },
-      {
-        q: "¿Yume hace stickers de papel?",
-        a: "No. Nuestros dos productos de sticker están hechos en vinil premium. Preferimos ofrecer un solo material que sabemos que aguanta.",
-      },
-      {
-        q: "¿Qué tipos de corte y acabado puedo elegir?",
-        a: "Puedes elegir corte troquelado o semitroquelado, y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza que ves al elegirlo en la página del producto.",
-      },
-      {
-        q: "¿Qué tamaños de sticker hay?",
-        a: "Chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Si necesitas una medida más grande o algo específico, lo cotizamos por WhatsApp.",
-      },
-      {
-        q: "¿Cuánto cuestan los stickers de vinil?",
-        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. Arriba de 100 piezas es precio mayoreo. El mínimo de compra es de 40 piezas.`,
+        q: "¿Los stickers de vinil llevan laminado?",
+        a: "Sí. Todos llevan laminado BOPP de alta calidad, incluido sin costo extra. El acabado mate, brillante u holográfico se elige aparte.",
       },
       {
         q: "¿Se venden por planilla o por pieza?",
-        a: "Por cantidad de piezas, no por planilla. Pides la cantidad exacta que necesitas, desde 40 piezas en vinil y desde 50 en etiquetas con tu logo.",
+        a: "Se venden por cantidad de piezas, no por planilla. A partir del mínimo de cada producto puedes elegir una cantidad o escribir la exacta que necesitas.",
       },
       {
-        q: "¿Puedo ver cómo quedará antes de imprimir?",
-        a: "Sí. Te enviamos una prueba digital, normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
+        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        a: "Sí, se cotiza aparte. Escríbenos por WhatsApp con la medida y la cantidad que necesitas.",
       },
       {
-        q: "¿Puedo pedir stickers para una boda o una fiesta?",
-        a: "Sí. Puedes pedir stickers de vinil con el diseño de tu evento. Mándanos tu idea por WhatsApp y te enviamos una prueba digital antes de producir.",
+        q: "¿Cuánto cuesta el envío a domicilio?",
+        a: `El envío nacional cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
       },
       {
-        q: "¿Cuánto tarda el pedido y cuánto cuesta el envío?",
-        a: `Desde que apruebas la prueba, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles. El envío cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
+      },
+      {
+        q: "¿Qué hago si mi pedido llega con un defecto de fábrica?",
+        a: "Avísanos dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; ese envío lo pagas tú. En defectos de fábrica hacemos cambio, sin reembolso.",
       },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
