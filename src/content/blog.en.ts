@@ -5042,39 +5042,54 @@ export const blogPostsEn: BlogPost[] = [
     slug: "guide-for-planners-working-with-custom-favors-supplier",
     title: "Custom Favors Supplier for Wedding Planners in Guadalajara",
     description:
-      "How wedding planners in Guadalajara work with a custom favors supplier: brief, digital proof, written approval and a backwards calendar.",
+      "Custom favors supplier for wedding planners in Guadalajara: brief, digital proof, written approval, deposit and delivery on WhatsApp.",
     category: "Guides",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "If you plan weddings in Guadalajara, your job is to have everything arrive on time and the couple happy. A custom favors supplier can make that easier or harder. This guide explains how we work with wedding planners at Yume: what details to gather, how the order flows, how the digital proof is approved and how everything is coordinated on WhatsApp, event by event.",
+      "If you plan weddings in Guadalajara, your job is to have everything arrive on time and the couple happy. This guide explains how we work with wedding planners at Yume: what you can order, what details to gather, how the digital proof is approved, how payment works and how each event is coordinated on WhatsApp.",
     sections: [
       {
         heading: "What to expect from a custom favors supplier for wedding planners in Guadalajara",
         body: [
-          "A good custom favors supplier gives the planner three things: a digital proof the couple can approve, clear dates in writing, and direct contact on WhatsApp. That way the planner does not have to guess or chase anyone, and the client sees the favor before anything is produced.",
-          "That is why it helps when the proof arrives in a format you can forward to the couple easily. At Yume we work from Guadalajara and ship across Mexico. If you already work with us or want to, see the page for [Yume for planners](/en/planners) and our guide to [custom details for wedding planners](/en/blog/wedding-planner-custom-details-guadalajara).",
+          "A custom favors supplier for wedding planners should give you three things: a digital proof the couple can review, clear dates in writing and direct contact on WhatsApp. That way you do not have to guess or chase anyone, and your client sees the design before anything is produced.",
+          "See the page for [Yume for planners](/en/planners) and our guide to [details for wedding planners](/en/blog/wedding-planner-custom-details-guadalajara).",
         ],
       },
       {
         heading: "Which products you can order for an event",
         body: [
-          "For an event you can order candy boxes with a name and theme, stickers with the wedding design, temporary tattoos, wedding menus and invitations. Stickers and candy boxes have prices listed on the site; menus, invitations and tattoos are quoted on WhatsApp based on the event.",
-          "The candy box arrives assembled and empty, with the name and theme you choose, so you decide what goes inside. See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) or read our guide to [personalized party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). For a detail with the wedding design, look at the [waterproof vinyl stickers](/en/products/waterproof-vinyl-stickers).",
-          "For other event pieces, see the [custom temporary tattoos](/en/products/custom-temporary-tattoos), the guide to [custom wedding menus](/en/blog/custom-wedding-menus) and how to [order custom event invitations](/en/blog/how-to-order-custom-event-invitations).",
+          "For an event you can order candy boxes with a name and theme, stickers with the wedding design, temporary tattoos, wedding menus and invitations. Stickers and candy boxes have prices listed on the site, while menus, invitations and tattoos are quoted on WhatsApp.",
+          "See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes), the [waterproof vinyl stickers](/en/products/waterproof-vinyl-stickers), the [custom logo stickers](/en/products/custom-logo-stickers) and the [custom temporary tattoos](/en/products/custom-temporary-tattoos). For wedding stationery, look at [custom wedding menus](/en/blog/custom-wedding-menus) and how to [order custom event invitations](/en/blog/how-to-order-custom-event-invitations).",
+        ],
+        table: {
+          headers: ["Product", "Minimum order", "What you define"],
+          rows: [
+            ["Personalized favor boxes", "10 pieces", "Name and theme"],
+            ["Vinyl stickers", "40 pieces", "Design, size, cut and finish"],
+            ["Logo stickers", "50 pieces", "Logo and size"],
+            ["Tattoos, menus and invitations", "Confirmed on WhatsApp", "Quote based on your event"],
+          ],
+        },
+      },
+      {
+        heading: "How to choose size, cut and finish for wedding stickers",
+        body: [
+          "With vinyl stickers you choose three things: size, cut type and finish. There is small up to 4 cm, medium from 5 to 6 cm and large from 7 to 8 cm, with die cut or kiss cut and a matte, glossy or holographic finish.",
+          "The price depends on the size, and the holographic finish has an extra cost per piece. All of them carry high quality BOPP lamination. To compare cuts, read about [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers), and for uses at the celebration, see [stickers for weddings](/en/blog/stickers-for-weddings-events-and-parties).",
         ],
       },
       {
         heading: "What to gather before you place the order",
         body: [
-          "Before writing to us, gather five details: the couple's names, the wedding date, the color palette, the number of guests and any references you have, such as a photo of the invitation or the decor. With that we build the digital proof without long message threads, and each piece is made for that event.",
-          "If the design is not defined yet, send a photo of the invitation or the decor and we start from there. For menus, invitations and temporary tattoos, we give you the quote and timing on WhatsApp based on your event. To organize your information, use this [planner checklist for custom favors](/en/blog/planner-checklist-custom-favors-order-event).",
+          "Before writing to us, gather five details: the couple's names, the wedding date, the color palette, the number of guests and any references you have, such as a photo of the invitation or the decor. With that we prepare the digital proof with fewer back and forth messages.",
+          "If the design is not defined yet, send a photo of the invitation or the decor and we start from there. To organize your information, use this [planner checklist for custom favors](/en/blog/planner-checklist-custom-favors-order-event).",
         ],
       },
       {
         heading: "How an order flows from quote to delivery",
         body: [
-          "The flow is straightforward: the planner sends the brief on WhatsApp, we prepare the digital proof, the couple reviews it, approval is given in writing, then the order is produced and delivered. For store products, production time counts from the approval of the digital proof.",
+          "The flow is straightforward: you send the brief on WhatsApp, we prepare the digital proof, the couple reviews it, approval is given in writing, then the order is produced and delivered. For store products, production time counts from the proof approval, not from when you order.",
           "For menus, invitations and temporary tattoos, which are quoted case by case, the process and timing are confirmed on WhatsApp based on your event.",
         ],
         table: {
@@ -5092,37 +5107,49 @@ export const blogPostsEn: BlogPost[] = [
         heading: "How a digital proof gets approved without back and forth",
         body: [
           "A digital proof is the design you see before production. For vinyl stickers it normally arrives within 24 hours of payment, includes up to 2 rounds of changes, and nothing is printed without your approval. For other products, confirm the process on WhatsApp.",
-          "It helps to send the proof as an image in the chat and keep the approval written in the same thread. Everyone sees the same version, and nothing is produced until it is approved. Before producing the full batch, it helps to confirm the color on the approved proof.",
-          "When approving, also write the final piece count. That line avoids doubts if the guest list changes later. For more detail, read how the [digital proof works for event orders](/en/blog/digital-proof-event-order-planners).",
+          "Keep the written approval in the same chat where you received the proof. For more detail, read how the [digital proof for events](/en/blog/digital-proof-event-order-planners) works.",
         ],
       },
       {
         heading: "What to confirm in writing before promising a date",
         body: [
-          "Before promising your client a date, confirm three things in writing with your supplier: the final piece count, the deadline to approve the digital proof, and the delivery date. With all three in the same chat, any change is on record and nobody argues later about what was agreed.",
+          "Before promising your client a date, confirm three things in writing: the final piece count, the deadline to approve the digital proof and the delivery date. With those details in the same chat, any change is on record and everyone knows what was agreed.",
           "If each piece carries the guest's name, RSVPs set the calendar, so it helps to agree from the start on a closing date for the guest list.",
+        ],
+      },
+      {
+        heading: "Deposit and payment for a wedding order",
+        body: [
+          "For orders placed on WhatsApp, production starts with a 50% deposit, while online checkout charges the full amount. For a planner, this defines what to explain to the couple: a chat order has a deposit before production, and an online purchase is paid in full.",
+          "Store products are gathered in the [product catalog](/en/products).",
         ],
       },
       {
         heading: "When to start: the calendar backwards from the wedding",
         body: [
-          "Start as soon as you have the date and a rough idea of the design, because production time counts from the moment the digital proof is approved, not from when you place the order. The later the approval, the later your order arrives.",
-          "Plan the calendar backwards from the wedding date: delivery first, then production, then proof approval, the guest list closing and the brief. Production and shipping days for store products appear on each product page.",
-          "For menus, invitations and tattoos, ask us for the date on WhatsApp before promising anything to your client. For guest gift ideas, read [when to order wedding favors](/en/blog/when-to-order-wedding-favors) or see these [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date). For invitations, see [when to send wedding invitations](/en/blog/when-to-send-wedding-invitations).",
+          "Start as soon as you have the date and a rough idea of the design, and plan backwards from the wedding: delivery first, then production, proof approval, the guest list closing and the brief. The later you approve, the later your order arrives.",
+          "Production and shipping days for store products appear on each product page. To plan guest gifts, read [when to order wedding favors](/en/blog/when-to-order-wedding-favors), [how many candy boxes](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) to order and the [favor budget per guest](/en/blog/wedding-favor-budget-per-guest). For invitations, see [when to send wedding invitations](/en/blog/when-to-send-wedding-invitations).",
+        ],
+      },
+      {
+        heading: "What happens if a piece arrives with a factory defect",
+        body: [
+          "Factory defects are resolved with an exchange only, with no refund. You need to report them within 48 hours of delivery, with photos or video, and send the item back, with return shipping paid by the customer. The window starts at delivery, not on the wedding day.",
+          "You can check the [returns policy](/en/returns-policy) before explaining it to your client.",
         ],
       },
       {
         heading: "Orders by event, not in series",
         body: [
-          "Yume works event by event, not in industrial volume. Every wedding has its own names, date and palette, so each order is prepared separately. If you handle several weddings a year, you can write to us for each one and talk through how to organize your orders, always using the same path of brief, proof and approval.",
-          "If you work with us on a recurring basis, see the page for [Yume for planners](/en/planners).",
+          "Yume works event by event, not in industrial volume. Every wedding has its own names, date and palette, so each order is prepared separately. If you handle several weddings a year, write to us for each one, always following the same path of brief, proof and approval.",
+          "For each celebration you can find ideas in the [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes), the [personalized table details](/en/blog/personalized-wedding-table-details) and the [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date).",
         ],
       },
       {
         heading: "Delivery and WhatsApp contact so your client is happy",
         body: [
-          "Yume produces in Guadalajara and ships across Mexico; in the Guadalajara metro area you can also arrange pickup. Tell us the venue and event date from the start so delivery can be planned around your calendar. All contact happens on WhatsApp. Quote, digital proof and approval stay in a single chat.",
-          "If you also want your planning service to stand out on Google, see the [Google review plate for event planners](/en/blog/google-review-plate-for-event-planners-and-venues).",
+          "Yume produces in Guadalajara, Jalisco, and ships across Mexico; in the metro area you can also arrange pickup. Tell us the venue and event date from the start so delivery can be planned around your calendar. Quote, digital proof and approval stay in a single chat.",
+          "To get started, visit the [Yume contact page](/en/contact). If you also want your planning service to stand out on Google, see the [review plate for planners](/en/blog/google-review-plate-for-event-planners-and-venues).",
         ],
       },
     ],
@@ -5130,44 +5157,24 @@ export const blogPostsEn: BlogPost[] = [
     relatedBlogSlugs: [BLOG_SLUG_EN["souvenirs-de-boda-personalizados"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], "digital-proof-event-order-planners", "planner-checklist-custom-favors-order-event", "wedding-planner-custom-details-guadalajara", "when-to-order-wedding-favors"],
     faq: [
       {
-        q: "Which products can I order for an event?",
-        a: "Candy boxes, stickers, temporary tattoos, wedding menus and invitations. Stickers and candy boxes have prices listed on the site; menus, invitations and tattoos are quoted on WhatsApp.",
-      },
-      {
-        q: "How long does the digital proof take and how many rounds of changes are included?",
-        a: "For vinyl stickers it normally arrives within 24 hours of payment and includes up to 2 rounds of changes. For other products, confirm the timing and rounds on WhatsApp.",
-      },
-      {
-        q: "Is anything produced before I approve?",
-        a: "No. For vinyl stickers we print nothing without your approval, and production time counts from the moment you approve the digital proof.",
-      },
-      {
-        q: "What details do I need to order a personalized wedding favor?",
-        a: "The couple's names, the wedding date, the color palette, the number of guests and any references you have, such as a photo of the invitation or the decor.",
-      },
-      {
-        q: "What should I confirm in writing before promising a date?",
-        a: "The final piece count, the deadline to approve the digital proof and the delivery date. For store products, production and shipping days appear on each product page; for menus, invitations and tattoos, ask on WhatsApp.",
-      },
-      {
-        q: "When does production time start counting?",
-        a: "For store products, from the moment you approve the digital proof, not from when you place the order. For menus, invitations and tattoos, ask for the date on WhatsApp.",
-      },
-      {
-        q: "What if the guest list changes?",
-        a: "When you approve the proof, write the final piece count in the chat. That line avoids doubts if the list changes later.",
-      },
-      {
-        q: "Do you work by event or by volume?",
-        a: "By event. Each wedding is prepared separately, with its own brief, digital proof and approval, and contact is direct on WhatsApp.",
-      },
-      {
         q: "Does the candy box include candy?",
-        a: "No. The candy box arrives assembled and empty, ready to fill with whatever you choose.",
+        a: "No. The box is a lunch box style with a handle, and it arrives assembled and empty, ready to fill with whatever you choose. See more local options in the guide to [favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
       },
       {
-        q: "Where do you produce and where do you ship?",
-        a: "We produce in Guadalajara, Jalisco, and ship across Mexico. In the Guadalajara metro area you can also arrange pickup.",
+        q: "Do the vinyl stickers resist water and sun?",
+        a: "Yes. They are premium vinyl that resists water, sun and scratches.",
+      },
+      {
+        q: "Can I order stickers larger than 8 cm for a wedding?",
+        a: "Yes. Write to us on WhatsApp with the size and quantity and we quote them separately.",
+      },
+      {
+        q: "Do you make table numbers for weddings?",
+        a: "Yes. Write to us on WhatsApp with your event date and details for a quote.",
+      },
+      {
+        q: "How are logo stickers different from custom vinyl stickers?",
+        a: "They use the same type of vinyl, with a different minimum and price tier. Logo stickers are meant for a business logo, and custom vinyl stickers for any design, character or photo.",
       },
     ],
   },

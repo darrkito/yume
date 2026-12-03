@@ -5493,42 +5493,56 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "guia-planners-proveedor-detalles-personalizados",
-    title: "Proveedor de detalles personalizados para wedding planner en Guadalajara",
-    metaTitle: "Proveedor de detalles para wedding planner Guadalajara",
+    title: "Proveedor de detalles para wedding planner en Guadalajara",
     description:
-      "Proveedor de detalles personalizados para wedding planner en Guadalajara: brief, prueba digital, aprobación por escrito y calendario hacia atrás.",
+      "Proveedor de detalles para wedding planner en Guadalajara: brief, prueba digital, aprobación por escrito, anticipo y entrega por WhatsApp.",
     category: "Guías",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "Si organizas bodas en Guadalajara, tu trabajo es que todo llegue a tiempo y que la pareja quede feliz. Un proveedor de detalles personalizados puede ayudarte o complicarte la vida. Esta guía explica cómo trabajamos en Yume con wedding planners: qué datos reunir, cómo es el flujo del pedido, cómo se aprueba la prueba digital y cómo se coordina todo por WhatsApp, evento por evento.",
+      "Si organizas bodas en Guadalajara, tu trabajo es que todo llegue a tiempo y que la pareja quede feliz. Esta guía explica cómo trabajamos en Yume con wedding planners: qué puedes pedir, qué datos reunir, cómo se aprueba la prueba digital, cómo se paga y cómo se coordina cada evento por WhatsApp.",
     sections: [
       {
-        heading: "Qué esperar de un proveedor de detalles personalizados para wedding planner en Guadalajara",
+        heading: "Qué esperar de un proveedor de detalles para wedding planner en Guadalajara",
         body: [
-          "Un buen proveedor de detalles personalizados le da a la planner tres cosas: una prueba digital que la pareja pueda aprobar, fechas claras por escrito y trato directo por WhatsApp. Así no tiene que adivinar ni perseguir a nadie, y su cliente ve el detalle antes de que se produzca nada.",
-          "Por eso conviene que la prueba llegue en un formato que puedas reenviar a la pareja sin complicaciones. En Yume trabajamos desde Guadalajara, con envíos a todo México. Si ya trabajas con nosotros o quieres hacerlo, conoce la página de [Yume para planners](/planners) y la guía de [detalles personalizados para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
+          "Un proveedor de detalles personalizados para wedding planner debe darte tres cosas: una prueba digital que la pareja pueda revisar, fechas claras por escrito y trato directo por WhatsApp. Así no tienes que adivinar ni perseguir a nadie, y tu clienta ve el diseño antes de que se produzca nada.",
+          "Conoce la página de [Yume para planners](/planners) y la guía de [detalles para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
         ],
       },
       {
         heading: "Qué productos puedes pedir para un evento",
         body: [
-          "Para un evento puedes pedir dulceros con nombre y temática, stickers con el diseño de la boda, tatuajes temporales, menús de boda e invitaciones. Los stickers y los dulceros tienen precio publicado en el sitio; los menús, las invitaciones y los tatuajes se cotizan por WhatsApp según el evento.",
-          "El dulcero llega armado y vacío, con el nombre y la temática que elijas, para que tú decidas qué lleva dentro. Puedes ver los [dulceros personalizados](/productos/dulceros-personalizados) o revisar nuestra guía de [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Si quieres un detalle con el diseño de la boda, mira los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Todos nuestros stickers llevan laminado BOPP de alta calidad.",
-          "Para otras piezas del evento, revisa los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados), el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y cómo [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos).",
+          "Para un evento puedes pedir dulceros con nombre y temática, stickers con el diseño de la boda, tatuajes temporales, menús de boda e invitaciones. Los stickers y los dulceros tienen precio publicado en el sitio, mientras que los menús, las invitaciones y los tatuajes se cotizan por WhatsApp.",
+          "Revisa los [dulceros personalizados](/productos/dulceros-personalizados), los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), los [stickers con tu logo](/productos/stickers-logo-personalizado) y los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados). Para papelería de la boda, mira el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y cómo [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos).",
+        ],
+        table: {
+          headers: ["Producto", "Mínimo de compra", "Qué defines"],
+          rows: [
+            ["Dulceros personalizados", "10 piezas", "Nombre y temática"],
+            ["Stickers de vinil", "40 piezas", "Diseño, tamaño, corte y acabado"],
+            ["Stickers con logo", "50 piezas", "Logo y tamaño"],
+            ["Tatuajes, menús e invitaciones", "Se confirma por WhatsApp", "Cotización según tu evento"],
+          ],
+        },
+      },
+      {
+        heading: "Cómo elegir tamaño, corte y acabado de los stickers de boda",
+        body: [
+          "En los stickers de vinil eliges tres cosas: el tamaño, el tipo de corte y el acabado. Hay chico de hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm, con corte troquelado o semitroquelado y acabado mate, brillante u holográfico.",
+          "El precio depende del tamaño y el acabado holográfico tiene un costo extra por pieza. Todos llevan laminado BOPP de alta calidad. Para comparar los cortes, lee sobre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers), y para ver usos en la celebración, los [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
       {
         heading: "Qué datos reunir antes de hacer el pedido",
         body: [
-          "Antes de escribirnos, reúne cinco datos: nombres de la pareja, fecha de la boda, paleta de colores, número de invitados y las referencias que tengas, como una foto de la invitación o de la decoración. Con eso armamos la prueba digital sin ir y venir de mensajes, y cada pieza queda pensada para ese evento.",
-          "Si todavía no tienes definido el diseño, manda la foto de la invitación o de la decoración y partimos de ahí. Para menús, invitaciones y tatuajes temporales, te damos la cotización y los tiempos por WhatsApp según tu evento. Para ordenar tu información, usa este [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
+          "Antes de escribirnos, reúne cinco datos: nombres de la pareja, fecha de la boda, paleta de colores, número de invitados y las referencias que tengas, como una foto de la invitación o de la decoración. Con eso preparamos la prueba digital sin tantas vueltas de mensajes.",
+          "Si todavía no tienes definido el diseño, manda la foto de la invitación o de la decoración y partimos de ahí. Para ordenar tu información, usa este [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
         ],
       },
       {
         heading: "Cómo es el flujo de un pedido, de la cotización a la entrega",
         body: [
-          "El flujo es sencillo: la planner envía el brief por WhatsApp, preparamos la prueba digital, la pareja la revisa, se aprueba por escrito, se produce y se entrega. En los productos de la tienda, la producción se cuenta desde la aprobación de la prueba digital.",
+          "El flujo es sencillo: envías el brief por WhatsApp, preparamos la prueba digital, la pareja la revisa, se aprueba por escrito, se produce y se entrega. En los productos de la tienda, la producción se cuenta desde la aprobación de la prueba, no desde que haces el pedido.",
           "Para menús, invitaciones y tatuajes temporales, que se cotizan caso por caso, el proceso y los tiempos se confirman por WhatsApp según tu evento.",
         ],
         table: {
@@ -5546,37 +5560,49 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo se aprueba una prueba digital sin enredos",
         body: [
           "La prueba digital es el diseño que ves antes de producir. En los stickers de vinil llega normalmente en un máximo de 24 horas después del pago, incluye hasta 2 rondas de ajustes y no se imprime nada sin tu aprobación. Para otros productos, confirma el proceso por WhatsApp.",
-          "Conviene enviar la prueba como imagen en el chat y dejar la aprobación escrita en el mismo hilo. Así todos ven la misma versión y nada se produce hasta que se aprueba. Antes de producir el lote completo, conviene confirmar el color en la prueba aprobada.",
-          "Al aprobar, escribe también la cantidad final de piezas. Esa línea evita dudas si después cambia la lista de invitados. Si quieres ver el proceso con más detalle, lee cómo funciona la [prueba digital en pedidos de evento](/blog/prueba-digital-pedido-evento-planners).",
+          "Deja la aprobación escrita en el mismo chat donde recibiste la prueba. Si quieres ver el proceso con más detalle, lee cómo funciona la [prueba digital para eventos](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
         heading: "Qué confirmar por escrito antes de prometer una fecha",
         body: [
-          "Antes de prometerle una fecha a tu cliente, confirma por escrito tres datos con tu proveedor: la cantidad final de piezas, la fecha límite para aprobar la prueba digital y la fecha de entrega. Con esos tres datos en el mismo chat, cualquier cambio queda registrado y nadie discute después qué se acordó.",
-          "Si cada pieza lleva el nombre del invitado, la confirmación de asistencia marca el calendario, así que ayuda acordar desde el inicio una fecha de cierre de la lista de invitados.",
+          "Antes de prometerle una fecha a tu clienta, confirma por escrito tres datos: la cantidad final de piezas, la fecha límite para aprobar la prueba digital y la fecha de entrega. Con esos datos en el mismo chat, cualquier cambio queda registrado y todos saben qué se acordó.",
+          "Si cada pieza lleva el nombre del invitado, la confirmación de asistencia marca el calendario, así que ayuda acordar desde el inicio una fecha de cierre de la lista.",
+        ],
+      },
+      {
+        heading: "Anticipo y pago de un pedido para boda",
+        body: [
+          "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%, mientras que la compra en línea cobra el total. Para una planner, esto define qué explicarle a la pareja: en el pedido por chat hay un anticipo antes de producir y en la tienda en línea se paga el total.",
+          "Los productos de la tienda están reunidos en el [catálogo de productos](/productos).",
         ],
       },
       {
         heading: "Cuándo empezar: el calendario hacia atrás desde la boda",
         body: [
-          "Empieza en cuanto tengas la fecha y una idea del diseño, porque el tiempo de producción se cuenta desde que se aprueba la prueba digital, no desde que haces el pedido. Mientras más tarde se apruebe, más tarde llega tu pedido.",
-          "Piensa el calendario hacia atrás desde la fecha de la boda: primero la entrega, luego la producción, después la aprobación de la prueba, el cierre de la lista de invitados y el brief. Los días de producción y envío de los productos de la tienda aparecen en la página de cada uno.",
-          "Para menús, invitaciones y tatuajes, pregúntanos la fecha por WhatsApp antes de prometer nada a tu cliente. Si buscas ideas para los invitados, lee [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda) o mira estos [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados). Para las invitaciones, revisa [cuándo enviar invitaciones de boda](/blog/cuando-enviar-invitaciones-de-boda).",
+          "Empieza en cuanto tengas la fecha y una idea del diseño, y arma el calendario hacia atrás desde la boda: primero la entrega, luego la producción, después la aprobación de la prueba, el cierre de la lista de invitados y el brief. Mientras más tarde apruebes, más tarde llega el pedido.",
+          "Los días de producción y envío de los productos de la tienda aparecen en la página de cada uno. Para planear los recuerdos, lee [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda), [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda) y el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado). Para las invitaciones, revisa [cuándo enviar invitaciones de boda](/blog/cuando-enviar-invitaciones-de-boda).",
+        ],
+      },
+      {
+        heading: "Qué pasa si una pieza llega con defecto de fábrica",
+        body: [
+          "Los defectos de fábrica se resuelven solo con cambio, sin reembolso. Hay que avisar dentro de las 48 horas siguientes a la entrega, con fotos o video, y enviar el artículo de regreso, con el envío pagado por el cliente. El plazo corre desde la entrega, no desde el día de la boda.",
+          "Puedes consultar la [política de devoluciones](/politica-de-devoluciones) antes de explicársela a tu clienta.",
         ],
       },
       {
         heading: "Pedidos por evento, no en serie",
         body: [
-          "Yume trabaja por evento, no en volumen industrial. Cada boda tiene sus nombres, su fecha y su paleta, así que cada pedido se prepara por separado. Si manejas varias bodas al año, puedes escribirnos para cada una y platicar cómo acomodar tus pedidos, siempre con la misma ruta de brief, prueba y aprobación.",
-          "Si trabajas con nosotros de forma recurrente, conoce la página de [Yume para planners](/planners).",
+          "Yume trabaja por evento, no en volumen industrial. Cada boda tiene sus nombres, su fecha y su paleta, así que cada pedido se prepara por separado. Si manejas varias bodas al año, escríbenos para cada una, siempre con la misma ruta de brief, prueba y aprobación.",
+          "Para cada celebración puedes inspirarte en la [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda), los [detalles de mesa personalizados](/blog/detalles-de-mesa-boda-personalizados) y los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
         ],
       },
       {
         heading: "Entrega y trato por WhatsApp para que tu cliente quede contento",
         body: [
-          "Yume produce en Guadalajara y envía a todo México; en la zona metropolitana también puedes recoger en una sucursal. Dinos la sede y la fecha del evento desde el inicio para que la entrega quede planeada junto con tu calendario. Todo el trato es por WhatsApp: cotización, prueba digital y aprobación en un solo chat.",
-          "Si además quieres que tu servicio de planeación se vea más en Google, conoce la [placa de reseñas de Google para planners](/blog/placa-resenas-google-para-planners-y-eventos).",
+          "Yume produce en Guadalajara, Jalisco, y envía a todo México; en la zona metropolitana también puedes recoger en una sucursal. Dinos la sede y la fecha del evento desde el inicio para planear la entrega junto con tu calendario. Cotización, prueba digital y aprobación van en un solo chat.",
+          "Para empezar, entra a la página de [contacto de Yume](/contacto). Si además quieres que tu servicio de planeación se vea más en Google, conoce la [placa de reseñas para planners](/blog/placa-resenas-google-para-planners-y-eventos).",
         ],
       },
     ],
@@ -5584,44 +5610,24 @@ export const blogPosts: BlogPost[] = [
     relatedBlogSlugs: ["souvenirs-de-boda-personalizados", "dulceros-personalizados-guadalajara", "prueba-digital-pedido-evento-planners", "checklist-planners-pedido-detalles-evento", "guia-wedding-planners-detalles-personalizados-guadalajara", "cuando-pedir-souvenirs-de-boda"],
     faq: [
       {
-        q: "¿Qué productos puedo pedir para un evento?",
-        a: "Dulceros, stickers, tatuajes temporales, menús de boda e invitaciones. Los stickers y dulceros tienen precio publicado en el sitio; menús, invitaciones y tatuajes se cotizan por WhatsApp.",
-      },
-      {
-        q: "¿Cuánto tarda la prueba digital y cuántas rondas incluye?",
-        a: "En los stickers de vinil llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Para otros productos, confirma el tiempo y las rondas por WhatsApp.",
-      },
-      {
-        q: "¿Se produce algo antes de que yo apruebe?",
-        a: "No. En los stickers de vinil no imprimimos nada sin tu aprobación, y el tiempo de producción se cuenta desde que apruebas la prueba digital.",
-      },
-      {
-        q: "¿Qué datos necesito para pedir un detalle personalizado de boda?",
-        a: "Nombres de la pareja, fecha de la boda, paleta de colores, número de invitados y las referencias que tengas, como una foto de la invitación o de la decoración.",
-      },
-      {
-        q: "¿Qué debo confirmar por escrito antes de prometer una fecha?",
-        a: "La cantidad final de piezas, la fecha límite para aprobar la prueba digital y la fecha de entrega. Para los productos de la tienda, los días de producción y envío aparecen en la página de cada uno; para menús, invitaciones y tatuajes, pregunta por WhatsApp.",
-      },
-      {
-        q: "¿Desde cuándo se cuenta el tiempo de producción?",
-        a: "En los productos de la tienda, desde que apruebas la prueba digital, no desde que haces el pedido. Para menús, invitaciones y tatuajes, pregunta la fecha por WhatsApp.",
-      },
-      {
-        q: "¿Qué pasa si cambia la lista de invitados?",
-        a: "Al aprobar la prueba, escribe la cantidad final de piezas en el chat. Esa línea evita dudas si después cambia la lista.",
-      },
-      {
-        q: "¿Trabajan por evento o por volumen?",
-        a: "Por evento. Cada boda se prepara por separado, con su brief, su prueba digital y su aprobación, y el trato es directo por WhatsApp.",
-      },
-      {
         q: "¿El dulcero incluye dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para llenar con lo que tú elijas.",
+        a: "No. El dulcero es tipo lunch box, con asa, y llega armado y vacío, listo para llenar con lo que tú elijas. Puedes ver más opciones locales en la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
       },
       {
-        q: "¿Dónde producen y a dónde envían?",
-        a: "Producimos en Guadalajara, Jalisco, y enviamos a todo México. En la zona metropolitana de Guadalajara también puedes recoger en una sucursal.",
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Son de vinil premium resistente al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Puedo pedir stickers de más de 8 cm para una boda?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y los cotizamos aparte.",
+      },
+      {
+        q: "¿Hacen números de mesa para bodas?",
+        a: "Sí. Escríbenos por WhatsApp con la fecha y los datos de tu evento para cotizarlos.",
+      },
+      {
+        q: "¿En qué se diferencian los stickers con logo de los stickers de vinil personalizados?",
+        a: "Usan el mismo tipo de vinil, con distinto mínimo y escalón de precio. Los stickers con logo están pensados para el logo de un negocio y los de vinil personalizados para cualquier diseño, personaje o foto.",
       },
     ],
   },
