@@ -9288,16 +9288,15 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas para velas personalizadas, jabones y piezas artesanales para eventos: tamaños, acabados, corte, mínimo de 40 piezas y prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Una vela o un jabón con una etiqueta que lleva un nombre y una fecha deja de ser un producto y se vuelve un recuerdo. Si buscas etiquetas para velas personalizadas para una boda, un baby shower, un kit de bienvenida o un regalo corporativo, aquí ves qué etiqueta de Yume conviene, qué tamaños hay, cuál es el mínimo, cómo se pide con prueba digital y qué conviene confirmar si además vendes tu producto.",
     sections: [
       {
         heading: "Etiquetas para velas personalizadas: qué pedir para un evento",
         body: [
-          "Para un detalle de evento, pide etiquetas con el nombre de los festejados, la fecha o tu logo, en vinil con laminado BOPP y el tamaño que mejor acomode a tu vela, jabón o pieza artesanal. Las pides por pieza, en tirajes pensados para un evento concreto, y ves una prueba digital antes de imprimir.",
-          "Yume imprime las etiquetas. La vela, el jabón o la pieza artesanal los consigues tú, porque no fabricamos ni vendemos esos productos.",
-          "Funciona para bodas, baby showers, kits de bienvenida y regalos corporativos. Si eres planner, puedes coordinar el pedido de tu cliente directo por WhatsApp, con prueba digital antes de producir. El proceso completo está en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
+          "Para un detalle de evento, pide etiquetas con el nombre de los festejados, la fecha o tu logo, en vinil con laminado BOPP y el tamaño que mejor acomode a tu vela, jabón o pieza artesanal. Las pides por pieza, para un evento concreto, y ves una prueba digital antes de imprimir.",
+          "Funciona para bodas, baby showers, kits de bienvenida y regalos corporativos. Si eres planner, puedes coordinar el pedido de tu cliente directo por WhatsApp. El proceso completo está en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
         ],
       },
       {
@@ -9338,22 +9337,34 @@ export const blogPosts: BlogPost[] = [
           "Una etiqueta de detalle de evento y la etiqueta de un producto que vendes no son lo mismo. Si vendes velas o jabones, pueden aplicar normas de etiquetado que dependen del país y del producto. Esta guía no las sustituye: confírmalas con la autoridad competente antes de imprimir tu pedido.",
           "En México, si vas a vender velas o jabones, confirma con COFEPRIS o con la Secretaría de Economía qué norma de etiquetado aplica a tu producto. Aquí no afirmamos cuál corresponde, porque depende del producto y de cómo lo vendas.",
           "En Estados Unidos, la CPSC indica que el único requisito obligatorio para velas es el límite de plomo en mechas con alma metálica: 0,06 % en peso. Los envíos a granel a minoristas deben llevar la leyenda «Conforms to 16 CFR 1500.17(a)(13)», que no hace falta en el empaque de venta al consumidor. Esto solo importa si vendes o envías a ese país.",
-          "Cuando sepas qué texto lleva tu etiqueta, mándalo por WhatsApp y revísalo en la prueba digital antes de imprimir.",
         ],
       },
       {
         heading: "Mínimo de piezas y precio por etiqueta",
         body: [
-          "El mínimo es de 40 piezas en los stickers de vinil personalizados, que sirven para cualquier diseño. Pasando el mínimo puedes escribir la cantidad exacta que necesitas, por ejemplo una por cada detalle de tu evento. Se venden por pieza, no por planilla.",
-          "El precio por pieza depende del tamaño y se muestra en la ficha de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), donde también eliges el corte y el acabado.",
-          "Si lo que quieres es repetir el logo de tu negocio en una etiqueta, la ficha de [etiquetas con tu logo](/productos/stickers-logo-personalizado) parte de 50 piezas.",
+          "El mínimo es de 40 piezas en los stickers de vinil personalizados, que sirven para cualquier diseño. Pasando el mínimo puedes escribir la cantidad exacta que necesitas, por ejemplo una por cada detalle de tu evento. El total depende de esa cantidad, del tamaño y del acabado que elijas en la ficha.",
+          "El precio vigente se muestra en la ficha de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si lo que quieres es repetir el logo de tu negocio, revisa las [etiquetas con tu logo](/productos/stickers-logo-personalizado), que usan el mismo tipo de vinil.",
         ],
+        table: {
+          headers: ["Opción", "Pensada para", "Mínimo"],
+          rows: [
+            ["Stickers de vinil personalizados", "Cualquier diseño, personaje, mascota o foto", "40 piezas"],
+            ["Stickers y etiquetas con tu logo", "El logo de tu negocio", "50 piezas"],
+          ],
+        },
       },
       {
         heading: "Cómo pedir con prueba digital por WhatsApp",
         body: [
-          "Eliges producto, tamaño, corte y acabado en la ficha, y nos mandas tu logo, imagen o diseño por WhatsApp. Antes de imprimir recibes una prueba digital para revisar nombres, fechas y colores. Para un evento con varias piezas, esa prueba es el momento de corregir todo.",
+          "Eliges producto, tamaño, corte y acabado en la ficha, y nos mandas tu logo, imagen o diseño por WhatsApp. Antes de imprimir recibes una prueba digital para revisar nombres, fechas y colores. Así confirmas el diseño de tus etiquetas antes de que empiece la impresión.",
           "Si organizas eventos para clientes, revisa la guía de [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners) y el [checklist de pedido para planners](/blog/checklist-planners-pedido-detalles-evento). Para saber los tiempos, consulta [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
+        ],
+      },
+      {
+        heading: "Anticipo, envío y cambios al pedir tus etiquetas",
+        body: [
+          "Si pides por WhatsApp, la producción empieza con un anticipo del 50 %. Si compras en línea, se cobra el total. Yume envía a todo México, y si una pieza llega con defecto de fábrica corresponde cambio, sin reembolso, avisando dentro de las 48 horas posteriores a la entrega.",
+          "El aviso va con fotos o video, y el artículo se envía de regreso con el envío a tu cargo. Los detalles están en la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
     ],
@@ -9371,32 +9382,20 @@ export const blogPosts: BlogPost[] = [
         a: "No. Yume imprime las etiquetas; la vela, el jabón o la pieza artesanal los consigues tú.",
       },
       {
-        q: "¿Puedo usar mi propio diseño o una foto?",
-        a: "Sí. Puedes mandarnos tu logo, tu diseño o una foto por WhatsApp y te enviamos una prueba digital antes de imprimir.",
+        q: "¿Qué es el laminado BOPP?",
+        a: "Es una película de alta calidad muy reconocida en la industria de las etiquetas.",
       },
       {
-        q: "¿El acabado holográfico cuesta más?",
-        a: "Sí, suma un costo extra por pieza. El mate y el brillante no tienen ese cargo, y puedes ver el total en la ficha del producto.",
+        q: "¿Las etiquetas se venden por planilla?",
+        a: "No. Se venden por cantidad de piezas.",
       },
       {
-        q: "¿Qué tamaños de etiqueta hay?",
-        a: "Chico, hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Si necesitas una medida mayor, escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
-      },
-      {
-        q: "¿Cuál es el mínimo de piezas?",
-        a: "El mínimo es de 40 piezas en stickers de vinil personalizados. Se venden por pieza, no por planilla.",
-      },
-      {
-        q: "¿Yume me dice qué norma aplica a mi vela o jabón?",
-        a: "No. Si vas a vender tu producto, confirma con COFEPRIS o con la Secretaría de Economía qué norma de etiquetado aplica. Yume imprime el texto que apruebas en la prueba digital.",
+        q: "¿Puedo hacer etiquetas con la foto de mi mascota?",
+        a: "Sí. Envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
       },
       {
         q: "¿Las normas ASTM de velas son obligatorias en EE. UU.?",
         a: "Según la CPSC, las normas ASTM F2058, F2179 y F2417 son voluntarias: son consensos de la industria y no son obligatorias por ley.",
-      },
-      {
-        q: "Soy planner: ¿puedo coordinar el pedido de mi cliente?",
-        a: "Sí. Puedes coordinarlo por WhatsApp y revisar la prueba digital antes de producir.",
       },
     ],
   },
