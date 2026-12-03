@@ -5903,22 +5903,29 @@ export const blogPosts: BlogPost[] = [
       "Cuándo enviar invitaciones de boda: plazos para el save the date, la invitación y el RSVP según guías del sector, con tabla y qué datos incluir.",
     category: "Guías",
     publishedAt: "2026-11-02",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "Las guías no coinciden en una sola cifra para saber cuándo enviar invitaciones de boda: los plazos cambian si la boda es local o de destino y si hay invitados que viajan. Aquí tienes rangos de referencia, una tabla para ordenar tu calendario de atrás hacia adelante y lo que debe llevar la invitación para que tus invitados respondan a tiempo.",
+      "Las guías no coinciden en una sola cifra para saber cuándo enviar invitaciones de boda: los plazos cambian si la boda es local o de destino y si hay invitados que viajan. Aquí tienes rangos de referencia, una tabla y un ejemplo con fechas para ordenar tu calendario de atrás hacia adelante, y lo que debe llevar la invitación para que tus invitados respondan.",
     sections: [
       {
         heading: "Cuándo enviar invitaciones de boda: el plazo según cada fuente",
         body: [
-          "Para una boda local, una guía del sector sitúa el envío de las invitaciones formales entre 6 y 8 semanas antes, aunque también menciona de 3 a 4 meses. Para una boda de destino, una síntesis de guías propone de 10 a 12 semanas antes. Adelanta el envío si hay invitados que viajan.",
-          "Si no hubo save the date, la síntesis de guías de destino sube el plazo a 3 a 4 meses antes. Otra guía recomienda sumar unas semanas cuando hay invitados que vienen del extranjero. Toma estos plazos como referencia, no como regla fija.",
+          "Para una boda local, una guía del sector sitúa el envío de las invitaciones formales entre 6 y 8 semanas antes, aunque también menciona de 3 a 4 meses. Otras fuentes dan plazos distintos según el tipo de boda, así que toma estas cifras como referencia y no como regla fija.",
+          "Si hay invitados que viajan, adelanta el envío. Otra guía recomienda sumar unas semanas cuando vienen del extranjero.",
+        ],
+      },
+      {
+        heading: "Cuándo enviar invitaciones de boda de destino",
+        body: [
+          "Para una boda de destino, una síntesis de guías propone enviar la invitación de 10 a 12 semanas antes. Si no hubo save the date, la misma síntesis sube el plazo a 3 a 4 meses antes, un margen mayor que el de 6 a 8 semanas citado para bodas locales.",
+          "En estas bodas también se adelantan las otras dos fechas: el save the date y la confirmación de asistencia. Los rangos de cada una están en las secciones siguientes y en la tabla del cronograma.",
         ],
       },
       {
         heading: "Cuándo enviar el save the date",
         body: [
           "Una guía del sector recomienda enviar el save the date de 7 a 10 meses antes de la boda, y de 10 a 12 meses si cae en fin de semana largo o es de destino. Otra guía sugiere como mínimo 6 meses, con fecha y lugar ya confirmados.",
-          "En bodas de destino, la síntesis de guías antes citada sube el rango a 8 a 12 meses antes, y algunas guías llegan hasta 14. El motivo es que tus invitados necesitan tiempo para planear sus vuelos. Una guía del sector sugiere omitir el save the date cuando faltan menos de unas 8 semanas y enviar directamente la invitación formal.",
+          "En bodas de destino, una síntesis de guías sube el rango a 8 a 12 meses antes, y algunas guías llegan hasta 14. El motivo es que tus invitados necesitan tiempo para planear sus vuelos. Una guía del sector sugiere omitir el save the date cuando faltan menos de unas 8 semanas y enviar directamente la invitación formal.",
         ],
       },
       {
@@ -5944,11 +5951,24 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Ejemplo de calendario para una boda el 16 de octubre de 2027",
+        body: [
+          "Para una boda local el 16 de octubre de 2027, el save the date saldría entre el 16 de diciembre de 2026 y el 16 de marzo de 2027, la invitación entre el 21 de agosto y el 4 de septiembre, y la confirmación vencería entre el 18 y el 25 de septiembre.",
+          "Las fechas salen de contar hacia atrás con los rangos de 7 a 10 meses, 6 a 8 semanas y 3 a 4 semanas, en ese orden. Es solo un ejemplo: si usas otro rango de la tabla, las fechas cambian.",
+        ],
+      },
+      {
         heading: "Qué debe llevar la invitación para recibir respuestas",
         body: [
           "Según una guía del sector, la invitación debe incluir una forma de responder, ya sea el sitio web de la boda o una tarjeta RSVP con sobre prepagado o con dirección, y una fecha límite de confirmación explícita. Sin esos dos elementos, tus invitados no sabrán cómo ni cuándo contestar.",
-          "Si solo unos pocos invitados vienen de otro país, una guía del sector sugiere avisarles antes por mensaje o correo, aunque la invitación formal salga en el calendario normal. El save the date, según otra guía, se manda solo cuando la fecha y el lugar ya están confirmados.",
-          "Cuando tengas el calendario, define el diseño de tus invitaciones. En Yume te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas. Para saber cómo preparar el pedido, revisa la guía de [cómo pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos).",
+          "Si solo unos pocos invitados vienen de otro país, una guía del sector sugiere avisarles antes por mensaje o correo, aunque la invitación formal salga en el calendario normal.",
+        ],
+      },
+      {
+        heading: "Cómo pedir tus invitaciones de boda en Yume",
+        body: [
+          "En Yume cotizas tus invitaciones de boda por WhatsApp. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas. En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. Pide tu cotización con tiempo.",
+          "Para saber cómo preparar tu solicitud, revisa la guía para [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos).",
         ],
       },
       {
@@ -5956,6 +5976,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Las invitaciones son solo una parte del calendario de tu boda. Cuando ya tengas definidas las fechas de envío y de confirmación, puedes planear con calma los otros detalles: recuerdos para invitados, detalles de mesa y menú. Cada uno tiene su propia guía en nuestro blog.",
           "Para los recuerdos, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda) y las ideas de [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados). Para la mesa, mira nuestros [dulceros personalizados](/productos/dulceros-personalizados), la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) y la del [menú de boda personalizado](/blog/menu-de-boda-personalizado).",
+          "Si quieres otro detalle con tu propio diseño, conoce los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
         ],
       },
       {
@@ -5966,7 +5987,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
     relatedBlogSlugs: ["como-pedir-invitaciones-personalizadas-para-eventos", "cuando-pedir-souvenirs-de-boda", "mesa-de-dulces-para-boda", "dulceros-personalizados-guadalajara", "guia-wedding-planners-detalles-personalizados-guadalajara"],
     faq: [
       {
@@ -5994,8 +6015,8 @@ export const blogPosts: BlogPost[] = [
         a: "Una guía del sector sugiere avisarles antes por mensaje o correo, aunque la invitación formal salga en el calendario normal.",
       },
       {
-        q: "¿Cómo cotizo mis invitaciones de boda con Yume?",
-        a: "Escríbenos por WhatsApp con tiempo y te cotizamos. Te mandamos una prueba digital antes de producir, y nada se produce hasta que la apruebas.",
+        q: "¿Qué pasa si mi pedido a Yume llega con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avisa dentro de las 48 horas siguientes a la entrega con fotos o video y envía el artículo de regreso. El envío de regreso lo pagas tú.",
       },
     ],
   },
