@@ -8944,7 +8944,7 @@ export const blogPosts: BlogPost[] = [
     description: "Cuánto cuesta imprimir stickers personalizados: desde $3 por pieza según tamaño, mínimo 40 piezas, qué cambia el precio y cuánto cuesta el envío.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Cuánto cuesta imprimir stickers depende del tamaño, el acabado y la cantidad de piezas. Aquí tienes los precios reales de Yume, con tabla por cantidad, ejemplos de pedidos y lo que suma o no suma al total, para que sepas cuánto gastarás antes de pedir.",
     sections: [
@@ -8952,7 +8952,7 @@ export const blogPosts: BlogPost[] = [
         heading: "¿Cuánto cuesta imprimir stickers personalizados?",
         body: [
           `Los stickers de vinil cuestan desde $3.50 por pieza y las etiquetas con tu logo desde $3, según el tamaño: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. El mínimo es de 40 piezas en vinil y de 50 en etiquetas con tu logo.`,
-          "Se vende por pieza, no por planilla. En vinil, el chico cuesta $3.50, el mediano $5 y el grande $6.50 por pieza. En etiquetas con tu logo, el chico cuesta $3, el mediano $4.50 y el grande $6. El precio por pieza es el mismo a cualquier cantidad, así que el total crece en línea recta.",
+          "En vinil, el chico cuesta $3.50, el mediano $5 y el grande $6.50 por pieza. En etiquetas con tu logo, el chico cuesta $3, el mediano $4.50 y el grande $6.",
           "Precio total por cantidad en cada tamaño:",
         ],
         table: {
@@ -8971,15 +8971,20 @@ export const blogPosts: BlogPost[] = [
         heading: "Ejemplos de cuánto cuesta un pedido",
         body: [
           "Con el precio por pieza el cálculo es directo: 100 stickers de vinil chicos son $350, 100 medianos son $500 y 100 grandes son $650, antes del envío. Si eliges el acabado holográfico, suma $0.50 por cada pieza, es decir, $50 más por cada 100.",
-          "Si lo que necesitas es el logo de tu negocio en etiquetas, mira las [etiquetas personalizadas con logo](/productos/stickers-logo-personalizado), desde 50 piezas. Para un diseño, personaje o la foto de tu mascota, los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) arrancan en 40 piezas.",
           "Si los quieres para una boda, un bautizo o un cumpleaños, revisa las ideas de [stickers para bodas, eventos y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas) y la guía de [impresión de stickers para eventos](/blog/impresion-de-stickers-para-eventos).",
+        ],
+      },
+      {
+        heading: "Stickers de vinil o etiquetas con logo: cuál pedir",
+        body: [
+          "Elige stickers de vinil si quieres convertir en sticker cualquier diseño, personaje, mascota o foto. Elige etiquetas con tu logo si están pensadas para la marca de tu negocio. Es el mismo tipo de vinil, pero cada producto tiene su propio mínimo de compra y su propio precio por pieza.",
+          "Para un detalle de fiesta o un regalo, entra a [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Para tu marca, revisa las [etiquetas personalizadas con logo](/productos/stickers-logo-personalizado). También puedes ver ejemplos en la [galería de trabajos](/galeria).",
         ],
       },
       {
         heading: "¿Pedir más stickers baja el precio por pieza?",
         body: [
-          "En Yume, no: el precio por pieza es el mismo a cualquier cantidad, y solo cambia con el tamaño y el acabado. Por eso 40 o 100 piezas se calculan igual, multiplicando. En otros lugares sí suele bajar con el volumen, así que compara el total final y no solo el precio por pieza.",
-          `Lo que sí te conviene es juntar todo en un solo pedido: sumas piezas y llegas al envío gratis desde $${FREE_SHIPPING_THRESHOLD} MXN de compra. Así pagas un solo envío en lugar de varios.`,
+          "En Yume, no: el precio por pieza es el mismo a cualquier cantidad, y solo cambia con el tamaño y el acabado. Para calcular tu total, multiplica las piezas por el precio de la opción que elegiste. Desde el mínimo de cada producto puedes pedir la cantidad exacta que necesitas.",
         ],
       },
       {
@@ -8993,7 +8998,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo saber cuánto costará tu pedido",
         body: [
           "Para saber cuánto costará tu pedido, elige el tamaño, el corte, el acabado y la cantidad en la ficha del producto: el precio se calcula al momento. Si necesitas una medida mayor a 8 cm o algo específico, escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
-          "Antes de imprimir recibes una prueba digital, normalmente en un máximo de 24 horas después de tu pago, con hasta 2 rondas de ajustes. No se produce nada hasta que la apruebas. Para planear tu fecha, revisa [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
+          "Para planear tu fecha, revisa [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
           "Si todavía comparas opciones, revisa [dónde imprimir stickers personalizados en México](/blog/donde-imprimir-stickers-personalizados-mexico) y la guía de [stickers y etiquetas en Guadalajara](/blog/stickers-personalizados-para-negocios-guadalajara).",
         ],
       },
@@ -9005,32 +9010,24 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Cuánto cuesta imprimir 100 stickers?",
-        a: "100 stickers de vinil chicos (hasta 4 cm) cuestan $350, 100 medianos (de 5 a 6 cm) cuestan $500 y 100 grandes (de 7 a 8 cm) cuestan $650, antes del envío. El acabado holográfico suma $0.50 por pieza.",
-      },
-      {
-        q: "¿Cuál es el mínimo para pedir stickers?",
-        a: "El mínimo es de 40 piezas en stickers de vinil y de 50 en etiquetas con tu logo.",
-      },
-      {
-        q: "¿El corte o el acabado cambian el precio?",
-        a: "No, troquelado y semitroquelado cuestan lo mismo, y también los acabados mate y brillante. Solo el holográfico suma $0.50 por pieza.",
-      },
-      {
         q: "¿Se venden por planilla o por pieza?",
-        a: "Se venden por pieza, no por planilla. Tú eliges la cantidad exacta que necesitas, desde el mínimo de cada producto.",
-      },
-      {
-        q: "¿Cuánto cuesta el envío de los stickers?",
-        a: `El envío a todo México cuesta $${NATIONAL_SHIPPING_PRICE} MXN y es gratis desde $${FREE_SHIPPING_THRESHOLD} MXN de compra. En la zona metropolitana de Guadalajara puedes recoger por $${CASABLANCA_PRICE} en sucursales Casa Blanca.`,
-      },
-      {
-        q: "¿Y si necesito una medida mayor a 8 cm?",
-        a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
+        a: "Se venden por pieza, no por planilla.",
       },
       {
         q: "¿Veo mi diseño antes de que se imprima?",
         a: "Sí. Recibes una prueba digital, normalmente en un máximo de 24 horas después de tu pago, con hasta 2 rondas de ajustes. No se produce nada hasta que la apruebas.",
+      },
+      {
+        q: "¿Cómo se paga un pedido de stickers?",
+        a: "En la compra en línea se cobra el total. En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%.",
+      },
+      {
+        q: "¿Puedo hacer stickers con la foto de mi mascota?",
+        a: "Sí, envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
+      },
+      {
+        q: "¿Qué pasa si mi pedido llega con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avísanos dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; el envío de regreso corre por tu cuenta.",
       },
     ],
   },
