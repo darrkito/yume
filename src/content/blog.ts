@@ -3698,98 +3698,83 @@ export const blogPosts: BlogPost[] = [
     slug: "stickers-para-marca-pequena-vs-grande",
     title: "Stickers para marca pequeña vs grande: cuántos pedir",
     metaTitle: "Stickers para marca pequeña vs grande",
-    description: `Cuántos stickers pedir si tu marca es chica o grande, o si es para un evento. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
+    description: `Stickers para marca pequeña o grande: cuántos pedir según tu etapa o evento. Primeras 100 piezas chicas: $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-10-26",
+    modifiedAt: "2026-12-03",
     intro:
       "Una marca que recién arranca y una que ya vende seguido no necesitan la misma cantidad de stickers, y un evento tampoco: una boda de 80 invitados, una posada de empresa o un regalo para alguien especial piden otra cuenta. En Yume se vende por cantidad de piezas, no por planilla, así que puedes pedir lo que realmente necesitas. Aquí te explicamos cómo elegir la cantidad correcta según tu etapa, qué cuesta cada opción y qué esperar del proceso.",
     sections: [
       {
-        heading: "Si tu marca es pequeña: entra sin comprometerte a un pedido grande",
+        heading: "Stickers para marca pequeña: empieza con el mínimo",
         body: [
-          `Si tu marca es pequeña, pide el mínimo: 50 piezas en Stickers y Etiquetas con tu Logo ($${priceOf("stickers-logo-personalizado", 50)}) o 40 piezas en Stickers de Vinil Personalizados ($${priceOf("stickers-vinil-impermeable", 40)}). Se venden por cantidad de piezas y no por planilla completa, así que no inmovilizas dinero en inventario que tardará meses en usarse.`,
-          "Si apenas estás probando tu marca o vendes en bazares de forma ocasional, un pedido chico te deja ver cómo reacciona la gente a tu diseño y ajustar antes de comprometerte a una cantidad mayor.",
-          "Un sticker bien hecho también funciona como detalle de marca: sellar una bolsa de regalo, cerrar una caja o acompañar un pedido. Para ver ideas de uso en empaque, revisa nuestra guía de stickers para empaques de negocio.",
+          `Si tu marca es pequeña, puedes empezar con el mínimo: 50 piezas de [stickers con tu logo](/productos/stickers-logo-personalizado) por $${priceOf("stickers-logo-personalizado", 50)} o 40 piezas de [stickers de vinil](/productos/stickers-vinil-impermeable) por $${priceOf("stickers-vinil-impermeable", 40)}, en tamaño chico. Es una forma de probar tu diseño sin comprometerte a un pedido grande.`,
+          "Después puedes repetir el mismo diseño sin volver a empezar. Si los quieres para sellar una bolsa de regalo, cerrar una caja o acompañar un pedido, revisa las ideas de [stickers para empaques](/blog/stickers-para-empaques-de-negocio).",
         ],
       },
       {
-        heading: "Si tu marca ya vende seguido: el precio por pieza baja",
+        heading: "Si tu marca ya vende seguido: cómo calcular el total",
         body: [
-          `Si ya vendes seguido, conviene pedir más: las 100 piezas (tamaño chico) cuestan $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en vinil.`,
-          "Es el mismo proceso y el mismo proveedor: pagas menos por pieza sin cambiar nada más. Si necesitas una cantidad mayor a la que muestra el selector, cotiza directo por WhatsApp y ajustamos el pedido.",
-          "La tabla de abajo muestra el total y el precio por pieza en cantidades típicas, tomados del catálogo.",
+          `Si tu marca ya vende seguido, calcula el total según las piezas, el tamaño y el acabado. En el catálogo, estos stickers no tienen escalón de mayoreo: el precio por pieza no baja por pedir más. Primeras 100 piezas chicas: $${priceOf("stickers-logo-personalizado", 100)} con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en vinil personalizado.`,
+          "La tabla de abajo muestra cantidades típicas con precios tomados del catálogo. En los stickers de vinil puedes elegir una cantidad del selector o escribir la cantidad exacta que necesitas.",
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
         },
       },
       {
-        heading: "Si es para un evento o un regalo: cuenta invitados, no ventas",
+        heading: "Etiquetas con logo o stickers de vinil: cuál elegir",
         body: [
-          "Si el sticker es para una boda, un bautizo, unos XV años o una posada, no cuentes ventas: cuenta personas. Una pieza por invitado si va en bolsitas o botellas, una por sobre si sellas invitaciones, y unas cuantas más para mesas, letreros y fotos. Si tu lista de invitados es menor al mínimo, el mínimo sigue siendo 50 o 40 piezas, y las que sobren sirven para mesas y fotos.",
-          "El sticker lleva el nombre, la fecha o el tema de la celebración, así que cada invitado se lleva un recuerdo con su nombre en vez de un detalle genérico. Para ver usos, tamaños y formatos, lee nuestra guía de stickers para bodas, eventos y fiestas.",
-          "Si además tienes invitaciones o menú de boda, usa el mismo diseño en todo: el evento se ve planeado y no armado con piezas sueltas.",
+          "La diferencia principal está en el uso: Stickers y Etiquetas con tu Logo está pensado para el logo de tu negocio, y Stickers de Vinil Personalizados para cualquier diseño, personaje, mascota o foto. Según la ficha, es el mismo tipo de vinil, con distinto mínimo y escalón de precio.",
+          "En los dos eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con un costo extra por pieza. El laminado BOPP va incluido. Para decidir, revisa [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y [vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
-        heading: "Cómo elegir la cantidad correcta para tu etapa",
+        heading: "Stickers para un evento o un regalo: cuenta invitados",
         body: [
-          `Elige según lo que sabes hoy. Si no sabes cuánto vas a usar, empieza con el mínimo (50 o 40 piezas) y repite el pedido conforme se agote. Para un evento, pide cerca del número real de invitados.`,
-          "En todos los casos el proceso es idéntico: mandas tu logo o diseño, te enviamos una prueba digital, apruebas y se produce. Lo único que cambia es la cantidad que eliges.",
-          "Tampoco necesitas decidir todo de una vez. Puedes pedir una primera tanda, ver cómo se usa y repetir el mismo diseño después sin volver a empezar.",
+          "Para una boda, un bautizo, unos XV años o una posada, cuenta personas en lugar de ventas: una pieza por invitado si va en bolsitas o botellas, y una por sobre si sellas invitaciones. A ese número súmale las que quieras para mesas, letreros y fotos.",
+          "El sticker puede llevar el nombre, la fecha o el tema de la celebración. Si tu cuenta queda por debajo del mínimo, se pide el mínimo del producto. Para ver usos, tamaños y formatos, visita la guía de [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
       {
-        heading: "Qué material y qué corte elegir sin importar el tamaño de tu pedido",
+        heading: "Cuánto tarda y cómo se entrega tu pedido",
         body: [
-          "Elige vinil si el sticker va a mojarse, a estar al sol o a rayarse, y elige corte troquelado si quieres que siga la silueta exacta de tu diseño. El vinil de Yume resiste agua, sol y rayones, según la ficha del producto. Cada producto te deja escoger entre troquelado y semitroquelado al pedir.",
-          "También eliges el acabado: mate, brillante u holográfico. Todos nuestros stickers llevan laminado BOPP de alta calidad. El holográfico tiene un costo extra por pieza que ves en la página del producto. Si dudas entre material o corte, estas dos guías te ayudan: stickers de vinil vs. papel y troquelado vs. semitroquelado.",
+          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, el pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis. Si tu pedido tiene fecha fija, pide con margen. Hay más detalles en la guía sobre [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
         ],
       },
       {
-        heading: "Cuánto tarda y cómo se entrega según tu pedido",
+        heading: "Cómo cotizar tus stickers",
         body: [
-          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
-          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis. Si tu pedido tiene fecha fija, pide con margen para ajustar la prueba antes de producir. Más detalles en nuestra guía de cuánto tarda un pedido de stickers.`,
-        ],
-      },
-      {
-        heading: "Cómo cotizar el tuyo",
-        body: [
-          "Mándanos por WhatsApp tu logo o diseño (PNG, PDF, AI o SVG con fondo transparente funcionan mejor), la cantidad y el tamaño que buscas. Te preparamos una prueba digital y no se produce nada hasta que la apruebas. Producimos en Guadalajara y enviamos a todo México.",
-          "Si todavía no tienes un diseño definido, cuéntanos para qué lo quieres y lo vemos juntos. También puedes comparar opciones en nuestra guía de dónde imprimir stickers personalizados en México.",
+          "Para cotizar, mándanos por WhatsApp tu logo o diseño, la cantidad y el tamaño que buscas. Te preparamos una prueba digital y no se produce nada hasta que la apruebas. Producimos en Guadalajara y enviamos a todo México. Si aún no tienes diseño, cuéntanos para qué lo quieres.",
+          "También puedes ver [trabajos en la galería](/galeria) o comparar opciones en la guía sobre [dónde imprimir stickers](/blog/donde-imprimir-stickers-personalizados-mexico).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Cuál es el pedido mínimo de stickers?",
-        a: "50 piezas en Stickers y Etiquetas con tu Logo y 40 piezas en Stickers de Vinil Personalizados. Se venden por cantidad de piezas, no por planilla.",
-      },
-      {
-        q: "¿Cuánto cuestan los stickers si apenas empiezo?",
-        a: `El mínimo cuesta $${priceOf("stickers-logo-personalizado", 50)} por 50 piezas en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 40)} por 40 piezas en vinil. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con logo y $${priceOf("stickers-vinil-impermeable", 100)} en vinil.`,
-      },
-      {
         q: "¿El precio cambia según el tamaño?",
-        a: `Sí: el precio por pieza depende del tamaño. Chico (hasta 4 cm) es el precio base, mediano (de 5 a 6 cm) suma $1.50 por pieza y grande (de 7 a 8 cm) suma $3. Por ejemplo, 200 piezas de vinil chicas cuestan $${priceOf("stickers-vinil-impermeable", 200)}.`,
+        a: "Sí. Hay tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm), y el precio por pieza sube con el tamaño.",
       },
       {
-        q: "¿Puedo usar los stickers para un evento y no para mi negocio?",
-        a: "Sí. Puedes pedir stickers con nombres, fecha o el tema de tu boda, XV años, bautizo, baby shower o evento de empresa. Mándanos tu diseño o la idea y te enviamos una prueba digital antes de imprimir.",
+        q: "¿Y si necesito un sticker de más de 8 cm?",
+        a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
         q: "¿Los stickers resisten el agua?",
         a: "Los stickers de vinil son resistentes al agua, al sol y a rayones, y las etiquetas con tu logo son resistentes al agua, según la ficha de cada producto.",
       },
       {
-        q: "¿Cuánto tarda el pedido?",
-        a: `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+        q: "¿Puedo hacer stickers con la foto de mi mascota?",
+        a: "Sí. Envíanos una foto de tu perro o gato y la convertimos en un sticker de vinil troquelado con su silueta.",
       },
       {
-        q: "¿Envían fuera de Guadalajara?",
-        a: `Sí, enviamos a todo México por $${NATIONAL_SHIPPING_PRICE}, gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "La producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
+      },
+      {
+        q: "¿Qué pasa si mi pedido tiene un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avísanos dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; ese envío corre por tu cuenta.",
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
