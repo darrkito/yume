@@ -8571,67 +8571,85 @@ export const blogPosts: BlogPost[] = [
       "Ideas de detalles personalizados para tu intercambio navideño: qué personalizar en amigo secreto, regalo robado y posada, y cuándo pedirlos.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Un intercambio navideño sale mejor cuando el detalle encaja con la dinámica. Aquí tienes ideas de regalos personalizados para amigo secreto, regalo robado y posada, cuánto gastar como referencia, cómo evitar errores de nombre o de tiempo y cuándo pedirlos.",
     sections: [
       {
-        heading: "Qué conviene personalizar en un intercambio navideño",
+        heading: "Detalles personalizados para intercambio navideño según la dinámica",
         body: [
-          "En un intercambio navideño conviene personalizar según la dinámica. En el amigo secreto, donde sabes quién recibe, puedes usar su nombre. En el regalo robado y el elefante blanco, el regalo debe gustarle a cualquiera, así que funciona mejor un diseño con tema o estilo y sin nombre propio.",
-          "Muchas listas de ideas se quedan en objetos genéricos y mencionan la personalización de pasada. Aquí la idea es otra: decidir primero la dinámica y después qué detalle personalizar.",
+          "Los detalles personalizados para un intercambio navideño se eligen según la dinámica. En el amigo secreto, donde sabes quién recibe, puedes usar su nombre. En el regalo robado y el elefante blanco cualquiera puede quedarse con el regalo, así que funciona mejor un diseño con tema o estilo.",
+          "La tabla resume qué personalizar en cada caso para que decidas primero la dinámica y después el detalle.",
         ],
+        table: {
+          headers: ["Dinámica", "Quién recibe", "Qué personalizar"],
+          rows: [
+            ["Amigo secreto", "Una persona que ya conoces por el sorteo", "Nombre y temática navideña"],
+            ["Regalo robado", "Cualquier participante", "Diseño temático sin nombre"],
+            ["Elefante blanco", "Cualquier participante", "Diseño con tema o estilo, sin nombre"],
+            ["Posada con el mismo detalle", "Todos los invitados", "Un diseño de grupo"],
+          ],
+        },
       },
       {
         heading: "Amigo secreto: un detalle con nombre",
         body: [
-          "En el amigo secreto cada persona recibe un destinatario concreto, así que ahí sí tiene sentido poner el nombre. Un dulcero personalizado con su nombre y una temática navideña se ve pensado para esa persona. Tú eliges qué lleva dentro, porque el dulcero llega armado y vacío.",
-          "Si conoces sus gustos, el relleno puede reflejarlos. Un buen criterio es elegir algo que la persona use y no quede olvidado. Puedes ver cómo es el producto en nuestros [dulceros personalizados](/productos/dulceros-personalizados).",
+          "En el amigo secreto a cada persona le toca un destinatario concreto, así que ahí tiene sentido poner su nombre. Un dulcero personalizado con ese nombre y una temática navideña se ve pensado para quien lo abre, y tú decides con qué llenarlo según lo que sabes de sus gustos.",
+          "Puedes ver cómo es el producto en nuestros [dulceros personalizados](/productos/dulceros-personalizados), y si buscas ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
         ],
       },
       {
         heading: "Regalo robado: diseño temático sin nombre",
         body: [
-          "En el regalo robado se acuerda un tipo de regalo y un tope de precio, y cada participante puede robar un regalo ya abierto. Como cualquiera puede quedárselo, conviene un diseño temático navideño sin nombre propio, con colores y motivos de la temporada que guste a cualquiera.",
+          "En el regalo robado se acuerda un tipo de regalo y un tope de precio, y cada participante puede robar un regalo ya abierto. Como cualquiera puede quedárselo, conviene un diseño temático sin nombre propio, con colores y motivos de la temporada que le gusten a cualquiera.",
           "Según Publimetro, es una variante del Santa Secreto que se difundió en redes en 2025. En la versión de mini regalos, cada persona compra tantos obsequios como jugadores haya.",
-          "Otra alternativa común es el elefante blanco, donde cada quien lleva un regalo envuelto, sin etiqueta y dentro del presupuesto. Como no va dirigido a nadie en particular, el detalle con nombre encaja mejor en el amigo secreto.",
+          "Otra alternativa común es el elefante blanco, donde cada quien lleva un regalo envuelto, sin etiqueta y dentro del presupuesto.",
         ],
       },
       {
         heading: "Cuánto gastar en un intercambio navideño en México",
         body: [
-          "Como referencia de 2024, una encuesta de casino.mx citada por Expansión ubicó el gasto promedio en 773 pesos por persona. Es una cifra de hace dos años, no un tope para tu grupo. Fija el presupuesto antes del sorteo y avisa a todos para que los regalos sean parejos.",
-          "En la misma nota, las mujeres gastan en promedio 970 pesos por regalo y los hombres 590. Además, el 73% de los consumidores planeaba pagar los regalos con el aguinaldo.",
+          "Como referencia de 2024, una encuesta de casino.mx citada por Expansión ubicó el gasto promedio en 773 pesos por persona. Es una cifra de hace dos años, no un tope para tu grupo. Abajo está la diferencia entre mujeres y hombres que reporta la misma nota.",
+          "Según ese texto, las mujeres gastan en promedio 970 pesos por regalo y los hombres 590. Además, el 73% de los consumidores planeaba pagar los regalos con el aguinaldo.",
           "Las guías de Secret Santa coinciden en cuatro reglas: fijar el presupuesto antes del sorteo, sortear los nombres al azar y en secreto, compartir listas de deseos o límites de temática, y fijar pronto la fecha. Sus rangos en dólares son de EE. UU. y no sirven de referencia para México.",
         ],
       },
       {
         heading: "Posada familiar o de empresa: un mismo diseño para el grupo",
         body: [
-          "Si en tu posada familiar o de empresa todos los invitados reciben lo mismo, conviene un solo diseño navideño para el grupo, con el nombre de la empresa, el logo o la familia, y una prueba digital para aprobarlo antes de producir.",
+          "Si en tu posada familiar o de empresa todos los invitados reciben lo mismo, conviene un solo diseño navideño para el grupo, con el nombre de la empresa, el logo o la familia. Así el detalle se reconoce como parte del evento y no depende de ningún sorteo.",
           "Para ideas pensadas para equipos de trabajo, revisa los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados). Si prefieres algo de temporada para repartir, mira los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
+          "Si el regalo es para tu equipo o tus clientes fuera de la posada, tenemos más [detalles de fin de año](/blog/detalles-fin-de-ano-clientes-colaboradores-personalizados).",
+        ],
+      },
+      {
+        heading: "Dulceros o stickers: qué pedir para tu intercambio",
+        body: [
+          "Pide dulceros si quieres un detalle que se pueda llenar, con pedido mínimo de 10 piezas. Elige stickers de vinil si quieres sumar tu diseño, personaje o foto a otros regalos, con mínimo de 40 piezas. Antes de elegir, revisa ambos mínimos contra el número de personas.",
+          "Si en tu intercambio cada quien compra un solo regalo, una opción es que una persona haga el pedido para todo el grupo. Si quieres un nombre distinto en cada pieza, confírmalo por WhatsApp antes de pedir.",
+          "Puedes revisar los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y, para más ideas de temporada, las [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas).",
         ],
       },
       {
         heading: "Para planners y organizadoras: presentación cuidada",
         body: [
-          "Si organizas el intercambio o eres planner, un detalle de bajo volumen con presentación cuidada hace que el evento se vea planeado. Lo práctico es definir la dinámica, el diseño y la cantidad antes de pedir, y aprobar una prueba digital antes de que se produzca.",
+          "Si organizas el intercambio o eres planner, un detalle de bajo volumen con presentación cuidada hace que el evento se vea planeado. Lo práctico es definir la dinámica, el diseño y la cantidad antes de pedir, para que la conversación sobre tu pedido empiece completa.",
           "Si trabajas con eventos de clientes, la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) explica cómo coordinar pedidos con un proveedor de detalles personalizados, y el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento) te ayuda a tener todo listo antes de pedir.",
         ],
       },
       {
         heading: "Cómo evitar errores de nombre y de tiempo",
         body: [
-          "Dos errores se pueden evitar con tiempo: un nombre mal escrito y un pedido hecho tarde. Para lograrlo, confirma la ortografía de cada nombre cuando salga el sorteo, revisa la prueba digital con calma antes de aprobarla y escríbenos con la fecha de tu intercambio para saber qué alcanza a llegar a tiempo.",
-          "Si el sorteo se hace tarde y el nombre se conoce a última hora, una opción es elegir un diseño temático sin nombre, como el del regalo robado, para no depender de ese dato. En un grupo de oficina, conviene que una sola persona reúna la lista y la cantidad y nos escriba por WhatsApp.",
-          "Para entender cómo se revisa una prueba antes de producir, lee sobre la [prueba digital para eventos](/blog/prueba-digital-pedido-evento-planners).",
+          "Dos errores se pueden evitar con tiempo: un nombre mal escrito y un pedido hecho tarde. Para lograrlo, confirma la ortografía de cada nombre cuando salga el sorteo y revisa la prueba digital con calma antes de aprobarla. Así corriges cualquier detalle antes de que empiece la producción.",
+          "Si el sorteo se hace tarde y el nombre se conoce a última hora, una opción es elegir un diseño temático sin nombre para no depender de ese dato. En un grupo de oficina, conviene que una sola persona reúna la lista y la cantidad.",
+          "Para entender cómo se revisa antes de producir, lee sobre la [prueba digital para eventos](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
         heading: "Cuándo pedir tu detalle personalizado",
         body: [
-          "Para saber precio y tiempos de tu pedido, revisa la ficha del producto o escríbenos por WhatsApp con la cantidad de personas y la fecha de tu intercambio, y te decimos qué alcanza a llegar a tiempo. Conviene pedir antes de diciembre, para dejar margen a la prueba digital, la producción y el envío.",
-          "Si quieres sumar un detalle pequeño con el mismo diseño, mira los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), que también llevan prueba digital antes de imprimir.",
+          "Pide en cuanto tengas la fecha y el número de personas. Si tu intercambio es en diciembre, escríbenos por WhatsApp con esos dos datos antes de comprar, y te decimos qué alcanza a llegar a tiempo, contando la prueba digital, la producción y el envío.",
+          "Los precios y las condiciones vigentes están en la ficha de cada producto.",
         ],
       },
     ],
@@ -8646,24 +8664,24 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Debo poner nombre en el regalo de un intercambio?",
-        a: "Depende de la dinámica: en el amigo secreto sí, porque sabes quién lo recibe. En el regalo robado y el elefante blanco es mejor un diseño con tema o estilo y sin nombre propio.",
-      },
-      {
-        q: "¿Cuánto se gasta en promedio en un intercambio en México?",
-        a: "Una encuesta de casino.mx citada por Expansión en diciembre de 2024 ubicó el promedio en 773 pesos por persona. Es una referencia de 2024, no una cifra actual.",
-      },
-      {
-        q: "¿Qué reglas básicas tiene un amigo secreto?",
-        a: "Las guías coinciden en fijar el presupuesto antes del sorteo, sortear los nombres al azar y en secreto, compartir listas de deseos o límites de temática y fijar pronto la fecha del intercambio.",
-      },
-      {
         q: "¿El dulcero incluye dulces?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con lo que tú elijas.",
       },
       {
         q: "¿Puedo ver el diseño antes de que se produzca?",
         a: "Sí. Te enviamos una prueba digital y nada se produce hasta que la apruebas.",
+      },
+      {
+        q: "¿Puedo hacer stickers con la foto de mi mascota o con un personaje?",
+        a: "Sí. Envíanos la foto de tu perro o gato, o la referencia del personaje que quieres, y lo convertimos en sticker.",
+      },
+      {
+        q: "¿Qué corte y acabado puedo elegir en los stickers de vinil?",
+        a: "Puedes elegir corte troquelado o semitroquelado, y acabado mate, brillante u holográfico. El holográfico tiene un costo adicional por pieza que puedes ver en la ficha del producto.",
+      },
+      {
+        q: "¿Puedo pedir una cantidad exacta de stickers?",
+        a: "Sí. Se venden por pieza y puedes elegir o escribir la cantidad que necesitas, a partir del pedido mínimo.",
       },
     ],
   },

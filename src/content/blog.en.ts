@@ -8087,67 +8087,85 @@ export const blogPostsEn: BlogPost[] = [
       "Ideas for personalized details for your Christmas gift exchange: what to personalize for secret Santa, stolen gift and posada, and when to order.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "A Christmas gift exchange works best when the detail fits the format. Here are personalized gift ideas for secret Santa, stolen gift and posada, a spending reference, how to avoid name or timing mistakes and when to order.",
     sections: [
       {
-        heading: "What to personalize in a Christmas gift exchange",
+        heading: "Personalized details for a Christmas gift exchange by format",
         body: [
-          "In a Christmas gift exchange, personalize according to the format. In secret Santa, where you know who receives the gift, you can use their name. In stolen gift and white elephant games, anyone may end up with it, so a themed or styled design without a personal name works better.",
-          "Many idea lists stay with generic objects and mention personalization only in passing. The approach here is different: choose the format first, then decide which detail to personalize.",
+          "Personalized details for a Christmas gift exchange depend on the format. In secret Santa, where you know who receives the gift, you can use their name. In stolen gift and white elephant games, anyone may end up with it, so a themed or styled design works better.",
+          "The table sums up what to personalize in each case, so you can choose the format first and the detail second.",
         ],
+        table: {
+          headers: ["Format", "Who receives it", "What to personalize"],
+          rows: [
+            ["Secret Santa", "A person you know from the draw", "Name and Christmas theme"],
+            ["Stolen gift", "Any player", "Themed design without a name"],
+            ["White elephant", "Any player", "Themed or styled design, without a name"],
+            ["Posada with the same detail", "Every guest", "One group design"],
+          ],
+        },
       },
       {
         heading: "Secret Santa: a detail with a name",
         body: [
-          "In secret Santa each person gets a specific recipient, so this is where a name makes sense. A personalized candy box with their name and a Christmas theme looks made for that person. You choose what goes inside, because the box arrives assembled and empty.",
-          "If you know their tastes, the filling can reflect them. A good rule is to choose something the person will use and not forget in a drawer. You can see the product in our [personalized party favor boxes](/en/products/personalized-party-favor-boxes).",
+          "In secret Santa each person gets a specific recipient, so this is where a name makes sense. A personalized candy box with that name and a Christmas theme looks made for whoever opens it, and you decide how to fill it based on what you know about their tastes.",
+          "You can see the product in our [personalized party favor boxes](/en/products/personalized-party-favor-boxes), and if you need filling ideas, read [what to put in a favor box](/en/blog/what-to-put-in-a-party-favor-box).",
         ],
       },
       {
         heading: "Stolen gift: a themed design without a name",
         body: [
-          "In the stolen gift game the group agrees on a type of gift and a price cap, and each player can steal a gift that is already open. Since anyone can end up with it, choose a Christmas-themed design without a personal name, with seasonal colors and motifs that anyone would like.",
+          "In the stolen gift game the group agrees on a type of gift and a price cap, and each player can steal a gift that is already open. Since anyone can end up with it, choose a themed design without a personal name, with seasonal colors and motifs anyone would like.",
           "According to Publimetro, it is a variant of Secret Santa that spread on social media in 2025. In the mini gifts version, each person buys as many gifts as there are players.",
-          "Another common alternative is the white elephant, where everyone brings a wrapped gift, unlabeled and within the budget. Since it is not meant for anyone in particular, a gift with a name fits secret Santa better.",
+          "Another common alternative is the white elephant, where everyone brings a wrapped gift, unlabeled and within the budget.",
         ],
       },
       {
         heading: "How much to spend on a Christmas gift exchange in Mexico",
         body: [
-          "As a 2024 reference, a casino.mx survey cited by Expansión put the average spend at 773 pesos per person. That figure is two years old and is not a cap for your group. Set the budget before the draw and tell everyone so the gifts feel even.",
-          "In the same article, women spend an average of 970 pesos per gift and men 590. Also, 73% of consumers planned to pay for gifts with their aguinaldo (year-end bonus).",
+          "As a 2024 reference, a casino.mx survey cited by Expansión put the average spend at 773 pesos per person. That figure is two years old and is not a cap for your group. Below is the difference between women and men reported in the same article.",
+          "According to that piece, women spend an average of 970 pesos per gift and men 590. Also, 73% of consumers planned to pay for gifts with their aguinaldo (year-end bonus).",
           "Secret Santa guides agree on four rules: set the budget before the draw, draw names randomly and in secret, share wish lists or theme limits, and set the exchange date early. Their dollar ranges are from the U.S. and are not a reference for Mexico.",
         ],
       },
       {
         heading: "Family or company posada: one design for the group",
         body: [
-          "If at your family or company posada every guest receives the same gift, choose a single Christmas design for the group, with the company name, the logo or the family name, and a digital proof so you can approve it before production.",
+          "If at your family or company posada every guest receives the same gift, choose a single Christmas design for the group, with the company name, the logo or the family name. That way the detail reads as part of the event and does not depend on any draw.",
           "For ideas aimed at work teams, see these [company posada favors](/en/blog/personalized-company-posada-favors). If you prefer something seasonal to hand out, take a look at the [personalized Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes).",
+          "If the gift is for your team or clients outside the posada, we have more [year-end gift ideas](/en/blog/year-end-gifts-for-employees-and-clients-personalized).",
+        ],
+      },
+      {
+        heading: "Candy boxes or stickers: what to order for your exchange",
+        body: [
+          "Order candy boxes if you want a detail that can be filled, with a minimum order of 10 pieces. Choose vinyl stickers if you want to add your design, character or photo to other gifts, with a minimum of 40 pieces. Check both minimums against your headcount before choosing.",
+          "If everyone in your exchange buys a single gift, one option is for one person to place the order for the whole group. If you want a different name on each piece, confirm it on WhatsApp before ordering.",
+          "You can check the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and, for more seasonal ideas, the [custom Christmas labels](/en/blog/custom-christmas-labels).",
         ],
       },
       {
         heading: "For planners and organizers: a polished presentation",
         body: [
-          "If you organize the exchange or you are a planner, a small-batch detail with a polished presentation makes the event look planned. The practical approach is to define the format, the design and the quantity before ordering, and approve a digital proof before anything is produced.",
+          "If you organize the exchange or you are a planner, a small-batch detail with a polished presentation makes the event look planned. The practical approach is to define the format, the design and the quantity before ordering, so the conversation about your order starts complete.",
           "If you work on client events, the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) explains how to coordinate orders with a custom favors supplier, and the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event) helps you get everything ready before ordering.",
         ],
       },
       {
         heading: "How to avoid name and timing mistakes",
         body: [
-          "Two mistakes can be avoided with time: a misspelled name and an order placed too late. To manage both, confirm the spelling of each name once the draw is done, review the digital proof carefully before approving it and message us with the date of your exchange to find out what can arrive on time.",
-          "If the draw happens late and a name is only known at the last minute, one option is a themed design without a name, like the one for stolen gift, so you do not depend on that detail. In an office group, it helps if one person gathers the list and the quantity and messages us on WhatsApp.",
-          "To understand how a proof is reviewed before production, read about the [digital proof for events](/en/blog/digital-proof-event-order-planners).",
+          "Two mistakes can be avoided with time: a misspelled name and an order placed too late. To manage both, confirm the spelling of each name once the draw is done and review the digital proof carefully before approving it. That way you fix any detail before production starts.",
+          "If the draw happens late and a name is only known at the last minute, one option is a themed design without a name, so you do not depend on that detail. In an office group, it helps if one person gathers the list and the quantity.",
+          "To understand how the review works before production, read about the [digital proof for events](/en/blog/digital-proof-event-order-planners).",
         ],
       },
       {
         heading: "When to order your personalized gift",
         body: [
-          "To know the price and timing of your order, check the product page or message us on WhatsApp with the number of people and the date of your exchange, and we will tell you what can arrive on time. It is best to order before December, to leave room for the digital proof, production and shipping.",
-          "If you want to add a small extra in the same design, take a look at the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), which also come with a digital proof before printing.",
+          "Order as soon as you have the date and the number of people. If your exchange is in December, message us on WhatsApp with those two details before buying, and we will tell you what can arrive on time, counting the digital proof, production and shipping.",
+          "Current prices and conditions are on each product page.",
         ],
       },
     ],
@@ -8162,24 +8180,24 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Should I put a name on a gift exchange present?",
-        a: "It depends on the format: in secret Santa yes, because you know who receives it. In stolen gift and white elephant games, a themed or styled design without a personal name works better.",
-      },
-      {
-        q: "How much do people spend on average in a gift exchange in Mexico?",
-        a: "A casino.mx survey cited by Expansión in December 2024 put the average at 773 pesos per person. It is a 2024 reference, not a current figure.",
-      },
-      {
-        q: "What are the basic rules of a secret Santa?",
-        a: "Guides agree on setting the budget before the draw, drawing names randomly and in secret, sharing wish lists or theme limits and setting the exchange date early.",
-      },
-      {
         q: "Do the candy boxes come with candy?",
         a: "No. The box arrives assembled and empty, ready to fill with whatever you choose.",
       },
       {
         q: "Can I see the design before it is produced?",
         a: "Yes. We send you a digital proof and nothing is produced until you approve it.",
+      },
+      {
+        q: "Can I make stickers with a photo of my pet or with a character?",
+        a: "Yes. Send us the photo of your dog or cat, or a reference of the character you want, and we turn it into a sticker.",
+      },
+      {
+        q: "Which cut and finish can I choose for vinyl stickers?",
+        a: "You can choose die cut or kiss cut, and a matte, glossy or holographic finish. Holographic has an extra cost per piece that you can see on the product page.",
+      },
+      {
+        q: "Can I order an exact number of stickers?",
+        a: "Yes. They are sold by the piece and you can pick or type the quantity you need, starting at the minimum order.",
       },
     ],
   },
