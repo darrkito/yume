@@ -1125,27 +1125,27 @@ export const dulceroPosts: BlogPost[] = [
   },
   {
     slug: "que-poner-en-un-dulcero",
-    title: "Qué poner en un dulcero: tipos de dulces por ocasión",
-    metaTitle: "Qué poner en un dulcero: lista de dulces por ocasión",
-    description: "Qué poner en un dulcero: 8 a 12 piezas, tipos de dulces por ocasión y edad, cuántos por invitado y cómo acomodarlos. Pídelos personalizados.",
+    title: "Qué poner en un dulcero según ocasión y edad",
+    metaTitle: "Qué poner en un dulcero: dulces por edad y ocasión",
+    description: "Qué poner en un dulcero: 8 a 12 piezas, mezcla por ocasión y edad, qué evitar con menores de 4 años y cómo revisar alérgenos en la etiqueta.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-03",
     intro:
-      "Qué poner en un dulcero: un dulcero se ve completo con 8 a 12 piezas, entre un chocolate, una gomita o paleta, un dulce enchilado o ácido, un dulce tradicional mexicano y una botana chica, más un detalle que no sea dulce, como stickers. Abajo tienes los tipos de dulces para dulceros y cómo elegirlos según la ocasión, qué poner por edad, cuántas piezas caben según el tamaño, cuánto repartir por invitado en una mesa de dulces y cómo acomodarlo por altura y color.",
+      "Qué poner en un dulcero depende de dos cosas: la ocasión y la edad de quien lo recibe. Aquí tienes la mezcla de dulces, las piezas según el tamaño, opciones para boda, XV, bautizo y posadas, qué evitar con menores de 4 años y cómo revisar alérgenos, para que cada invitado se lleve un detalle bien pensado.",
     sections: [
       {
-        heading: "Qué poner en un dulcero y cuántos por invitado",
+        heading: "Qué poner en un dulcero: la mezcla base",
         body: [
-          "Un dulcero individual se ve completo con 8 a 12 piezas de dulce más un detalle que no sea dulce, y se entrega uno por invitado. Es una estimación de Yume para una caja tipo lunch box de 15.7 × 11.7 × 9.9 cm, no una norma. Una mesa de dulces abierta se calcula distinto.",
-          `Si aún no tienes la caja, mira nuestros [dulceros personalizados](/productos/${DULCERO}): llegan armados y vacíos, y tú eliges qué lleva dentro.`,
+          "En un dulcero pon un chocolate, una gomita o paleta, un dulce enchilado o ácido, un dulce tradicional mexicano y una botana chica, más un detalle que no sea dulce. La cantidad de piezas depende del tamaño de la caja. Con menores de 4 años, cambia la mezcla.",
+          `Si aún no tienes la caja, mira nuestros [dulceros personalizados](/productos/${DULCERO}) y elige tú qué llevan dentro.`,
         ],
       },
       {
         heading: "Cuántas piezas caben según el tamaño del dulcero",
         body: [
-          "Como estimación de Yume, un dulcero chico lleva de 5 a 7 piezas, uno mediano de 8 a 12 y uno grande de 13 a 18. Son cifras pensadas para que la caja se vea llena sin apretarse. No vienen de una fuente externa, así que arma uno de prueba antes de comprar todo.",
-          "Con 30 invitados necesitas 30 dulceros: en el tamaño mediano son entre 240 y 360 piezas de dulce. Ejemplo para un dulcero mediano de 10 piezas: 2 chocolates, 3 gomitas, 2 dulces tradicionales, 2 enchilados o ácidos y 1 botana. Es una estimación para guiarte, no una regla fija.",
+          "Como estimación de Yume, un dulcero chico lleva de 5 a 7 piezas, uno mediano de 8 a 12 y uno grande de 13 a 18. Son cifras de referencia, no una norma ni el dato de una fuente externa. El mediano corresponde a una caja lunch box de 15.7 × 11.7 × 9.9 cm.",
+          "Con 30 invitados necesitas 30 dulceros: en el tamaño mediano son entre 240 y 360 piezas de dulce. Un ejemplo de 10 piezas: 2 chocolates, 3 gomitas, 2 dulces tradicionales, 2 enchilados o ácidos y 1 botana.",
         ],
         table: {
           headers: ["Tamaño", "Piezas de dulce (estimación de Yume)", "Tipos de dulce"],
@@ -1157,182 +1157,107 @@ export const dulceroPosts: BlogPost[] = [
         },
       },
       {
-        heading: "Qué poner en un dulcero: lista por tipo de dulce",
+        heading: "Lista de dulces para dulcero por tipo",
         body: [
-          "Mezcla texturas y sabores en vez de repetir uno solo: algo de chocolate, algo suave, algo enchilado o ácido y algo tradicional. Así cada invitado encuentra algo que le gusta y la caja se ve variada al abrirla, sin importar cuántas piezas lleve.",
-          "Chocolates: barritas pequeñas, bolitas o monedas de chocolate. Son los que casi nadie rechaza.",
-          "Gomitas y malvaviscos: suaves, de colores y fáciles de repartir en bolsitas.",
-          "Dulces tradicionales mexicanos: mazapanes, cocadas, tamarindos, palanquetas y dulces de leche. Le dan sabor local al dulcero.",
-          "Enchilados y ácidos: paletas con chile, tiras o gomitas enchiladas y dulces de tamarindo.",
-          "Paletas y chicles: llenan espacio con poco volumen.",
-          "Botanas saladas: una bolsita de papitas, palomitas o cacahuates japoneses (solo si no hay alergias) equilibra tanto dulce.",
-          "Un detalle sin azúcar: stickers, una pulsera, burbujas o una libreta chica. Es lo que se conserva cuando el dulce ya se acabó.",
-          "Si quieres un toque más especial, las guías del sector recomiendan combinar los dulces clásicos con algunos especiales, como gomitas, mini donas, chocolates, galletas decoradas, cake pops o mini brownies.",
+          "Combina familias de dulces en lugar de repetir una sola: chocolate, algo suave, algo enchilado o ácido, un clásico mexicano y un toque salado. Esta lista te sirve para elegir una o dos opciones de cada grupo y armar un relleno variado que se vea bien al abrir la caja.",
+          "Chocolates: barritas pequeñas, bolitas o monedas de chocolate.",
+          "Suaves: gomitas y malvaviscos de colores.",
+          "Tradicionales mexicanos: mazapanes, cocadas, tamarindos, palanquetas y dulces de leche.",
+          "Enchilados y ácidos: paletas con chile, gomitas enchiladas y dulces de tamarindo.",
+          "Para llenar con poco volumen: paletas y chicles.",
+          "Botanas saladas: papitas, palomitas o cacahuates japoneses.",
+          "Detalle sin azúcar: [stickers de vinil](/productos/stickers-vinil-impermeable) con el nombre o el personaje de la fiesta, una pulsera, burbujas o una libreta chica.",
         ],
       },
       {
-        heading: "Tipos de dulces para dulceros: consistentes y golosinas",
+        heading: "Tipos de dulces para dulceros: postres y golosinas",
         body: [
-          "Los tipos de dulces para dulceros se dividen en dos grupos: los postres consistentes, como brownies, tartaletas, macarons o cake pops, y las golosinas, como regaliz, nubes, caramelos, paletas y gomitas. Para un dulcero conviene mezclar ambos grupos y variar texturas, cremosas, crujientes y esponjosas, para que cada invitado encuentre algo que le guste.",
-          "Los dulces mexicanos de fiesta que se ven en listados de venta, como malvaviscos, obleas y rollos de guayaba y coco, entran en el grupo de las golosinas y le dan sabor local al dulcero. Son ejemplos de lo que se vende, no un ranking de los más elegidos.",
+          "Los tipos de dulces para dulceros se pueden agrupar en dos: postres consistentes, como brownies, tartaletas, macarons o cake pops, y golosinas, como regaliz, nubes, caramelos, paletas y gomitas. Mezclar ambos grupos y alternar texturas cremosas, crujientes y esponjosas da un relleno más variado y vistoso.",
         ],
         table: {
           headers: ["Grupo", "Ejemplos", "A quién le va mejor"],
           rows: [
             ["Postres consistentes", "Brownies, tartaletas, macarons, cake pops, merengues", "Invitados adultos, que prefieren opciones ligeras"],
-            ["Golosinas", "Regaliz, nubes, caramelos, paletas, gomitas", "Niños, que comen más golosinas"],
+            ["Golosinas", "Regaliz, nubes, caramelos, paletas, gomitas", "Niños, según su edad"],
           ],
         },
       },
       {
-        heading: "Cómo elegir el tipo de dulce según la ocasión: boda, XV o bautizo",
+        heading: "Dulceros para boda, XV o bautizo: cómo elegir",
         body: [
-          "Para elegir el tipo de dulce según la ocasión, define primero quién va a comer y a qué hora es la fiesta. En una boda, un XV o un bautizo con mayoría de adultos conviene lo ligero; si hay muchos niños, las golosinas ganan. Después ajusta los colores a la paleta de la mesa.",
-          "Según una guía de bodas, al mediodía el banquete es más contundente y se come menos dulce, mientras que en la cena se toma más. Los adultos prefieren cremas, bocaditos de fruta o tartaletas, y a los niños les va bien una bolsa individual de gominolas.",
-          "En la práctica, el dulce de una mesa se elige por tipo de evento y por el color dominante. Si tu dulcero lleva nombre y temática, mándanos los colores de la invitación y adaptamos el diseño; antes de producir te enviamos una prueba digital.",
-          "Para ver más a fondo cada caso, revisa los [dulces para dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda), los [dulceros para XV años](/blog/dulceros-para-xv-anos-elegantes), los [dulceros para bautizo](/blog/dulceros-para-bautizo-y-primera-comunion) y los [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados).",
-        ],
-        table: {
-          headers: ["Situación", "Qué priorizar", "Ejemplos"],
-          rows: [
-            ["Mayoría de adultos", "Opciones ligeras", "Cremas, bocaditos de fruta, tartaletas"],
-            ["Muchos niños", "Golosinas", "Gomitas en bolsa individual, paletas, nubes"],
-            ["Fiesta al mediodía", "Se come menos dulce después de un banquete contundente", "Pocas variedades, bien elegidas"],
-            ["Fiesta de noche", "Se toma más dulce", "Más variedad de postres y golosinas"],
-          ],
-        },
-      },
-      {
-        heading: "Qué poner en un dulcero según la edad de los invitados",
-        body: [
-          "Ajusta el relleno a la edad: para niños de 1 a 5 años, dulces suaves en porciones chicas; para 6 a 12, clásicos mexicanos como paletas, mazapanes y gomitas; para adolescentes y adultos, chocolates de mejor calidad, botanas y un detalle con logo si es evento de empresa.",
-          "De 1 a 5 años: elige dulces suaves y seguros, de preferencia en porciones chicas, como gomitas, malvaviscos, galletas, chocolates pequeños, pasitas o fruta deshidratada. Evita a esta edad los dulces duros, los cacahuates enteros y los juguetes con piezas pequeñas, y pregunta a los papás si hay alergias. Como detalle: crayolas, burbujas, una libreta para colorear pequeña o stickers grandes.",
-          "De 6 a 12 años: funcionan muy bien los clásicos mexicanos como paletas, chicles, dulces enchilados, tamarindos, mazapanes, chocolates, papitas pequeñas y gomitas. Como detalle, un juguete pequeño, una pulsera, una pelota saltarina o stickers del mismo personaje de la fiesta.",
-          "Adolescentes y adultos: conviene priorizar opciones ligeras y de mejor calidad, como chocolates finos, botanas, dulces gourmet, mini botellitas de salsa, un llavero o un detalle con el logo si es un evento de empresa.",
+          "Para una boda, XV años o bautizo, define quién va a comer y a qué hora es la fiesta. Con mayoría de adultos conviene priorizar opciones ligeras; con muchos niños, golosinas según su edad. Después lleva los colores de la mesa y la invitación al diseño del dulcero.",
+          "Según una guía de Bodas.net, al mediodía el banquete es más contundente y se come menos dulce, mientras que en la cena se toma más. Los adultos prefieren cremas, bocaditos de fruta o tartaletas, y a los niños les va bien una bolsa individual de gominolas.",
+          "En bodas y XV años también funcionan las almendras cubiertas o los chocolates finos. Mándanos los colores de la invitación y adaptamos el diseño para que el dulcero se vea parte de la mesa.",
+          "Hay más ideas de [dulces para dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda), [dulceros para XV años](/blog/dulceros-para-xv-anos-elegantes), [dulceros para bautizo](/blog/dulceros-para-bautizo-y-primera-comunion) y [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados).",
         ],
       },
       {
-        heading: "Cuántos gramos de dulce por invitado en una mesa de dulces",
+        heading: "Qué poner en un dulcero según la edad del invitado",
         body: [
-          "Para una mesa de dulces, una referencia general propone bajar los gramos por invitado según crece la boda: unos 150 g en bodas pequeñas, unos 100 g en medianas y unos 80 g en grandes. Es una regla práctica que escala con los invitados, no una cifra única ni una norma.",
-          "Como ejemplo, una referencia general da unos 10 kg de dulces como punto de partida para 100 invitados cuando la mesa es sobre todo de dulces. Esa cantidad se puede reducir si añades mini brownies, donas o chocolates.",
-        ],
-        table: {
-          headers: ["Tamaño de la boda", "Gramos de dulce por invitado (referencia general)"],
-          rows: [
-            ["Pequeña", "Unos 150 g"],
-            ["Mediana", "Unos 100 g"],
-            ["Grande", "Unos 80 g"],
-          ],
-        },
-      },
-      {
-        heading: "Cuántos frascos necesitas para una mesa de dulces",
-        body: [
-          "Una referencia general traduce los gramos a contenedores con frascos medianos: de 4 a 6 para unos 50 invitados, de 10 a 12 para 50 a 150 invitados y de 15 a 16 para unos 200. Sirven como referencia visual para repartir los dulces por variedad, no como medida exacta.",
-        ],
-        table: {
-          headers: ["Invitados", "Frascos medianos (referencia general)"],
-          rows: [
-            ["Unos 50", "4 a 6"],
-            ["50 a 150", "10 a 12"],
-            ["Unos 200", "15 a 16"],
-          ],
-        },
-      },
-      {
-        heading: "Cuántas variedades y raciones de dulce poner",
-        body: [
-          "Una guía de bodas sugiere entre 5 y 7 variedades de postres y unas 3 o 4 raciones por persona si no hay pastel, o unas 2 si lo hay. Son cifras aproximadas para un buffet de dulces, y cambian con lo copiosa que sea la comida y el apetito de los invitados.",
+          "La edad cambia el relleno. Con menores de 4 años, prioriza la seguridad y usa un detalle no comestible sin piezas pequeñas en lugar de dulces de riesgo. De 6 a 12 años lucen los clásicos mexicanos. Para adolescentes y adultos, elige chocolates de mejor calidad, botanas y opciones gourmet.",
+          "De 6 a 12 años: paletas, chicles, dulces enchilados, tamarindos, mazapanes, chocolates, papitas pequeñas y gomitas, con una pulsera o stickers del mismo personaje de la fiesta.",
+          "Adolescentes y adultos: chocolates finos, botanas, dulces gourmet, mini botellitas de salsa, un llavero o, en un evento de empresa, un detalle con el logo.",
         ],
       },
       {
-        heading: "Cómo repartir los dulces por altura y color",
+        heading: "Qué no poner en un dulcero para menores de 4 años",
         body: [
-          "Para que la mesa se vea planeada, las guías del sector recomiendan recipientes transparentes, charolas a distintas alturas, bases escalonadas, cajas de madera y elevadores. Así los dulces se lucen mejor y la mesa gana volumen sin amontonar todo en un solo nivel.",
-          "Reparte las piezas en partes parecidas, sin dejar que un solo dulce domine, y mezcla texturas (cremoso, crujiente, esponjoso) y colores en cada nivel.",
+          "La Academia Americana de Pediatría incluye entre los alimentos con riesgo de atragantamiento los caramelos duros o pegajosos, la goma de mascar, los frutos secos, las semillas, las palomitas y los malvaviscos. Aconseja mantener los alimentos peligrosos fuera del alcance de menores de 4 años, según el desarrollo de cada niño.",
+          "En la práctica, esos dulces quedan fuera del dulcero de los más pequeños. La misma fuente menciona monedas, canicas y juguetes con piezas pequeñas como objetos de riesgo, así que revisa también cualquier juguetito antes de incluirlo.",
         ],
       },
       {
-        heading: "Qué ajustar si es boda, XV o bautizo",
+        heading: "Alergias: cómo revisar la etiqueta de cada dulce",
         body: [
-          "En una boda, un XV o un bautizo, el dulcero se vuelve un detalle de mesa y no solo un relleno infantil. Puede llevar el nombre y la temática que elijas, y conviene cuidar el relleno: en bodas y XV años funcionan bien las almendras cubiertas o los chocolates finos.",
-          "Si además armas una mesa de dulces, las guías del sector indican que suele ir cerca de la pista de baile o abrirse después del banquete. Los invitados toman pequeñas cantidades durante la fiesta, porque la mesa complementa el postre y no lo sustituye.",
+          "Antes de llenar el dulcero, revisa el empaque de cada dulce. El manual oficial de la NOM-051 incluye en el etiquetado la declaración de ingredientes o aditivos que causan hipersensibilidad, con la leyenda 'Contiene'. Si habrá invitados con alergias, conserva las envolturas originales para poder consultarlas.",
+          "Pregunta por alergias a las familias antes de comprar y, si hay algún caso, prepara esos dulceros por separado y márcalos.",
         ],
       },
       {
-        heading: "Alergias: qué cuidar antes de llenar el dulcero",
+        heading: "Qué poner en un dulcero de bolo navideño",
         body: [
-          "Si invitas a niños que no conoces bien, pregunta por alergias antes de comprar: el cacahuate y el chocolate son de las más comunes. Ten algunos dulceros sin esos ingredientes y márcalos por separado, para que ningún invitado tenga que adivinar qué puede comer.",
+          "Como sugerencia editorial, Milenio propone para un bolo navideño 10 piezas variadas: chocolates, paletas (al menos una de dulce y una con chile), tamarindos, gomitas, Duvalín o Nucita, mazapán, cacahuates, botanas y bombones. No es una norma: ajusta la lista según la edad y las alergias de tus invitados.",
+          "Para la temporada, mira los [dulceros navideños](/blog/dulceros-navidenos-personalizados) y, si organizas el convivio de tu equipo, los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados).",
+        ],
+      },
+      {
+        heading: "Cuántas variedades poner en una mesa de dulces",
+        body: [
+          "Una guía de Bodas.net sugiere, para un buffet de dulces de boda, entre 5 y 7 variedades de postres y unas 3 o 4 raciones por persona si no hay pastel, o unas 2 si lo hay. Son cifras aproximadas que cambian según la comida y el apetito de tus invitados.",
+          "Si estás planeando esa parte de la fiesta, revisa las ideas de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda).",
         ],
       },
       {
         heading: "Qué poner en un dulcero para otras fiestas",
         body: [
-          "Una mezcla de chocolate, gomita o paleta, algo enchilado o ácido, algo tradicional y una botana, más un detalle sin azúcar, es un buen punto de partida en cualquier fiesta. Ajusta después según la ocasión con las guías de abajo, que traen más ideas.",
-          "Para una fiesta de niños, mira los [dulceros para el Día del Niño](/blog/dulceros-para-dia-del-nino). Para fin de año, los [dulceros navideños](/blog/dulceros-navidenos-personalizados). En octubre, los [dulceros de Halloween](/blog/dulceros-de-halloween). Para una graduación, los [dulceros para graduación](/blog/dulceros-para-graduacion). Y para un evento de empresa, los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales).",
+          "La mezcla base se adapta a cada ocasión: en una fiesta infantil manda la edad, en una graduación o evento de empresa importa la coherencia con el nombre o los colores, y en fechas de temporada guía la temática. Elige tu caso y revisa ideas específicas antes de comprar los dulces.",
+          "Tienes guías de [dulceros para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil), [dulceros para el Día del Niño](/blog/dulceros-para-dia-del-nino), [dulceros de Halloween](/blog/dulceros-de-halloween), [dulceros para graduación](/blog/dulceros-para-graduacion) y [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales).",
         ],
       },
       {
-        heading: "Cuánto cuesta el dulcero y qué más puedes revisar",
+        heading: "Cuánto cuesta un dulcero personalizado y cómo pedirlo",
         body: [
-          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero personalizado, con pedido mínimo de 10 piezas. Llega armado y vacío, así que tú eliges qué lleva dentro. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos. Antes de producir te enviamos una prueba digital para que apruebes el diseño.`,
-          "Como detalle sin azúcar, puedes sumar [stickers de vinil](/productos/stickers-vinil-impermeable) con el nombre o el personaje de la fiesta. Para ideas de relleno en una fiesta de niños, revisa [dulceros para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil). Para decidir entre caja, bolsa o vaso, compara [cajas, bolsas o vasos](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir). Y si estás en Guadalajara, mira los [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero personalizado, con pedido mínimo de 10 piezas. Arriba de 100 piezas es precio mayoreo y lo cotizamos por WhatsApp. La personalización incluye nombre y temática, y antes de producir apruebas una prueba digital de tu diseño.`,
+          `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Para decidir el formato, compara [cajas, bolsas o vasos](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir). Si estás en Guadalajara, mira los [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara).`,
         ],
       },
     ],
     faq: [
       {
-        q: "¿Qué tipo de dulces se ponen en un dulcero?",
-        a: "Una mezcla de chocolate, gomitas o paletas, un dulce enchilado o ácido, un dulce tradicional mexicano y una botana pequeña, más un detalle que no sea dulce. Ajusta la mezcla según la edad de los invitados y la ocasión.",
+        q: "¿Los dulceros incluyen dulces?",
+        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
       },
       {
-        q: "¿Qué tipos de dulces hay para un dulcero de boda, XV o bautizo?",
-        a: "Se dividen en postres consistentes, como brownies, tartaletas, macarons o cake pops, y golosinas, como nubes, paletas, caramelos y gomitas. Con mayoría de adultos conviene lo ligero; con muchos niños, las golosinas.",
+        q: "¿Puedo poner el logo de mi empresa en el dulcero?",
+        a: "Sí. La personalización puede llevar el nombre de tu empresa, la temática que elijas y el logo de tu marca.",
       },
       {
-        q: "¿Cuántas variedades de dulce conviene poner?",
-        a: "Una guía de bodas sugiere de 5 a 7 variedades de postres para un buffet de dulces. Es una cifra aproximada.",
+        q: "¿Cuántos dulces compro para 50 dulceros medianos?",
+        a: "Como estimación de Yume, entre 400 y 600 piezas de dulce para llenar las 50 cajas.",
       },
       {
-        q: "¿Cuántos dulces lleva un dulcero?",
-        a: "Entre 8 y 12 piezas de dulce más un detalle se ve completo en una caja tipo lunch box de 15.7 × 11.7 × 9.9 cm. Es una estimación de Yume: arma uno de prueba antes de comprar todo.",
-      },
-      {
-        q: "¿Cuántas piezas caben en un dulcero chico, mediano y grande?",
-        a: "Es una estimación de Yume, no una fuente externa: de 5 a 7 piezas en uno chico, de 8 a 12 en uno mediano y de 13 a 18 en uno grande.",
-      },
-      {
-        q: "¿Cuántos gramos de dulce calculo por invitado en una mesa de dulces?",
-        a: "Como referencia general, unos 150 g por invitado en bodas pequeñas, unos 100 g en medianas y unos 80 g en grandes. Es una regla práctica, no una norma.",
-      },
-      {
-        q: "¿Cuántos kilos de dulce necesito para 100 invitados?",
-        a: "Como referencia general, se consideran unos 10 kg como punto de partida para 100 invitados si la mesa es sobre todo de dulces. Puedes reducirlo si añades mini brownies, donas o chocolates.",
-      },
-      {
-        q: "¿Cuántos frascos necesito para una mesa de dulces?",
-        a: "Como referencia general, de 4 a 6 frascos medianos para unos 50 invitados, de 10 a 12 para 50 a 150 invitados y de 15 a 16 para unos 200.",
-      },
-      {
-        q: "¿Qué dulces son seguros para niños de 1 a 5 años?",
-        a: "Gomitas suaves, malvaviscos, galletas, chocolates pequeños, pasitas o fruta deshidratada. Evita dulces duros, cacahuates enteros y juguetes con piezas pequeñas.",
-      },
-      {
-        q: "¿Qué pongo en el dulcero además de dulces?",
-        a: "Stickers con el nombre o el personaje de la fiesta, crayolas, burbujas, una pulsera o una pelota saltarina.",
-      },
-      {
-        q: "¿Cómo evito problemas de alergias en un dulcero?",
-        a: "Pregunta a los papás si no conoces bien a los invitados. El cacahuate y el chocolate son de las más comunes: si hay dudas, prepara algunos dulceros sin esos ingredientes y márcalos por separado.",
-      },
-      {
-        q: "¿Cuánto cuesta un dulcero personalizado?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
-      },
-      {
-        q: "¿Qué incluye la personalización del dulcero?",
-        a: "El nombre (del festejado, del grupo o de tu empresa) y la temática que elijas, incluido el logo de tu marca. Te mandamos una prueba digital antes de producir.",
+        q: "¿Puedo incluir globos en el dulcero?",
+        a: "La Academia Americana de Pediatría advierte que los globos son un riesgo de asfixia hasta los 8 años. Si el dulcero es para niños de esas edades, déjalos fuera.",
       },
       {
         q: "¿Cuánto tardan en llegar los dulceros?",
@@ -1340,9 +1265,12 @@ export const dulceroPosts: BlogPost[] = [
       },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["que-dulces-poner-en-dulcero-de-boda", "dulceros-para-xv-anos-elegantes", "dulceros-para-bautizo-y-primera-comunion", "ideas-de-dulceros-para-fiesta-infantil", "cajas-bolsas-o-vasos-dulceros-cual-elegir", "dulceros-personalizados-guadalajara", "dulceros-para-dia-del-nino", "dulceros-para-graduacion"],
+    relatedBlogSlugs: ["que-dulces-poner-en-dulcero-de-boda", "dulceros-para-xv-anos-elegantes", "dulceros-para-bautizo-y-primera-comunion", "ideas-de-dulceros-para-fiesta-infantil", "cajas-bolsas-o-vasos-dulceros-cual-elegir", "dulceros-personalizados-guadalajara", "mesa-de-dulces-para-boda", "dulceros-navidenos-personalizados"],
     sources: [
       { label: "Bodas.net: buffets de dulces para bodas", url: "https://www.bodas.net/articulos/buffets-de-dulces-para-bodas--c733" },
+      { label: "HealthyChildren (Academia Americana de Pediatría): prevención del atragantamiento", url: "https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/Paginas/Choking-Prevention.aspx" },
+      { label: "Manual de la NOM-051 (gob.mx)", url: "https://www.gob.mx/cms/uploads/attachment/file/653810/Manual_NOM-051_versio_n_final.pdf" },
+      { label: "Milenio: dulces que no pueden faltar en fiestas navideñas", url: "https://www.milenio.com/estados/dulces-no-pueden-faltar-fiestas-navidenas-cuales-son" },
     ],
   },
   {
