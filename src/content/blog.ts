@@ -3091,154 +3091,134 @@ export const blogPosts: BlogPost[] = [
       "Qué es una placa de reseñas de Google con NFC y QR, cómo funciona, qué incluye su precio y qué reglas de Google debes respetar al pedir reseñas.",
     category: "Guías",
     publishedAt: "2026-09-15",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
-      "Pedir una reseña de Google casi siempre es incómodo: le dictas a tu cliente el nombre del negocio, él lo busca, filtra entre varios resultados parecidos y a veces se rinde antes de encontrar el correcto. Una placa de reseñas de Google con NFC y código QR resuelve justo ese paso: lleva directo a la ficha correcta, sin que el cliente tenga que buscar nada. Aquí tienes qué es, cómo funciona, qué incluye su precio y el método completo: cuándo pedir la reseña, qué decir, dónde colocar la placa, qué reglas de Google respetar y cómo responder cuando lleguen las opiniones.",
+      "Una placa de reseñas de Google con NFC y código QR lleva a tu cliente a la ficha correcta sin que tenga que buscar tu negocio. Aquí tienes qué es, cómo funciona, qué incluye su precio, qué revisar antes de comprarla, cómo elegir entre placa y stand y cómo pedir reseñas respetando las reglas de Google.",
     sections: [
       {
         heading: "Qué es una placa de reseñas de Google con NFC",
         body: [
-          "Una placa de reseñas de Google es una pieza física con un chip NFC y un código QR, ambos ligados al enlace de reseñas de tu negocio. El cliente acerca su teléfono o escanea el código y llega directo a la pantalla para escribir su opinión en tu ficha de Google.",
-          "Según quién la venda, la encontrarás como placa NFC, tarjeta de reseñas, soporte NFC o «google review stand» cuando va sobre una base. En Yume tenemos dos formatos: la [placa de reseñas NFC](/productos/placa-resena-google-nfc), que se pega en un punto fijo, y el [stand de reseñas](/productos/stand-resena-google-nfc), que se coloca de pie.",
-          "Lo que no hace: no publica reseñas por sí sola ni garantiza una calificación. La reseña siempre la escribe tu cliente, con su cuenta de Google, y lo que diga depende de su experiencia contigo.",
+          "Una placa de reseñas de Google con NFC es una pieza física con un chip y un código QR ligados al enlace de reseñas de tu negocio. Tu cliente acerca su teléfono o escanea el código y llega directo a la pantalla para escribir su opinión en tu ficha de Google.",
+          "En Yume la encuentras como [placa de reseñas NFC](/productos/placa-resena-google-nfc) o como [stand de reseñas](/productos/stand-resena-google-nfc). La opinión siempre la escribe tu cliente, y lo que diga depende de su experiencia contigo.",
         ],
       },
       {
         heading: "Cómo funciona una placa de reseñas, paso a paso",
         body: [
-          "El cliente acerca su teléfono a la placa, o escanea el código QR con la cámara, y se abre la pantalla de reseña de tu ficha de Google. Ahí inicia sesión con su cuenta de Google, escribe su opinión y la publica, sin que tú le dictes nada.",
-          "Visto desde tu lado son tres momentos. Primero, tú mencionas la reseña al terminar la atención. Segundo, el cliente toca o escanea la placa. Tercero, escribe lo que piensa y tú respondes cuando llegue.",
-          "La placa de Yume y el stand se entregan ya programados con el enlace de reseñas de tu negocio, y el QR de respaldo ya va impreso, así que no tienes que configurar nada para empezar.",
-        ],
-      },
-      {
-        heading: "Cómo conseguir más reseñas de Google: el método en tres pasos",
-        body: [
-          "Para conseguir más reseñas de Google, pídela al terminar la atención, cuando la experiencia sigue fresca, dale un acceso de un solo paso a tu ficha y responde cada reseña que llegue. Una placa con NFC y código QR resuelve el segundo punto: lleva al cliente directo a tu ficha, sin buscar.",
-          "El primer paso es el momento. El segundo es quitar fricción: que el cliente no tenga que escribir el nombre de tu negocio ni elegir entre resultados parecidos. El tercero es la constancia: responder lo que llega y volver a pedir con cada cliente nuevo.",
-          "Una placa no garantiza una cantidad de reseñas ni una calificación determinada: solo facilita el camino. Si aún no tienes tu ficha lista, empieza por la guía de [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas).",
-        ],
-      },
-      {
-        heading: "Por qué el momento importa más que el mensaje",
-        body: [
-          "El mejor momento para pedir una reseña es cuando el cliente acaba de recibir tu servicio: al pagar, al recoger su pedido o al salir del consultorio. Si en ese instante tiene que buscar tu negocio a mano, muchos lo dejan para después y ya no lo hacen.",
-          "Una placa NFC y QR quita esa fricción: el cliente toca su teléfono o escanea el código y llega directo a la pantalla de «dejar una reseña» de tu ficha de Google.",
-          "Un dato práctico: según la ayuda de Google Business Profile, los clientes deben iniciar sesión en una cuenta de Google para dejar una reseña. Si alguien no puede entrar en ese momento, no insistas: invítalo a hacerlo después, con calma.",
-        ],
-      },
-      {
-        heading: "NFC y QR juntos, no uno u otro",
-        body: [
-          "El NFC funciona al acercar el teléfono a la placa, sin abrir ninguna app, siempre que el teléfono tenga NFC y lo tenga activado. El código QR es el respaldo: sirve con la cámara cuando el NFC no está disponible. Tener los dos en una misma placa cubre a más clientes.",
-          "Por eso el QR visible es obligatorio y el NFC es un complemento: hay teléfonos sin NFC o con el NFC apagado, y personas que prefieren apuntar la cámara. Google mismo menciona el enlace y el código QR como formas de recordar a tus clientes que pueden dejar una reseña.",
-          "Para ver la comparación a detalle, revisa la guía de [placa NFC contra QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas) y la de [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
-        ],
-      },
-      {
-        heading: "Dónde colocar la placa para que realmente se use",
-        body: [
-          "Colócala donde el cliente ya está frente a ti cuando decide si quedó satisfecho: junto a la caja, en el mostrador de recepción, en la mesa al llegar la cuenta o en el escritorio del consultorio. Debe quedar a la vista, a la altura de la mano y sin estorbar el pago.",
-          "Piensa en el recorrido de tu cliente: ¿en qué punto ya recibió lo que vino a buscar y todavía no se ha ido? Ahí va la placa. Si la dejas en un rincón, casi nadie la tocará.",
-          "La placa lleva adhesivo y se pega en puntos fijos como el mostrador, la caja o una pared. El stand se coloca de pie, sin pegar. Más ejemplos en la guía de [dónde poner la placa](/blog/donde-poner-placa-resenas-google).",
-        ],
-      },
-      {
-        heading: "Qué decir al pedir la reseña",
-        body: [
-          "Pide la reseña con una frase corta y en persona, al terminar la atención: «Si quieres contarnos cómo te fue, nos ayudas mucho con una reseña honesta; solo toca tu teléfono aquí». Pide una opinión honesta, sin sugerir calificación ni ofrecer algo a cambio.",
-          "La placa no sustituye tu voz: quien ve el letrero sin que nadie se lo mencione puede pasar de largo. Basta con mencionarlo una vez y señalar dónde está la placa, de modo que el cliente sienta que puede decir que no sin presión.",
-        ],
-      },
-      {
-        heading: "Qué no hacer: las reglas de Google sobre pedir reseñas",
-        body: [
-          "No ofrezcas descuentos ni productos gratis a cambio de una reseña: según la ayuda de Google Business Profile, ofrecer algo así está estrictamente prohibido y cuenta como interacción falsa. Pide a todos tus clientes reales, no solo a quienes crees que estarán contentos, y acepta lo que escriban.",
-          "Por eso la placa no debe ir acompañada de frases como «déjanos 5 estrellas y te damos un descuento». Google también prohíbe pagar por cambiar o quitar reseñas negativas.",
-          "La política de contenido de Google desaconseja pedir reseñas positivas solo a ciertos clientes o impedir las negativas, y señala que una mezcla de comentarios positivos y negativos resulta más creíble. Para más detalle, revisa las [reglas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
-        ],
-      },
-      {
-        heading: "Cómo responder las reseñas que lleguen",
-        body: [
-          "Responde las reseñas que lleguen, las buenas y las malas. Google recomienda responderlas para mostrar que la opinión del cliente importa, con un tono amable y profesional y respuestas breves. Si la reseña es negativa, discúlpate cuando haga falta, responde pronto y no compartas datos privados de quien la escribió.",
-          "Una respuesta corta basta: agradece, menciona algo concreto de lo que el cliente contó y, si hubo un problema, di qué harás al respecto. Evita discutir o atacar a la persona: tu respuesta también la leerán otros clientes.",
-        ],
-      },
-      {
-        heading: "Placa o stand: cuál te conviene",
-        body: [
-          "Elige la placa si tienes un punto fijo donde pegarla, como el mostrador, la caja o una pared. Elige el stand si prefieres colocarla de pie sobre un escritorio o una mesa, sin adhesivo permanente, o si cambias de lugar con frecuencia.",
-          "Si dudas, escríbenos por WhatsApp, cuéntanos cómo es tu local y te ayudamos a elegir. Para ver cómo se usa paso a paso, revisa la guía de [cómo usar la placa](/blog/como-usar-placa-resenas-google-yume).",
-          "Si buscabas un «google review stand», es este formato: la misma idea de la placa, pero de pie sobre una base.",
-        ],
-      },
-      {
-        heading: "Para qué negocios sirve una placa de reseñas",
-        body: [
-          "Una placa de reseñas sirve a cualquier negocio local cuyos clientes pasen por un punto de atención: restaurantes, consultorios, salones, barberías y proveedores de eventos. Lo importante es que el cliente real tenga la placa a la vista justo al terminar su experiencia, no el giro del negocio.",
-          "Tenemos guías por giro: [placa para restaurantes](/blog/placa-resenas-google-para-restaurantes), [placa para consultorios](/blog/placa-resenas-google-para-consultorios), [salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias) y [planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
+          "Tu cliente acerca el teléfono a la placa, o escanea el código QR con la cámara, y se abre la pantalla de reseña de tu negocio. Ahí inicia sesión en su cuenta de Google, escribe lo que piensa y publica. Tú no tienes que dictarle el nombre ni pedirle que busque tu ficha.",
+          "Si todavía no tienes lista tu ficha, empieza por [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas).",
         ],
       },
       {
         heading: "Cuánto cuesta una placa de reseñas de Google y qué incluye",
         body: [
-          "Yume vende la placa y el stand con pago único, sin suscripción ni app, desde una pieza, en blanco o negro. El precio vigente aparece siempre en la ficha de cada producto, con la opción de agregar tu logo. Ya llegan programadas con el enlace de reseñas de tu negocio.",
-          "Si comparas con otras opciones del mercado, no mires solo el precio. Revisa si lleva NFC y código QR de respaldo, si cobra una mensualidad por redirigir el enlace y quién la deja lista. Para ver la diferencia, lee [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion).",
-          "Y recuerda que ninguna placa garantiza reseñas: lo que cambia es qué tan fácil se lo pones a tu cliente.",
+          "El precio vigente de la placa y del stand de Yume aparece en la ficha de cada producto, junto con la opción de agregar tu logo. Es un pago único, sin suscripción, e incluye NFC, código QR impreso de respaldo y la programación con el enlace de reseñas de tu negocio.",
+          "Revisa el precio en la página de la [placa NFC de reseñas](/productos/placa-resena-google-nfc) o del [stand NFC para mostrador](/productos/stand-resena-google-nfc). Para entender los modelos de cobro, lee sobre [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion).",
+        ],
+      },
+      {
+        heading: "Qué revisar antes de comprar una placa NFC de reseñas",
+        body: [
+          "Antes de comprar una placa NFC de reseñas, confirma cinco cosas: si el enlace se puede cambiar después, si hay renovación o mensualidad, cuánto se paga de envío, si trae código QR de respaldo y quién la deja programada. Así comparas el costo completo y no solo el precio de la pieza.",
+          "Cuando la recibas, acerca un teléfono y escanea el QR para comprobar que los dos accesos abren la ficha de tu negocio. Si tienes dudas sobre cambios de enlace o envío, escríbenos desde la [página de contacto](/contacto).",
+        ],
+        table: {
+          headers: ["Qué revisar", "Placa y stand de Yume"],
+          rows: [
+            ["Cambio de enlace", "Consúltalo con nosotros antes de pedir"],
+            ["Renovación o mensualidad", "Pago único, sin suscripción"],
+            ["Envío", "Revísalo antes de pagar"],
+            ["QR de respaldo", "Ya va impreso"],
+            ["Programación", "Se entrega con tu enlace de reseñas"],
+          ],
+        },
+      },
+      {
+        heading: "Placa o stand NFC: cuál te conviene",
+        body: [
+          "La placa conviene si tienes un punto fijo donde pegarla, como mostrador, caja o pared, porque lleva adhesivo. El stand conviene si prefieres colocarlo de pie sobre un escritorio o una mesa, sin pegar nada, y moverlo cuando cambies de lugar. Los dos usan NFC y código QR.",
+          "Aquí puedes ver [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume). Si también estás considerando una tarjeta, revisa la comparación de [tarjeta o placa NFC](/blog/tarjeta-nfc-resenas-google-que-elegir).",
+        ],
+      },
+      {
+        heading: "Cómo conseguir más reseñas de Google: el método en tres pasos",
+        body: [
+          "Para conseguir más reseñas de Google de forma correcta, invita a todos tus clientes reales a contar su experiencia, dales un acceso directo a tu ficha con enlace, NFC o QR, y responde las opiniones que lleguen. La placa resuelve el acceso; la invitación y las respuestas siguen siendo tu trabajo.",
+          "Si además quieres opiniones privadas para mejorar, puedes [hacer una encuesta de satisfacción](/blog/como-hacer-una-encuesta-de-satisfaccion-del-cliente), sin usarla para decidir a quién le pides una reseña.",
+        ],
+      },
+      {
+        heading: "Cuándo pedir la reseña y qué decir",
+        body: [
+          "Menciona la reseña al terminar la atención, con una sola frase y sin presionar. Por ejemplo: «Si quieres contar cómo te fue, aquí puedes dejar tu reseña, ahora o cuando prefieras». No pidas una calificación ni un texto específico, y deja claro que tu cliente puede decir que no.",
+          "Esto importa cuando tienes una placa en el mostrador o en la mesa: la política de Google indica que no se debe exigir ni presionar a los clientes para que reseñen mientras están en el establecimiento, ni pedirles que incluyan contenido específico.",
+        ],
+      },
+      {
+        heading: "NFC y QR juntos, no uno u otro",
+        body: [
+          "El NFC abre el enlace al acercar el teléfono, sin instalar nada, siempre que el equipo tenga NFC y esté activado. El código QR es el respaldo: se escanea con la cámara cuando el NFC no está disponible. Con los dos en la misma pieza, tu cliente elige cómo entrar.",
+          "Para ver el detalle, tenemos la comparación de [placa NFC contra QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas) y la explicación de [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
+        ],
+      },
+      {
+        heading: "Dónde colocar la placa NFC de reseñas",
+        body: [
+          "Coloca la placa en un punto visible donde tu cliente ya recibió el servicio: junto a la caja, en el mostrador de recepción, en la mesa o en el escritorio del consultorio. El QR debe quedar descubierto para poder escanearlo y la placa al alcance de la mano para acercar el teléfono.",
+          "Hay más ejemplos de ubicación en [dónde poner la placa](/blog/donde-poner-placa-resenas-google).",
+        ],
+      },
+      {
+        heading: "Qué no hacer: las reglas de Google sobre pedir reseñas",
+        body: [
+          "Google permite pedir reseñas de experiencias auténticas, siempre sin incentivos ni intentos de influir en la calificación o el contenido. Su política prohíbe ofrecer pagos, descuentos o productos gratis a cambio de publicar, cambiar o retirar una reseña. También prohíbe desalentar las opiniones negativas o pedir selectivamente las positivas.",
+          "Puedes revisar más casos en la guía de [reglas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
+        ],
+      },
+      {
+        heading: "Cómo responder las reseñas que lleguen",
+        body: [
+          "Responde tanto las reseñas buenas como las malas, con un tono amable y profesional y en pocas líneas. Google recomienda hacerlo para mostrar que la opinión del cliente importa. Ante una crítica, contesta pronto, ofrece una disculpa cuando corresponda y no publiques datos privados de quien la escribió.",
+        ],
+      },
+      {
+        heading: "Para qué negocios sirve una placa de reseñas",
+        body: [
+          "Una placa de reseñas sirve a negocios locales con un punto de atención, como restaurantes, consultorios, salones y barberías. También a quienes trabajan en eventos, como wedding planners y proveedores, que pueden tener el stand en su oficina o mesa de trabajo y compartirlo cuando un cliente quiera contar su experiencia.",
+          "Tenemos guías por giro: [placa para restaurantes](/blog/placa-resenas-google-para-restaurantes), [placa para consultorios](/blog/placa-resenas-google-para-consultorios), [salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias) y [planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
         ],
       },
     ],
     relatedProductSlugs: ["placa-resena-google-nfc", "stand-resena-google-nfc"],
-    relatedBlogSlugs: ["placas-resenas-google-pago-unico-vs-suscripcion", "placa-nfc-vs-codigo-qr-impreso-resenas", "como-usar-placa-resenas-google-yume", "como-configurar-perfil-de-google-y-pedir-resenas", "placa-nfc-funciona-iphone-android", "donde-poner-placa-resenas-google", "que-si-y-que-no-pedir-resenas-google-politicas", "placa-resenas-google-para-consultorios", "placa-resenas-google-para-restaurantes", "placa-resenas-google-para-salones-esteticas-y-barberias", "placa-resenas-google-para-planners-y-eventos", "como-hacer-una-encuesta-de-satisfaccion-del-cliente"],
+    relatedBlogSlugs: ["placas-resenas-google-pago-unico-vs-suscripcion", "placa-nfc-vs-codigo-qr-impreso-resenas", "como-usar-placa-resenas-google-yume", "como-configurar-perfil-de-google-y-pedir-resenas", "placa-nfc-funciona-iphone-android", "donde-poner-placa-resenas-google", "que-si-y-que-no-pedir-resenas-google-politicas", "tarjeta-nfc-resenas-google-que-elegir", "placa-resenas-google-para-consultorios", "placa-resenas-google-para-restaurantes", "placa-resenas-google-para-salones-esteticas-y-barberias", "placa-resenas-google-para-planners-y-eventos", "como-hacer-una-encuesta-de-satisfaccion-del-cliente"],
     faq: [
       {
-        q: "¿Qué es una placa de reseñas de Google?",
-        a: "Es una pieza física con un chip NFC y un código QR ligados al enlace de reseñas de tu negocio. El cliente toca o escanea con su teléfono y llega directo a la pantalla para dejar su reseña en tu ficha de Google.",
-      },
-      {
-        q: "¿Cuánto cuesta una placa de reseñas de Google?",
-        a: "El precio vigente de la placa y del stand de Yume aparece en la página de cada producto. Se eligen en blanco o negro, con opción de agregar tu logo, y son de pago único, sin suscripción.",
-      },
-      {
         q: "¿Qué es un google review stand?",
-        a: "Es la versión de la placa que se coloca de pie sobre un escritorio o una mesa, sin adhesivo. En Yume es el stand de reseñas de Google con NFC y QR.",
+        a: "Es el nombre en inglés con el que se busca un soporte de reseñas de Google. En Yume corresponde al stand de reseñas con NFC y QR.",
       },
       {
-        q: "¿Una placa NFC y QR garantiza más reseñas?",
-        a: "No. La placa solo quita fricción: lleva al cliente directo a tu ficha. Que deje la reseña, y qué escriba, depende de su experiencia contigo y de que se lo pidas en el momento adecuado.",
+        q: "¿Una placa NFC garantiza más reseñas o una mejor calificación?",
+        a: "No. Facilita el acceso a tu ficha, pero cada cliente decide si opina y qué escribe.",
       },
       {
-        q: "¿Mis clientes necesitan cuenta de Google para dejar una reseña?",
-        a: "Sí. Según la ayuda de Google Business Profile, los clientes deben iniciar sesión en una cuenta de Google para dejar una reseña.",
+        q: "¿Mis clientes necesitan una cuenta de Google?",
+        a: "Sí. Según la ayuda de Google Business Profile, hay que iniciar sesión en una cuenta de Google para dejar una reseña.",
       },
       {
-        q: "¿Puedo dar un descuento a cambio de una reseña?",
-        a: "No. Google indica que ofrecer productos o servicios gratis o con descuento a cambio de reseñas está estrictamente prohibido y se considera interacción falsa.",
+        q: "¿Necesito una app para usar la placa de Yume?",
+        a: "No. La placa y el stand de Yume funcionan sin una app propia que tengas que contratar o administrar.",
       },
       {
-        q: "¿Puedo pedir reseñas solo a los clientes contentos?",
-        a: "No conviene. La política de contenido de Google desaconseja pedir reseñas positivas solo a ciertos clientes o impedir las negativas. Invita a todos tus clientes reales y deja que cada uno diga lo que piensa.",
+        q: "¿Puedo pedir una sola pieza?",
+        a: "Sí. La placa y el stand se venden desde una pieza, en blanco o negro.",
       },
       {
-        q: "¿Funciona en todos los celulares?",
-        a: "El NFC requiere que el teléfono lo tenga y lo tenga activado. Si no, el código QR de respaldo, que va siempre visible en la placa, funciona con la cámara.",
+        q: "¿Puedo ponerle a mi equipo una meta de reseñas?",
+        a: "No conviene hacerlo: la política de Google incluye como conducta prohibida que el comercio pida a su personal solicitar un número determinado de reseñas.",
       },
       {
-        q: "¿Debo responder las reseñas?",
-        a: "Sí. Google recomienda responderlas para mostrar que la opinión del cliente importa: con tono amable y profesional, respuestas breves y, en las negativas, disculpas si hacen falta, sin compartir información privada del cliente.",
-      },
-      {
-        q: "¿Qué es mejor, la placa o el stand?",
-        a: "La placa se pega en un punto fijo, como mostrador, caja o pared. El stand se coloca de pie sobre un escritorio o mesa sin adhesivo, útil si cambias de lugar con frecuencia.",
-      },
-      {
-        q: "¿Necesito una app o una suscripción?",
-        a: "No. La placa y el stand de Yume son de pago único, sin suscripción ni app, y se entregan programados con el enlace de reseñas de tu negocio.",
-      },
-      {
-        q: "¿Cómo pido reseñas con un enlace o código QR?",
-        a: "Google menciona en su ayuda que puedes recordar a tus clientes que pueden dejar reseñas compartiendo un enlace de Google o un código QR de tu ficha. La placa NFC y QR de Yume reúne ambos accesos en una sola pieza.",
+        q: "¿Puedo compartir el acceso sin tener la placa enfrente?",
+        a: "Sí. Google menciona en su ayuda que puedes recordar a tus clientes que pueden dejar reseñas compartiendo un enlace o un código QR de tu ficha.",
       },
     ],
     sources: [
