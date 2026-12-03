@@ -8443,18 +8443,18 @@ export const blogPostsEn: BlogPost[] = [
     slug: "year-end-gifts-for-employees-and-clients-personalized",
     title: "Year-End Gifts for Employees and Clients, Personalized",
     description:
-      "Year-end gifts for employees and clients: budget by level, restrained personalization and what to confirm with your accountant.",
+      "Year-end gifts for employees and clients: budget by level, restrained personalization, tax basics and when to order them.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Year-end brings posadas, closings and thank-yous for your team and your clients. To get year-end gifts for employees and clients right, set a budget by level, personalize without it looking like advertising, understand the basic tax rule and order in time. This guide is for companies and planners who organize posadas, welcome kits or client deliveries.",
     sections: [
       {
         heading: "Year-end gifts for employees: how much to spend per level",
         body: [
-          "As a reference, Pluxee, a benefits provider, suggests $300 to $700 MXN per person for operational or large teams, $700 to $1,500 MXN for middle managers, and over $1,500 MXN for key clients and executives. It is a segmentation guide, not a rule.",
-          "With three groups defined, you set the budget for each before choosing the piece and avoid improvising at the end. If you already have your amount per person, tell us on WhatsApp how many people it is and we will look at which gift fits, for example a [favor box with a name](/en/products/personalized-party-favor-boxes).",
+          "As a reference, Pluxee, a benefits provider, suggests spending $300 to $700 MXN per person for operational or large teams, $700 to $1,500 MXN for middle managers, and over $1,500 MXN for key clients and executives. It is a segmentation guide, not a rule.",
+          "With three groups defined, you set the budget for each before choosing the piece. If you already have your amount per person, tell us on WhatsApp how many people it is and we will look at which gift fits.",
         ],
         table: {
           headers: ["Level", "Reference per person (Pluxee)"],
@@ -8468,50 +8468,56 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How to personalize a gift without it looking like advertising",
         body: [
-          "Personalize with each person's name, a short message and a restrained design. Pluxee recommends a discreet logo so the gift does not look promotional. That way the recipient feels someone thought of them, not that they received advertising. With Yume, a digital proof is sent before production.",
-          "With Yume you can personalize a [personalized favor box](/en/products/personalized-party-favor-boxes) with your brand name and logo, or use [logo stickers](/en/products/custom-logo-stickers) to seal a package. In the digital proof you review the name, the message and the logo before anything is produced.",
+          "Personalize with each person's name, a short message and a restrained design. Pluxee, a benefits provider, recommends a discreet logo so the gift does not look promotional. That way, the recipient can feel that someone thought of them, instead of receiving advertising from the company.",
+          "One option is to share a single design across the whole team with each person's name, and prepare another version with your logo for key clients.",
+        ],
+      },
+      {
+        heading: "Which personalized pieces you can order from Yume",
+        body: [
+          "At Yume you can order a [personalized favor box](/en/products/personalized-party-favor-boxes) with your brand name and logo, [logo stickers](/en/products/custom-logo-stickers) to seal a package, or [vinyl stickers](/en/products/waterproof-vinyl-stickers) with your own design. The piece you choose depends on how you want to deliver your thank-you and on your budget.",
+          "The favor box is a lunch box style box with a handle. The vinyl stickers can be die cut or kiss cut, have BOPP lamination, resist water, sun and scratches, and come in a matte, glossy or holographic finish.",
+          "If you want a seasonal design, see the ideas for [personalized Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes).",
         ],
       },
       {
         heading: "A personalized detail versus a catalog gift",
         body: [
-          "A catalog gift looks like the one any other company hands out. A personalized detail carries the recipient's name, a message and a design made for your event or brand, with a digital proof before production. That difference makes it look planned, especially at posadas and client deliveries.",
-          "Guides from corporate gift providers tend to cover deductibility, budget by level and logistics, and treat the gift as one more catalog item. If you are organizing a posada, see the [company posada favors](/en/blog/personalized-company-posada-favors). For clients, see the [details for client events](/en/blog/custom-details-for-client-events).",
-          "For a gift exchange among coworkers, the guide to [Christmas gift exchange details](/en/blog/custom-details-for-christmas-gift-exchange) has more ideas. And if your company is celebrating a milestone, see the [company anniversary details](/en/blog/company-anniversary-custom-details).",
+          "A catalog gift can be the same one any other company hands out. A personalized detail carries the recipient's name, a message and a design made for your event or brand. That difference makes it look planned, especially at company posadas and client deliveries.",
+          "If you are organizing a posada, see the [company posada favors](/en/blog/personalized-company-posada-favors). For clients, see the [details for client events](/en/blog/custom-details-for-client-events).",
+          "For a gift exchange among coworkers, there are more ideas for [Christmas gift exchange details](/en/blog/custom-details-for-christmas-gift-exchange). And if your company is celebrating a milestone, see the [company anniversary details](/en/blog/company-anniversary-custom-details).",
         ],
       },
       {
         heading: "Employees and clients are treated differently for tax purposes",
         body: [
-          "In general, gifts to clients are not deductible, unless they relate directly to the sale of goods or services and are offered to clients in a general way (LISR art. 28, section III). A one-off gift for a specific client is not automatically deductible. Confirm with your accountant.",
-          "For employees, Pluxee says the gift can be 100% deductible if it is not exempt income for the worker and the tax requirements are met, such as a CFDI invoice and accounting records. It is a provider's blog, not an SAT ruling, so confirm the treatment with accounting.",
-          "The same guide notes that payments over $2,000 MXN must be made by transfer, nominative check or card (LISR art. 27). Check with your accountant what applies to your company before buying.",
+          "In general, gifts to clients are not deductible, unless they relate directly to the sale of goods or services and are offered to clients in a general way (LISR art. 28, section III). A one-off gift for a specific client is not automatically deductible.",
+          "For employees, Pluxee says the gift can be 100% deductible if it is not exempt income for the worker and the tax requirements are met, such as a CFDI invoice and accounting records. It is a provider's blog, not an SAT ruling.",
+          "The same guide notes that payments over $2,000 MXN must be made by transfer, nominative check or card (LISR art. 27). Before buying, confirm with your accountant what applies to your company.",
         ],
       },
       {
         heading: "The year-end gift does not replace the aguinaldo",
         body: [
-          "No. The aguinaldo is a labor benefit that the Federal Labor Law (art. 87) requires you to pay before December 20, that is, by December 19, 2026, with a minimum of 15 days of salary. The year-end gift is delivered separately and does not replace it.",
-          "Keep that date in mind when you build your calendar: if you hand out the gift together with the posada, it is an extra gesture and not part of the aguinaldo payment.",
+          "It does not replace it. The aguinaldo is a labor benefit that the Federal Labor Law (art. 87) requires you to pay before December 20, that is, by December 19, 2026, with a minimum of 15 days of salary. The gift is delivered separately.",
         ],
       },
       {
         heading: "When to order year-end personalized gifts",
         body: [
-          "Order several weeks ahead, especially if there is personalization, volume or shipping to several locations. Buying at the last minute reduces availability and personalization. Pluxee gives no exact number of weeks, so for your specific date message us on WhatsApp and we will tell you the production times.",
-          "Count backwards from the date of your posada or delivery, and leave room to approve the digital proof, produce and, if needed, ship. If you coordinate several orders, lean on the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event) and the guide to the [digital proof](/en/blog/digital-proof-event-order-planners).",
+          "Order several weeks ahead, especially if there is personalization, volume or shipping to several locations. Buying at the last minute reduces availability and personalization options. For your specific date, message us on WhatsApp with the delivery day and we will confirm the production times.",
+          "Count backwards from the date of your posada or delivery, and leave room to approve the digital proof, produce and, if needed, ship. If you coordinate several orders, lean on the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event) and review how the [digital proof](/en/blog/digital-proof-event-order-planners) works.",
         ],
       },
       {
         heading: "How to order if you organize your company's posada or delivery",
         body: [
-          "If you coordinate the posada or the delivery, first define the list of people, the budget by level and the date. With that, Yume prepares the design, sends you a digital proof and you work directly on WhatsApp until approval. Nothing is produced until you approve the proof.",
-          "You can use one restrained design for the whole team and add each person's name, or a version for key clients with your logo. If you are a planner or an agency, the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) explains how to work with a custom favors supplier.",
-          "The favor box arrives assembled and empty, so you choose what goes inside.",
+          "First define the list of people, the budget by level and the date. With that information, Yume prepares the design, sends you a digital proof and works with you directly on WhatsApp until approval. Nothing is produced until you approve the proof, where you review name, message and logo.",
+          "If you are a planner or an agency, the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) explains how to work with a custom favors supplier.",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados", "stickers-logo-personalizado"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-logo-personalizado", "stickers-vinil-impermeable"],
     relatedBlogSlugs: ["personalized-company-posada-favors", "custom-details-for-client-events", "personalized-christmas-treat-boxes", "company-anniversary-custom-details", "custom-details-for-christmas-gift-exchange"],
     sources: [
       { label: "Pluxee: ideal corporate gift guide", url: "https://www.pluxee.mx/blog/guia-regalo-corporativo-ideal/" },
@@ -8519,32 +8525,28 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Are the budgets by level a rule?",
-        a: "No. They are a guide from Pluxee, a benefits provider, to organize how much to spend per person: $300 to $700 MXN for operational teams, $700 to $1,500 MXN for middle managers and over $1,500 MXN for key clients.",
+        q: "What is the minimum order for each piece?",
+        a: "Personalized favor boxes start at 10 pieces, stickers and labels with your logo at 50, and personalized vinyl stickers at 40.",
       },
       {
-        q: "Can I deduct gifts to clients?",
-        a: "In general no. The exception is that they relate directly to the sale of goods or services and are offered to clients in a general way. A one-off gift for a specific client is not automatically deductible. Confirm with your accountant.",
+        q: "Do the favor boxes include candy?",
+        a: "No. The favor box arrives assembled and empty, so you choose what goes inside.",
       },
       {
-        q: "Are gifts to employees deductible?",
-        a: "According to Pluxee they can be 100% deductible if they are not exempt income for the worker and the tax requirements are met. It is a provider's blog, not an SAT ruling: confirm with accounting.",
+        q: "How is a year-end order paid?",
+        a: "For WhatsApp orders, production starts with a 50% deposit. Online purchases charge the full amount.",
+      },
+      {
+        q: "What happens if a piece arrives with a factory defect?",
+        a: "Only an exchange applies, with no refund. Report it within 48 hours of delivery with photos or video and send the item back. The customer pays the return shipping.",
       },
       {
         q: "What should I keep when buying gifts for the team?",
-        a: "According to Pluxee, the CFDI invoice, the accounting record and, as good practice, proof of who received the gift. Confirm it with your accountant.",
+        a: "According to Pluxee, the CFDI invoice, the accounting record and, as good practice, proof of who received the gift.",
       },
       {
-        q: "Does the year-end gift replace the aguinaldo?",
-        a: "No. The aguinaldo is paid before December 20, by December 19, 2026, and the minimum is 15 days of salary. The gift is delivered separately.",
-      },
-      {
-        q: "How far ahead should I order?",
-        a: "Several weeks ahead if there is personalization, volume or shipping to several locations. Pluxee gives no exact number of weeks, so message us on WhatsApp with your date and we will tell you the production times.",
-      },
-      {
-        q: "Can I add my company logo?",
-        a: "Yes. The personalized favor box carries your brand name and logo, and you review a digital proof before production. Pluxee recommends a discreet logo so the gift does not look promotional.",
+        q: "Do you also make table numbers for the posada?",
+        a: "Yes, we make table numbers. Message us on WhatsApp with the date of your posada to get a quote.",
       },
     ],
   },

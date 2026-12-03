@@ -8882,20 +8882,20 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "detalles-fin-de-ano-clientes-colaboradores-personalizados",
-    title: "Detalles fin de año para colaboradores y clientes",
+    title: "Detalles de fin de año para colaboradores y clientes",
     description:
-      "Detalles fin de año para colaboradores y clientes: presupuesto por nivel, personalización sobria y qué validar con contabilidad.",
+      "Detalles de fin de año para colaboradores y clientes: presupuesto por nivel, personalización sobria, base fiscal y cuándo pedirlos.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-11-18",
+    modifiedAt: "2026-12-03",
     intro:
       "Fin de año trae posadas, cierres y agradecimientos para tu equipo y para tus clientes. Para acertar con los detalles de fin de año para colaboradores y clientes conviene definir el presupuesto por nivel, personalizar sin que parezca publicidad, entender la regla fiscal básica y pedir con tiempo. Esta guía es para empresas y planners que organizan posadas, kits de bienvenida o entregas a clientes.",
     sections: [
       {
-        heading: "Detalles fin de año para colaboradores: cuánto invertir por nivel",
+        heading: "Detalles de fin de año para colaboradores: cuánto invertir por nivel",
         body: [
-          "Como referencia, Pluxee, un proveedor de beneficios, sugiere de $300 a $700 MXN por persona para equipos operativos o masivos, de $700 a $1,500 MXN para mandos medios y más de $1,500 MXN para clientes clave y directivos. Es una guía de segmentación, no una norma.",
-          "Con tres grupos definidos, decides el presupuesto de cada uno antes de elegir la pieza y evitas improvisar al final. Si ya tienes tu monto por persona, cuéntanos por WhatsApp cuántas personas son y revisamos qué detalle encaja, por ejemplo un [dulcero con nombre](/productos/dulceros-personalizados).",
+          "Como referencia, Pluxee, un proveedor de beneficios, sugiere invertir de $300 a $700 MXN por persona en equipos operativos o masivos, de $700 a $1,500 MXN en mandos medios y más de $1,500 MXN en clientes clave y directivos. Es una guía de segmentación, no una norma.",
+          "Con tres grupos definidos, decides el presupuesto de cada uno antes de elegir la pieza. Si ya tienes tu monto por persona, cuéntanos por WhatsApp cuántas personas son y revisamos qué detalle encaja.",
         ],
         table: {
           headers: ["Nivel", "Referencia por persona (Pluxee)"],
@@ -8909,50 +8909,56 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo personalizar un detalle sin que parezca publicidad",
         body: [
-          "Personaliza con el nombre de cada persona, un mensaje breve y un diseño sobrio. Pluxee recomienda un logo discreto para que el regalo no parezca promocional. Así quien lo recibe siente que alguien pensó en él y no que recibió propaganda. Con Yume se envía prueba digital antes de producir.",
-          "Con Yume puedes personalizar un [dulcero personalizado](/productos/dulceros-personalizados) con el nombre y el logo de tu marca, o usar [stickers con logo](/productos/stickers-logo-personalizado) para cerrar un empaque. En la prueba digital revisas el nombre, el mensaje y el logo antes de que se produzca.",
+          "Personaliza con el nombre de cada persona, un mensaje breve y un diseño sobrio. Pluxee, proveedor de beneficios, recomienda usar un logo discreto para que el regalo no parezca promocional. Así, quien lo recibe puede sentir que alguien pensó en esa persona, en lugar de recibir propaganda de la empresa.",
+          "Una opción es compartir un mismo diseño para todo el equipo con el nombre de cada quien, y preparar otra versión con tu logo para clientes clave.",
+        ],
+      },
+      {
+        heading: "Qué piezas personalizadas puedes pedir a Yume",
+        body: [
+          "En Yume puedes pedir un [dulcero personalizado](/productos/dulceros-personalizados) con el nombre y el logo de tu marca, [stickers con logo](/productos/stickers-logo-personalizado) para cerrar un empaque o [stickers de vinil](/productos/stickers-vinil-impermeable) con tu propio diseño. La pieza que elijas depende de cómo quieras entregar tu agradecimiento y de tu presupuesto.",
+          "El dulcero es tipo lunch box, con asa. Los stickers de vinil pueden ser troquelados o semitroquelados, llevan laminado BOPP, resisten el agua, el sol y los rayones, y se piden en acabado mate, brillante u holográfico.",
+          "Si buscas un diseño de temporada, mira las ideas de [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
         ],
       },
       {
         heading: "Detalle personalizado frente a regalo de catálogo",
         body: [
-          "Un regalo de catálogo se parece al de cualquier otra empresa. Un detalle personalizado lleva el nombre de quien lo recibe, un mensaje y un diseño pensado para tu evento o tu marca, con prueba digital antes de producir. Esa diferencia hace que se vea planeado, sobre todo en posadas y entregas a clientes.",
-          "Las guías de proveedores de regalos corporativos suelen hablar de deducibilidad, presupuesto por nivel y logística, y tratan el regalo como un artículo más de catálogo. Si organizas una posada, revisa los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados). Para clientes, mira los [detalles para eventos con clientes](/blog/detalles-evento-con-clientes-personalizados).",
-          "Para un intercambio entre compañeros, la guía de [detalles para intercambio navideño](/blog/detalles-personalizados-intercambio-navideno) te da más ideas. Y si tu empresa celebra un hito, mira los [detalles para aniversario de empresa](/blog/aniversario-empresa-detalles-personalizados).",
+          "Un regalo de catálogo puede ser igual al que entrega cualquier otra empresa. Un detalle personalizado lleva el nombre de quien lo recibe, un mensaje y un diseño pensado para tu evento o tu marca. Esa diferencia hace que se vea planeado, sobre todo en posadas y entregas a clientes.",
+          "Si organizas una posada, revisa los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados). Para clientes, mira los [detalles para eventos con clientes](/blog/detalles-evento-con-clientes-personalizados).",
+          "Para un intercambio entre compañeros, tienes más ideas de [detalles para intercambio navideño](/blog/detalles-personalizados-intercambio-navideno). Y si tu empresa celebra un hito, mira los [detalles para aniversario de empresa](/blog/aniversario-empresa-detalles-personalizados).",
         ],
       },
       {
         heading: "Colaboradores y clientes no se manejan igual en lo fiscal",
         body: [
-          "En general, los obsequios a clientes no son deducibles, salvo que se relacionen directamente con la venta de bienes o servicios y se ofrezcan a los clientes de forma general (LISR art. 28, fracc. III). Un regalo aislado para un cliente específico no es deducible automáticamente. Valídalo con tu contador.",
-          "Para colaboradores, Pluxee indica que el regalo puede ser deducible al 100% si no representa ingreso exento para el trabajador y se cumplen los requisitos fiscales, como CFDI y registro contable. Es el blog de un proveedor, no un criterio del SAT, así que confirma el tratamiento con contabilidad.",
-          "La misma guía señala que los pagos de más de $2,000 MXN deben hacerse por transferencia, cheque nominativo o tarjeta (LISR art. 27). Revisa con tu contador lo que aplique a tu empresa antes de comprar.",
+          "En general, los obsequios a clientes no son deducibles, salvo que se relacionen directamente con la venta de bienes o servicios y se ofrezcan a los clientes de forma general (LISR art. 28, fracc. III). Un regalo aislado para un cliente específico no es deducible automáticamente.",
+          "Para colaboradores, Pluxee indica que el regalo puede ser deducible al 100% si no representa ingreso exento para el trabajador y se cumplen los requisitos fiscales, como CFDI y registro contable. Es el blog de un proveedor, no un criterio del SAT.",
+          "La misma guía señala que los pagos de más de $2,000 MXN deben hacerse por transferencia, cheque nominativo o tarjeta (LISR art. 27). Antes de comprar, valida con tu contador lo que aplique a tu empresa.",
         ],
       },
       {
         heading: "El detalle de fin de año no sustituye al aguinaldo",
         body: [
-          "No. El aguinaldo es una prestación laboral que la Ley Federal del Trabajo (art. 87) manda pagar antes del 20 de diciembre, es decir, hasta el 19 de diciembre de 2026, con un mínimo de 15 días de salario. El detalle de fin de año se entrega aparte y no lo sustituye.",
-          "Ten esa fecha presente al armar el calendario: si entregas el detalle junto con la posada, es un gesto adicional y no parte del pago del aguinaldo.",
+          "No lo sustituye. El aguinaldo es una prestación laboral que la Ley Federal del Trabajo (art. 87) manda pagar antes del 20 de diciembre, es decir, hasta el 19 de diciembre de 2026, con un mínimo de 15 días de salario. El detalle se entrega aparte.",
         ],
       },
       {
         heading: "Cuándo pedir los detalles personalizados de fin de año",
         body: [
-          "Pide con varias semanas de anticipación, sobre todo si hay personalización, volumen o envíos a varias ubicaciones. Comprar a última hora reduce disponibilidad y personalización. Pluxee no da un número exacto de semanas, así que para tu fecha concreta escríbenos por WhatsApp y te decimos los tiempos de producción.",
-          "Cuenta hacia atrás desde la fecha de tu posada o entrega, y deja espacio para aprobar la prueba digital, producir y, si aplica, enviar. Si coordinas varios pedidos, apóyate en el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento) y en la guía de [prueba digital](/blog/prueba-digital-pedido-evento-planners).",
+          "Pide con varias semanas de anticipación, sobre todo si hay personalización, volumen o envíos a varias ubicaciones. Comprar a última hora reduce la disponibilidad y las opciones de personalización. Para tu fecha concreta, escríbenos por WhatsApp con el día de la entrega y te confirmamos los tiempos de producción.",
+          "Cuenta hacia atrás desde la fecha de tu posada o entrega, y deja espacio para aprobar la prueba digital, producir y, si aplica, enviar. Si coordinas varios pedidos, apóyate en el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento) y revisa cómo funciona la [prueba digital](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
         heading: "Cómo pedir si organizas la posada o la entrega de tu empresa",
         body: [
-          "Si coordinas la posada o la entrega, define primero la lista de personas, el presupuesto por nivel y la fecha. Con eso, Yume prepara el diseño, te envía una prueba digital y trabajas directo por WhatsApp hasta aprobar. Nada se produce hasta que apruebas la prueba.",
-          "Puedes usar un diseño sobrio para todo el equipo y sumar el nombre de cada persona, o una versión para clientes clave con tu logo. Si eres planner o agencia, la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) explica cómo trabajar con un proveedor de detalles personalizados.",
-          "El dulcero llega armado y vacío, así que tú eliges qué lleva dentro.",
+          "Define primero la lista de personas, el presupuesto por nivel y la fecha. Con esos datos, Yume prepara el diseño, te envía una prueba digital y trabaja contigo directo por WhatsApp hasta la aprobación. Nada se produce hasta que apruebas la prueba, donde revisas nombre, mensaje y logo.",
+          "Si eres planner o agencia, la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) explica cómo trabajar con un proveedor de detalles personalizados.",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados", "stickers-logo-personalizado"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-logo-personalizado", "stickers-vinil-impermeable"],
     relatedBlogSlugs: ["detalles-posada-empresa-personalizados", "detalles-evento-con-clientes-personalizados", "dulceros-navidenos-personalizados", "aniversario-empresa-detalles-personalizados", "detalles-personalizados-intercambio-navideno"],
     sources: [
       { label: "Pluxee: guía de regalo corporativo ideal", url: "https://www.pluxee.mx/blog/guia-regalo-corporativo-ideal/" },
@@ -8960,32 +8966,28 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Los presupuestos por nivel son una norma?",
-        a: "No. Son una guía orientativa de Pluxee, un proveedor de beneficios, para ordenar cuánto invertir por persona: de $300 a $700 MXN en equipos operativos, de $700 a $1,500 MXN en mandos medios y más de $1,500 MXN en clientes clave.",
+        q: "¿Cuál es el pedido mínimo de cada pieza?",
+        a: "Los dulceros personalizados se piden desde 10 piezas, los stickers y etiquetas con tu logo desde 50 y los stickers de vinil personalizados desde 40.",
       },
       {
-        q: "¿Puedo deducir los obsequios a clientes?",
-        a: "En general no. La excepción es que se relacionen directamente con la venta de bienes o servicios y se ofrezcan a los clientes de forma general. Un regalo aislado para un cliente específico no es deducible automáticamente. Valídalo con tu contador.",
+        q: "¿Los dulceros incluyen dulces?",
+        a: "No. El dulcero llega armado y vacío, así que tú eliges qué lleva dentro.",
       },
       {
-        q: "¿Los regalos a colaboradores son deducibles?",
-        a: "Según Pluxee pueden serlo al 100% si no representan ingreso exento para el trabajador y se cumplen los requisitos fiscales. Es un blog de proveedor, no un criterio del SAT: confirma con contabilidad.",
+        q: "¿Cómo se paga un pedido de fin de año?",
+        a: "En los pedidos por WhatsApp la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
+      },
+      {
+        q: "¿Qué pasa si una pieza llega con defecto de fábrica?",
+        a: "Solo aplica cambio, sin reembolso. Avisa dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso. El envío de regreso lo paga el cliente.",
       },
       {
         q: "¿Qué conviene guardar al comprar detalles para el equipo?",
-        a: "Según Pluxee, el CFDI, el registro contable y, como buena práctica, evidencia de quién recibió el regalo. Valídalo con tu contador.",
+        a: "Según Pluxee, el CFDI, el registro contable y, como buena práctica, evidencia de quién recibió el regalo.",
       },
       {
-        q: "¿El detalle de fin de año sustituye al aguinaldo?",
-        a: "No. El aguinaldo se paga antes del 20 de diciembre, hasta el 19 de diciembre de 2026, y el mínimo es de 15 días de salario. El detalle se entrega aparte.",
-      },
-      {
-        q: "¿Con cuánta anticipación conviene pedir?",
-        a: "Con varias semanas de anticipación si hay personalización, volumen o envíos a varias ubicaciones. Pluxee no da un número exacto de semanas, así que escríbenos por WhatsApp con tu fecha y te decimos los tiempos de producción.",
-      },
-      {
-        q: "¿Se puede poner el logo de mi empresa?",
-        a: "Sí. El dulcero personalizado lleva el nombre y el logo de tu marca, y antes de producir revisas una prueba digital. Pluxee recomienda que el logo sea discreto para que el detalle no parezca promocional.",
+        q: "¿También hacen números de mesa para la posada?",
+        a: "Sí, hacemos números de mesa. Escríbenos por WhatsApp con la fecha de tu posada para cotizarlos.",
       },
     ],
   },
