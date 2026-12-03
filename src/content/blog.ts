@@ -4694,21 +4694,20 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "etiquetas-con-nombre-para-botellas-loncheras-y-mochilas",
-    title: "Etiquetas con nombre para botellas, loncheras y mochilas: dónde pegarlas y cómo cuidarlas",
-    metaTitle: "Etiquetas con nombre para botellas, loncheras y mochilas",
+    title: "Etiquetas con nombre para botellas, loncheras y mochilas",
     description:
-      "Dónde pegar etiquetas con nombre en botellas, loncheras y mochilas, cómo aplicarlas para que duren y qué diseño elegir. Vinil resistente al agua. Todos nuestros stickers llevan laminado BOPP de alta calidad, y el acabado lo eliges tú.",
+      "Etiquetas con nombre para botellas, loncheras y mochilas: dónde pegarlas, cómo cuidarlas, cuántas pedir y cuánto cuestan en vinil resistente al agua.",
     category: "Guías",
     publishedAt: "2026-10-17",
-    modifiedAt: "2026-10-26",
+    modifiedAt: "2026-12-03",
     intro:
-      "Una botella, una lonchera o una mochila sin nombre se pierde más fácil, y en un salón donde todos tienen la misma, se confunde. Una etiqueta con nombre lo resuelve en segundos. Esta guía explica dónde pegarla en cada objeto, cómo aplicarla para que dure, cómo cuidarla durante el ciclo escolar, qué diseño elegir, cuántas pedir y cuánto cuestan. Las hacemos en vinil resistente al agua, en Guadalajara, y enviamos a todo México.",
+      "Una botella, una lonchera o una mochila sin nombre se pierde más fácil, y en un salón donde todos tienen la misma, se confunde. Una etiqueta con nombre lo resuelve en segundos. Esta guía explica dónde pegarla, cómo aplicarla y cuidarla, qué diseño, tamaño y acabado elegir, cuántas pedir y cuánto cuestan. Las hacemos en Guadalajara y enviamos a todo México.",
     sections: [
       {
-        heading: "Dónde pegar la etiqueta con nombre en cada objeto",
+        heading: "Dónde pegar etiquetas con nombre en cada objeto",
         body: [
           "Pega la etiqueta en una parte lisa y plana de cada objeto: en el cuerpo de la botella o el termo, lejos de la tapa y de la base; en la tapa o en un costado liso de la lonchera; y en una zona plana por fuera de la mochila. Evita costuras, orillas y relieves, donde se despega primero.",
-          "Si no quieres que el nombre se vea a simple vista, en la mochila también puedes pegarla por dentro. En el estuche, igual que en la lonchera, elige una parte lisa por fuera. La tabla resume dónde conviene en cada caso.",
+          "Si no quieres que el nombre se vea a simple vista, en la mochila también puedes pegarla por dentro. La tabla resume dónde conviene en cada caso, incluido el estuche.",
         ],
         table: {
           headers: ["Objeto", "Dónde pegarla", "Evita"],
@@ -4723,19 +4722,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo aplicar la etiqueta para que dure",
         body: [
-          "Limpia y seca la superficie, despega el respaldo sin tocar el adhesivo y presiona desde el centro hacia las orillas para sacar el aire. Después espera un rato antes de mojarla por primera vez. Con ese cuidado, el vinil resistente al agua, al sol y a los rayones aguanta el uso diario.",
-          "Primero, limpia el objeto y déjalo secar por completo. El adhesivo necesita una superficie limpia y seca para pegar bien.",
-          "Segundo, despega el respaldo con cuidado y trata de no tocar el lado del adhesivo con los dedos. Coloca primero el centro de la etiqueta en el lugar elegido.",
-          "Tercero, presiona con el dedo desde el centro hacia las orillas, para que salga el aire y quede pareja. Si la superficie es curva, como una botella, hazlo con calma y por partes.",
-          "Por último, deja pasar un rato antes de mojarla o meterla a la mochila. Así el adhesivo se asienta antes del primer uso.",
+          "Limpia y seca bien la superficie antes de empezar. Despega el respaldo sin tocar el adhesivo, coloca primero el centro de la etiqueta y presiona con el dedo desde ahí hacia las orillas para sacar el aire. Por último, deja pasar un rato antes de mojar el objeto o guardarlo en la mochila.",
+          "Si la superficie es curva, como la de una botella, hazlo con calma y por partes para que la etiqueta quede pareja.",
         ],
       },
       {
         heading: "Cómo cuidar las etiquetas durante el ciclo escolar",
         body: [
-          "El vinil que usamos resiste el agua, el sol y los rayones, según la ficha del producto, pero no es indestructible. Para que dure todo el ciclo, no raspes la etiqueta ni dejes el objeto en remojo largo. Si una orilla se levanta, revisa si quedó sobre una costura o un relieve.",
-          "Las botellas y los termos son los objetos que más se mojan y se lavan, así que ahí conviene más el cuidado: lávalos con calma y no talles la etiqueta con una esponja áspera. En loncheras y mochilas, que se arrastran y se golpean, la mejor protección es haberlas pegado en una zona plana, lejos de las orillas.",
-          "Si cambias de botella o de lonchera a mitad del ciclo, lo práctico es tener unas etiquetas de repuesto desde el principio.",
+          "El vinil que usamos resiste el agua, el sol y los rayones, según la ficha del producto, pero no es indestructible. Para que dure el ciclo escolar, no raspes la etiqueta ni dejes el objeto en remojo largo, y si una orilla se levanta, revisa dónde quedó pegada.",
+          "Las botellas y los termos son los objetos que más se mojan y se lavan, así que ahí conviene más el cuidado: lávalos con calma y no talles la etiqueta con una esponja áspera.",
         ],
       },
       {
@@ -4743,22 +4738,29 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Elige letra grande y colores con buen contraste entre la letra y el fondo, para que el nombre se lea de lejos. A los más chicos les ayuda un dibujo para reconocer sus cosas; para los más grandes funciona mejor algo sencillo con nombre y apellido.",
           "Si son varios hermanos, pide un color distinto para cada uno: así saben cuál es la suya sin leer. También puedes agregar el grado o el grupo, o un teléfono de contacto en las etiquetas de la mochila y la lonchera.",
-          "No necesitas tener el diseño listo. Cuéntanos qué nombre y qué estilo te gustan y te mandamos una prueba digital para aprobar antes de imprimir.",
+          "No necesitas tener el diseño listo: cuéntanos qué nombre y qué estilo te gustan. Para inspirarte, mira los [trabajos en la galería](/galeria).",
+        ],
+      },
+      {
+        heading: "Tamaños, corte y acabado de tus etiquetas con nombre",
+        body: [
+          "Puedes elegir entre tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. También escoges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico. Todas llevan laminado BOPP de alta calidad sobre vinil premium.",
+          "El acabado holográfico tiene un costo extra por pieza. Para decidir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si dudas del material, compara [vinil frente a papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
         heading: "Cuántas etiquetas con nombre pedir",
         body: [
           "Cuenta cada objeto que quieres marcar, multiplícalo por el número de hijos y suma unas cuantas de repuesto. Se venden por cantidad de piezas, no por planilla, con un mínimo de 40 piezas, así que puedes pedir cerca del número que realmente necesitas.",
-          "Un ejemplo: una botella, un termo, una lonchera, una mochila y un estuche son 5 etiquetas por niño; con dos hermanos son 10, y con repuestos para cuadernos y libros llegas a las 40 piezas del mínimo. Si además quieres marcar los útiles, lee nuestra guía de etiquetas escolares personalizadas, que incluye la cuenta completa.",
+          "Un ejemplo: una botella, un termo, una lonchera, una mochila y un estuche son 5 etiquetas por niño; con dos hermanos son 10, y con repuestos para cuadernos y libros llegas a las 40 piezas del mínimo. Si además quieres marcar los útiles, la cuenta completa está en la guía de [etiquetas escolares personalizadas](/blog/etiquetas-escolares-personalizadas-guadalajara).",
           "Si no sabes cuántas necesitas, escríbenos con tu lista de objetos y te ayudamos a calcularlo.",
         ],
       },
       {
         heading: "Cuánto cuestan las etiquetas con nombre y cómo cotizarlas",
         body: [
-          `Las etiquetas de vinil personalizadas empiezan en 40 piezas. 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. Mándanos por WhatsApp el nombre, el diseño y la cantidad, y te mandamos una prueba digital antes de imprimir.`,
-          "La prueba llega normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación. Así se ve el precio por cantidad:",
+          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-vinil-impermeable", 100)}. El precio es por pieza y depende del tamaño que elijas para tus etiquetas. Para cotizar, mándanos por WhatsApp el nombre, el diseño y la cantidad, y antes de imprimir recibirás una prueba digital para aprobar.`,
+          "La prueba llega normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación. También puedes elegir tus opciones en la página de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Así se ve el precio por cantidad:",
         ],
         table: {
           ...sizeTable(["stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
@@ -4767,44 +4769,36 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuándo llegan y cuánto cuesta el envío",
         body: [
-          `Desde que apruebas la prueba, el pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
-          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis. Conviene pedirlas con unas semanas de anticipación al inicio de clases. Para ver cada etapa con detalle, revisa cuánto tarda un pedido de stickers personalizados.`,
-          "Si te preguntas por qué usamos vinil y no papel, lo explicamos en la guía de vinil vs. papel. Y si lo que buscas son etiquetas para tu negocio y no para la escuela, mira cómo se piden en rollo, hoja o por pieza.",
+          `Desde que apruebas la prueba digital, el pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para que lo recojas en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y la recolección en sucursal $${CASABLANCA_PRICE}; en compras de $${FREE_SHIPPING_THRESHOLD} o más, ambos son gratis. Conviene pedirlas con unas semanas de anticipación al inicio de clases. Cada etapa se explica en [tiempos de un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
+          "Si lo que buscas son etiquetas para tu negocio y no para la escuela, mira cómo se piden [en rollo, hoja o pieza](/blog/impresion-de-etiquetas-rollo-hoja-o-por-pieza).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Dónde conviene pegar la etiqueta en una botella?",
-        a: "En una parte lisa del cuerpo, lejos de la tapa y de la base. Evita costuras, orillas y relieves, que es donde la etiqueta se despega primero.",
+        q: "¿Puedo poner un personaje o una foto en la etiqueta?",
+        a: "Sí. Puedes pedirlas con tu propio diseño, un personaje o una foto. Mándanos la imagen o la referencia por WhatsApp junto con el nombre.",
       },
       {
-        q: "¿Las etiquetas aguantan el agua?",
-        a: "Se imprimen en vinil resistente al agua, al sol y a los rayones, según la ficha del producto. Aun así, no las raspes ni dejes el objeto en remojo largo.",
+        q: "¿El laminado BOPP se cobra aparte?",
+        a: "No. El laminado BOPP va siempre incluido, sin costo extra, sea cual sea el acabado que elijas.",
       },
       {
-        q: "¿Cuánto cuestan las etiquetas con nombre?",
-        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}.`,
+        q: "¿Puedo pedir una etiqueta de más de 8 cm?",
+        a: "Sí, como medida especial. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "40 piezas. Se venden por cantidad de piezas, no por planilla, así que puedes pedir cerca del número que necesitas.",
+        q: "¿En qué se diferencian de los stickers con logo?",
+        a: "Los Stickers de Vinil Personalizados sirven para cualquier diseño, personaje o foto, desde 40 piezas. Los Stickers y Etiquetas con tu Logo están pensados para el logo de un negocio, desde 50 piezas.",
       },
       {
-        q: "¿Puedo ver la etiqueta antes de que se imprima?",
-        a: "Sí. La prueba digital llega normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
-      },
-      {
-        q: "¿Cuánto tarda el pedido?",
-        a: `Desde que apruebas la prueba, llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
-      },
-      {
-        q: "¿Envían fuera de Guadalajara?",
-        a: `Sí, enviamos a todo México por $${NATIONAL_SHIPPING_PRICE}, gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. En la zona metropolitana de Guadalajara también puedes recoger en una de las ${CASABLANCA_BRANCHES.length} sucursales Casa Blanca por $${CASABLANCA_PRICE}.`,
+        q: "¿Dónde puedo recoger mi pedido en Guadalajara?",
+        a: `En la zona metropolitana de Guadalajara puedes elegir entre ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
       },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["etiquetas-escolares-personalizadas-guadalajara", "stickers-vinil-vs-papel-diferencias", "cuanto-tarda-un-pedido-de-stickers-personalizados", "impresion-de-etiquetas-rollo-hoja-o-por-pieza", "stickers-personalizados-para-mascotas"],
+    relatedBlogSlugs: ["etiquetas-escolares-personalizadas-guadalajara", "stickers-vinil-vs-papel-diferencias", "troquelado-vs-semitroquelado-stickers", "cuanto-tarda-un-pedido-de-stickers-personalizados", "impresion-de-etiquetas-rollo-hoja-o-por-pieza", "stickers-personalizados-para-mascotas"],
     serviceLink: { href: "/productos/stickers-vinil-impermeable", label: "Ver stickers de vinil personalizados" },
     quoteMessage: "Hola, quiero cotizar etiquetas con nombre para botellas, loncheras y mochilas.\n\nNombre(s):\nCantidad aproximada:\n¿Ya tengo diseño? (sí / no):",
   },
