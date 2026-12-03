@@ -5179,29 +5179,43 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized wedding table details: how to match menu, favor box and stickers in one design so the table looks planned.",
     category: "Guides",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "A wedding table looks planned when every piece seems to belong to the same set. Menu, favor box and stickers can share the same color, the same lettering and the same symbol, and the whole table feels cared for. Here is how to combine them, what goes on the menu card, how to handle allergies, when to lock the design, and what to check per guest and per table before asking for a quote.",
+      "A wedding table looks planned when every piece seems to belong to the same set. Menu, table numbers, favor box and stickers can share the same color, the same lettering and the same symbol, and the whole table feels cared for. Here is how to combine them, what goes on the menu card, how to handle allergies, which sticker options you can choose, and what to check per guest and per table before asking for a quote.",
     sections: [
       {
         heading: "Which personalized wedding table details work together",
         body: [
           "Personalized wedding table details work together when they share one system: a palette, a typeface and a symbol or monogram that repeats. The menu, the favor box and the stickers are different pieces, but with that common thread the table reads as one set and not as separate purchases.",
-          "Stickers reach the most places. A wedding blog mentions labels for wine or water bottles, which can also work as numbered table markers, phrases or monograms on cutlery or plates, candles and favor jars. If you have a different idea, message us on WhatsApp and we will see if it can be done.",
+          "A wedding blog mentions labels for wine or water bottles, which can also work as numbered table markers, phrases or monograms on cutlery or plates, candles and favor jars. These are the Yume pieces you can combine and how each one is ordered.",
         ],
+        table: {
+          headers: ["Piece", "Minimum order", "Where to order"],
+          rows: [
+            ["Vinyl stickers", "40 pieces", "Product page"],
+            ["Stickers with your logo", "50 pieces", "Product page"],
+            ["Personalized favor boxes", "10 pieces", "Product page"],
+            ["Wedding menu", "Based on quote", "WhatsApp"],
+            ["Table numbers", "Based on quote", "WhatsApp"],
+          ],
+        },
       },
       {
         heading: "The wedding menu as a place card",
         body: [
-          "One way to simplify the table is to use the menu as the place card too, with each guest's name above the menu. That way a single piece does two jobs and the table looks cleaner. For more ideas, see the Yume [personalized wedding menu](/en/blog/custom-wedding-menus), which is quoted over WhatsApp.",
-          "A wedding stationery guide also suggests one detail per place setting, such as a small vase, a party cookie with a label or a mini bottle with a name label. Fewer pieces per seat, all with the same design, give a more elegant result than many different pieces.",
+          "One way to simplify the table is to use the menu as the place card too, with each guest's name above the menu. That way a single piece does two jobs and the table looks cleaner. For more ideas, see the Yume [personalized wedding menu](/en/blog/custom-wedding-menus).",
+        ],
+      },
+      {
+        heading: "Table numbers for your wedding",
+        body: [
+          "Yes, at Yume we make table numbers for weddings. They are quoted over WhatsApp: tell us how many tables you will have and share your monogram, your colors or a photo of the invitation as a reference. That way we review your order along with the other table pieces and reply with a quote.",
         ],
       },
       {
         heading: "What goes on a wedding menu card",
         body: [
           "A menu card carries a header with the couple's names or monogram, an optional date, and the dishes in serving order with a short description. Pairings and a closing line are optional. A stationery guide offers this as a reference, not a rule.",
-          "Send us your menu on WhatsApp and we will quote it.",
         ],
       },
       {
@@ -5209,42 +5223,58 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "To mark diets on the menu, a stationery guide recommends letter abbreviations (V, VE, GF, DF, N, SF) after the dish name, with a key at the bottom. For serious allergies it suggests a line that points guests to the catering team, because the card is not an allergy management document.",
           "A wedding guide proposes leaving room on the RSVP for allergies and diets, asking the caterer for the ingredient list of each dish and sharing it with guests who have allergies. It also suggests posting the menu on the wedding website and, for buffets, labeling dishes (vegan, vegetarian, gluten-free, nut-free) and letting guests with allergies serve themselves first.",
-          "So on the card, it is best to put only the abbreviations and the key, and leave allergy handling to the caterer. Tell us which ones you want to mark and we will place them in the design.",
+          "Tell us which abbreviations you want to mark and we will place them in the design.",
         ],
       },
       {
         heading: "Favor box and stickers: one detail per place",
         body: [
           "To keep the table from feeling crowded, pick one detail per place and repeat its design everywhere else. It can be a favor box with the guest's name or a sticker with the wedding monogram on a label. What matters is that colors and symbol match the menu.",
-          "The favor box arrives assembled and empty, so you decide what goes inside, and personalization includes name and theme. See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) page or read about [personalized favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). For labels and markers with your monogram, there are the [stickers with your logo](/en/products/custom-logo-stickers).",
+          "A wedding stationery guide gives other examples for that detail: a small vase, a party cookie with a label or a mini bottle with a name label.",
+          "Favor box personalization includes name and theme. See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) page or read about [personalized favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). If children are coming to the wedding, see ideas for [wedding candy boxes for kids](/en/blog/wedding-candy-boxes-for-kids). For labels and markers with your monogram, there are the [stickers with your logo](/en/products/custom-logo-stickers).",
         ],
+      },
+      {
+        heading: "Wedding table stickers: sizes, cut and finish",
+        body: [
+          "Yume vinyl stickers come in three sizes, with die cut or kiss cut and a matte, glossy or holographic finish. All of them have BOPP lamination and resist water, sun and scratches. You can send us your monogram or any design and order the exact number of pieces from the minimum up.",
+          "The holographic finish has an extra cost per piece. If you need a larger or specific size, it is quoted over WhatsApp. The price per size is on the [vinyl stickers](/en/products/waterproof-vinyl-stickers) page. To choose the cut, see the comparison of [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+        ],
+        table: {
+          headers: ["Size", "Measure"],
+          rows: [
+            ["Small", "Up to 4 cm"],
+            ["Medium", "5 to 6 cm"],
+            ["Large", "7 to 8 cm"],
+          ],
+        },
       },
       {
         heading: "The order of decisions for a table that looks planned",
         body: [
           "Decide in this order: first the palette, then the typeface and finally the symbol or monogram that will repeat. With those three decisions made, every piece is designed on the same base and nothing has to be redone when you add the menu, the favor box or the stickers.",
-          "Message us on WhatsApp to get a quote and we will tell you how to align the design with your palette. For stickers and favor boxes we send you a digital proof before production, and nothing is produced until you approve it. If you work with a wedding planner, share the palette and the proof with her so the pieces match the rest of the decor.",
+          "Message us on WhatsApp and we will tell you how to align the design with your palette. For stickers and favor boxes we send you a digital proof before production, and nothing is produced until you approve it. If you work with a wedding planner, share the palette and the proof with her so the pieces match the rest of the decor.",
         ],
       },
       {
         heading: "When to lock the menu design and order the pieces",
         body: [
           "Close the menu design once the caterer has confirmed the menu. One stationery guide says that usually happens 6 to 8 weeks before the wedding, but that is only a general reference, not an industry standard. For your own order timing with Yume, message us on WhatsApp.",
-          "The wedding menu is quoted over WhatsApp. For [vinyl stickers](/en/products/waterproof-vinyl-stickers), we send a digital proof before printing and we print nothing without your approval.",
+          "If you are also giving favors, read about [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
         ],
       },
       {
         heading: "Checklist per guest and per table",
         body: [
           "A short checklist avoids forgotten items: per guest, check a card or menu with their name, a keepsake and the label or sticker that goes with it; per table, check the numbered marker, menu or card and the shared piece. Confirm everything against your guest list before ordering.",
-          "Add to the list the allergies and diets your guests report on the RSVP and confirm them with the caterer before locking the menu text. Quantities depend on your guest list and how many tables you have. Message us on WhatsApp with those numbers and we will quote the menu and the other pieces. We are in Guadalajara and ship across Mexico.",
+          "Quantities depend on your guest list and how many tables you have. With those numbers we can quote the set. If you are giving one favor box per person, read [how many boxes to order](/en/blog/how-many-candy-boxes-to-order-for-a-wedding).",
         ],
       },
       {
         heading: "What to plan after the table details",
         body: [
           "Once the table system is set, the next step is to decide the keepsake guests take home and the candy table. Each topic has its own guide: here are the links so you can keep planning with the same design and not start from zero on every piece.",
-          "Read about the [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes), the [wedding favor budget per guest](/en/blog/wedding-favor-budget-per-guest) and [when to order wedding favors](/en/blog/when-to-order-wedding-favors). For the keepsake guests take home, see also [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date).",
+          "Read about the [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes), the [wedding favor budget per guest](/en/blog/wedding-favor-budget-per-guest), [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date) and ideas for [stickers for weddings](/en/blog/stickers-for-weddings-events-and-parties).",
         ],
       },
     ],
@@ -5256,36 +5286,28 @@ export const blogPostsEn: BlogPost[] = [
         a: "The wedding menu is quoted over WhatsApp based on your design and the quantity you need.",
       },
       {
-        q: "Can I use the menu as a place card?",
-        a: "Yes. A wedding stationery guide suggests it: put the guest's name above the menu so one piece does two jobs. Tell us how you want it and we will quote it.",
-      },
-      {
-        q: "Can I see the design before production?",
-        a: "For stickers and favor boxes, yes: we send you a digital proof and nothing is produced until you approve it. The wedding menu is quoted over WhatsApp.",
-      },
-      {
         q: "Do the favor boxes come with candy?",
         a: "No. The favor box arrives assembled and empty, ready to fill with the candy or details you choose.",
       },
       {
-        q: "Which pieces can I match on the table with one design?",
-        a: "The wedding menu (quoted over WhatsApp), personalized favor boxes and stickers for labels and markers. What matters is that they share palette, typeface and symbol.",
+        q: "Can I order the exact number of favor boxes?",
+        a: "Yes. From the minimum up you can type the quantity you need, and the price per piece is the same at any quantity.",
+      },
+      {
+        q: "Can I use a photo on the wedding stickers?",
+        a: "Yes. Vinyl stickers are personalized with your design, character or photo.",
+      },
+      {
+        q: "Are the stickers sold by the sheet?",
+        a: "No. Vinyl stickers are sold by number of pieces.",
+      },
+      {
+        q: "How do I pay for an order placed over WhatsApp?",
+        a: "For WhatsApp orders, production starts with a 50% deposit. Online purchases charge the full amount.",
       },
       {
         q: "Do you ship outside Guadalajara?",
         a: "Yes. We work from Guadalajara and ship across Mexico.",
-      },
-      {
-        q: "What goes on a wedding menu card?",
-        a: "According to a stationery guide, a header with the couple's names or monogram, an optional date, the dishes in serving order with a short description, dietary symbols and a key. Pairings and a closing line are optional.",
-      },
-      {
-        q: "How do I mark allergies or diets on the menu?",
-        a: "A stationery guide recommends letter abbreviations (V, VE, GF, DF, N, SF) after the dish name, with a key at the bottom, and a line pointing to the caterer for serious allergies, because the card is not an allergy management document.",
-      },
-      {
-        q: "When should I lock the menu design?",
-        a: "Once the caterer has confirmed the menu. One stationery guide suggests 6 to 8 weeks before the wedding as a general reference. For your timing with Yume, message us on WhatsApp.",
       },
     ],
   },

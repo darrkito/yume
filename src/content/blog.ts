@@ -5633,29 +5633,43 @@ export const blogPosts: BlogPost[] = [
       "Detalles personalizados para mesa de boda: cómo unir menú, dulcero y stickers con un mismo diseño para que la mesa se vea planeada.",
     category: "Guías",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "Una mesa de boda se ve planeada cuando cada pieza parece parte de lo mismo. Menú, dulcero y stickers pueden llevar el mismo color, la misma letra y el mismo símbolo, y entonces el conjunto se siente cuidado. Aquí tienes cómo combinarlos, qué lleva la tarjeta de menú, cómo tratar las alergias, cuándo cerrar el diseño y qué revisar por invitado y por mesa antes de cotizar.",
+      "Una mesa de boda se ve planeada cuando cada pieza parece parte de lo mismo. Menú, números de mesa, dulcero y stickers pueden llevar el mismo color, la misma letra y el mismo símbolo, y entonces el conjunto se siente cuidado. Aquí tienes cómo combinarlos, qué lleva la tarjeta de menú, cómo tratar las alergias, qué opciones de sticker puedes elegir y qué revisar por invitado y por mesa antes de cotizar.",
     sections: [
       {
         heading: "Qué detalles personalizados para mesa de boda funcionan juntos",
         body: [
           "Los detalles personalizados para mesa de boda funcionan juntos cuando comparten un mismo sistema: una paleta, una tipografía y un símbolo o monograma que se repite. El menú, el dulcero y los stickers son piezas distintas, pero con ese hilo conductor la mesa se lee como un solo conjunto y no como compras sueltas.",
-          "Los stickers son los que más lugares alcanzan. Un blog de bodas menciona etiquetas para botellas de vino o agua, que también sirven como marcadores de mesa con número, frases o monogramas en cubiertos o platos, velas y frascos de recuerdo. Si tienes una idea distinta, escríbenos por WhatsApp y vemos si se puede hacer.",
+          "Un blog de bodas menciona etiquetas para botellas de vino o agua, que también sirven como marcadores de mesa con número, frases o monogramas en cubiertos o platos, velas y frascos de recuerdo. Estas son las piezas de Yume que puedes combinar y cómo se pide cada una.",
         ],
+        table: {
+          headers: ["Pieza", "Pedido mínimo", "Dónde se pide"],
+          rows: [
+            ["Stickers de vinil", "40 piezas", "Ficha del producto"],
+            ["Stickers con tu logo", "50 piezas", "Ficha del producto"],
+            ["Dulceros personalizados", "10 piezas", "Ficha del producto"],
+            ["Menú de boda", "Según cotización", "WhatsApp"],
+            ["Números de mesa", "Según cotización", "WhatsApp"],
+          ],
+        },
       },
       {
         heading: "El menú de boda como tarjeta de lugar",
         body: [
-          "Una forma de simplificar la mesa es usar el menú también como tarjeta de lugar, con el nombre de cada invitado arriba del menú. Así una sola pieza cumple dos funciones y la mesa se ve más limpia. Si quieres ver más ideas, revisa el [menú de boda personalizado](/blog/menu-de-boda-personalizado) de Yume, que se cotiza por WhatsApp.",
-          "Una guía de papelería de boda propone además un solo detalle por puesto, por ejemplo un florero pequeño, una galleta de fiesta con etiqueta o una mini botella con etiqueta con el nombre. Menos piezas por lugar, pero todas con el mismo diseño, dan un resultado más elegante que muchas piezas distintas.",
+          "Una forma de simplificar la mesa es usar el menú también como tarjeta de lugar, con el nombre de cada invitado arriba del menú. Así una sola pieza cumple dos funciones y la mesa se ve más limpia. Si quieres ver más ideas, revisa el [menú de boda personalizado](/blog/menu-de-boda-personalizado) de Yume.",
+        ],
+      },
+      {
+        heading: "Números de mesa para tu boda",
+        body: [
+          "Sí, en Yume hacemos números de mesa para boda. Se cotizan por WhatsApp: cuéntanos cuántas mesas tendrás y compártenos tu monograma, tus colores o una foto de la invitación como referencia. Así revisamos tu pedido junto con las demás piezas de la mesa y te respondemos con la cotización.",
         ],
       },
       {
         heading: "Qué lleva la tarjeta de menú de boda",
         body: [
           "Una tarjeta de menú lleva un encabezado con el nombre de la pareja o el monograma, la fecha si quieres, y los platos en orden de servicio con una descripción breve. Los maridajes y la frase de cierre son opcionales. Esa referencia viene de una guía de papelería y no es una norma.",
-          "Mándanos tu menú por WhatsApp y lo cotizamos.",
         ],
       },
       {
@@ -5663,42 +5677,58 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Si quieres marcar dietas en el menú, una guía de papelería recomienda abreviaturas con letras (V, VE, GF, DF, N, SF) después del nombre del plato, con una leyenda al pie. Para alergias graves sugiere una línea que remita al equipo de catering, porque la tarjeta no es un documento de gestión de alergias.",
           "Una guía de bodas propone dejar espacio en el RSVP para alergias y dietas, pedirle al catering la lista de ingredientes de cada plato y compartirla con los invitados que tienen alergias. También sugiere publicar el menú en el sitio web de la boda y, si hay buffet, etiquetar los platos (vegano, vegetariano, sin gluten, sin nueces) y dejar que quien tiene alergias se sirva primero.",
-          "Por eso, en la tarjeta conviene poner solo las abreviaturas y la leyenda, y dejar el manejo de alergias en manos del catering. Cuéntanos cuáles quieres marcar y las acomodamos en el diseño.",
+          "Cuéntanos qué abreviaturas quieres marcar y las acomodamos en el diseño.",
         ],
       },
       {
         heading: "Dulcero y stickers: un detalle por puesto",
         body: [
           "Para que la mesa no se sature, elige un solo detalle por puesto y repite su diseño en lo demás. Puede ser un dulcero con el nombre del invitado o un sticker con el monograma de la boda en una etiqueta. Lo importante es que colores y símbolo coincidan con el menú.",
-          "El dulcero llega armado y vacío, así que tú decides qué lleva dentro, y la personalización incluye nombre y temática. Puedes verlo en la ficha de [dulceros personalizados](/productos/dulceros-personalizados) o en la guía de [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Para etiquetas y marcadores con tu monograma, están los [stickers con tu logo](/productos/stickers-logo-personalizado).",
+          "Una guía de papelería de boda da otros ejemplos para ese detalle: un florero pequeño, una galleta de fiesta con etiqueta o una mini botella con etiqueta con el nombre.",
+          "La personalización del dulcero incluye nombre y temática. Puedes verlo en la ficha de [dulceros personalizados](/productos/dulceros-personalizados) o en la guía de [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Si habrá niños en la boda, mira las ideas de [dulceros para niños invitados](/blog/dulceros-para-ninos-invitados-boda). Para etiquetas y marcadores con tu monograma, están los [stickers con tu logo](/productos/stickers-logo-personalizado).",
         ],
+      },
+      {
+        heading: "Stickers para mesa de boda: tamaños, corte y acabado",
+        body: [
+          "Los stickers de vinil de Yume se piden en tres tamaños, con corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todos llevan laminado BOPP y son resistentes al agua, al sol y a rayones. Puedes mandarnos tu monograma o cualquier diseño y pedir la cantidad exacta de piezas desde el mínimo.",
+          "El acabado holográfico tiene un costo adicional por pieza. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp. El precio por tamaño está en la ficha de [stickers de vinil](/productos/stickers-vinil-impermeable). Para decidir el corte, revisa la comparación de [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+        ],
+        table: {
+          headers: ["Tamaño", "Medida"],
+          rows: [
+            ["Chico", "Hasta 4 cm"],
+            ["Mediano", "De 5 a 6 cm"],
+            ["Grande", "De 7 a 8 cm"],
+          ],
+        },
       },
       {
         heading: "Orden de decisiones para una mesa que se vea planeada",
         body: [
           "Decide en este orden: primero la paleta, luego la tipografía y por último el símbolo o monograma que se repetirá. Con esas tres decisiones tomadas, cada pieza se diseña sobre la misma base y no hay que rehacer nada al sumar el menú, el dulcero o los stickers.",
-          "Escríbenos por WhatsApp para cotizar y te decimos cómo alinear el diseño con tu paleta. En stickers y dulceros te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas. Si trabajas con una wedding planner, comparte con ella la paleta y la prueba para que las piezas coincidan con el resto de la decoración.",
+          "Escríbenos por WhatsApp y te decimos cómo alinear el diseño con tu paleta. En stickers y dulceros te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas. Si trabajas con una wedding planner, comparte con ella la paleta y la prueba para que las piezas coincidan con el resto de la decoración.",
         ],
       },
       {
         heading: "Cuándo cerrar el diseño del menú y pedir las piezas",
         body: [
           "Cierra el diseño del menú cuando el catering ya lo haya confirmado. Una referencia de papelería indica que eso suele ocurrir entre 6 y 8 semanas antes de la boda, pero no es un estándar del sector. Para los tiempos de tu pedido con Yume, escríbenos por WhatsApp.",
-          "El menú de boda se cotiza por WhatsApp. En los [stickers de vinil](/productos/stickers-vinil-impermeable) te enviamos una prueba digital antes de imprimir y no imprimimos nada sin tu aprobación.",
+          "Si además vas a dar recuerdos, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
       {
         heading: "Checklist por invitado y por mesa",
         body: [
           "Un checklist corto evita olvidos: por invitado, revisa tarjeta o menú con su nombre, un detalle de recuerdo y la etiqueta o sticker que lo acompaña; por mesa, revisa marcador con número, menú o carta y la pieza compartida. Confirma todo contra tu lista de invitados antes de pedir.",
-          "Suma a la lista las alergias y dietas que reporten tus invitados en el RSVP y confírmalas con el catering antes de cerrar el texto del menú. Las cantidades dependen de tu lista de invitados y de cuántas mesas tengas. Escríbenos por WhatsApp con esos números y te cotizamos el menú y el resto de las piezas. Estamos en Guadalajara y enviamos a todo México.",
+          "Las cantidades dependen de tu lista de invitados y de cuántas mesas tengas. Con esos números podemos cotizar el conjunto. Si vas a dar un dulcero por persona, revisa [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda).",
         ],
       },
       {
         heading: "Qué planear después de los detalles de mesa",
         body: [
           "Si ya tienes definido el sistema de la mesa, el siguiente paso es decidir el recuerdo que se llevan los invitados y la mesa de dulces. Cada tema tiene su guía: aquí te dejamos los enlaces para seguir planeando con el mismo diseño y sin empezar de cero cada pieza.",
-          "Revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda), el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado) y [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda). Para el recuerdo que se llevan a casa, mira también los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
+          "Revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda), el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado), los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados) y las ideas de [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
     ],
@@ -5710,36 +5740,28 @@ export const blogPosts: BlogPost[] = [
         a: "El menú de boda se cotiza por WhatsApp según tu diseño y la cantidad que necesites.",
       },
       {
-        q: "¿Puedo usar el menú como tarjeta de lugar?",
-        a: "Sí. Es una opción que sugiere una guía de papelería de boda: poner el nombre del invitado arriba del menú para que una sola pieza cumpla dos funciones. Cuéntanos cómo lo quieres y lo cotizamos.",
-      },
-      {
-        q: "¿Puedo ver el diseño antes de producir?",
-        a: "En stickers y dulceros sí: te mandamos una prueba digital y nada se produce hasta que la apruebas. El menú de boda se cotiza por WhatsApp.",
-      },
-      {
         q: "¿Los dulceros incluyen dulces?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
       },
       {
-        q: "¿Qué piezas puedo combinar en la mesa con un mismo diseño?",
-        a: "Menú de boda (se cotiza por WhatsApp), dulceros personalizados y stickers para etiquetas y marcadores. Lo importante es que compartan paleta, tipografía y símbolo.",
+        q: "¿Puedo pedir la cantidad exacta de dulceros?",
+        a: "Sí. A partir del mínimo puedes escribir la cantidad que necesitas, y el precio por pieza es el mismo a cualquier cantidad.",
+      },
+      {
+        q: "¿Puedo usar una foto en los stickers de la boda?",
+        a: "Sí. Los stickers de vinil se personalizan con tu diseño, personaje o foto.",
+      },
+      {
+        q: "¿Los stickers se venden por planilla?",
+        a: "No. Los stickers de vinil se venden por cantidad de piezas.",
+      },
+      {
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "En los pedidos por WhatsApp la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
       },
       {
         q: "¿Envían fuera de Guadalajara?",
         a: "Sí. Trabajamos desde Guadalajara y enviamos a todo México.",
-      },
-      {
-        q: "¿Qué lleva una tarjeta de menú de boda?",
-        a: "Según una guía de papelería, lleva un encabezado con el nombre de la pareja o el monograma, la fecha (opcional), los platos en orden de servicio con una descripción breve, símbolos dietéticos y una leyenda. Los maridajes y la frase de cierre son opcionales.",
-      },
-      {
-        q: "¿Cómo marco alergias o dietas en el menú?",
-        a: "Una guía de papelería recomienda abreviaturas con letras (V, VE, GF, DF, N, SF) tras el nombre del plato, con una leyenda al pie, y una línea que remita al catering en alergias graves, porque la tarjeta no es un documento de gestión de alergias.",
-      },
-      {
-        q: "¿Cuándo debo cerrar el diseño del menú?",
-        a: "Cuando el catering ya confirmó el menú. Una referencia de papelería indica que suele ser entre 6 y 8 semanas antes de la boda, pero no es un estándar del sector. Para los tiempos de tu pedido con Yume, escríbenos por WhatsApp.",
       },
     ],
   },
