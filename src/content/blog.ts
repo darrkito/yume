@@ -4844,116 +4844,124 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "impresion-de-etiquetas-rollo-hoja-o-por-pieza",
-    title: "Impresión de etiquetas personalizadas: en rollo, en hoja o por pieza",
+    title: "Impresión de etiquetas: en rollo, en hoja o por pieza",
     metaTitle: "Impresión de etiquetas: en rollo, en hoja o por pieza",
     description:
       "Impresión de etiquetas en rollo, en hoja o por pieza: cuál elegir según cantidad, diseños y material, con precios reales desde 50 piezas.",
     category: "Guías",
     publishedAt: "2026-10-20",
-    modifiedAt: "2026-11-07",
+    modifiedAt: "2026-12-03",
     intro:
-      "Cuando buscas dónde mandar a hacer la impresión de etiquetas, la primera decisión no es el diseño sino el formato: hay imprentas que trabajan etiquetas en rollo, otras que imprimen hojas completas y otras que te entregan cada etiqueta cortada a su forma. Cada formato tiene sentido para una necesidad distinta, ya sea el empaque de tu negocio, los detalles de una boda o el souvenir de un baby shower, y elegir el equivocado es la forma más común de pagar de más o de terminar con etiquetas que no te sirven.",
+      "Cuando buscas dónde mandar a hacer la impresión de etiquetas, una de las primeras decisiones es el formato: en rollo, en hoja o por pieza. Cada uno responde a una necesidad distinta, ya sea el empaque de tu marca, los detalles de una boda o el souvenir de un baby shower. Aquí los comparas antes de pedir.",
     sections: [
       {
         heading: "Impresión de etiquetas: qué cambia entre rollo, hoja y pieza",
         body: [
-          "La diferencia está en cómo llegan y cómo se aplican. El rollo es una tira continua sobre un respaldo, pensada para tiradas largas y volúmenes altos. La hoja viene precortada y se despega a mano. La pieza se corta a la forma de tu diseño y la pides por cantidad exacta.",
-          "La hoja es una opción para pruebas de diseño y tiradas cortas de temporada, y el rollo para pedidos grandes. La pieza cortada a la forma de tu diseño es lo que hacemos en Yume.",
-          "Con estas tres ideas claras, el resto de la guía te ayuda a decidir según cantidad, forma de aplicación, número de diseños y material.",
+          "La diferencia está en cómo llegan las etiquetas y cómo se aplican. En rollo vienen en una tira continua sobre un respaldo, pensada para tiradas largas. En hoja vienen precortadas en un pliego y se despegan a mano. Por pieza se cortan a la forma de tu diseño y pides por cantidad.",
         ],
+        table: {
+          headers: ["Formato", "Cómo llega", "Cómo se aplica", "En Yume"],
+          rows: [
+            ["Rollo", "Tira continua sobre un respaldo", "Con etiquetadora o a mano desde un soporte", "No está en catálogo"],
+            ["Hoja", "Varias etiquetas precortadas en un pliego", "A mano", "No es nuestro formato"],
+            ["Pieza", "Cortada a la forma de tu diseño", "A mano", "Sí, es lo que hacemos"],
+          ],
+        },
       },
       {
         heading: "Etiquetas en rollo: para volumen y máquinas etiquetadoras",
         body: [
-          "Las etiquetas en rollo convienen cuando repites el mismo diseño muchas veces y las aplicas con una máquina etiquetadora. Se pueden usar también a mano desde un soporte, pero su ventaja real aparece en tiradas largas. En Yume no tenemos rollo en el catálogo, así que escríbenos por WhatsApp antes de pedir si lo necesitas.",
-          "Otra diferencia práctica es la impresión: un rollo imprimible necesita una impresora específica. Como referencia general, con prensas digitales no hay cargos por placas ni por cuatricromía, y con flexografía es probable que haya cargos extra.",
-          "La contraparte es que se suelen trabajar en tirajes grandes del mismo diseño: si apenas estás arrancando o cambias de diseño seguido, terminas comprando más de las que vas a usar.",
+          "Las etiquetas en rollo convienen cuando repites el mismo diseño muchas veces y las aplicas con una máquina etiquetadora. También se pueden pegar a mano desde un soporte, pero su ventaja aparece en tiradas largas. Si cambias de diseño seguido, puedes terminar comprando más de las que vas a usar.",
+          "Un rollo imprimible necesita una impresora específica. En Yume no tenemos etiquetas en rollo en el catálogo, así que escríbenos por WhatsApp antes de pedir si tu proyecto lo requiere.",
         ],
       },
       {
         heading: "Etiquetas en hoja: varias en un mismo pliego",
         body: [
-          "La hoja trae varias etiquetas precortadas en un pliego de 8.5 x 11 pulgadas que se despegan a mano. Es práctica para necesidades pequeñas u ocasionales y para probar un diseño, y se imprime en impresoras estándar de inyección de tinta o láser. Su límite son las medidas y formas ya definidas.",
-          "Si estás pensando en imprimirlas en casa, en nuestra guía de [dónde imprimir stickers personalizados](/blog/donde-imprimir-stickers-personalizados-mexico) comparamos imprimir tú mismo contra mandarlas a hacer.",
+          "La hoja reúne varias etiquetas precortadas en un pliego y cada una se despega a mano. Es práctica para necesidades pequeñas u ocasionales y para probar un diseño en tiradas cortas de temporada. Su límite está en que las medidas y las formas ya vienen definidas en el pliego.",
+          "Las hojas de etiquetas se imprimen en impresoras estándar de inyección de tinta o láser. Si estás comparando hacerlo en casa contra mandarlas a hacer, revisa [dónde imprimir stickers personalizados](/blog/donde-imprimir-stickers-personalizados-mexico).",
         ],
       },
       {
         heading: "Etiquetas por pieza: cortadas a la forma de tu diseño",
         body: [
-          "La etiqueta por pieza sigue la silueta de tu logo o diseño y la pides por cantidad exacta, no por hoja ni por rollo. Puedes elegir troquelado, con cada etiqueta suelta, o semitroquelado, cortada a la forma sobre su respaldo. Es el formato que trabajamos en Yume, desde 50 piezas con tu logo.",
-          "Es el formato que mejor le queda a quien pega a mano y necesita variedad: empaques, bolsas, frascos, velas, cajas de envío o detalles de un evento. Pides sin comprometerte a un tiraje grande, y antes de imprimir te mandamos una prueba digital para aprobar.",
-          "Puedes ver las [etiquetas con tu logo](/productos/stickers-logo-personalizado) o los [stickers de vinil](/productos/stickers-vinil-impermeable) con tu diseño, personaje o foto.",
+          "La etiqueta por pieza sigue la silueta de tu logo o diseño y la pides por cantidad de piezas, no por hoja ni por rollo. Es el formato que trabajamos en Yume, con prueba digital para que apruebes cómo se ve tu etiqueta antes de imprimir.",
+          "Al pedir eliges entre [troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers): el primero entrega cada etiqueta suelta y el segundo la corta a la forma sobre su respaldo.",
+          "También eliges el tamaño: chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm).",
+          "Para el logo de tu marca están las [etiquetas con tu logo](/productos/stickers-logo-personalizado), y para un personaje, una mascota o una foto, los [stickers de vinil](/productos/stickers-vinil-impermeable).",
         ],
       },
       {
-        heading: "Etiquetas para eventos: por qué casi nunca necesitas rollo",
+        heading: "Etiquetas para eventos: cuándo conviene pedir por pieza",
         body: [
-          "Un evento suele pedir varios diseños en cantidades pequeñas: una para los souvenirs, otra para la mesa de dulces, otra para las copas. Por eso encaja mejor la hoja o la pieza, y el rollo se queda para repetir el mismo diseño muchas veces.",
-          "Si tu boda, baby shower, bautizo o evento de empresa lleva un diseño distinto por cada detalle, con la etiqueta por pieza pides la cantidad exacta de cada uno: desde 50 piezas en las etiquetas con tu logo y desde 40 en los stickers de vinil con tu diseño.",
+          "Un evento suele pedir varios diseños en cantidades pequeñas: uno para los souvenirs, otro para la mesa de dulces y otro para las copas. Por eso la etiqueta por pieza encaja bien en bodas, baby showers, bautizos y eventos de empresa, donde cada detalle lleva su propia imagen.",
+          "Haz tu pedido con al menos 3 a 4 semanas de anticipación a la fecha de tu celebración. Para entender cada etapa, revisa [cuánto tarda un pedido](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados), y para inspirarte, nuestra guía de [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
       {
         heading: "Material y acabado: el formato no da la resistencia al agua",
         body: [
-          "Lo que resiste el agua es el material, no el formato. Una etiqueta de papel no se vuelve impermeable, y los consejos para proteger la impresión funcionan mejor con base de película. Nuestras etiquetas son de vinil y resistentes al agua; si habrá hielo, hieleras o botellas frías, pide siempre un material resistente.",
-          "Los Stickers de Vinil Personalizados además resisten el sol y los rayones. En acabado eliges mate, brillante u holográfico (el holográfico suma $0.50 por pieza). Todos nuestros stickers llevan laminado BOPP de alta calidad. La comparación completa está en nuestra guía de [vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias).",
-          "Si imprimes en casa con inyección de tinta, Una guía recomienda usar el ajuste de papel fotográfico o brillante y dejar secar al menos unas horas, idealmente 24. Para protección extra menciona barniz en spray transparente brillante o una hoja de sobrecapa transparente.",
+          "Lo que decide si una etiqueta resiste el agua es su material, no que venga en rollo, hoja o pieza. Los Stickers de Vinil Personalizados son de vinil premium con laminado BOPP y resisten el agua, el sol y los rayones. Una etiqueta de papel no se vuelve impermeable.",
+          "En acabado eliges mate, brillante u holográfico, y este último tiene un costo extra por pieza. El laminado BOPP va incluido en todos nuestros stickers. La comparación de materiales está en [vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
         heading: "Cuánto cuesta la impresión de etiquetas por pieza",
         body: [
-          `100 piezas (tamaño chico): precios reales de nuestro catálogo en la tabla. El envío va aparte: $${NATIONAL_SHIPPING_PRICE} a todo México o $${CASABLANCA_PRICE} si recoges en una sucursal de Guadalajara, y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
-          "El pedido mínimo es de 50 piezas en las etiquetas con tu logo y de 40 piezas en los stickers de vinil, así que pides cerca del número que de verdad vas a usar.",
+          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-logo-personalizado", 100)} MXN en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} MXN en stickers de vinil con tu diseño. El precio cambia según el tamaño que elijas, y en la tabla puedes comparar ambos productos en distintas cantidades antes de hacer tu pedido.`,
+          `El pedido mínimo es de 50 piezas en las etiquetas con tu logo ($${priceOf("stickers-logo-personalizado", 50)} MXN en tamaño chico) y de 40 piezas en los stickers de vinil ($${priceOf("stickers-vinil-impermeable", 40)} MXN en tamaño chico).`,
+          `El envío va aparte: $${NATIONAL_SHIPPING_PRICE} a todo México o $${CASABLANCA_PRICE} si recoges en una sucursal de Guadalajara, y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Hay más detalle en [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).`,
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
         },
       },
       {
-        heading: "Cómo elegir en 4 preguntas",
+        heading: "Cómo elegir entre rollo, hoja o pieza en 4 preguntas",
         body: [
-          "Cuatro preguntas resuelven casi todo: cuántas necesitas y de cuántos diseños, cómo las vas a pegar, qué forma tiene tu logo y si se van a mojar. Con esas respuestas sabes si te conviene rollo, hoja o pieza, sin comprar de más ni quedarte con etiquetas que no te sirven.",
-          "¿Cuántas necesitas? Si son decenas o cientos, por pieza. Si son miles del mismo diseño cada mes, vale la pena cotizar en rollo.",
-          "¿Cómo las vas a pegar? A mano: por pieza o en hoja. Con máquina etiquetadora: en rollo.",
-          "¿Qué forma tiene tu logo? Si no es un rectángulo o un círculo, una etiqueta cortada a su forma se ve mucho mejor que un cuadro con fondo blanco alrededor.",
-          "¿Se va a mojar o a manejar mucho? Entonces pide un material resistente, como el vinil, y no papel.",
+          "Antes de pedir, responde cuántas etiquetas necesitas y de cuántos diseños, cómo las vas a pegar, qué forma tiene tu logo y si se van a mojar. Con esas cuatro respuestas puedes decidir entre rollo, hoja o pieza y evitar un formato que no corresponda a tu proyecto.",
         ],
+        table: {
+          headers: ["Tu respuesta", "Qué considerar"],
+          rows: [
+            ["Necesitas decenas o cientos", "Por pieza"],
+            ["Necesitas miles del mismo diseño cada mes", "Cotizar en rollo"],
+            ["Las pegas con máquina etiquetadora", "Rollo"],
+            ["Las pegas a mano", "Por pieza o en hoja"],
+            ["Tu logo tiene una forma propia", "Por pieza, cortada a su forma"],
+            ["Se van a mojar", "Un material resistente, como el vinil"],
+          ],
+        },
       },
     ],
     faq: [
       {
-        q: "¿Qué es mejor, etiquetas en rollo o en hoja?",
-        a: "Depende de cómo las aplicas: en rollo si usas máquina etiquetadora o despachador y pides tirajes grandes del mismo diseño; en hoja o por pieza si las pegas a mano y necesitas cantidades más chicas.",
+        q: "¿Cuándo recibo la prueba digital de mis etiquetas?",
+        a: "La prueba digital llega en un máximo de 24 horas después del pago.",
       },
       {
-        q: "¿Puedo imprimir etiquetas en hoja con mi impresora de oficina?",
-        a: "Como referencia general, las hojas de etiquetas se imprimen en impresoras estándar de inyección de tinta o láser, a diferencia de un rollo imprimible, que necesita una impresora específica.",
+        q: "¿Cuánto tarda en llegar mi pedido de etiquetas?",
+        a: `Desde que apruebas la prueba, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en una sucursal de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
       },
       {
-        q: "¿Cuál es el mínimo para imprimir etiquetas en Yume?",
-        a: "50 piezas en las Etiquetas con tu Logo y 40 piezas en los Stickers de Vinil Personalizados.",
+        q: "¿En qué se diferencian las etiquetas con tu logo de los stickers de vinil?",
+        a: "Usan el mismo tipo de vinil, con distinto mínimo y precio. Las etiquetas con tu logo están pensadas para la imagen de tu negocio y los stickers de vinil para cualquier diseño, personaje, mascota o foto.",
       },
       {
-        q: "¿Cuánto cuestan 100 etiquetas personalizadas?",
-        a: `100 piezas (tamaño chico): 100 etiquetas con tu logo cuestan $${priceOf("stickers-logo-personalizado", 100)} y 100 stickers de vinil con tu diseño cuestan $${priceOf("stickers-vinil-impermeable", 100)}.`,
+        q: "¿Puedo pedir una etiqueta de más de 8 cm?",
+        a: "Sí, escríbenos por WhatsApp con la medida y la cantidad para cotizarla aparte.",
       },
       {
-        q: "¿Imprimen etiquetas en rollo?",
-        a: "No tenemos etiquetas en rollo en el catálogo: trabajamos etiquetas troqueladas o semitroqueladas por pieza. Si tu producción usa etiquetadora, escríbenos por WhatsApp antes de pedir.",
+        q: "¿Cómo se paga si pido por WhatsApp?",
+        a: "En pedidos por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
       },
       {
-        q: "¿Las etiquetas resisten el agua?",
-        a: "Sí, todas nuestras etiquetas y stickers son de vinil resistente al agua. Lo que decide la resistencia es el material y no el formato: una etiqueta de papel no se vuelve impermeable.",
-      },
-      {
-        q: "¿Cuánto tarda la impresión de mis etiquetas?",
-        a: `La prueba digital llega en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en una sucursal de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+        q: "¿Qué pasa si mis etiquetas llegan con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avisa dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; el envío de regreso lo pagas tú.",
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "donde-imprimir-stickers-personalizados-mexico"],
-
+    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "donde-imprimir-stickers-personalizados-mexico", "troquelado-vs-semitroquelado-stickers", "cuanto-cuesta-imprimir-stickers"],
   },
   {
     slug: "etiquetas-navidenas-personalizadas",
