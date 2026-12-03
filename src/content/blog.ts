@@ -3326,16 +3326,15 @@ export const blogPosts: BlogPost[] = [
       "Cómo usar tu placa de reseñas de Google: qué enlace mandarnos, cómo probar el NFC y QR al recibirla y dónde colocarla para que dejen su reseña.",
     category: "Guías",
     publishedAt: "2026-09-15",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-12-03",
     intro:
-      "A diferencia de otras placas NFC que venden «en blanco» y te piden programarlas tú mismo con una app, en Yume el NFC y el QR ya vienen configurados con el enlace de tu negocio desde que la producimos: la sacas de la caja y ya está lista para que tus clientes la usen. Esta guía te explica, paso a paso, qué nos mandas, cómo la pruebas, dónde la pones y qué hacer si algo cambia en tu negocio.",
+      "En Yume, el NFC y el QR de tu placa de reseñas de Google se configuran con el enlace de tu negocio desde que la producimos: la sacas de la caja y está lista para que tus clientes la usen. Esta guía te explica, paso a paso, qué nos mandas, cómo la pruebas, dónde la pones y qué hacer si algo cambia en tu negocio.",
     sections: [
       {
         heading: "Qué necesitamos de ti antes de producir tu placa de reseñas de Google",
         body: [
           "Solo necesitamos el enlace de tu reseña de Google o, si no lo tienes a la mano, el nombre exacto de tu negocio tal como aparece en Google. Te lo pedimos por WhatsApp después de tu compra, y con eso programamos el NFC y generamos el código QR antes de producir tu placa.",
           "Mientras más preciso sea el dato, mejor: si tu negocio comparte nombre con otros, mándanos el enlace directo o la dirección de tu ficha para que la placa lleve a la correcta. Para eso existe este paso: tus clientes no tendrán que buscarte entre resultados parecidos.",
-          "No tienes que descargar ninguna app, crear una cuenta con nosotros ni pagar una suscripción. Es un pago único y la placa no depende de ningún servicio mensual para funcionar.",
         ],
       },
       {
@@ -3356,6 +3355,13 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Cuántas piezas puedes pedir y si tu placa de reseñas tiene mensualidad",
+        body: [
+          "Puedes pedir tu placa o tu stand desde una sola pieza, con un pago único. No hay mensualidad, no necesitas descargar una aplicación y no creas una cuenta con nosotros. La entregamos ya programada con el enlace de reseñas de tu negocio y con el código QR impreso.",
+          "Las dos versiones también se pueden pedir con tu logo. Revisa las opciones de la [placa NFC con QR](/productos/placa-resena-google-nfc) o del [stand NFC con QR](/productos/stand-resena-google-nfc). Si estás comparando formas de cobro, tenemos una guía de [pago único vs suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion).",
+        ],
+      },
+      {
         heading: "El día que la recibes: cómo probar tu placa",
         body: [
           "La placa llega funcionando: no hay nada que instalar ni escanear para activarla. Antes de dejarla a la vista, acerca tu propio teléfono a la placa y, después, escanea el QR con la cámara. Ambos deben llevarte directo a la pantalla para dejar una reseña de tu negocio.",
@@ -3367,16 +3373,16 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo lo usa tu cliente para dejar su reseña",
         body: [
           "Tu cliente tiene dos caminos y ambos terminan en el mismo lugar: acerca su teléfono a la placa (NFC) o escanea el código QR con la cámara. No instala nada y no necesita crear cuenta con nosotros. Solo llega a la pantalla para dejar su reseña de tu negocio.",
-          "El QR existe como respaldo: sirve cuando el teléfono tiene el NFC desactivado o cuando la persona prefiere usar la cámara. Por eso conviene que el código quede visible y sin tapar, aunque el NFC sea la vía más rápida. Si quieres comparar ambas opciones, revisa [placa NFC vs QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas).",
-          "Un buen momento para mencionarla es cuando tu cliente ya está contento: al pagar, al recoger su pedido o al terminar la consulta. Una frase breve basta: «Si hoy quedaste a gusto, puedes dejarnos tu reseña tocando aquí con tu teléfono».",
+          "El QR existe como respaldo: sirve cuando el teléfono tiene el NFC desactivado o cuando la persona prefiere usar la cámara. Por eso conviene que el código quede visible y sin tapar, aunque el NFC sea la vía más rápida. Puedes ver la comparación de [placa NFC vs QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas) y la guía sobre [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
+          "Puedes mencionarla al pagar, al recoger un pedido o al terminar una consulta. Una frase breve y neutral basta: «Puedes dejarnos tu reseña acercando tu teléfono a la placa».",
         ],
       },
       {
         heading: "Dónde colocar tu placa para que se use",
         body: [
-          "Colócala donde tu cliente ya esté frente a ti en el momento de decidir si quedó satisfecho: junto a la caja, en el mostrador de recepción, en la mesa al llegar la cuenta o en el escritorio al terminar una consulta. Evita esquinas o paredes alejadas, donde nadie se detiene.",
+          "Colócala donde tu cliente esté cerca de ti al cerrar su visita: junto a la caja, en el mostrador de recepción, en la mesa al llegar la cuenta o en el escritorio al terminar una consulta. Evita esquinas o paredes alejadas, donde nadie se detiene.",
           "Cuida que el frente de la placa no quede detrás de objetos, tarjeteros o cables, porque el NFC se lee acercando el teléfono y el QR necesita verse completo. Revisa de vez en cuando que siga limpia y a la vista.",
-          "Tenemos guías de ubicación para [consultorios](/blog/placa-resenas-google-para-consultorios), [restaurantes](/blog/placa-resenas-google-para-restaurantes), [salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias) y [eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
+          "Para elegir el punto exacto, revisa [dónde poner tu placa](/blog/donde-poner-placa-resenas-google). También tenemos guías para [consultorios](/blog/placa-resenas-google-para-consultorios), [restaurantes](/blog/placa-resenas-google-para-restaurantes), [salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias) y [eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
         ],
       },
       {
@@ -3388,8 +3394,9 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Después de colocarla: cómo conseguir más reseñas",
         body: [
-          "Colocar la placa es el primer paso; lo que sigue es acostumbrarte a mencionarla cuando tu cliente queda contento. Si tu ficha de negocio aún no está lista, revisa cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas) y pedir reseñas. Para ideas de cuándo y cómo pedirlas, lee cómo [conseguir más reseñas](/blog/como-conseguir-mas-resenas-de-google-nfc-qr) con NFC y QR.",
-          "Si dudas entre un modelo de pago único y uno de suscripción, compara [pago único vs suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion). Y para conocer mejor a tus clientes, puedes [hacer una encuesta de satisfacción](/blog/como-hacer-una-encuesta-de-satisfaccion-del-cliente).",
+          "Colocar la placa es el primer paso: facilita que tu cliente llegue a la pantalla de reseña, pero no garantiza que la escriba. Lo que sigue es acostumbrarte a mencionarla con todos tus clientes, sin escoger a quién, como parte normal de cada visita.",
+          "Si tu ficha de negocio aún no está lista, revisa cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas). Para ideas de cuándo y cómo pedirlas, lee cómo [conseguir más reseñas](/blog/como-conseguir-mas-resenas-de-google-nfc-qr) con NFC y QR, y consulta [qué pedir y qué evitar](/blog/que-si-y-que-no-pedir-resenas-google-politicas).",
+          "Y para conocer mejor a tus clientes, puedes [hacer una encuesta de satisfacción](/blog/como-hacer-una-encuesta-de-satisfaccion-del-cliente).",
         ],
       },
     ],
@@ -3426,9 +3433,17 @@ export const blogPosts: BlogPost[] = [
         q: "¿Qué hago si mi negocio cambia de nombre o de ficha?",
         a: "Escríbenos por WhatsApp. Según el caso, se puede reprogramar la misma placa o puede hacer falta una nueva.",
       },
+      {
+        q: "¿Puedo pedir la placa o el stand con mi logo?",
+        a: "Sí. Tanto la Placa como el Stand tienen opción con el logo de tu negocio, que puedes consultar en su página de producto.",
+      },
+      {
+        q: "¿Qué hace mi cliente si su NFC está apagado?",
+        a: "Puede abrir la cámara de su teléfono y escanear el código QR impreso, que lleva a la misma pantalla de reseña.",
+      },
     ],
     relatedProductSlugs: ["placa-resena-google-nfc", "stand-resena-google-nfc"],
-    relatedBlogSlugs: ["placas-resenas-google-pago-unico-vs-suscripcion", "como-conseguir-mas-resenas-de-google-nfc-qr", "placa-nfc-vs-codigo-qr-impreso-resenas", "como-configurar-perfil-de-google-y-pedir-resenas", "placa-resenas-google-para-consultorios", "placa-resenas-google-para-restaurantes", "placa-resenas-google-para-salones-esteticas-y-barberias", "placa-resenas-google-para-planners-y-eventos", "como-hacer-una-encuesta-de-satisfaccion-del-cliente"],
+    relatedBlogSlugs: ["placas-resenas-google-pago-unico-vs-suscripcion", "como-conseguir-mas-resenas-de-google-nfc-qr", "placa-nfc-vs-codigo-qr-impreso-resenas", "como-configurar-perfil-de-google-y-pedir-resenas", "donde-poner-placa-resenas-google", "placa-nfc-funciona-iphone-android", "que-si-y-que-no-pedir-resenas-google-politicas", "placa-resenas-google-para-consultorios", "placa-resenas-google-para-restaurantes", "placa-resenas-google-para-salones-esteticas-y-barberias", "placa-resenas-google-para-planners-y-eventos", "como-hacer-una-encuesta-de-satisfaccion-del-cliente"],
   },
   {
     slug: "papeleria-personalizada-vs-plantillas-genericas",
