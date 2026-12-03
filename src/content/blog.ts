@@ -1205,15 +1205,15 @@ export const blogPosts: BlogPost[] = [
       `Recetarios médicos personalizados en Guadalajara: qué datos lleva el membrete, tamaño, desde $${recetarioPrice("sin-diseno")} y prueba digital antes de imprimir.`,
     category: "Guías",
     publishedAt: "2026-08-28",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-12-03",
     intro:
       "Si tienes un consultorio en Guadalajara, Zapopan o cualquier ciudad de Jalisco, el recetario que usas todos los días también es parte de la imagen de tu consultorio. Uno genérico, comprado en una papelería cualquiera, no comunica lo mismo que uno con tu membrete, tu cédula profesional y el diseño de tu consultorio. Esta guía cubre lo que necesitas saber antes de pedir un [recetario médico personalizado](/productos/recetario-medico-personalizado).",
     sections: [
       {
         heading: "Qué datos lleva tu membrete",
         body: [
-          "Tu membrete debe incluir tu nombre completo, especialidad, número de cédula profesional (y de especialidad, si aplica), y los datos de contacto del consultorio: dirección, teléfono y, si quieres, horario. Son los datos fijos que se imprimen una sola vez para que no los escribas a mano en cada receta.",
-          "Si compartes consultorio con otros especialistas o trabajas en más de una dirección, es común usar un membrete distinto por ubicación en vez de intentar meter toda la información en uno solo: se ve más limpio y evita confusiones para el paciente.",
+          "Tu membrete debe incluir tu nombre completo, especialidad, número de cédula profesional (y de especialidad, si aplica) y los datos de contacto del consultorio: dirección, teléfono y, si quieres, horario. Son datos fijos que se imprimen en el recetario para que no los escribas a mano en cada receta.",
+          "Si compartes consultorio con otros especialistas o trabajas en más de una dirección, puedes usar un membrete distinto por ubicación en vez de intentar meter toda la información en uno solo: se ve más limpio y evita confusiones para el paciente.",
           "Antes de cotizar, junta tus datos tal como aparecen en tus documentos oficiales: copia el número de cédula sin reescribirlo de memoria y confirma que el teléfono y la dirección sean los que quieres que use el paciente. Si ya tienes un logo, mándalo; si no, puedes pedir la opción con diseño y lo armamos contigo.",
           "Para saber qué datos se llenan después, ya con cada paciente, y cuáles conviene dejar preimpresos, revisa la guía sobre los [datos de la receta médica en México](/blog/datos-obligatorios-receta-medica-mexico).",
         ],
@@ -1221,17 +1221,16 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaño y papel del recetario médico",
         body: [
-          "En Yume el recetario es Media Carta (14 × 21.5 cm), de 100 hojas, en papel Bond de 90 gr color blanco. Ese es el formato que producimos para el recetario médico personalizado: cabe en un folder o expediente sin doblarse y deja espacio para escribir a mano cada receta.",
+          "El recetario médico personalizado de Yume es tamaño Media Carta (14 × 21.5 cm), tiene 100 hojas y se imprime en papel Bond de 90 gr color blanco. Ese es el formato que producimos, tanto si mandas tu diseño ya listo como si pides que armemos el membrete contigo.",
           "Si tu consultorio maneja recetas para trámites específicos (por ejemplo, con folio o código de barras para alguna institución), coméntalo al cotizar: es información que hay que confirmar antes de mandar a imprimir, no algo que se pueda improvisar después.",
-          "Si lo que te hace dudar es si conviene imprimir o pasarte a una receta digital, revisa la comparación de [recetario impreso o digital](/blog/recetario-medico-impreso-vs-digital) antes de decidir.",
         ],
       },
       {
-        heading: "Cuánto cuesta un recetario médico personalizado",
+        heading: "Recetarios médicos personalizados: precio por opción",
         body: [
-          `Un recetario de 100 hojas cuesta $${recetarioPrice("sin-diseno")} si ya tienes tu diseño listo y $${recetarioPrice("con-diseno")} si lo diseñamos contigo. En ambos casos recibes una prueba digital del membrete y solo producimos cuando la apruebas. Los precios son en pesos mexicanos y por recetario completo.`,
+          `Un recetario de 100 hojas cuesta $${recetarioPrice("sin-diseno")} si ya tienes tu diseño listo y $${recetarioPrice("con-diseno")} si lo diseñamos contigo. Los precios son en pesos mexicanos y por recetario completo. En ambos casos recibes una prueba digital del membrete y solo producimos cuando la apruebas.`,
           "La diferencia entre las dos opciones es el trabajo de diseño: la opción sin diseño es para cuando ya tienes un archivo editable con tu membrete, y la opción con diseño incluye que armemos el membrete contigo a partir de tus datos profesionales, con los ajustes que necesites antes de imprimir.",
-          "Si necesitas más de un recetario, por ejemplo uno por consultorio, escríbenos por WhatsApp y lo cotizamos juntos. Para decidir entre las dos opciones con calma, la guía de [recetario con diseño o sin diseño](/blog/recetario-medico-con-diseno-vs-sin-diseno) explica qué incluye cada una.",
+          "Si necesitas más de un recetario, por ejemplo uno por consultorio, escríbenos por WhatsApp y lo cotizamos juntos.",
         ],
         table: {
           headers: ["Opción", "Precio", "Qué incluye"],
@@ -1242,11 +1241,10 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
-        heading: "El proceso: de la cotización a tener el recetario en mano",
+        heading: "Cómo pedir recetarios médicos personalizados en Guadalajara",
         body: [
-          "El proceso es igual en Guadalajara que en cualquier ciudad de México, porque el diseño se aprueba a distancia: cotizas por WhatsApp o en la tienda en línea, mandas tus datos o tu logo, revisas la prueba digital y, hasta que la apruebas, se manda a producción.",
-          "Ese paso de aprobación es el que evita el error más común al personalizar papelería: mandar a imprimir sin haber visto el diseño final y encontrar una errata en la cédula profesional o en el teléfono ya con las 100 hojas impresas.",
-          "Cuando te llegue la prueba digital, revisa con calma cuatro cosas: que tu nombre esté bien escrito, que el número de cédula coincida con tu documento, que el teléfono marque al consultorio correcto y que la dirección esté completa. Si algo no cuadra, pide el ajuste en ese momento, que es cuando corregirlo es más fácil.",
+          "Para pedirlo, cotizas por WhatsApp o en la tienda en línea, mandas tus datos o tu logo, revisas la prueba digital y, cuando la apruebas, se manda a producción. El proceso es igual en Guadalajara que en cualquier ciudad de México, porque el diseño se aprueba a distancia.",
+          "Cuando te llegue la prueba digital, revisa con calma cuatro cosas: que tu nombre esté bien escrito, que el número de cédula coincida con tu documento, que el teléfono marque al consultorio correcto y que la dirección esté completa. Si algo no cuadra, pide el ajuste en ese momento, antes de que se imprima.",
           "Si quieres ver el paso a paso general de pedir papelería a distancia, lee cómo [pedir papelería personalizada en línea](/blog/como-pedir-papeleria-personalizada-en-linea).",
         ],
       },
@@ -1259,9 +1257,16 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Pago del pedido y defectos de fábrica",
+        body: [
+          "Si pides por WhatsApp, la producción empieza con un anticipo del 50%; si compras en línea, se cobra el total. Ante un defecto de fábrica hacemos cambio, sin reembolso, y debes avisar dentro de las 48 horas posteriores a la entrega, con fotos o video del problema.",
+          "Para el cambio, envías el artículo de regreso y el costo de ese envío corre por tu cuenta. Antes de pagar puedes consultar la [política de devoluciones](/politica-de-devoluciones).",
+        ],
+      },
+      {
         heading: "Errores comunes al pedir tu primer recetario",
         body: [
-          "Los errores más comunes son tres: aprobar la prueba sin revisar la cédula contra tu documento, imprimir datos que cambian seguido y meter demasiada información en un espacio pequeño. Los tres se evitan con una revisión tranquila de la prueba digital antes de mandar a producción.",
+          "Hay tres errores que conviene evitar: aprobar la prueba sin revisar la cédula contra tu documento, imprimir datos que cambian seguido y meter demasiada información en un espacio pequeño. Una revisión tranquila de la prueba digital, antes de mandar a producción, es el momento para detectarlos y pedir ajustes.",
           "Si tu teléfono, tu horario o tu dirección cambian seguido, piensa dos veces antes de imprimirlos en las 100 hojas. Un dato estable, como el correo del consultorio, dura más que uno que vas a tener que corregir en unos meses.",
           "También conviene no saturar el membrete: pocos datos y bien legibles se leen mejor que muchos en letra pequeña, y dejan espacio para escribir a mano. Si trabajas bajo un colegio o una institución con requisitos propios, confírmalos con ellos antes de imprimir.",
         ],
@@ -1269,7 +1274,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Un recetario y una tarjeta con el mismo diseño",
         body: [
-          "Si además del recetario quieres una tarjeta de presentación, puedes cotizar ambas con el mismo membrete: misma tipografía, mismos colores y mismos datos. Tu consultorio se ve más consistente, no coordinas dos diseños distintos y el paciente reconoce tu imagen desde la receta hasta la tarjeta que se lleva de la consulta.",
+          "Sí puedes cotizar un recetario y una tarjeta de presentación con el mismo membrete: misma tipografía, mismos colores y mismos datos. Así no coordinas dos diseños distintos, tu consultorio se ve más consistente y el paciente reconoce tu imagen desde la receta hasta la tarjeta que se lleva de la consulta.",
           "Las tarjetas se cotizan caso por caso por WhatsApp. En la guía de [tarjetas de presentación para consultorio](/blog/tarjetas-de-presentacion-consultorio) vemos qué datos preparar. Y si estás comparando proveedores, revisa [Yume frente a otras imprentas](/blog/yume-vs-imprentas-recetarios-medicos).",
         ],
       },
