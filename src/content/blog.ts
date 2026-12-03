@@ -4354,81 +4354,82 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "troquelado-vs-semitroquelado-stickers",
-    title: "Troquelado vs semitroquelado: qué tipo de corte elegir para tus stickers",
-    metaTitle: "Troquelado vs semitroquelado: cuál elegir en stickers",
+    title: "Semitroquelado vs troquelado: cuál elegir en stickers",
     description:
-      "Troquelado vs semitroquelado (die cut y kiss cut): qué cambia, cuál elegir para souvenirs y eventos, y cómo pedirlo en Yume con prueba digital.",
+      "Qué es el semitroquelado, en qué cambia frente al troquelado y qué corte elegir para stickers de bodas, XV años, baby shower y eventos.",
     category: "Guías",
     publishedAt: "2026-10-16",
-    modifiedAt: "2026-11-10",
+    modifiedAt: "2026-12-03",
     intro:
-      "Al pedir stickers personalizados te topas con dos palabras: troquelado y semitroquelado. En Yume hacemos los dos y tú eliges al pedir. Esta guía explica qué es cada uno, en qué se diferencian y cuál te conviene según el uso que le vas a dar, sea un souvenir de boda, un detalle para tus invitados, un regalo o el empaque de tu marca.",
+      "Al pedir stickers personalizados te topas con dos palabras: semitroquelado y troquelado. En Yume hacemos los dos y tú eliges al pedir. Esta guía explica qué es cada uno, en qué se diferencian y cuál te conviene para una boda, unos XV años, un baby shower, un bautizo o un evento de empresa.",
     sections: [
       {
-        heading: "Troquelado vs semitroquelado: qué es cada corte",
+        heading: "¿Qué es el semitroquelado?",
         body: [
-          "En el troquelado (die cut) el corte atraviesa el vinil y también la base, así que cada sticker queda como una pieza suelta. En el semitroquelado (kiss cut) el corte atraviesa solo el vinil y la base queda entera alrededor del diseño. En ambos casos la forma sigue el contorno de tu diseño.",
-          "Dicho de otra forma: en un sticker troquelado cada pieza queda separada de su base y la recibes suelta, con la forma exacta de tu logo, personaje o foto, lista para usar.",
-          "En un sticker semitroquelado el contorno queda marcado en el vinil, pero la hoja de respaldo sigue entera. Los despegas uno por uno cuando los vas a usar, y esa hoja entera hace más fácil despegarlos y manipularlos.",
+          "El semitroquelado, o kiss cut, es un corte que atraviesa solo la capa del sticker y deja intacto el respaldo. La forma de tu diseño queda marcada y la base permanece entera alrededor. En Yume lo eliges al pedir tus stickers personalizados, igual que el troquelado, que separa cada pieza.",
+          "Sticker Mule describe su kiss cut como un sticker con forma personalizada sobre un respaldo rectangular. Según esa misma fuente, el respaldo protege los diseños delicados. Es la descripción de su propio producto.",
+        ],
+      },
+      {
+        heading: "Troquelado vs semitroquelado: en qué se diferencian",
+        body: [
+          "La diferencia está en la profundidad del corte. El troquelado, o die cut, sigue el contorno exterior, atraviesa el vinil y la base, y deja cada pieza suelta y lista para usar. El semitroquelado corta solo el vinil, así que el sticker llega todavía pegado a su respaldo.",
+          "StickerApp distingue además un tercer corte, el through cut, que atraviesa el material, incluso en zonas interiores, para crear huecos. En la página de producto de Yume las opciones de corte son dos: troquelado y semitroquelado.",
         ],
         table: {
           headers: ["Aspecto", "Troquelado (die cut)", "Semitroquelado (kiss cut)"],
           rows: [
             ["Qué se corta", "Vinil y base, por completo", "Solo el vinil; la base queda entera"],
-            ["Cómo lo recibes", "Cada sticker suelto", "Stickers sobre su hoja de respaldo"],
+            ["Cómo lo recibes", "Cada sticker suelto", "Sticker sobre su respaldo"],
             ["Forma del sticker", "La del diseño", "La del diseño"],
           ],
         },
       },
       {
-        heading: "¿Cuál conviene según el uso?",
+        heading: "¿Semitroquelado o troquelado para bodas, XV años y baby shower?",
         body: [
-          "Elige troquelado si el sticker se entrega o se pega de uno en uno, y semitroquelado si quieres tenerlos juntos y protegidos hasta usarlos. Los dos usan el mismo vinil premium y la misma forma de tu diseño: lo que cambia es el corte y cómo recibes el pedido.",
-          "El troquelado conviene sobre todo cuando la forma del sticker es parte del diseño, porque cada pieza ya viene recortada y lista para usar: un sello para cerrar una bolsa, un regalo para un cliente o un detalle para cada invitado.",
-          "El semitroquelado conviene cuando quieres tus stickers juntos y ordenados hasta usarlos: para llevarlos a un bazar o una feria, repartirlos en un evento o guardar una cantidad para ir usándola.",
-          "Si no estás seguro, piensa en cómo vas a usarlos: uno por uno, o en tanda.",
+          "Elige troquelado si cada pieza se entrega suelta y la silueta es parte de la estética, como un detalle dentro de un recuerdo. Elige semitroquelado si tus invitados o los niños van a despegar el sticker con facilidad, o si quieres un margen de respaldo alrededor de un diseño delicado.",
+          "Imagina un sticker con el nombre de los novios y la fecha dentro de un kit de bienvenida, o uno con el nombre de la quinceañera o del bebé en cada recuerdo. Es una guía de uso, no una regla: los dos cortes funcionan en un evento.",
+          "Para ver más ocasiones, revisa los [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas) y las ideas de [recuerdos para baby shower](/blog/recuerdos-baby-shower-personalizados). Un diseño con nombre o foto se pide como [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
         ],
         table: {
           headers: ["Si tu caso es...", "Te conviene"],
           rows: [
-            ["Cada persona recibe su sticker suelto", "Troquelado"],
-            ["Vas a repartir o colocar los stickers desde una hoja", "Semitroquelado"],
-            ["La forma recortada es parte del diseño", "Troquelado"],
-            ["Quieres despegarlos con más facilidad", "Semitroquelado"],
+            ["Cada invitado recibe su sticker suelto", "Troquelado"],
+            ["La silueta recortada es parte de la estética", "Troquelado"],
+            ["Invitados o niños van a despegarlo", "Semitroquelado"],
+            ["Quieres un margen alrededor de un diseño delicado", "Semitroquelado"],
           ],
         },
       },
       {
-        heading: "¿Qué corte conviene para souvenirs, bodas y eventos?",
+        heading: "¿Qué corte conviene a planners y eventos de empresa?",
         body: [
-          "Para un evento, el troquelado suele ser lo más práctico si cada invitado se lleva su sticker, y el semitroquelado si tú o tu planner van a repartirlos o a colocarlos en la mesa. Es una guía de uso, no una regla: cualquiera de los dos funciona en un evento.",
-          "Imagina un sticker con el nombre de los novios y la fecha para cerrar la bolsita de un recuerdo, o uno con el nombre del festejado para la mesa de dulces. En esos casos el troquelado llega listo para pegar, sin que nadie tenga que cortar nada.",
-          "Si vas a armar los detalles con calma antes del evento, por ejemplo pegando un sticker en cada caja o bolsa en una tarde, el semitroquelado te los deja ordenados en su hoja mientras trabajas.",
-          "Una referencia: según una referencia del sector, el respaldo sobrante del semitroquelado puede llevar información extra, como un logo o instrucciones de cuidado. Si te interesa usar el respaldo así, escríbenos por WhatsApp antes de pagar y lo revisamos. Para más ideas de uso, lee nuestra [guía de stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "Para un evento de empresa o un pedido de planner, decide según la entrega: troquelado cuando cada pieza va suelta en un kit, semitroquelado cuando cada persona la despegará de su respaldo. En ambos casos recibes una prueba digital, así puedes mostrar el diseño a tu cliente antes de producir.",
+          "Si la pieza lleva el logo de la empresa, la opción son las [etiquetas con tu logo](/productos/stickers-logo-personalizado). Para un personaje, una mascota o una foto, son los stickers de vinil. Los dos productos aceptan ambos cortes y se venden por cantidad de piezas, no por planilla.",
+          "Si organizas eventos para terceros, conoce [Yume para planners](/planners) y cómo funciona la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
-        heading: "¿Qué corte conviene para tu marca, empaque o regalos?",
+        heading: "¿Cómo va la línea de corte en el archivo?",
         body: [
-          "Si vas a sellar empaques o pegar etiquetas una por una, el troquelado te ahorra pasos. Si vas a llevar stickers a una feria o repartirlos en tanda, el semitroquelado los mantiene juntos. En ambos casos eliges el corte en la página del producto antes de pagar.",
-          "Para el logo de tu negocio, la opción es [Stickers y Etiquetas con tu Logo](/productos/stickers-logo-personalizado). Para un personaje, una mascota, una foto o cualquier otro diseño, es [Stickers de Vinil Personalizados](/productos/stickers-vinil-impermeable). Los dos aceptan los dos cortes, así que la decisión del producto y la del corte son independientes.",
-          "En Yume los stickers se venden por cantidad de piezas, no por planilla. Si tu duda es entre vinil y papel, revisa la comparación de [stickers de vinil vs papel](/blog/stickers-vinil-vs-papel-diferencias).",
+          "La línea de corte indica la forma por la que se cortará el sticker, y cada proveedor tiene su propio proceso. Como referencia, la guía de StickerApp coloca esa línea 2 mm por fuera del arte para sus pedidos. No es una medida de Yume ni una norma del sector.",
+          "En Yume nos envías tu imagen o diseño y revisas la prueba antes de imprimir. Si tienes dudas sobre el contorno de tu pieza, escríbenos por WhatsApp antes de pagar.",
         ],
       },
       {
-        heading: "Cómo elegir el tipo de corte al pedir",
+        heading: "Cómo elegir semitroquelado o troquelado al pedir",
         body: [
-          "Eliges el corte, Troquelado o Semitroquelado, en la página del producto antes de agregar al carrito, junto con el acabado: mate, brillante u holográfico. Todos nuestros stickers llevan laminado BOPP de alta calidad. Lo que elijas queda guardado en tu pedido, y antes de imprimir recibes una prueba digital para confirmar cómo se ve.",
-          "El acabado holográfico tiene un costo extra de $0.50 por pieza, que ves al elegirlo. El corte no agrega costo por pieza.",
-          "La prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Nada se imprime sin tu aprobación, así que si compras para un cliente o para una clienta, puedes mostrarle el diseño antes de producir.",
-          "Si tienes dudas sobre cuál te conviene para tu caso, escríbenos por WhatsApp antes de pagar y lo revisamos contigo.",
+          "Eliges Troquelado o Semitroquelado en la página del producto antes de agregar al carrito, junto con el tamaño y el acabado: mate, brillante u holográfico. Tu elección queda guardada en el pedido y todos nuestros stickers llevan laminado BOPP de alta calidad, sin importar el corte que elijas.",
+          "La prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Nada se imprime sin tu aprobación.",
+          "Si tu duda es sobre el material, revisa la comparación de [stickers de vinil vs papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
       {
-        heading: "¿Cuánto cuestan los stickers troquelados y semitroquelados?",
+        heading: "¿Cuánto cuestan los stickers semitroquelados y troquelados?",
         body: [
-          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} MXN en Stickers y Etiquetas con tu Logo. El mínimo de compra es de 40 piezas en vinil y de 50 en etiquetas con logo.`,
-          "Elegir troquelado o semitroquelado no cambia el precio base que ves en la tabla. Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido.",
+          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-vinil-impermeable", 100)} MXN en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} MXN en Stickers y Etiquetas con tu Logo. El mínimo de compra es de 40 piezas en vinil y de 50 en etiquetas con logo. El precio cambia según el tamaño y la cantidad, como muestra la tabla de esta sección.`,
+          "Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido. Para más contexto, revisa [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
@@ -4438,51 +4439,39 @@ export const blogPosts: BlogPost[] = [
         heading: "¿Cuánto tarda mi pedido y cómo lo recibo?",
         body: [
           `Desde que apruebas la prueba digital, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles, o está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. Producimos en Guadalajara y enviamos a todo México, y los días se cuentan desde la aprobación de tu prueba.`,
-          `El envío cuesta $${NATIONAL_SHIPPING_PRICE} MXN y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más. Si tu evento tiene fecha, calcula estos días hacia atrás y deja margen para la prueba digital. Para más detalle, lee [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
+          `El envío cuesta $${NATIONAL_SHIPPING_PRICE} MXN y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más. Para un evento, haz tu pedido con al menos 3 a 4 semanas de anticipación. Para más detalle, lee [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).`,
         ],
       },
     ],
     faq: [
       {
-        q: "¿Cuál es la diferencia entre troquelado y semitroquelado?",
-        a: "El troquelado se corta por completo, vinil y base, y lo recibes suelto. El semitroquelado se corta solo en el vinil y llega pegado a su hoja de respaldo. En ambos casos la forma sigue el contorno de tu diseño.",
+        q: "¿Cuál se despega más fácil, el troquelado o el semitroquelado?",
+        a: "El semitroquelado. La guía de StickerApp lo describe como el más fácil de despegar.",
       },
       {
-        q: "¿Qué significan die cut y kiss cut?",
-        a: "Son los nombres en inglés: die cut es troquelado y kiss cut es semitroquelado.",
+        q: "¿Cómo se maneja el borde en un sticker troquelado?",
+        a: "Como referencia, en el proceso de StickerApp, para un sticker sin borde el diseño se extiende 2 mm más allá de la línea de corte. Si en Yume quieres tu pieza con o sin borde blanco, escríbenos por WhatsApp antes de pagar y revísalo en tu prueba digital.",
       },
       {
-        q: "¿Cuál se despega más fácil?",
-        a: "El semitroquelado. Como el respaldo queda entero, este corte es más fácil de despegar y manipular.",
+        q: "¿Se puede imprimir el respaldo del semitroquelado?",
+        a: "Sticker Mule señala que el respaldo de su kiss cut ofrece un área imprimible, por ejemplo para datos de la marca. En un evento podría llevar nombres, fecha o un mensaje si el proveedor imprime el respaldo. Si lo quieres en Yume, pregúntanos por WhatsApp antes de pagar para confirmar si es posible.",
       },
       {
-        q: "¿Qué se puede hacer con el respaldo del semitroquelado?",
-        a: "Según una referencia del sector, el respaldo sobrante puede llevar información extra, como un logo o instrucciones de cuidado. Si quieres usarlo así en Yume, escríbenos por WhatsApp antes de pagar para confirmarlo.",
+        q: "¿El tipo de corte cambia el precio?",
+        a: "No. Elegir troquelado o semitroquelado no suma costo por pieza. El acabado holográfico sí tiene un costo extra, que ves al elegirlo.",
       },
       {
-        q: "¿Puedo elegir el corte al pedir?",
-        a: "Sí. En la página de Stickers de Vinil Personalizados y de Stickers y Etiquetas con tu Logo eliges Troquelado o Semitroquelado antes de agregar al carrito.",
+        q: "¿Qué tamaños de sticker puedo pedir?",
+        a: "Chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
       },
       {
-        q: "¿El corte cambia el material o el precio?",
-        a: "No. Los dos cortes se hacen en el mismo vinil premium. El corte es una decisión de diseño y uso, no cambia el precio base de la tabla.",
+        q: "¿Los stickers de vinil resisten el agua?",
+        a: "Los Stickers de Vinil Personalizados son de vinil premium resistente al agua, al sol y a rayones.",
       },
-      {
-        q: "¿Qué acabados puedo elegir?",
-        a: "Mate, brillante u holográfico. El holográfico cuesta $0.50 más por pieza.",
-      },
-      {
-        q: "¿Cuánto cuestan?",
-        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN en vinil y $${priceOf("stickers-logo-personalizado", 100)} MXN en etiquetas con logo. El mínimo es de 40 piezas en vinil y de 50 en etiquetas con logo.`,
-      },
-      {
-        q: "¿Veo cómo queda antes de imprimir?",
-        a: "Sí. Recibes una prueba digital, normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
-      },
-      {
-        q: "¿Cuánto tarda y cuánto cuesta el envío?",
-        a: `Desde que apruebas la prueba, llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles. El envío cuesta $${NATIONAL_SHIPPING_PRICE} MXN y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} MXN o más.`,
-      },
+    ],
+    sources: [
+      { label: "StickerApp: die cut, kiss cut y through cut", url: "https://stickerapp.com/blog/sticker-academy/die-cut-kiss-cut-through-cut-explained" },
+      { label: "Sticker Mule: stickers kiss cut", url: "https://www.stickermule.com/mx/support/kiss-cut-stickers" },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado"],
     relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "stickers-para-bodas-eventos-y-fiestas", "cuanto-tarda-un-pedido-de-stickers-personalizados", "donde-imprimir-stickers-personalizados-mexico"],
