@@ -5759,112 +5759,118 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "mesa-de-dulces-para-boda",
-    title: "Mesa de dulces para boda: cómo armarla y personalizar los dulceros",
-    metaTitle: "Mesa de dulces para boda: cómo armarla y personalizarla",
+    title: "Mesa de dulces para boda: cómo armarla y personalizarla",
     description:
       "Cómo armar una mesa de dulces para boda: cuántos dulces calcular, qué poner en cada dulcero, cómo montarla y personalizar dulceros con prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "Una mesa de dulces para boda bien pensada se ve, se fotografía y se disfruta. En esta guía encuentras cuántos dulces calcular, cuántos dulceros necesitas, qué poner en cada uno, cómo montar la mesa, qué debe decir cada etiqueta y cómo personalizar los dulceros para que combinen con la paleta de tu boda. También hay una sección para wedding planners.",
+      "Una mesa de dulces para boda bien pensada se ve, se fotografía y se disfruta. En esta guía encuentras cuántos dulces y recipientes calcular, qué poner en ellos, cómo montar la mesa, qué decir en las etiquetas y cómo personalizar dulceros y stickers para que combinen con tu boda. También hay una sección para wedding planners.",
     sections: [
       {
         heading: "Cuántos dulces calcular para la mesa de dulces de tu boda",
         body: [
-          "Como punto de partida, una guía del sector propone unos 150 g de dulces por invitado en bodas pequeñas, unos 100 g en medianas y unos 80 g en grandes. Para 100 invitados serían unos 10 kg si la mesa es sobre todo de golosinas. Son cifras orientativas de una guía de España, no una norma.",
-          "Si añades mini brownies, donuts, bombones o galletas, puedes reducir la cantidad de dulce suelto. La mesa acompaña al postre y al banquete, no los sustituye.",
+          "Como punto de partida, una guía de España propone unos 150 g de dulces por invitado en bodas pequeñas, unos 100 g en medianas y unos 80 g en grandes. Para 100 invitados serían unos 10 kg si la mesa es sobre todo de golosinas. Son cifras orientativas, no una norma.",
+          "Si añades mini brownies, donuts, bombones o galletas, puedes reducir la cantidad de dulce suelto.",
           "Una guía del sector recuerda que la cantidad depende de los invitados, la duración, el lugar y el catering, así que conviene afinar la cifra con tu wedding planner o con el salón.",
         ],
       },
       {
         heading: "Cuántos dulceros o tarros necesitas en la mesa",
         body: [
-          "Una guía del sector orienta con tarros medianos: de 4 a 6 para 50 invitados, de 10 a 12 para entre 50 y 150, y unos 15 o 16 para 200. Es una referencia para saber cuántos recipientes llenar, no una regla. Ajústala según cuántos tipos de dulce quieras mostrar y el tamaño de tu mesa.",
-          "Conviene empezar por los tipos de dulce que quieres ofrecer y después definir el número de recipientes. Nuestro pedido mínimo de [dulceros personalizados](/productos/dulceros-personalizados) es de 10 piezas, y en su página ves el precio vigente. Para más detalle por número de invitados, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
+          "Una guía del sector orienta con tarros medianos: de 4 a 6 para 50 invitados, de 10 a 12 para entre 50 y 150, y unos 15 o 16 para 200. Sirve como referencia para saber cuántos recipientes llenar, no como regla. Ajústala según los tipos de dulce y el tamaño de tu mesa.",
+          "Conviene empezar por los tipos de dulce que quieres ofrecer y después definir el número de recipientes. En la página de [dulceros personalizados](/productos/dulceros-personalizados) ves el precio vigente. Para más detalle por número de invitados, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
         ],
       },
       {
         heading: "Qué dulces poner en cada dulcero de la mesa",
         body: [
-          "Elige variedad y etiqueta cada dulcero. Una guía del sector sugiere al menos 6 variedades de dulces como referencia, y otra recomienda combinar clásicos como gominolas, nubes y bombones con minis, cake pops, brownies o galletas decoradas. El dulcero de Yume llega armado y vacío, así que tú decides qué lleva cada uno.",
+          "Elige variedad y etiqueta cada dulcero. Una guía del sector sugiere al menos 6 variedades de dulces como referencia, y otra recomienda combinar clásicos como gominolas, nubes y bombones con minis, cake pops, brownies o galletas decoradas. Así la mesa ofrece opciones distintas y tú decides qué lleva cada recipiente.",
           "Para más ideas de relleno, revisa nuestra guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y la de [qué dulces poner en un dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda).",
         ],
       },
       {
         heading: "Cómo armar la mesa de dulces para boda paso a paso",
         body: [
-          "Define un concepto y una paleta, elige un punto de atención y acomoda por alturas: lo bajo al frente y lo alto al fondo. Una guía del sector recomienda recipientes transparentes, bandejas a distintas alturas o cajas de madera para que se vea el contenido, y mantener una línea de estilo coherente.",
+          "Define un concepto y una paleta, elige un punto de atención y acomoda por alturas: lo bajo al frente y lo alto al fondo. Una guía del sector recomienda recipientes transparentes, bandejas a distintas alturas o cajas de madera para que se vea el contenido, con una línea de estilo coherente.",
           "Una guía del sector propone 10 pasos que van de la inspiración al diseño gráfico, con cartelitos y banderines, e incluyen un croquis de la mesa. Otra guía añade pinzas para servirse y, como alternativa higiénica y sin filas, las presentaciones individuales.",
-          "Los dulceros dan color y un diseño propio a la mesa y, si los personalizas, repiten el diseño de tu boda. Si además buscas detalles para entregar, mira los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados) y los [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados).",
+          "Los dulceros dan color a la mesa y, si los personalizas, repiten el diseño de tu boda. Para otros detalles, mira los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados), los [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados) y el [menú de boda personalizado](/blog/menu-de-boda-personalizado).",
         ],
       },
       {
         heading: "Etiquetas para la mesa: sabores, alérgenos y detalles",
         body: [
-          "Una etiqueta útil dice qué hay en cada dulcero. Una guía del sector aconseja etiquetar los sabores, indicar los alérgenos y señalar las opciones sin gluten, sin azúcar o veganas. Así tus invitados eligen con seguridad y la mesa se ve ordenada, además de bonita. También puedes sumar cartelitos con los nombres de la pareja.",
-          "Como detalle personalizado, una guía del sector propone bolsitas cerradas con una etiqueta con la fecha de la boda y los nombres o las iniciales de la pareja. Otra opción es dejar bolsas o tarros al final de la mesa para que cada invitado se sirva.",
+          "Una etiqueta útil dice qué hay en cada dulcero. Una guía del sector aconseja etiquetar los sabores, indicar los alérgenos y señalar las opciones sin gluten, sin azúcar o veganas. Así tus invitados eligen con más información y la mesa se ve ordenada, además de bonita.",
+          "También puedes sumar cartelitos con los nombres de la pareja. Como detalle personalizado, una guía del sector propone bolsitas cerradas con una etiqueta con la fecha de la boda y los nombres o las iniciales de la pareja. Otra opción es dejar bolsas o tarros al final de la mesa para que cada invitado se sirva.",
+        ],
+      },
+      {
+        heading: "Stickers personalizados para tu mesa de dulces para boda",
+        body: [
+          "Los stickers de vinil de Yume aceptan tu diseño, personaje o foto, así que puedes llevar a ellos los nombres o la imagen de tu invitación. Eliges tamaño chico, mediano o grande, corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Recibes una prueba digital antes de imprimir.",
+          "El tamaño chico llega hasta 4 cm, el mediano va de 5 a 6 cm y el grande de 7 a 8 cm. El pedido mínimo es de 40 piezas; el precio depende del tamaño y el acabado holográfico tiene costo extra. Consúltalo en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y encuentra más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
       {
         heading: "Cómo personalizar los dulceros para boda",
         body: [
-          "Un dulcero de Yume se personaliza con el nombre y la temática que elijas, por ejemplo los nombres de la pareja y los tonos de tu boda. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas. Así la mesa y el recuerdo se ven como un solo diseño.",
-          "Nuestro dulcero es tipo lunch box, con asa, y llega armado y vacío. El pedido mínimo es de 10 piezas. Puedes ver los [dulceros personalizados](/productos/dulceros-personalizados) y cotizarlos por WhatsApp.",
-          "Mándanos una foto de tu invitación o de la decoración y adaptamos el diseño a esos colores. Si quieres incluir otro dato, como la fecha, escríbenos por WhatsApp y lo confirmamos antes de cotizar. Si estás en la zona, conoce también los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+          "Un dulcero de Yume se personaliza con el nombre y la temática que elijas, por ejemplo los nombres de la pareja y los tonos de tu boda. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas. Así mesa y recuerdo comparten diseño.",
+          "Nuestro dulcero es tipo lunch box, con asa. Mándanos una foto de tu invitación o de la decoración y adaptamos el diseño a esos colores. Puedes ver los [dulceros personalizados](/productos/dulceros-personalizados) y cotizarlos por WhatsApp.",
+          "Si estás en la zona, conoce también los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
       {
         heading: "Cuándo pedir los dulceros de tu mesa de dulces",
         body: [
-          "Pide los dulceros cuando tengas definidos la paleta y el número de invitados, para dar tiempo a la prueba digital y a tu aprobación. Si trabajas con wedding planner, comparte con ella el diseño aprobado y el croquis de la mesa. Escríbenos por WhatsApp con la fecha de tu boda.",
-          "Al cotizar, dinos cuántos invitados tienes y cuántos dulceros quieres. Si también planeas souvenirs, mira [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
+          "Pide los dulceros cuando tengas definidos la paleta y el número de invitados, y deja tiempo para revisar la prueba digital y aprobarla. Escríbenos por WhatsApp con la fecha de tu boda, cuántos invitados esperas y cuántos dulceros quieres, para cotizar con los datos de tu evento.",
+          "Si también planeas recuerdos para tus invitados, mira [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
       {
         heading: "Mesa de dulces con wedding planner: qué compartir con nosotros",
         body: [
           "Si eres wedding planner o trabajas con una, lo útil es tener definidos el número de invitados, la paleta y el croquis de la mesa. Con eso cotizamos los dulceros, enviamos una prueba digital para que el diseño se apruebe y coordinamos todo por WhatsApp, con trato directo contigo.",
-          "Cada evento se cotiza por separado, así que puedes escribirnos con los datos de cada boda que organices.",
+          "Cada evento se cotiza por separado, así que puedes escribirnos con los datos de cada boda que organices. Conoce más en la [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados"],
-    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "souvenirs-de-boda-personalizados", "cuantos-dulceros-pedir-para-una-boda"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
+    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "souvenirs-de-boda-personalizados", "cuantos-dulceros-pedir-para-una-boda", "stickers-para-bodas-eventos-y-fiestas"],
     serviceLink: { href: "/productos/dulceros-personalizados", label: "Ver dulceros personalizados" },
     quoteMessage: "Hola, me interesa cotizar dulceros personalizados para mi mesa de dulces de boda.",
     faq: [
       {
-        q: "¿Cuántos dulces calcular por invitado en una boda?",
-        a: "Una guía de España orienta con unos 150 g por invitado en bodas pequeñas, unos 100 g en medianas y unos 80 g en grandes. Son cifras orientativas, no una norma.",
-      },
-      {
-        q: "¿Cuántos tarros o dulceros se necesitan en la mesa?",
-        a: "Una guía del sector orienta con tarros medianos: de 4 a 6 para 50 invitados, de 10 a 12 para entre 50 y 150, y unos 15 o 16 para 200. Es una referencia, no una regla.",
+        q: "¿La mesa de dulces sustituye al postre?",
+        a: "No. Según una guía del sector, la mesa de dulces acompaña al postre y al banquete, no los sustituye.",
       },
       {
         q: "¿Los dulceros incluyen dulces?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces que tú elijas.",
       },
       {
-        q: "¿Qué conviene indicar en las etiquetas de la mesa?",
-        a: "Una guía del sector aconseja etiquetar los sabores, indicar los alérgenos y señalar las opciones sin gluten, sin azúcar o veganas.",
-      },
-      {
-        q: "¿Qué incluye la personalización del dulcero?",
-        a: "El nombre y la temática que elijas. Te mandamos una prueba digital antes de producir y nada se produce hasta que la apruebas. Si quieres incluir otro dato, como la fecha, escríbenos por WhatsApp para confirmarlo.",
-      },
-      {
-        q: "¿La mesa de dulces sustituye al postre?",
-        a: "No. Según una guía del sector, la mesa de dulces acompaña al postre y al banquete, no los sustituye.",
-      },
-      {
-        q: "¿Cuándo conviene pedir los dulceros?",
-        a: "Cuando ya tengas definidos la paleta y el número de invitados, para dar tiempo a la prueba digital y a tu aprobación. Escríbenos por WhatsApp con la fecha de tu boda.",
-      },
-      {
         q: "¿Cuál es el pedido mínimo de dulceros?",
         a: "El pedido mínimo es de 10 piezas.",
+      },
+      {
+        q: "¿Puedo agregar la fecha de la boda al dulcero?",
+        a: "Escríbenos por WhatsApp con el dato que quieres incluir y lo confirmamos antes de cotizar.",
+      },
+      {
+        q: "¿Puedo pedir stickers de más de 8 cm?",
+        a: "Sí, se cotizan aparte. Mándanos por WhatsApp la medida y la cantidad.",
+      },
+      {
+        q: "¿También hacen números de mesa?",
+        a: "Sí hacemos números de mesa. Escríbenos por WhatsApp con los datos de tu boda para cotizarlos.",
+      },
+      {
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "La producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
+      },
+      {
+        q: "¿Hacen envíos fuera de Guadalajara?",
+        a: "Sí, hacemos envíos a todo México.",
       },
     ],
   },

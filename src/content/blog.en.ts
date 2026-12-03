@@ -5306,112 +5306,118 @@ export const blogPostsEn: BlogPost[] = [
   },
   {
     slug: "wedding-candy-table-custom-candy-boxes",
-    title: "Wedding candy table: how to set it up and personalize the candy boxes",
-    metaTitle: "Wedding candy table: how to set it up and personalize it",
+    title: "Wedding candy table: how to set it up and personalize it",
     description:
       "How to set up a wedding candy table: how many sweets to plan, what to put in each candy box and how to personalize them with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-11-17",
+    modifiedAt: "2026-12-03",
     intro:
-      "A well-planned wedding candy table looks good, photographs well and gets enjoyed. This guide covers how many sweets to estimate, how many candy boxes you need, what to put in each one, how to set up the table, what each label should say and how to personalize the candy boxes so they match your wedding palette. There is also a section for wedding planners.",
+      "A well-planned wedding candy table looks good, photographs well and gets enjoyed. This guide covers how many sweets and containers to estimate, what to put in them, how to set up the table, what the labels should say and how to personalize candy boxes and stickers to match your wedding. There is also a section for wedding planners.",
     sections: [
       {
         heading: "How many sweets to plan per guest for your wedding candy table",
         body: [
-          "As a starting point, an industry guide suggests about 150 g of sweets per guest at small weddings, about 100 g at medium ones and about 80 g at large ones. For 100 guests that is about 10 kg if the table is mostly candy. These are rough figures from a guide in Spain, not a rule.",
-          "If you add mini brownies, donuts, chocolates or cookies, you can reduce the loose sweets. The candy table complements dessert and the banquet, it does not replace them.",
+          "As a starting point, a guide from Spain suggests about 150 g of sweets per guest at small weddings, about 100 g at medium ones and about 80 g at large ones. For 100 guests that is about 10 kg if the table is mostly candy. These are rough figures, not a rule.",
+          "If you add mini brownies, donuts, chocolates or cookies, you can reduce the loose sweets.",
           "An industry guide notes that the amount depends on the guests, the duration, the venue and the catering, so it is worth fine-tuning the number with your wedding planner or the venue.",
         ],
       },
       {
         heading: "How many candy boxes or jars you need on the table",
         body: [
-          "An industry guide suggests using medium jars: 4 to 6 for 50 guests, 10 to 12 for 50 to 150, and about 15 or 16 for 200. It is a reference for how many containers to fill, not a rule. Adjust it to how many kinds of sweets you want to show and the size of your table.",
-          "So it helps to start with the kinds of sweets you want to offer and then set the number of containers. Our minimum order for [personalized candy boxes](/en/products/personalized-party-favor-boxes) is 10 pieces, and the product page shows the current price. For more detail by guest count, see [how many candy boxes to order for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding).",
+          "An industry guide suggests medium jars: 4 to 6 for 50 guests, 10 to 12 for 50 to 150, and about 15 or 16 for 200. Use it as a reference for how many containers to fill, not as a rule. Adjust it to your kinds of sweets and table size.",
+          "It helps to start with the kinds of sweets you want to offer and then set the number of containers. The page for [personalized candy boxes](/en/products/personalized-party-favor-boxes) shows the current price. For more detail by guest count, see [how many candy boxes to order for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding).",
         ],
       },
       {
         heading: "What sweets to put in each candy box",
         body: [
-          "Choose variety and label every candy box. An industry guide suggests at least 6 kinds of sweets as a reference, and another recommends mixing classics such as gummies, marshmallows and chocolates with minis, cake pops, brownies or decorated cookies. The Yume candy box arrives assembled and empty, so you decide what goes in each one.",
+          "Choose variety and label every candy box. An industry guide suggests at least 6 kinds of sweets as a reference, and another recommends mixing classics such as gummies, marshmallows and chocolates with minis, cake pops, brownies or decorated cookies. That gives the table different options, and you decide what goes where.",
           "For more filling ideas, see our guide on [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box) and the one on [what sweets to put in a wedding candy dish](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish).",
         ],
       },
       {
         heading: "How to set up a wedding candy table step by step",
         body: [
-          "Define a concept and a palette, choose a focal point and arrange by height: low items in front, tall ones at the back. An industry guide recommends clear containers, trays at different heights or wooden crates so the contents show, and keeping a coherent style line.",
+          "Define a concept and a palette, choose a focal point and arrange by height: low items in front, tall ones at the back. An industry guide recommends clear containers, trays at different heights or wooden crates so the contents show, while keeping a coherent style line.",
           "One industry guide proposes 10 steps from inspiration to graphic design, with signs and bunting, and they include a sketch of the table. Another guide adds tongs for serving and, as a hygienic option without lines, individual servings.",
-          "Candy boxes bring color and a design of your own to the table and, once personalized, repeat the design of your wedding. If you also want favors to hand out, see our [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date) and our [wedding table details](/en/blog/personalized-wedding-table-details).",
+          "Candy boxes bring color to the table and, once personalized, repeat the design of your wedding. For other details, see our [personalized wedding favors](/en/blog/personalized-wedding-favors-with-name-and-date), our [wedding table details](/en/blog/personalized-wedding-table-details) and our [custom wedding menus](/en/blog/custom-wedding-menus).",
         ],
       },
       {
         heading: "Table labels: flavors, allergens and finishing touches",
         body: [
-          "A useful label says what is in each candy box. An industry guide advises labeling flavors, listing allergens and marking gluten-free, sugar-free or vegan options. That way guests choose with confidence and the table looks tidy as well as pretty. You can also add small signs with the couple's names.",
-          "As a personalized touch, an industry guide suggests sealed bags with a label showing the wedding date and the couple's names or initials. Another option is to leave bags or jars at the end of the table so each guest serves themselves.",
+          "A useful label says what is in each candy box. An industry guide advises labeling flavors, listing allergens and marking gluten-free, sugar-free or vegan options. That way your guests choose with more information and the table looks tidy as well as pretty.",
+          "You can also add small signs with the couple's names. As a personalized touch, an industry guide suggests sealed bags with a label showing the wedding date and the couple's names or initials. Another option is to leave bags or jars at the end of the table so each guest serves themselves.",
+        ],
+      },
+      {
+        heading: "Custom stickers for your wedding candy table",
+        body: [
+          "Yume vinyl stickers take your own design, character or photo, so you can carry the names or the artwork from your invitation onto them. You choose small, medium or large, die cut or kiss cut, and a matte, glossy or holographic finish. You get a digital proof before printing.",
+          "Small goes up to 4 cm, medium is 5 to 6 cm and large is 7 to 8 cm. The minimum order is 40 pieces; the price depends on the size and the holographic finish costs extra. Check it on [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and find more ideas in [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties).",
         ],
       },
       {
         heading: "How to personalize candy boxes for a wedding",
         body: [
-          "A Yume candy box is personalized with the name and theme you choose, for example the couple's names and your wedding colors. Before producing, we send you a digital proof, and nothing is produced until you approve it. That way the table and the keepsake look like one design.",
-          "Our candy box is lunch box style, with a handle, and arrives assembled and empty. The minimum order is 10 pieces. You can see the [personalized candy boxes](/en/products/personalized-party-favor-boxes) and request a quote on WhatsApp.",
-          "Send us a photo of your invitation or the decor and we adapt the design to those colors. If you want to include another detail, such as the date, message us on WhatsApp and we will confirm it before quoting. If you are in the area, also see our [candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
+          "A Yume candy box is personalized with the name and theme you choose, for example the couple's names and your wedding colors. Before producing, we send you a digital proof, and nothing is produced until you approve it. That way table and keepsake share one design.",
+          "Our candy box is lunch box style, with a handle. Send us a photo of your invitation or the decor and we adapt the design to those colors. You can see the [personalized candy boxes](/en/products/personalized-party-favor-boxes) and request a quote on WhatsApp.",
+          "If you are in the area, also see our [candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
         ],
       },
       {
         heading: "When to order the candy boxes for your candy table",
         body: [
-          "Order the candy boxes once you have settled the palette and the guest count, to leave time for the digital proof and your approval. If you work with a wedding planner, share the approved design and the table sketch with her. Message us on WhatsApp with your wedding date.",
-          "When you request a quote, tell us how many guests you have and how many candy boxes you want. If you are also planning favors, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
+          "Order the candy boxes once you have settled the palette and the guest count, and leave time to review and approve the digital proof. Message us on WhatsApp with your wedding date, how many guests you expect and how many candy boxes you want, so we can quote your event.",
+          "If you are also planning keepsakes for your guests, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
         ],
       },
       {
         heading: "Wedding candy table with a planner: what to share with us",
         body: [
           "If you are a wedding planner or work with one, what helps most is having the guest count, the palette and the table sketch defined. With that we quote the candy boxes, send a digital proof for approval and coordinate everything on WhatsApp, with direct contact with you.",
-          "Each event is quoted separately, so you can message us with the details of every wedding you organize.",
+          "Each event is quoted separately, so you can message us with the details of every wedding you organize. Learn more in our [guide for wedding planners](/en/blog/wedding-planner-custom-details-guadalajara).",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados"],
-    relatedBlogSlugs: [BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["souvenirs-de-boda-personalizados"], BLOG_SLUG_EN["cuantos-dulceros-pedir-para-una-boda"]],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
+    relatedBlogSlugs: [BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["souvenirs-de-boda-personalizados"], BLOG_SLUG_EN["cuantos-dulceros-pedir-para-una-boda"], BLOG_SLUG_EN["stickers-para-bodas-eventos-y-fiestas"]],
     serviceLink: { href: "/en/products/personalized-party-favor-boxes", label: "See personalized candy boxes" },
     quoteMessage: "Hi, I'd like a quote for personalized candy boxes for my wedding candy table.",
     faq: [
       {
-        q: "How many sweets should I plan per guest at a wedding?",
-        a: "An industry guide from Spain suggests about 150 g per guest at small weddings, about 100 g at medium ones and about 80 g at large ones. These are rough figures, not a rule.",
-      },
-      {
-        q: "How many jars or candy boxes do I need on the table?",
-        a: "An industry guide suggests using medium jars: 4 to 6 for 50 guests, 10 to 12 for 50 to 150, and about 15 or 16 for 200. It is a reference, not a rule.",
+        q: "Does the candy table replace dessert?",
+        a: "No. According to an industry guide, the candy table complements dessert and the banquet, it does not replace them.",
       },
       {
         q: "Do the candy boxes include sweets?",
         a: "No. The candy box arrives assembled and empty, ready to fill with the sweets you choose.",
       },
       {
-        q: "What should the table labels say?",
-        a: "An industry guide advises labeling flavors, listing allergens and marking gluten-free, sugar-free or vegan options.",
-      },
-      {
-        q: "What does candy box personalization include?",
-        a: "The name and the theme you choose. We send you a digital proof before producing and nothing is produced until you approve it. If you want to include another detail, such as the date, message us on WhatsApp to confirm.",
-      },
-      {
-        q: "Does the candy table replace dessert?",
-        a: "No. According to an industry guide, the candy table complements dessert and the banquet, it does not replace them.",
-      },
-      {
-        q: "When should I order the candy boxes?",
-        a: "Once you have settled the palette and the guest count, to leave time for the digital proof and your approval. Message us on WhatsApp with your wedding date.",
-      },
-      {
         q: "What is the minimum order for candy boxes?",
         a: "The minimum order is 10 pieces.",
+      },
+      {
+        q: "Can I add the wedding date to the candy box?",
+        a: "Message us on WhatsApp with the detail you want to include and we will confirm it before quoting.",
+      },
+      {
+        q: "Can I order stickers larger than 8 cm?",
+        a: "Yes, they are quoted separately. Send us the size and quantity on WhatsApp.",
+      },
+      {
+        q: "Do you also make table numbers?",
+        a: "Yes, we make table numbers. Message us on WhatsApp with your wedding details for a quote.",
+      },
+      {
+        q: "How do I pay for an order placed on WhatsApp?",
+        a: "Production starts with a 50% deposit. If you buy online, the full amount is charged.",
+      },
+      {
+        q: "Do you ship outside Guadalajara?",
+        a: "Yes, we ship all over Mexico.",
       },
     ],
   },
