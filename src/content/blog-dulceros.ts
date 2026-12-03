@@ -1398,7 +1398,7 @@ export const dulceroPosts: BlogPost[] = [
       "Cajas, bolsas o vasos dulceros: compara presentación, personalización, precio y tiempos para elegir el dulcero que mejor va con tu fiesta o evento.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-03",
     intro:
       "Cuando buscas dulceros aparecen muchas opciones: bolsas, vasos dulceros, morralitos de tela y cajitas de cartón. Ninguna es mejor en todo; depende de la ocasión, la edad de los invitados y qué tanto quieres que el dulcero se vea como parte de la decoración. Esta comparación de cajas, bolsas o vasos dulceros te ayuda a decidir, con el precio, las medidas y los tiempos de nuestra caja personalizada para que compares con datos reales.",
     sections: [
@@ -1408,12 +1408,22 @@ export const dulceroPosts: BlogPost[] = [
           "Compara cuatro cosas: si se sostiene sola en la mesa, cuánta superficie tienes para personalizar, si llega lista para llenar y cuántas piezas necesitas. Una bolsa o un vaso resuelven la cantidad; una caja resuelve además la presentación. Define primero la ocasión y el número de invitados, y después el formato.",
           "Si el evento tiene mesa de dulces, fotos o una paleta de colores definida, la presentación pesa más. Si el dulcero se entrega en la puerta y se va directo al coche, pesa más que sea sencillo. Con niños pequeños, piensa también en que puedan cargarlo solos.",
         ],
+        table: {
+          headers: ["Formato", "Cuándo tiene sentido", "Personalización", "Punto a considerar"],
+          rows: [
+            ["Bolsa", "Fiestas muy grandes o relleno de otro dulcero", "Casi siempre con etiqueta o sticker al frente", "No se sostiene sola en la mesa"],
+            ["Vaso dulcero de plástico", "Cuando buscas que se reutilice", "Difícil de personalizar con nombre", "Ocupa espacio"],
+            ["Morralito de tela", "Cuando el segundo uso importa más", "Ponerle nombre encarece cada pieza", "Cuesta más"],
+            ["Caja tipo lunch box", "Mesa de dulces y eventos con temática", "Nombre y temática en todo el diseño", "Pedido mínimo de 10 piezas en Yume"],
+          ],
+        },
       },
       {
         heading: "Bolsas para dulceros: cuándo sí funcionan",
         body: [
           "Las bolsas para dulceros son la opción más fácil de conseguir, pero no se sostienen solas en la mesa y casi siempre se personalizan solo con una etiqueta o un sticker al frente. Funcionan para fiestas muy grandes o como relleno dentro de otro dulcero.",
-          "Si te quedas con bolsas, un sticker con el nombre y la temática ayuda a que se vean más cuidadas. Puedes revisar nuestros [stickers de vinil impermeable](/productos/stickers-vinil-impermeable) para ese detalle.",
+          "Si te quedas con bolsas, un sticker con el nombre y la temática ayuda a que se vean más cuidadas. Nuestros [stickers de vinil impermeable](/productos/stickers-vinil-impermeable) se piden desde 40 piezas, en tamaño chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm).",
+          "Al pedirlos eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Si dudas entre los dos cortes, revisa la comparación de [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
@@ -1427,7 +1437,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "Cajas dulceras tipo lunch box personalizadas",
         body: [
           "La caja dulcera tipo lunch box se sostiene sola, se ve ordenada en la mesa de dulces y se personaliza completa: el nombre y la temática ocupan todo el diseño, no solo una etiqueta. Tiene asa para que los niños la carguen y espacio para dulces y un detalle.",
-          "En Yume hacemos nuestros [dulceros personalizados](/productos/dulceros-personalizados) de cartulina opalina, de 15.7 × 11.7 × 9.9 cm, con el nombre y la temática que elijas. Te llegan armados y vacíos, sin dulces, listos para llenar. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas.",
+          "En Yume hacemos nuestros [dulceros personalizados](/productos/dulceros-personalizados) de cartulina opalina, de 15.7 × 11.7 × 9.9 cm, con el nombre y la temática que elijas. Te llegan armados y vacíos, sin dulces, listos para llenar.",
         ],
       },
       {
@@ -1435,7 +1445,14 @@ export const dulceroPosts: BlogPost[] = [
         body: [
           "Para una boda, un baby shower o un bautizo conviene la caja personalizada: el diseño toma los colores del evento y el nombre o la fecha, y se ve como parte de la mesa de dulces. Para planners, es un detalle por evento con prueba digital y trato directo por WhatsApp.",
           "Mándanos una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Si es para una empresa, puedes sumar tu logo. Si tu evento pide algo distinto a lo que describimos aquí, escríbenos por WhatsApp y lo revisamos contigo antes de que decidas.",
-          "Para más ideas por ocasión, revisa las guías de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower), [dulceros para bautizo y primera comunión](/blog/dulceros-para-bautizo-y-primera-comunion) y [dulceros para graduación](/blog/dulceros-para-graduacion). Si es para una boda, también tienes la guía de [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
+          "Para más ideas por ocasión, revisa las guías de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower), [dulceros para bautizo y primera comunión](/blog/dulceros-para-bautizo-y-primera-comunion) y [dulceros para graduación](/blog/dulceros-para-graduacion). Si es para una boda, también tienes las guías de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) y de [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
+        ],
+      },
+      {
+        heading: "Cómo pedir tu caja dulcera personalizada",
+        body: [
+          "Para pedir tu caja dulcera personalizada, elige la cantidad desde 10 piezas, comparte el nombre y la temática, y revisa la prueba digital antes de que produzcamos. Si pides por WhatsApp, la producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
+          "En caso de defecto de fábrica hay cambio, sin reembolso. Avísanos dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso, con el envío a tu cargo. Los detalles están en la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
       {
@@ -1448,7 +1465,8 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Cuándo pedir tus dulceros para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Cuenta hacia atrás desde la fecha de tu evento y deja margen para revisar la prueba. ${EVENT_LEAD.es}`,
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Cuenta hacia atrás desde la fecha de tu evento y deja margen para revisar la prueba.`,
+          `${EVENT_LEAD.es}`,
           "Para decidir el relleno, en la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) hay una lista por edad. Si estás en Guadalajara, mira también los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
@@ -1469,6 +1487,7 @@ export const dulceroPosts: BlogPost[] = [
       "dulceros-para-bautizo-y-primera-comunion",
       "dulceros-para-graduacion",
       "cuantos-dulceros-pedir-para-una-boda",
+      "mesa-de-dulces-para-boda",
     ],
     faq: [
       {
@@ -1477,7 +1496,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuesta un dulcero personalizado?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
+        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp.`,
       },
       {
         q: "¿Qué medidas y material tiene la caja?",
@@ -1497,7 +1516,7 @@ export const dulceroPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional. ${EVENT_LEAD.es}`,
+        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional.`,
       },
       {
         q: "¿Puedo recoger mi pedido en Guadalajara?",
