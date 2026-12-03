@@ -1955,7 +1955,7 @@ export const blogPosts: BlogPost[] = [
       "Cómo pedir invitaciones personalizadas para eventos: datos para cotizar, prueba digital, formato impreso o digital y envíos a todo México.",
     category: "Guías",
     publishedAt: "2026-08-31",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-12-03",
     intro:
       "Ya sea una boda, unos XV años, un baby shower o un evento corporativo, la invitación suele ser lo primero que tus invitados ven del evento: vale la pena que se vea a la altura de lo que estás organizando. La invitación es solo una pieza dentro de la papelería para eventos (junto con menús, tarjetas de mesa o agradecimientos), y así funciona el proceso para pedir invitaciones personalizadas en México desde Yume.",
     sections: [
@@ -1963,15 +1963,14 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué información necesitamos para cotizar invitaciones personalizadas",
         body: [
           "Para cotizar tus invitaciones necesitamos cinco datos: el tipo de evento y la fecha, la cantidad de invitaciones, el texto completo (nombres, lugar, horario e indicaciones), una referencia de estilo si la tienes y el formato: impresa, digital o ambas. Con eso armamos la cotización por WhatsApp, aunque todavía no tengas todo definido.",
-          "La referencia de estilo puede ser una foto, una paleta de colores, la decoración del salón o una invitación que te gustó. No necesitas llegar con el diseño resuelto: justo para eso sirve la propuesta que te enviamos como prueba digital.",
-          "Si ya tienes otras piezas del evento, por ejemplo el menú o los detalles de mesa, cuéntanoslo desde el inicio. Así la invitación se diseña pensando en el conjunto y no como una pieza aislada.",
+          "La referencia de estilo puede ser una foto, una paleta de colores, la decoración del salón o una invitación que te gustó. No necesitas llegar con el diseño resuelto: justo para eso sirve la propuesta que preparamos.",
+          "Si ya tienes otras piezas del evento, por ejemplo el menú o los detalles de mesa, cuéntanoslo desde el inicio. Así la invitación se diseña pensando en el conjunto y no como una pieza aislada. También puedes ver nuestra [página de contacto](/contacto).",
         ],
       },
       {
         heading: "Cómo calcular cuántas invitaciones pedir",
         body: [
           "Cuenta una invitación por hogar o por pareja, no por persona, salvo que quieras una por invitado con su nombre. Dinos la cifra aproximada de tu lista y armamos la cotización con ese número; la ajustamos cuando confirmes a tus invitados.",
-          "Si tu lista todavía cambia, empieza con el número que estimas y avísanos cuando se confirme. Es mejor cotizar con una cifra aproximada que esperar semanas a tener la lista final.",
           "Para invitaciones digitales la cantidad pesa menos, porque el mismo archivo se comparte con todos tus invitados. En ese caso lo importante es cuidar que el texto y el diseño queden bien en la pantalla de un celular.",
         ],
       },
@@ -1980,14 +1979,14 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Incluye quién invita, qué se celebra, fecha, hora de inicio, lugar con dirección completa y la forma de confirmar asistencia. Si hay código de vestimenta o una indicación especial, añádela en una línea corta. Revisa nombres y números dos veces: un dato equivocado se repite en cada pieza.",
           "Escribe los nombres como quieres que aparezcan, con apellidos, títulos o apodos si es el caso. Para eventos corporativos, confirma la razón social o el nombre comercial tal como lo usa la empresa.",
-          "Si no sabes cómo redactar el mensaje, mándanos lo que tengas, aunque sea una idea general, y te ayudamos a ordenarlo en la propuesta. Mientras más claro sea el texto, menos ajustes hacen falta después.",
+          "Si no sabes cómo redactar el mensaje, mándanos lo que tengas, aunque sea una idea general, y te ayudamos a ordenarlo en la propuesta.",
         ],
       },
       {
         heading: "El proceso de diseño y aprobación de la prueba digital",
         body: [
           "Con tus datos armamos una propuesta de diseño y te la enviamos como prueba digital. Puedes pedir ajustes antes de aprobarla, y solo cuando apruebas el diseño final pasa a producción. Corregir un color o un texto en esta etapa es mucho más fácil que después de imprimir.",
-          "Una vez que apruebas, se manda a producción si pediste invitaciones impresas, o te entregamos el archivo final listo para enviar si son digitales o ambas. Nada se imprime sin tu visto bueno. Si quieres ver cómo funciona la revisión con otros pedidos de evento, lee la guía de [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
+          "Después de tu aprobación, las invitaciones impresas se mandan a producción. Si pediste digitales o ambas, te entregamos el archivo final listo para enviar. Conoce también cómo funciona la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
@@ -2001,70 +2000,69 @@ export const blogPosts: BlogPost[] = [
         heading: "Que tus invitaciones combinen con el resto de tu papelería",
         body: [
           "La invitación funciona mejor cuando comparte línea de diseño con el resto de los detalles. En Yume también cotizamos [menús de boda](/blog/menu-de-boda-personalizado), [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas), dulceros y tatuajes temporales, y se pueden coordinar bajo el mismo estilo para que el evento se vea planeado de principio a fin.",
-          "Si necesitas detalles para la mesa, revisa los [dulceros personalizados](/productos/dulceros-personalizados) y los [stickers de vinil](/productos/stickers-vinil-impermeable), o la guía de [tatuajes temporales para bodas y eventos](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas). Para ver también los dulceros en el contexto de una celebración completa, está la guía de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
+          "Los [dulceros personalizados](/productos/dulceros-personalizados) son tipo lunch box, con asa, y llevan nombre y temática. En los [stickers de vinil](/productos/stickers-vinil-impermeable) puedes usar tu diseño, personaje o foto, y para la fiesta también están los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados).",
+          "Hay más ideas en las guías de [tatuajes para bodas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas), [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower) y [papelería personalizada en línea](/blog/como-pedir-papeleria-personalizada-en-linea).",
         ],
       },
       {
         heading: "Si eres planner: invitaciones personalizadas para tus clientes",
         body: [
           "Si organizas eventos para otras personas, puedes trabajar con nosotros evento por evento: cada cliente recibe su propia propuesta con prueba digital, y tú la revisas y apruebas con ellos. La atención es directa por WhatsApp, así que dudas y ajustes se resuelven sin intermediarios.",
-          "Para cotizar, manda los mismos datos que para cualquier evento: fecha, cantidad, texto, estilo y formato. Si tu cliente ya tiene paleta o referencias de decoración, compártelas desde el primer mensaje para que la propuesta salga alineada.",
+          "Si tu cliente ya tiene paleta o referencias de decoración, compártelas desde el primer mensaje para que la propuesta salga alineada. Para el resto de los detalles tienes el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
         ],
       },
       {
         heading: "Invitaciones personalizadas para boda en Guadalajara y todo México",
         body: [
           "Producimos en Guadalajara y enviamos a todo México, así que puedes pedir invitaciones para una boda en Jalisco o en cualquier otro estado con el mismo proceso de diseño y aprobación de principio a fin. Estar en Guadalajara no es requisito para cotizar con nosotros.",
-          "Si tu boda es en Guadalajara o la zona metropolitana, el proceso es el mismo. Para cualquier otra ciudad, el envío se coordina al cotizar. Si todavía estás decidiendo las fechas, revisa [cuándo enviar invitaciones de boda](/blog/cuando-enviar-invitaciones-de-boda).",
+          "El envío a otras ciudades se coordina al cotizar. Si todavía estás decidiendo las fechas, revisa [cuándo enviar invitaciones de boda](/blog/cuando-enviar-invitaciones-de-boda).",
         ],
       },
       {
         heading: "Qué revisar antes de aprobar la prueba digital",
         body: [
           "Antes de aprobar la prueba, revisa fechas, horarios, nombres y direcciones una por una. Pide a otra persona que lea la prueba completa y confirma cada dato contra tu fuente: el salón, tu lista de invitados o la información de la empresa.",
-          "Revisa también cómo se ve el diseño: que el texto se lea con facilidad, que los colores se parezcan a los que tienes en mente y que no falte ninguna indicación importante. Cuando todo esté bien, nos das tu visto bueno y pasamos a producción.",
+          "Revisa también cómo se ve el diseño: que el texto se lea con facilidad, que los colores se parezcan a los que tienes en mente y que no falte ninguna indicación importante. Cuando todo esté bien, nos das tu visto bueno.",
         ],
       },
       {
         heading: "Cuándo empezar a cotizar tus invitaciones",
         body: [
           "Conviene cotizar con tiempo de anticipación al evento: así hay margen para ajustar el diseño sin apurar la producción ni el envío. Si tu evento ya tiene fecha, puedes escribirnos desde ahora aunque todavía no tengas todos los detalles definidos. Los tiempos de producción y entrega se confirman al cotizar.",
-          "Cuéntanos el tipo de evento, la fecha aproximada y la cantidad que estimas necesitar, y armamos la cotización desde ahí.",
+        ],
+      },
+      {
+        heading: "Anticipo y cambios en pedidos por WhatsApp",
+        body: [
+          "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. Si una pieza llega con un defecto de fábrica, aplica solo cambio, sin reembolso: avísanos dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso.",
+          "El envío de regreso corre por cuenta del cliente. También puedes consultar nuestra [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Qué datos necesito para cotizar invitaciones personalizadas?",
-        a: "El tipo de evento y la fecha, la cantidad de invitaciones, el texto completo (nombres, lugar, horario e indicaciones), una referencia de estilo si la tienes y si las quieres impresas, digitales o ambas.",
-      },
-      {
-        q: "¿Puedo ver la invitación antes de que se imprima?",
-        a: "Sí. Te enviamos una propuesta como prueba digital y puedes pedir ajustes antes de aprobarla. Solo cuando apruebas el diseño final se manda a producción.",
-      },
-      {
-        q: "¿Puedo pedir invitaciones solo digitales?",
-        a: "Sí. Puedes pedirlas impresas, digitales para compartir por WhatsApp, o ambas. El proceso de diseño es el mismo y solo cambia el formato final.",
-      },
-      {
-        q: "¿Envían invitaciones fuera de Guadalajara?",
-        a: "Sí. Producimos en Guadalajara y enviamos a cualquier estado de México, con el mismo proceso de diseño y aprobación sin importar dónde sea tu evento.",
-      },
-      {
         q: "¿Cuánto cuestan las invitaciones personalizadas?",
         a: "Se cotizan por WhatsApp según la cantidad y el formato. Escríbenos con el tipo de evento, la fecha y el número aproximado de invitaciones y te preparamos la cotización.",
       },
       {
-        q: "¿Puedo combinar la invitación con otras piezas del evento?",
-        a: "Sí. Si también pides menús de boda, stickers, dulceros o tatuajes temporales, se pueden coordinar bajo la misma línea de diseño para que todo se vea como un solo conjunto.",
+        q: "¿Hacen números de mesa para el evento?",
+        a: "Sí, hacemos números de mesa. Pídelos por WhatsApp junto con tus invitaciones y cuéntanos la fecha y cuántas mesas estimas.",
       },
       {
-        q: "¿Trabajan con wedding planners y organizadoras de eventos?",
-        a: "Sí. Puedes cotizar evento por evento: cada cliente recibe su propia propuesta con prueba digital, y la atención es directa por WhatsApp.",
+        q: "¿Cuál es el pedido mínimo de los dulceros y stickers que acompañan la invitación?",
+        a: "Los dulceros personalizados se piden desde 10 piezas y los stickers de vinil personalizados desde 40 piezas.",
+      },
+      {
+        q: "¿Los dulceros incluyen dulces?",
+        a: "No. El dulcero llega armado y vacío, para que tú elijas lo que lleva dentro.",
+      },
+      {
+        q: "¿Qué corte y acabado puedo elegir en los stickers del evento?",
+        a: "En los stickers de vinil eliges corte troquelado o semitroquelado, y acabado mate, brillante u holográfico.",
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["menu-de-boda-personalizado", "stickers-para-bodas-eventos-y-fiestas", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "tatuajes-temporales-para-boda-eventos-y-fiestas", "papeleria-personalizada-vs-plantillas-genericas", "como-pedir-papeleria-personalizada-en-linea", "prueba-digital-pedido-evento-planners", "cuando-enviar-invitaciones-de-boda"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable", "tatuajes-temporales-personalizados"],
+    relatedBlogSlugs: ["menu-de-boda-personalizado", "stickers-para-bodas-eventos-y-fiestas", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "tatuajes-temporales-para-boda-eventos-y-fiestas", "papeleria-personalizada-vs-plantillas-genericas", "como-pedir-papeleria-personalizada-en-linea", "prueba-digital-pedido-evento-planners", "cuando-enviar-invitaciones-de-boda", "checklist-planners-pedido-detalles-evento"],
     quoteMessage: "Hola, me interesa cotizar invitaciones personalizadas para un evento.",
   },
   {
