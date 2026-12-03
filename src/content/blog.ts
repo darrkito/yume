@@ -7780,12 +7780,12 @@ export const blogPosts: BlogPost[] = [
       "Reglas de Google para pedir reseñas: qué sí puedes hacer, qué está prohibido, qué pasa si te sancionan y cómo pedirlas a todos tus clientes por igual.",
     category: "Guías",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-24",
+    modifiedAt: "2026-12-03",
     intro:
-      "Las reglas de Google para pedir reseñas son claras en lo esencial: puedes pedirlas, pero no ofrecer nada a cambio, no filtrar solo a los clientes contentos y no presionar ni dictar qué escribir. Esta guía separa lo permitido de lo prohibido con base en el texto oficial, explica qué pasa si te sancionan y cierra con un ejemplo para pedir la reseña a todos por igual.",
+      "Las reglas de Google para pedir reseñas son claras en lo esencial: puedes pedirlas, pero no ofrecer nada a cambio, no filtrar solo a los clientes contentos y no presionar ni dictar qué escribir. Esta guía separa lo permitido de lo prohibido con base en el texto oficial, muestra ejemplos de mensajes, explica qué pasa si te sancionan y cómo pedir la reseña a todos por igual.",
     sections: [
       {
-        heading: "Reglas de Google para reseñas en resumen",
+        heading: "Reglas de Google para pedir reseñas en resumen",
         body: [
           "Google permite pedir reseñas de experiencias genuinas, siempre que no haya incentivos ni intentos de influir en la calificación o en el contenido. Lo prohibido incluye pagos, descuentos o productos gratis, pedir reseñas solo a ciertos clientes, desalentar las negativas y presionar. Todo lo demás de esta guía sale de esa política oficial.",
           "Las reglas pueden cambiar, así que antes de armar tu proceso de pedido revisa la página oficial que aparece en Fuentes al final.",
@@ -7816,6 +7816,25 @@ export const blogPosts: BlogPost[] = [
             ["Pedir que mencionen a un empleado", "No", "Es pedir contenido específico"],
             ["Exigir que la reseña se deje en el local o presionar al cliente", "No", "Es pedir reseñas de forma que presiona"],
             ["Ponerle al personal una meta de reseñas", "No", "Fijar metas de cantidad para el personal está prohibido"],
+          ],
+        },
+      },
+      {
+        heading: "Ejemplos de mensajes para pedir reseñas dentro de las reglas",
+        body: [
+          "Un mensaje para pedir reseñas cumple las reglas de esta guía cuando invita a cualquier cliente real a contar su experiencia, sin premio, sin filtro previo, sin calificación sugerida y sin texto dictado. Los ejemplos de la tabla aplican esos criterios a frases que un negocio podría usar.",
+          "Son redacciones nuestras para ilustrar, no textos oficiales de Google. Si quieres adaptar una, revisa que el cambio no agregue un premio, una pregunta que filtre o una petición sobre lo que debe decir la reseña.",
+        ],
+        table: {
+          headers: ["Mensaje de ejemplo", "¿Cumple?", "Motivo"],
+          rows: [
+            ["“Gracias por tu visita. Si quieres, cuenta en Google cómo fue tu experiencia.”", "Sí", "Invita sin premio ni calificación sugerida, siempre que se use con todos"],
+            ["“Deja una reseña y te damos un descuento en tu próxima compra.”", "No", "Ofrece un incentivo"],
+            ["“¿Quedaste contento? Entonces te mando el enlace.”", "No", "Filtra quién recibe la invitación"],
+            ["“Regálanos cinco estrellas.”", "No", "Intenta influir en la calificación"],
+            ["“Menciona en tu reseña a quien te atendió.”", "No", "Pide contenido específico"],
+            ["“Antes de irte, escribe tu reseña aquí conmigo.”", "No", "Presiona y exige que se deje en el local"],
+            ["“Si cambias tu reseña negativa, te compensamos.”", "No", "Ofrece algo a cambio de modificarla"],
           ],
         },
       },
@@ -7851,7 +7870,15 @@ export const blogPosts: BlogPost[] = [
         heading: "Lista rápida para revisar tu proceso de reseñas",
         body: [
           "Antes de poner un QR o una placa, revisa que tu proceso cumpla cuatro cosas: pides a todos tus clientes reales, no ofreces nada a cambio, no preguntas primero si estuvieron contentos y no sugieres calificación ni texto. Si las cuatro se cumplen, tu forma de pedir va alineada con lo que dice la política.",
-          "Cuando lo tengas claro, decide el lugar con la guía de [dónde poner tu placa](/blog/donde-poner-placa-resenas-google). Si tu negocio es de comida o de salud, mira cómo se aplica en [restaurantes](/blog/placa-resenas-google-para-restaurantes) y en [consultorios](/blog/placa-resenas-google-para-consultorios). Y si prefieres una pieza de mostrador, conoce el [stand de reseñas NFC](/productos/stand-resena-google-nfc).",
+          "Cuando lo tengas claro, decide el lugar con la guía de [dónde poner tu placa](/blog/donde-poner-placa-resenas-google) y repasa [cómo conseguir más reseñas con NFC y QR](/blog/como-conseguir-mas-resenas-de-google-nfc-qr).",
+        ],
+      },
+      {
+        heading: "Reglas de reseñas en Google según tu tipo de negocio",
+        body: [
+          "Esta guía no hace excepciones por giro: revisa las mismas prácticas permitidas y prohibidas si tienes un restaurante, un consultorio, una barbería o un salón de eventos. Las siguientes guías enlazadas tratan cada tipo de negocio, para que lleves la petición a tu caso sin salirte de lo anterior.",
+          "Para comida y bebida están la guía de [placa para restaurantes](/blog/placa-resenas-google-para-restaurantes) y la de [reseñas para restaurantes y cafeterías](/blog/como-conseguir-resenas-google-restaurante-cafeteria). Para salud, la de [placa para consultorios](/blog/placa-resenas-google-para-consultorios) y la de [reseñas para dentistas](/blog/resenas-google-dentistas-consultorios).",
+          "Para belleza, revisa la [placa para salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias). Si organizas celebraciones, está la [placa para planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos).",
         ],
       },
       {
@@ -7860,8 +7887,8 @@ export const blogPosts: BlogPost[] = [
           "Pide la reseña a todos tus clientes por igual y deja que cada quien escriba lo que piensa. La placa NFC o el código QR solo son el camino al enlace oficial de tu perfil: no cambian las reglas. Lo que cuenta es que no ofrezcas nada a cambio ni elijas a quién se lo pides.",
           "Un mensaje neutral que sirve para todos: “Si quieres, una reseña de tu experiencia nos ayuda mucho. Acerca tu celular a la placa o escanea el QR.” No menciona descuentos, no pregunta si estuvo contento y no pide una calificación concreta.",
           "Si vendes detalles personalizados para eventos, como Yume, el momento natural es después de entregar el pedido: un mensaje por WhatsApp, igual para clientes y para planners, sin descuento a cambio y sin pedir que mencionen algo concreto.",
-          "Nuestra [placa de reseñas NFC](/productos/placa-resena-google-nfc) se entrega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso. Se paga una sola vez, sin suscripción ni app. No promete más reseñas: facilita el paso, y las reglas de esta guía siguen siendo las mismas.",
-          "Para elegir entre ambos medios, revisa [placa NFC o QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas), y para colocarla y usarla, [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume).",
+          "Nuestra [placa de reseñas NFC](/productos/placa-resena-google-nfc) se entrega ya programada con el enlace de reseñas de tu negocio y con el QR de respaldo impreso. Se paga una sola vez, sin suscripción ni app. No promete más reseñas: facilita el paso, y las reglas de esta guía siguen siendo las mismas. Si prefieres una pieza de mostrador, conoce el [stand de reseñas NFC](/productos/stand-resena-google-nfc).",
+          "Para elegir entre ambos medios, revisa [placa NFC o QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas), y para colocarla y usarla, [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume). También puedes comparar [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion) y resolver dudas sobre [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android).",
         ],
       },
     ],
@@ -7918,6 +7945,14 @@ export const blogPosts: BlogPost[] = [
       {
         q: "¿Las reglas de Google pueden cambiar?",
         a: "Sí. Antes de armar tu proceso de pedido revisa la página oficial que aparece en Fuentes al final.",
+      },
+      {
+        q: "¿La placa y el stand de reseñas se colocan igual?",
+        a: "No. La placa lleva adhesivo para pegarla, mientras que el stand se mantiene de pie, sin pegar.",
+      },
+      {
+        q: "¿En qué colores y desde cuántas piezas puedo pedirlos?",
+        a: "La placa y el stand están disponibles en blanco o negro, y puedes pedir desde 1 pieza.",
       },
     ],
   },

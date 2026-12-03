@@ -7338,9 +7338,9 @@ export const blogPostsEn: BlogPost[] = [
       "Rules for Google reviews made clear: what you can do when asking, what is prohibited, what happens if you are penalized, and how to ask everyone equally.",
     category: "Guides",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-24",
+    modifiedAt: "2026-12-03",
     intro:
-      "The rules for Google reviews are clear on the essentials: you can ask for them, but you cannot offer anything in return, filter out unhappy customers, pressure people or dictate what they write. This guide separates what is allowed from what is prohibited based on the official text, explains what happens if you are penalized, and closes with an example of asking everyone equally.",
+      "The rules for Google reviews are clear on the essentials: you can ask for them, but you cannot offer anything in return, filter out unhappy customers, pressure people or dictate what they write. This guide separates what is allowed from what is prohibited based on the official text, shows example messages, explains what happens if you are penalized, and how to ask everyone equally.",
     sections: [
       {
         heading: "Rules for Google reviews at a glance",
@@ -7378,6 +7378,25 @@ export const blogPostsEn: BlogPost[] = [
         },
       },
       {
+        heading: "Example messages for asking for reviews within the rules",
+        body: [
+          "A message asking for reviews follows the rules in this guide when it invites any real customer to share their experience, with no reward, no prior filter, no suggested rating and no dictated text. The examples in the table apply those criteria to phrases a business might use.",
+          "These are our own illustrative wordings, not official Google text. If you adapt one, check that the change does not add a reward, a filtering question or a request about what the review should say.",
+        ],
+        table: {
+          headers: ["Example message", "Follows the rules?", "Reason"],
+          rows: [
+            ["“Thanks for your visit. If you like, share on Google how your experience was.”", "Yes", "Invites with no reward or suggested rating, as long as it is used with everyone"],
+            ["“Leave a review and we will give you a discount on your next purchase.”", "No", "Offers an incentive"],
+            ["“Were you happy? Then I will send you the link.”", "No", "Filters who gets the invitation"],
+            ["“Give us five stars.”", "No", "Tries to influence the rating"],
+            ["“Mention in your review who served you.”", "No", "Asks for specific content"],
+            ["“Before you leave, write your review here with me.”", "No", "Pressures and requires it to be left at your location"],
+            ["“If you change your negative review, we will compensate you.”", "No", "Offers something in exchange for changing it"],
+          ],
+        },
+      },
+      {
         heading: "Filtering only happy customers: why not",
         body: [
           "Gating means first asking whether the customer is happy and sending only those who say yes to Google. That is asking for positive reviews selectively, and the Google Maps policy prohibits it. Even if it seems to protect your reputation, it leaves out the real experience of your other customers.",
@@ -7409,7 +7428,15 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Quick checklist to review your review process",
         body: [
           "Before you put up a QR code or a plate, check four things: you ask all your real customers, you offer nothing in return, you do not ask first whether they were happy, and you do not suggest a rating or text. If all four hold, your way of asking matches what the policy says.",
-          "Once that is clear, choose the spot with the guide on [where to put your plate](/en/blog/where-to-put-your-google-review-plate). If your business serves food or health, see how it applies to [restaurants](/en/blog/google-review-plate-for-restaurants) and [medical practices](/en/blog/google-review-plate-for-medical-practices). And if you prefer a countertop piece, see the [Google review NFC stand](/en/products/google-review-nfc-stand).",
+          "Once that is clear, choose the spot with the guide on [where to put your plate](/en/blog/where-to-put-your-google-review-plate) and review [how to get more reviews with NFC and QR](/en/blog/how-to-get-more-google-reviews-nfc-qr).",
+        ],
+      },
+      {
+        heading: "Google review rules by type of business",
+        body: [
+          "This guide makes no exceptions by type of business: check the same allowed and prohibited practices whether you run a restaurant, a medical practice, a barbershop or an event venue. The linked guides below cover each kind of business, so you can bring the request to your case within those limits.",
+          "For food and drink there is the guide to the [plate for restaurants](/en/blog/google-review-plate-for-restaurants) and the one on [restaurant and cafe reviews](/en/blog/how-to-get-google-reviews-restaurant-cafe). For health, the [plate for medical practices](/en/blog/google-review-plate-for-medical-practices) and [reviews for dentists](/en/blog/google-reviews-for-dentists-how-to-ask).",
+          "For beauty, see the [plate for salons and barbershops](/en/blog/google-review-plate-for-salons-and-barbershops). If you organize celebrations, there is the [plate for planners and venues](/en/blog/google-review-plate-for-event-planners-and-venues).",
         ],
       },
       {
@@ -7418,8 +7445,8 @@ export const blogPostsEn: BlogPost[] = [
           "Ask every customer the same way and let each person write what they think. The NFC plate or QR code is only the path to your profile's review link: it does not change the rules. What matters is that you offer nothing in return and do not choose whom to ask.",
           "A neutral message that works for everyone: “If you like, a review of your experience helps us a lot. Hold your phone near the plate or scan the QR.” It mentions no discounts, does not ask whether they were happy and does not request a specific rating.",
           "If you sell personalized details for events, like Yume, the natural moment is after delivering the order: a WhatsApp message, the same for customers and for planners, with no discount in return and without asking them to mention anything specific.",
-          "Our [Google review NFC plate](/en/products/google-review-nfc-plate) arrives already programmed with your business's review link and with the backup QR printed on it. You pay once, with no subscription and no app. It does not promise more reviews: it makes the step easier, and the rules in this guide stay the same.",
-          "To choose between the two options, read [NFC plate or printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews), and for placing and using it, [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate).",
+          "Our [Google review NFC plate](/en/products/google-review-nfc-plate) arrives already programmed with your business's review link and with the backup QR printed on it. You pay once, with no subscription and no app. It does not promise more reviews: it makes the step easier, and the rules in this guide stay the same. If you prefer a countertop piece, see the [Google review NFC stand](/en/products/google-review-nfc-stand).",
+          "To choose between the two options, read [NFC plate or printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews), and for placing and using it, [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate). You can also compare [one-time price or subscription](/en/blog/google-review-plates-one-time-price-vs-subscription) and check questions about [NFC on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android).",
         ],
       },
     ],
@@ -7476,6 +7503,14 @@ export const blogPostsEn: BlogPost[] = [
       {
         q: "Can Google's rules change?",
         a: "Yes. Before building your process, check the official page listed under Sources at the end.",
+      },
+      {
+        q: "Are the review plate and the stand placed the same way?",
+        a: "No. The plate has an adhesive for sticking it on, while the stand sits upright without being stuck down.",
+      },
+      {
+        q: "Which colors are available and what is the minimum order?",
+        a: "The plate and the stand come in white or black, and you can order from 1 piece.",
       },
     ],
   },
