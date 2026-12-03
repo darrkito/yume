@@ -2710,23 +2710,23 @@ export const blogPosts: BlogPost[] = [
       "Menú de boda personalizado: qué texto poner, uno por invitado o por mesa, cómo se aprueba el diseño y cuándo cotizar por WhatsApp.",
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-11-11",
+    modifiedAt: "2026-12-03",
     intro:
       "Un menú de boda personalizado es una de las piezas de la papelería del evento, y se decide junto con el save the date, la invitación y los stickers. Esta guía te da un orden de decisiones, referencias de calendario, los datos que necesitas para cotizar y cómo pedirlo en Yume. Para tiempos y precios reales, cotizamos por WhatsApp.",
     sections: [
       {
         heading: "Menú de boda personalizado: qué es y qué piezas lo acompañan",
         body: [
-          "Un menú de boda personalizado es la tarjeta con los platillos de tu banquete, diseñada con los nombres de los novios, la fecha y el estilo de tu evento. Forma parte de la papelería de boda, junto con el save the date, la invitación y los stickers, y conviene que todas compartan una misma línea gráfica.",
+          "Un menú de boda personalizado es la tarjeta con los platillos de tu banquete, diseñada con los nombres de los novios, la fecha y el estilo de tu evento. Forma parte de la papelería de boda, junto con el save the date, la invitación y los stickers.",
           "Las piezas dependen unas de otras: la lista de invitados define cuántas necesitas y el banquete define el texto del menú. Por eso el orden importa más que la fecha exacta de cada pedido.",
-          "Yume cotiza el menú, las [invitaciones personalizadas para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos) y los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) para cerrar sobres o sellar bolsitas. Si necesitas otra pieza, como place cards o programas, pregúntanos por WhatsApp si podemos cotizarla.",
+          "Yume cotiza el menú, las [invitaciones personalizadas para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos) y los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) para cerrar sobres o sellar bolsitas.",
         ],
       },
       {
         heading: "Calendario hacia atrás: cuándo pedir cada pieza",
         body: [
-          "No existe un plazo único: según guías del sector, el save the date se envía entre 10 y 12 meses antes de la boda y las invitaciones unos 3 meses antes, pero otras guías dan rangos distintos. Usa estas cifras como referencia, cuenta hacia atrás desde tu fecha y cotiza por WhatsApp para saber tiempos reales.",
-          "Son rangos de referencia de guías, no tiempos de producción de Yume. Si tu boda es pronto, escríbenos cuanto antes con tu fecha.",
+          "Cuenta hacia atrás desde la fecha de tu boda. Como referencia de guías del sector, el save the date se envía entre 10 y 12 meses antes y las invitaciones unos 3 meses antes, aunque otras guías dan rangos distintos. El menú se define después de cerrar el banquete.",
+          "Son rangos de referencia, no tiempos de producción de Yume. Para planear fechas, revisa [cuándo enviar las invitaciones](/blog/cuando-enviar-invitaciones-de-boda) y [cuándo pedir los souvenirs](/blog/cuando-pedir-souvenirs-de-boda). Si tu boda es pronto, escríbenos cuanto antes con tu fecha.",
         ],
         table: {
           headers: ["Pieza", "Referencia", "Qué debe llevar o qué necesitas"],
@@ -2741,108 +2741,99 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Por qué cerrar el menú antes de pedir el resto",
         body: [
-          "El texto del menú sale del banquete, así que depende de que esté confirmado. Si pides invitaciones y menú con un diseño ya aprobado y después cambia un platillo, habría que ajustar piezas ya diseñadas. Por eso conviene fijar primero el menú definitivo y después encargar la papelería que lo acompaña.",
-          "En las guías en español que revisamos, el menú casi no aparece en los plazos: la degustación se trata como un paso aparte y sin fecha de impresión. Cierra el banquete, escribe el texto del menú y entonces fija el diseño de toda la papelería, para que cada pieza use la misma línea gráfica.",
+          "Porque el texto del menú sale del banquete. Si apruebas un diseño de invitaciones y menú y después cambia un platillo, habría que ajustar piezas ya diseñadas. Fija primero los platillos definitivos con tu banquetero y después encarga la papelería que los acompaña.",
+          "En las guías en español que revisamos, el menú casi no aparece en los plazos: la degustación se trata como un paso aparte y sin fecha de impresión.",
         ],
       },
       {
         heading: "¿Cambia el calendario si viajan tus invitados o es temporada alta?",
         body: [
-          "Puede cambiar, y por eso conviene avisarnos. Si tu boda es en temporada alta o tus invitados viajan, dínoslo al cotizar para tenerlo en cuenta al fijar el calendario. Las guías dan rangos distintos para estos casos, así que no hay una cifra única: cuenta hacia atrás desde tu fecha y confirma por WhatsApp los tiempos reales de cada pieza.",
+          "Puede cambiar. Si tu boda es en temporada alta o tus invitados viajan, dínoslo al cotizar para tenerlo en cuenta al fijar el calendario. Las guías dan rangos distintos para estos casos, así que no hay una cifra única: confirma por WhatsApp los tiempos de cada pieza.",
         ],
       },
       {
         heading: "Si eres planner: cómo coordinar la papelería de varias bodas",
         body: [
-          "Si coordinas bodas, la papelería es un solo proyecto con varias piezas que dependen unas de otras. Reúne por cliente la lista de invitados, el menú definitivo y la referencia visual, y cotiza el conjunto en un solo mensaje por WhatsApp. Así recibes una propuesta con prueba digital y una línea de diseño común.",
-          "Pide la prueba digital de cada pieza y confirma con tu cliente antes de aprobar: solo cuando se aprueba el diseño final pasa a producción. Si trabajas con varias bodas al año, escríbenos por WhatsApp para coordinar cantidades y fechas de cada evento.",
-          "Para más detalle, revisa la [guía para wedding planners en Guadalajara](/blog/guia-wedding-planners-detalles-personalizados-guadalajara) y cómo funciona la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
+          "Trata la papelería como un solo proyecto por cliente: reúne la lista de invitados, el menú definitivo y la referencia visual, y cotiza el conjunto en un solo mensaje por WhatsApp. Así recibes una propuesta con prueba digital y una línea de diseño común.",
+          "Pide la prueba digital de cada pieza y confirma con tu cliente antes de aprobar. Si trabajas con varias bodas al año, escríbenos para coordinar cantidades y fechas de cada evento.",
+          "Para más detalle, revisa la [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara) y cómo funciona la [prueba digital para planners](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
         heading: "Qué información necesitamos para cotizar tu menú de boda personalizado",
         body: [
-          "Para cotizar un menú de boda necesitamos cuatro cosas: la cantidad de menús, el texto exacto de cada uno, la fecha del evento y una idea de estilo. Con eso preparamos la cotización y la propuesta de diseño. Si todavía no tienes todo definido, escríbenos igual y lo vamos completando contigo.",
-          "La cantidad suele ser un menú por invitado o por mesa, según cómo lo quieras montar. El texto son los platillos, en el orden en que se sirven. Y la referencia visual importa sobre todo si quieres que combine con las invitaciones u otra papelería que ya estés pidiendo para el mismo evento.",
-          "También ayuda saber si el menú va a ir solo (una tarjeta por lugar) o junto con otros elementos como el nombre del invitado o la mesa asignada. Esa decisión cambia el diseño desde el inicio, así que conviene tenerla clara antes de la prueba digital.",
+          "Necesitamos cuatro cosas: la cantidad de menús, el texto exacto con los platillos en el orden en que se sirven, la fecha del evento y una idea de estilo. Si todavía no tienes todo definido, escríbenos igual y lo vamos completando contigo.",
+          "La referencia visual importa sobre todo si quieres que el menú combine con las invitaciones u otra papelería del mismo evento. También ayuda saber si va solo, una tarjeta por lugar, o junto con el nombre del invitado o la mesa asignada, porque esa decisión cambia el diseño desde el inicio.",
+          "Puedes enviarnos estos datos desde la [página de contacto](/contacto).",
         ],
       },
       {
         heading: "Un menú por invitado o uno por mesa",
         body: [
-          "Un menú por invitado se coloca en cada lugar y cada persona lo tiene a la mano; uno por mesa se comparte entre quienes se sientan juntos. La diferencia principal es la cantidad que pides y cuánto texto cabe cómodo. Elige según el tamaño de tu banquete y el estilo de la boda.",
+          "Un menú por invitado se coloca en cada lugar y cada persona lo tiene a la mano; uno por mesa se comparte entre quienes se sientan juntos. La diferencia principal está en la cantidad que pides y en cuánto texto cabe cómodo.",
           "Por invitado se ve más personal y permite incluir el nombre de cada persona en el mismo diseño. Por mesa pides menos piezas y funciona bien si el menú es corto o si prefieres un solo elemento decorativo al centro. Si dudas, cuéntanos el número de invitados y de mesas y te orientamos.",
-          "Piensa también en las restricciones de tus invitados. Si en el banquete habrá opciones vegetarianas, sin gluten o para niños, decide si van en el mismo menú o en una línea aparte, para que el diseño no se sature y cada invitado encuentre rápido lo suyo.",
+          "Si en el banquete habrá opciones vegetarianas, sin gluten o para niños, decide si van en el mismo menú o en una línea aparte, para que el diseño no se sature.",
         ],
       },
       {
         heading: "Qué texto poner y cómo revisarlo",
         body: [
-          "El texto de un menú de boda lleva el título (por ejemplo los nombres de los novios o la fecha), los tiempos de la comida en orden y los platillos de cada uno. Antes de enviarlo, confirma cada nombre con tu banquetero: el texto que mandes es el que se imprime tal cual.",
+          "El texto lleva un título, como los nombres de los novios o la fecha, los tiempos de la comida en orden y los platillos de cada uno. Antes de enviarlo, confirma cada nombre con tu banquetero, porque el texto que mandes se imprime tal cual.",
           "Una estructura posible: entrada, sopa o crema, plato fuerte, postre y, si aplica, la bebida o el brindis. Entre más corto y claro el texto, más espacio queda para el diseño.",
-          "Para revisar sin errores, pide a una segunda persona que lea el texto completo, sobre todo nombres propios, acentos y cantidades. Revisa también que el orden coincida con el que realmente se va a servir. En la prueba digital tienes oportunidad de pedir correcciones antes de que se imprima algo.",
+          "Para revisar, pide a una segunda persona que lea el texto completo, sobre todo nombres propios, acentos y cantidades, y que el orden coincida con el que se va a servir.",
         ],
       },
       {
         heading: "El proceso de diseño y aprobación",
         body: [
-          "El proceso tiene tres pasos: nos mandas tus datos, te enviamos una propuesta de diseño como prueba digital, y cuando la apruebas pasa a producción. Puedes pedir ajustes antes de aprobar. Este paso existe para que ninguna errata llegue a papel.",
-          "Es más fácil corregir el orden de los platillos o un color en esta etapa que después de que los menús ya están impresos.",
-          "Una vez que apruebas el diseño final, se manda a producción. Si además estás pidiendo invitaciones u otra papelería para la misma boda, se puede coordinar todo bajo la misma línea de diseño para que se vea como un solo set, no piezas sueltas.",
+          "El proceso tiene tres pasos: nos mandas tus datos, te enviamos una propuesta de diseño como prueba digital y, cuando la apruebas, pasa a producción. Antes de aprobar puedes pedir ajustes, como corregir el orden de los platillos o cambiar un color.",
+          "La prueba digital existe para detectar erratas antes de imprimir, así que léela con la misma calma que el texto original.",
         ],
       },
       {
         heading: "Cómo combinar el menú con el resto de tu papelería",
         body: [
-          "Para que el menú se vea como parte del mismo evento, usa la misma línea de diseño que tus invitaciones: mismos colores, misma tipografía y mismos detalles. Así la mesa, el sobre y la bolsita de regalo se leen como un solo conjunto y no como piezas compradas por separado.",
-          "Para sellar bolsitas o cerrar sobres con el mismo diseño, revisa los [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas), y para el detalle que se lleva cada invitado, los [dulceros para bodas](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower) o los [dulceros personalizados](/productos/dulceros-personalizados).",
-          "También puedes alinear los detalles del evento con [tatuajes temporales para boda](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas) en la pista de baile. Para el resto de la mesa, mira los [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados). Cuando tengas el diseño del menú, pídenos que lo adaptemos al resto de piezas: reutilizar la misma línea evita rehacer decisiones de estilo desde cero.",
+          "Usa la misma línea de diseño que tus invitaciones: mismos colores, misma tipografía y mismos detalles. Así la mesa, el sobre y la bolsita de regalo se leen como un solo conjunto y no como piezas compradas por separado, y evitas decidir el estilo desde cero.",
+          "Para sellar bolsitas o cerrar sobres, revisa los [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas). Para el detalle que se lleva cada invitado, mira los [dulceros personalizados](/productos/dulceros-personalizados) y las ideas de [souvenirs de boda](/blog/souvenirs-de-boda-personalizados).",
+          "También puedes sumar [tatuajes temporales para boda](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas) en la pista de baile y completar la mesa con [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados).",
         ],
       },
       {
         heading: "Cuándo cotizar tu papelería con Yume",
         body: [
-          "Cotiza en cuanto tengas fecha, lista aproximada de invitados y banquete cerrado, aunque falten ajustes menores. Escríbenos por WhatsApp con el tipo de evento, la fecha y las piezas que quieres, y te damos tiempos y precios reales. Producimos en Guadalajara y enviamos a todo México.",
+          "Cotiza en cuanto tengas la fecha, una lista aproximada de invitados y el banquete cerrado, aunque falten ajustes menores. Escríbenos por WhatsApp con el tipo de evento, la fecha y las piezas que quieres, y te damos tiempos y precios reales para tu boda.",
           "Si dudas entre un diseño a medida y algo prediseñado, revisa [papelería personalizada frente a plantillas](/blog/papeleria-personalizada-vs-plantillas-genericas).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Con cuánta anticipación pido la papelería de mi boda?",
-        a: "No hay un plazo único. Cuenta hacia atrás desde la fecha de tu boda, cierra primero el menú y cotiza por WhatsApp para conocer los tiempos y precios reales de cada pieza.",
-      },
-      {
-        q: "¿Cuándo se envía el save the date?",
-        a: "Según guías del sector, entre 10 y 12 meses antes de la boda, con los nombres, la fecha completa y, si aplica, la ciudad. Otras guías dan rangos distintos, así que tómalo como referencia.",
-      },
-      {
-        q: "¿Qué datos necesito para cotizar un menú de boda?",
-        a: "La cantidad de menús, el texto exacto (los platillos en el orden en que se sirven), la fecha de la boda y, si la tienes, una referencia de estilo. Si ya pides invitaciones u otra papelería, avísanos para alinear el diseño.",
-      },
-      {
-        q: "¿Puedo ver el diseño antes de que se imprima?",
-        a: "Sí. Te enviamos una propuesta como prueba digital y puedes pedir ajustes antes de aprobarla. Solo cuando apruebas el diseño final se manda a producción.",
-      },
-      {
-        q: "¿Hago un menú por invitado o por mesa?",
-        a: "Las dos opciones son comunes. Por invitado queda en cada lugar y permite incluir el nombre de cada persona; por mesa pides menos piezas. Dinos cuántos invitados y mesas tienes y te orientamos.",
-      },
-      {
-        q: "¿Puedo combinar el menú con mis invitaciones?",
-        a: "Sí. Si pides invitaciones u otra papelería para la misma boda, se puede coordinar todo bajo la misma línea de diseño para que se vea como un solo set.",
-      },
-      {
-        q: "¿Envían fuera de Guadalajara?",
-        a: "Sí. Producimos en Guadalajara y enviamos a cualquier parte de México. El proceso de diseño y aprobación es el mismo sin importar dónde sea tu boda.",
-      },
-      {
         q: "¿Cuánto cuesta el menú de boda personalizado?",
         a: "Se cotiza caso por caso según la cantidad y el diseño. Escríbenos por WhatsApp con tu fecha y número de menús y te preparamos la cotización.",
       },
+      {
+        q: "¿También hacen números de mesa?",
+        a: "Sí, hacemos números de mesa. Cuéntanos cuántas mesas tendrás y pide la cotización junto con tus menús.",
+      },
+      {
+        q: "¿Pueden cotizar place cards o programas?",
+        a: "Pregúntanos por WhatsApp si podemos cotizar la pieza que necesitas para tu boda.",
+      },
+      {
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
+      },
+      {
+        q: "¿Envían fuera de Guadalajara?",
+        a: "Sí. Producimos en Guadalajara y enviamos a cualquier parte de México.",
+      },
+      {
+        q: "¿Qué pasa si mi pedido llega con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avísanos dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; el cliente paga ese envío.",
+      },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "dulceros-personalizados"],
-    relatedBlogSlugs: ["como-pedir-invitaciones-personalizadas-para-eventos", "stickers-para-bodas-eventos-y-fiestas", "papeleria-personalizada-vs-plantillas-genericas", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "tatuajes-temporales-para-boda-eventos-y-fiestas", "detalles-de-mesa-boda-personalizados", "guia-wedding-planners-detalles-personalizados-guadalajara"],
+    relatedBlogSlugs: ["como-pedir-invitaciones-personalizadas-para-eventos", "cuando-enviar-invitaciones-de-boda", "souvenirs-de-boda-personalizados", "stickers-para-bodas-eventos-y-fiestas", "papeleria-personalizada-vs-plantillas-genericas", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "tatuajes-temporales-para-boda-eventos-y-fiestas", "detalles-de-mesa-boda-personalizados", "guia-wedding-planners-detalles-personalizados-guadalajara"],
     quoteMessage: "Hola, me interesa cotizar la papelería de mi boda (menú, invitaciones y stickers).",
   },
   {
