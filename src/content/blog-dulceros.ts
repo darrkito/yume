@@ -21,11 +21,11 @@ const dulceroUnit = tieredPrice(getProduct(DULCERO)!.tiers!, 10) / 10;
 export const dulceroPosts: BlogPost[] = [
   {
     slug: "dulceros-personalizados-guadalajara",
-    title: "Dulceros personalizados: precio y presupuesto por invitado",
-    description: `Presupuesto por invitado en dulceros personalizados: primeras 100 piezas a $${dulceroUnit} c/u, más relleno y envío. Ejemplos para 50 y 100 invitados.`,
+    title: "Dulceros personalizados en Guadalajara: precio y medidas",
+    description: `Dulceros personalizados en Guadalajara: primeras 100 piezas a $${dulceroUnit} c/u, mínimo 10, con nombre y temática. Envíos a todo México y presupuesto por invitado.`,
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-12-01",
+    modifiedAt: "2026-12-03",
     intro:
       "Un dulcero personalizado es la cajita que se lleva cada invitado al terminar la fiesta: con el nombre del festejado y la temática del evento, deja de ser una bolsa genérica y se vuelve parte de la decoración. En Yume los hacemos tipo lunch box, con asa, desde Guadalajara y con envío a todo México. Esta guía reúne lo que necesitas saber antes de pedirlos para un cumpleaños, un baby shower, una boda o un evento de tu empresa: precio del dulcero, presupuesto por invitado con el relleno, medidas, material, tiempos y cómo funciona el diseño.",
     sections: [
@@ -34,14 +34,14 @@ export const dulceroPosts: BlogPost[] = [
         body: [
           `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas. Puedes pedir la cantidad exacta de invitados, sin paquetes cerrados. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
           `Por ejemplo, 10 dulceros son $${dulceroTotal(10)}, 12 son $${dulceroTotal(12)}, 20 son $${dulceroTotal(20)} y 30 son $${dulceroTotal(30)}. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
-          "Es un precio por pieza de trabajo a medida: cada dulcero lleva el nombre y la temática de tu evento, no es un lote genérico de producción en serie.",
+          `Es un precio por pieza de trabajo a medida: cada dulcero lleva el nombre y la temática de tu evento. Puedes ver el producto en la página de [dulceros personalizados](/productos/${DULCERO}).`,
         ],
       },
       {
         heading: "Qué suma el presupuesto por invitado de tus dulceros",
         body: [
-          `El presupuesto de dulces para dulceros suma tres partes: el dulcero, el relleno y el envío. Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con nombre y temática incluidos. El relleno lo eliges tú, así que su costo cambia según la marca y lo que prefieras. Por eso la cuenta final se hace por invitado.`,
-          "El dulcero llega armado y vacío, por eso el relleno es un gasto aparte que tú decides. Esta tabla separa quién define cada parte de la cuenta:",
+          `El presupuesto por invitado de tus dulceros suma tres partes: el dulcero, el relleno y el envío. Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con nombre y temática incluidos. El relleno lo eliges tú, así que su costo cambia según la marca y lo que prefieras.`,
+          "El dulcero llega armado y vacío, por eso el relleno es un gasto aparte. Esta tabla separa quién define cada parte de la cuenta:",
         ],
         table: {
           headers: ["Parte del presupuesto", "Quién la define", "Cómo se cobra"],
@@ -56,7 +56,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "Presupuesto por invitado: ejemplos para 50 y 100 personas",
         body: [
           `La fórmula es simple: dulcero personalizado más relleno es igual al costo por invitado. Con el dulcero a $${dulceroUnit} en las primeras 100 piezas, solo falta decidir cuánto gastarás en el relleno de cada uno. Multiplica por tus invitados y revisa si tu pedido alcanza el envío gratis.`,
-          `Como referencia, solo los dulceros cuestan $${dulceroTotal(50)} para 50 invitados y $${dulceroTotal(100)} para 100, sin envío. El relleno se suma aparte, según los dulces que elijas.`,
+          `Como referencia, solo los dulceros cuestan $${dulceroTotal(50)} para 50 invitados y $${dulceroTotal(100)} para 100, sin envío.`,
         ],
         table: {
           headers: ["Invitados", "Costo de los dulceros, sin relleno ni envío"],
@@ -69,22 +69,21 @@ export const dulceroPosts: BlogPost[] = [
       {
         heading: "Dulcero personalizado o mesa de dulces: dos presupuestos distintos",
         body: [
-          `Una mesa de dulces y un dulcero personalizado son opciones distintas. Cronoshare da un rango nacional de $30 a $80 MXN por persona para una mesa de dulces completa, con cifras indicativas de enero de 2026 que pueden no reflejar el mercado actual. No es el precio de un dulcero, por lo que no conviene tomarlo como equivalente.`,
-          `El dulcero cuesta $${dulceroUnit} por pieza en las primeras 100 piezas, sin contar el relleno. Si estás decidiendo para una boda, revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) y el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).`,
+          "Una mesa de dulces y un dulcero personalizado son opciones distintas. Cronoshare da un rango nacional de $30 a $80 MXN por persona para una mesa de dulces completa, con cifras indicativas de enero de 2026 que pueden no reflejar el mercado actual. No es el precio de un dulcero.",
+          "Si estás decidiendo para una boda, revisa la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) y el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
         ],
       },
       {
         heading: "Qué mueve el costo del relleno de cada dulcero",
         body: [
           "Según Cronoshare, el costo de una mesa de dulces cambia con el número de invitados, el tipo de dulces, la decoración y si está personalizada con el tema del evento. En un dulcero, el relleno lo eliges tú, así que el tipo de dulce y cuántas piezas lleva cada caja definen tu total.",
-          "No damos un precio por pieza de dulce porque varía según el proveedor y la marca. Ten presente que el relleno debe caber en un dulcero de 15.7 × 11.7 × 9.9 cm. Para decidir qué llevará, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y [qué dulces le puedo poner a un dulcero](/blog/que-dulces-le-puedo-poner-a-un-dulcero).",
+          "No damos un precio por pieza de dulce porque varía según el proveedor y la marca. Para decidir qué llevará, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y [qué dulces le puedo poner a un dulcero](/blog/que-dulces-le-puedo-poner-a-un-dulcero).",
         ],
       },
       {
         heading: "Medidas y material del dulcero tipo lunch box",
         body: [
           "El dulcero mide 15.7 × 11.7 × 9.9 cm (6.2 × 4.6 × 3.9 pulgadas), es tipo lunch box y tiene asa. Está hecho de cartulina opalina y te llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas, sin doblar ni pegar nada.",
-          "La cartulina opalina es lisa y firme, y da buen acabado a la impresión. Como llega sin dulces, tú decides el relleno.",
         ],
         table: {
           headers: ["Dato", "Detalle"],
@@ -100,7 +99,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "Qué incluye la personalización del dulcero",
         body: [
           "Cada dulcero lleva el nombre que nos indiques, ya sea el del festejado, los novios, el bebé o tu empresa, y la temática que elijas. Antes de producir te enviamos una prueba digital del diseño, y nada se produce hasta que la apruebas.",
-          "La temática puede ser el personaje favorito del niño, una paleta de colores, un deporte, un estilo navideño o el logo de tu marca para un evento corporativo. Si lo necesitas para una boda o un baby shower, cuéntanos la ocasión y los colores por WhatsApp y te cotizamos.",
+          "La temática puede ser el personaje favorito del niño, una paleta de colores, un deporte, un estilo navideño o el logo de tu marca para un evento corporativo.",
         ],
       },
       {
@@ -127,29 +126,37 @@ export const dulceroPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Dulceros personalizados para cumpleaños, baby shower y graduación",
+        body: [
+          "Para un cumpleaños, un baby shower o una graduación, el dulcero lleva el nombre que nos indiques y la temática que elijas. Es tipo lunch box, con asa, se pide desde 10 piezas y llega vacío, así que el relleno y el estilo de cada festejo quedan a tu gusto.",
+          "Encuentra inspiración en las [ideas para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil), los [recuerdos para baby shower](/blog/recuerdos-baby-shower-personalizados), los [dulceros para graduación](/blog/dulceros-para-graduacion) y los [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
+        ],
+      },
+      {
         heading: "Dulceros para eventos de empresa y planners",
         body: [
           "Los dulceros llevan el logo y los colores de tu marca, así que sirven para posadas, aniversarios y eventos con clientes. Si organizas eventos para otras personas, el trato es directo por WhatsApp, con prueba digital antes de producir, y cotizas la fecha, la cantidad y los colores.",
-          "Para equipos y empresas, revisa los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales), donde el diseño lleva tu logo y los colores de tu marca. Si trabajas como planner, la [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara) explica cómo coordinar el pedido, y el artículo sobre la [prueba digital del pedido](/blog/prueba-digital-pedido-evento-planners) detalla ese paso.",
+          "Para equipos y compañías, revisa los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales). Si trabajas como planner, consulta la [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara) y el artículo sobre la [prueba digital del pedido](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
         heading: "Tiempos de entrega: cuándo pedir tu dulcero",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital. Si los recibes por paquetería, suma ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional; si los recoges en una sucursal Casa Blanca de Guadalajara, suma ${PICKUP_EXTRA_DAYS} día hábil. ${EVENT_LEAD.es}`,
-          "El reloj empieza cuando apruebas la prueba, así que tener definidos el nombre y la temática desde el inicio es lo que más ayuda. Si tu fiesta es en noviembre, mira los [dulceros para Día de Muertos](/blog/dulceros-dia-de-muertos-noviembre); si es en diciembre, los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital. Si los recibes por paquetería, suma ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional; si los recoges en una sucursal Casa Blanca de Guadalajara, suma ${PICKUP_EXTRA_DAYS} día hábil.`,
+          `${EVENT_LEAD.es}`,
+          "Si tu fiesta es en noviembre, mira los [dulceros para Día de Muertos](/blog/dulceros-dia-de-muertos-noviembre); si es en diciembre, los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
         ],
       },
       {
         heading: "Cómo pedir tus dulceros personalizados",
         body: [
           "Puedes pedirlos en la tienda en línea: eliges la cantidad desde 10 piezas y pagas con tarjeta u OXXO. Si prefieres platicar la temática antes de pagar, cotiza por WhatsApp. Te mandamos la prueba digital, haces tus ajustes y solo entonces entra a producción.",
-          `Pídelos directamente en la página de [dulceros personalizados tipo lunch box](/productos/${DULCERO}). Si necesitas ideas para el relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero), y para una fiesta de niños, las [ideas de dulceros para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil).`,
+          `Pídelos directamente en la página de [dulceros tipo lunch box](/productos/${DULCERO}).`,
         ],
       },
     ],
     relatedProductSlugs: [DULCERO],
-    relatedBlogSlugs: ["ideas-de-dulceros-para-fiesta-infantil", "que-poner-en-un-dulcero", "que-dulces-le-puedo-poner-a-un-dulcero", "presupuesto-recuerdos-de-boda-por-invitado", "dulceros-para-eventos-empresariales", "dulceros-dia-de-muertos-noviembre", "dulceros-navidenos-personalizados", "cuantos-dulceros-pedir-para-una-boda", "dulceros-para-bautizo-y-primera-comunion", "dulceros-para-xv-anos-elegantes", "mesa-de-dulces-para-boda"],
+    relatedBlogSlugs: ["ideas-de-dulceros-para-fiesta-infantil", "que-poner-en-un-dulcero", "que-dulces-le-puedo-poner-a-un-dulcero", "presupuesto-recuerdos-de-boda-por-invitado", "dulceros-para-eventos-empresariales", "dulceros-dia-de-muertos-noviembre", "dulceros-navidenos-personalizados", "cuantos-dulceros-pedir-para-una-boda", "dulceros-para-bautizo-y-primera-comunion", "dulceros-para-xv-anos-elegantes", "mesa-de-dulces-para-boda", "dulceros-para-graduacion", "recuerdos-baby-shower-personalizados"],
     faq: [
       {
         q: "¿Cuánto cuestan los dulces para llenar un dulcero?",
@@ -198,6 +205,14 @@ export const dulceroPosts: BlogPost[] = [
       {
         q: "¿Envían fuera de Guadalajara?",
         a: "Sí, enviamos a todo México por paquetería.",
+      },
+      {
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
+      },
+      {
+        q: "¿Qué pasa si mi dulcero tiene un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avísanos dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; el envío lo pagas tú.",
       },
     ],
     sources: [
