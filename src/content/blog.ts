@@ -5107,7 +5107,7 @@ export const blogPosts: BlogPost[] = [
       "Souvenirs de boda personalizados con nombre y fecha: dulceros, stickers y tatuajes temporales, cuántos pedir, precios por cantidad y cuándo cotizar.",
     category: "Guías",
     publishedAt: "2026-10-28",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-03",
     intro:
       "Los souvenirs de boda personalizados convierten un detalle de mesa en algo que tus invitados sí quieren llevarse a casa: un recuerdo con el nombre de los novios y la fecha, dentro de un diseño propio. Hoy el nombre y la fecha solos ya no bastan, lo que se queda es una pieza pensada para tu boda. Esta guía te explica qué puedes pedir en Yume, cómo darle un diseño elegante, cuántos pedir, cómo combinarlo con tu papelería y cuándo cotizar para llegar con calma a tu boda.",
     sections: [
@@ -5115,7 +5115,7 @@ export const blogPosts: BlogPost[] = [
         heading: "¿Qué regalar a los invitados de una boda?",
         body: [
           "Para elegir qué regalar a los invitados de una boda, busca un detalle que cada persona pueda llevarse y conservar, con el nombre de los novios y la fecha dentro de un diseño propio. En Yume puedes pedir dulceros, stickers de vinil y tatuajes temporales, y ves el diseño en prueba digital antes de producir.",
-          "Más abajo verás cómo funciona cada una de esas tres piezas, cuántas conviene pedir según tu lista de invitados, cuánto cuestan por cantidad y con cuánta anticipación conviene cotizar.",
+          "Más abajo verás cómo funciona cada una de esas tres piezas, cuántas pedir según tu lista de invitados, cuánto cuestan por cantidad y cuándo cotizar. También puedes recorrer la [galería de trabajos](/galeria).",
         ],
       },
       {
@@ -5131,7 +5131,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Para que el nombre y la fecha se vean elegantes, intégralos a un diseño con los colores de la pareja y un detalle de su historia, en lugar de dejarlos como texto suelto. Publimetro apunta que las piezas con colores e ilustraciones propios de la pareja se vuelven conservables. En Yume lo ves antes en prueba digital.",
           "Publimetro también menciona dos ideas: un diseño neutro y funcional con una sola pieza para todos los invitados, y dar menos piezas pero elegidas con más intención. Con nuestro papel y vinil, eso se traduce en un solo diseño para todos, con tus colores, donde el nombre y la fecha son parte de la composición.",
-          "Cuando nos escribas, cuéntanos tu paleta y si hay un detalle de su historia que quieran en el diseño, como un lugar, una flor o una ilustración. Lo llevamos a la prueba digital y no producimos nada hasta que la apruebas.",
+          "Cuando nos escribas, cuéntanos tu paleta y si hay un detalle de su historia que quieran en el diseño, como un lugar, una flor o una ilustración. Lo llevamos a la prueba digital.",
         ],
       },
       {
@@ -5139,8 +5139,15 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Con Yume puedes hacer tres tipos de souvenir de boda: dulceros con los nombres de los novios, stickers con iniciales y fecha para sellar tus detalles, y tatuajes temporales para la pista de baile. Los tres se diseñan contigo y te mostramos una prueba digital antes de producir.",
           "Dulceros: una cajita con asa en cartulina opalina, con el nombre de los novios y la temática de tu boda. Llega armada y vacía, lista para llenar. Puede ir en la mesa de dulces, para que cada invitado arme la suya, o ya llena en cada lugar como recuerdo. Conoce los [dulceros personalizados](/productos/dulceros-personalizados) y la guía de [dulceros para bodas, XV y baby shower](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
-          "Stickers: iniciales y fecha en [stickers de vinil](/productos/stickers-vinil-impermeable), resistentes al agua, para sellar bolsitas de detalle, cerrar sobres de invitación o decorar frascos de la mesa de dulces. Si buscas más ideas, revisa los [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "Stickers: iniciales y fecha en [stickers de vinil](/productos/stickers-vinil-impermeable), para sellar bolsitas de detalle, cerrar sobres de invitación o decorar frascos de la mesa de dulces. Si buscas más ideas, revisa los [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
           "Tatuajes temporales: las iniciales de los novios o la fecha como detalle en la mesa de bienvenida o en la pista. El invitado se lo lleva puesto el resto de la fiesta y aparece en las fotos. Se cotizan según tu diseño y la cantidad. Mira los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados) y la guía de [tatuajes temporales para boda](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas).",
+        ],
+      },
+      {
+        heading: "Stickers para recuerdos de boda: tamaño, corte y acabado",
+        body: [
+          "Los stickers de vinil para boda se piden en tres tamaños: chico de hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Tú eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todos llevan laminado BOPP.",
+          "El acabado holográfico tiene un costo adicional por pieza y el precio cambia según el tamaño. Para decidir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
@@ -5148,7 +5155,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Pide un souvenir por invitado confirmado. En Yume se vende por pieza exacta, así que parte de tu lista de asistentes: el mínimo es de 10 piezas en dulceros y de 40 en stickers de vinil, y los tatuajes temporales se cotizan por WhatsApp según diseño y cantidad.",
           "Para decidir cantidades y presupuesto, revisa [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento) y el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
-          `100 dulceros cuestan $${priceOf("dulceros-personalizados", 100)} y 100 stickers de vinil chicos (hasta 4 cm) cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Precio por cantidad:`,
+          `Primeras 100 piezas: 100 dulceros cuestan $${priceOf("dulceros-personalizados", 100)} y 100 stickers de vinil chicos (hasta 4 cm) cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Precio por cantidad:`,
         ],
         table: {
           ...sizeTable(["dulceros-personalizados", "stickers-vinil-impermeable"], [50, 100, 200], "es"),
@@ -5159,7 +5166,13 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Usa el mismo diseño en todo: mismos colores, misma tipografía y mismas iniciales en la invitación, el menú y el souvenir. Así la boda se lee como un solo conjunto planeado y no como piezas sueltas. Define el diseño una vez, aprueba la prueba digital y pide cada pieza con ese mismo archivo.",
           "Si todavía no tienes la papelería, empieza por las invitaciones y el menú de boda, y deja los souvenirs para después: ya tendrás la línea de diseño definida. Aquí tienes la guía para [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos) y la del [menú de boda personalizado](/blog/menu-de-boda-personalizado).",
-          "Si organizas la boda de un cliente como wedding planner, mándanos la paleta, el estilo y la lista de invitados confirmada. El trato es directo por WhatsApp y puedes ver la prueba digital con tu cliente antes de aprobar.",
+        ],
+      },
+      {
+        heading: "Souvenirs de boda personalizados para wedding planners",
+        body: [
+          "Si organizas la boda de un cliente como wedding planner, mándanos la paleta, el estilo y la lista de invitados confirmada. El trato es directo por WhatsApp y puedes ver la prueba digital con tu cliente antes de aprobar. Así ambos revisan nombres, fecha y colores en el mismo diseño.",
+          "Conoce la [página para planners](/planners) y la [guía para wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
         ],
       },
       {
@@ -5167,62 +5180,46 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Cotiza en cuanto tengas fecha, lugar y una idea de los colores, y pide en firme cuando la lista de invitados esté casi cerrada. Así queda margen para revisar la prueba digital, hacer ajustes y recibir el pedido sin prisas antes de la boda, sobre todo si tu evento tiene fecha fija.",
           `La prueba digital llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Desde que la apruebas, tu pedido llega a domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en cualquier parte de México, o está listo para recoger en una sucursal Casa Blanca de Guadalajara en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles. ${EVENT_LEAD.es}`,
-          `El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Si también pides invitaciones o menús, conviene coordinar todo en la misma conversación para que los tiempos de cada pieza se acomoden a tu fecha. Para el calendario completo, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).`,
+          "Si también pides invitaciones o menús, conviene coordinar todo en la misma conversación para que los tiempos de cada pieza se acomoden a tu fecha. Para el calendario completo, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
       {
         heading: "Recuerdos de boda elegantes y sencillos",
         body: [
           "Un diseño sencillo puede reunir los nombres de la pareja, la fecha y los colores de la celebración. Piensa primero en cómo quieres entregar el detalle: un dulcero personalizado ofrece espacio para que elijas su contenido, mientras que un sticker de vinil puede cerrar una bolsita o decorar un frasco.",
-          "Los dulceros llegan armados y vacíos, y los stickers llevan el diseño que compartas. Puedes usar la misma idea visual en ambos o elegir una sola pieza para cada invitado. Antes de producir, recibirás una prueba digital para revisar el diseño. Para coordinarlo con los lugares de tus invitados, consulta las ideas de [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados).",
+          "Para coordinarlo con los lugares de tus invitados, consulta las ideas de [detalles de mesa para boda](/blog/detalles-de-mesa-boda-personalizados).",
         ],
       },
       {
         heading: "Recuerdos de boda civil y de iglesia",
         body: [
           "Tanto en una boda civil como en una ceremonia de iglesia, el recuerdo puede reflejar el estilo que la pareja eligió para celebrar. Un dulcero con nombre y temática permite preparar un detalle para cada invitado; llega armado y vacío para que ustedes decidan qué poner dentro. También pueden elegir stickers de vinil con su diseño.",
-          "Si después de la ceremonia habrá una recepción, consideren en qué momento quieren entregar las piezas y cuántas personas asistirán. Los tatuajes temporales son otra opción para la fiesta y se cotizan por WhatsApp según el diseño y la cantidad. Compartan su fecha al pedir información para organizar el pedido con tiempo.",
+          "Si después de la ceremonia habrá una recepción, consideren en qué momento quieren entregar las piezas y cuántas personas asistirán. Compartan su fecha al pedir información para organizar el pedido con tiempo.",
         ],
       },
       {
         heading: "Recuerdos de boda para invitados: qué entregar",
         body: [
           "Para elegir qué entregar, parte de tu lista de invitados y del momento de la celebración. Puedes preparar un dulcero por persona y llenarlo con lo que elijas, o colocar los dulceros en una mesa para que cada quien tome uno. La guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) reúne ideas para organizar ese espacio.",
-          "Otra alternativa son los stickers de vinil con el diseño de la boda, solos o para cerrar un detalle que ya tengas. Si prefieres tatuajes temporales, consulta la cotización por WhatsApp con tu diseño y la cantidad. Revisa la prueba digital antes de aprobar para que nombres y fecha estén como los quieres.",
+          "Para el relleno y las cantidades, revisa [dulces para dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda) y [cuántos dulceros para boda](/blog/cuantos-dulceros-pedir-para-una-boda). Si habrá niños en la lista, consulta [dulceros para niños invitados](/blog/dulceros-para-ninos-invitados-boda).",
         ],
       },
       {
         heading: "Cómo cotizar tus recuerdos de boda",
         body: [
           "Escríbenos por WhatsApp con los nombres de los novios, la fecha, los colores o tu diseño ya armado y el número de invitados. Te preparamos la cotización, y antes de producir te mandamos una prueba digital: no producimos nada hasta que la apruebas. Producimos en Guadalajara y enviamos a todo México.",
-          "Si tu boda es en Guadalajara, también puedes recoger en una sucursal Casa Blanca. Si es en otra ciudad, el proceso de diseño y aprobación es el mismo.",
+          "Si te queda alguna duda, revisa las [preguntas frecuentes](/preguntas-frecuentes) o la página de [contacto](/contacto).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Qué regalar a los invitados de una boda si quiero algo más que nombre y fecha?",
-        a: "Crónica recomienda personalizar según el gusto y la identidad de la pareja, no solo con la fecha o las iniciales. Cuéntanos tu paleta y un detalle de su historia, y lo llevamos a la prueba digital de tu dulcero o tus stickers.",
-      },
-      {
         q: "¿Qué recuerdos de boda puedo dar a los invitados?",
-        a: "Puedes dar dulceros personalizados para llenar, stickers de vinil con tu diseño o tatuajes temporales, que se cotizan por WhatsApp según el diseño y la cantidad.",
-      },
-      {
-        q: "¿Cuáles son recuerdos de boda sencillos?",
-        a: "Un dulcero con los nombres y la temática de la boda o un sticker de vinil con iniciales y fecha son opciones sencillas que puedes personalizar.",
-      },
-      {
-        q: "¿Qué souvenirs de boda personalizados puedo pedir en Yume?",
-        a: "Dulceros personalizados con el nombre de los novios y la temática de tu boda, stickers de vinil con iniciales y fecha, y tatuajes temporales con tu diseño. No hacemos botellas ni aromas.",
-      },
-      {
-        q: "¿Qué tipo de souvenir de boda está en tendencia?",
-        a: "Según Crónica (septiembre de 2026), la tendencia es la hiperpersonalización: piezas que los invitados usen, exhiban o disfruten, en lugar de imanes, dulces o velas desechables. Publimetro suma que los colores e ilustraciones propios de la pareja hacen que la pieza se conserve.",
+        a: "Puedes dar dulceros personalizados para llenar, stickers de vinil con tu diseño o tatuajes temporales. No hacemos botellas ni aromas.",
       },
       {
         q: "¿Puedo ver el diseño antes de que se produzca?",
-        a: "Sí. Te enviamos una prueba digital antes de producir y no se fabrica nada hasta que la apruebas. Llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes.",
+        a: "Sí. Te enviamos una prueba digital y no se fabrica nada hasta que la apruebas.",
       },
       {
         q: "¿Cuál es el pedido mínimo?",
@@ -5233,12 +5230,24 @@ export const blogPosts: BlogPost[] = [
         a: "No. Los dulceros llegan armados y vacíos, listos para que los llenes con lo que quieras.",
       },
       {
+        q: "¿Los stickers de boda pueden llevar una foto o a nuestra mascota?",
+        a: "Sí. Puedes enviar tu diseño, un personaje o una foto, incluida la de tu perro o gato, y revisas la prueba digital antes de imprimir.",
+      },
+      {
+        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        a: "Sí. Las medidas más grandes o específicas se cotizan por WhatsApp con la medida y la cantidad.",
+      },
+      {
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Es vinil resistente al agua, al sol y a rayones.",
+      },
+      {
         q: "¿Envían a otras ciudades de México?",
-        a: `Sí. Producimos en Guadalajara y enviamos a todo México. El envío cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
+        a: `Sí. El envío a domicilio cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
       },
       {
         q: "¿Cuánto cuestan los tatuajes temporales para boda?",
-        a: "Se cotizan según el diseño y la cantidad. Escríbenos por WhatsApp con la fecha de tu boda y el número de invitados y te preparamos la cotización.",
+        a: "Se cotizan según el diseño y la cantidad. Escríbenos por WhatsApp con la fecha de tu boda y el número de invitados.",
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
