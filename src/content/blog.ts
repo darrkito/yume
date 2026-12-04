@@ -1352,37 +1352,43 @@ export const blogPosts: BlogPost[] = [
       "Stickers personalizados en Guadalajara para bodas, eventos y marcas pequeñas: cómo elegir, de qué depende el precio y cómo pedir con prueba digital.",
     category: "Guías",
     publishedAt: "2026-08-28",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
-      "Si buscas stickers personalizados en Guadalajara, lo primero es saber qué camino te conviene: un estudio con trato directo, una imprenta industrial o una plataforma en línea. Aquí te explicamos las diferencias, cuándo conviene una etiqueta o un sticker para una boda, un evento o una marca pequeña, de qué depende el precio y cómo pedir paso a paso. Una etiqueta o un sticker con tu diseño hace que un evento o una marca se vean cuidados y consistentes.",
+      "Si buscas stickers personalizados en Guadalajara, aquí encuentras qué opción elegir para una boda, un evento, un regalo o una marca pequeña, de qué depende el precio, qué tamaños y acabados hay, cómo recibir tu pedido y cómo pedirlo paso a paso.",
     sections: [
       {
         heading: "Stickers personalizados en Guadalajara: dónde pedirlos",
         body: [
-          "En Guadalajara puedes pedir stickers personalizados a un estudio con trato directo, a una imprenta industrial o en una plataforma en línea. Para un evento o una marca pequeña, el estudio suele encajar mejor porque revisas tu diseño con una persona antes de imprimir. Yume produce sobre pedido en Guadalajara y atiende por WhatsApp.",
-          "Trabajamos piezas para un evento concreto o una marca pequeña, con prueba digital antes de producir. La producción industrial o en serie no es nuestro enfoque, pero escríbenos por WhatsApp y vemos tu caso.",
+          "En Guadalajara puedes pedir stickers personalizados a un estudio con trato directo, a una imprenta industrial o en una plataforma en línea. Yume es un estudio que produce sobre pedido en Guadalajara, atiende por WhatsApp y te envía una prueba digital para que revises tu diseño antes de imprimir cualquier pieza.",
+          "Trabajamos sobre todo piezas para un evento concreto o una marca pequeña. Si buscas opciones por cercanía, revisa la guía de [stickers cerca de ti en Guadalajara](/blog/etiquetas-stickers-personalizados-cerca-de-mi-guadalajara).",
         ],
       },
       {
         heading: "Etiqueta o sticker para bodas y eventos: cuál elegir",
         body: [
-          "La diferencia es el uso, no el pedido: en ambos eliges corte y acabado y recibes prueba digital. Las etiquetas con logo piden mínimo 50 piezas y van bien con tu logo o un diseño propio. Los stickers de vinil piden mínimo 40 piezas y sirven para cualquier diseño, personaje o foto.",
-          "Con las [etiquetas personalizadas con logo](/productos/stickers-logo-personalizado) y los [stickers de vinil](/productos/stickers-vinil-impermeable) puedes cubrir una boda, un bautizo, un baby shower o un cumpleaños. Cuéntanos la ocasión y los colores por WhatsApp y te decimos cuál opción encaja mejor. Si trabajas como planner, puedes pedir por evento la cantidad exacta que necesitas, con prueba digital antes de producir.",
+          "La diferencia está en el diseño que quieres imprimir. Las etiquetas con logo piden mínimo 50 piezas y van bien con tu logo o un diseño propio. Los stickers de vinil piden mínimo 40 piezas y sirven para cualquier diseño, personaje o foto. En ambos eliges corte y acabado.",
+          "Con las [etiquetas personalizadas con logo](/productos/stickers-logo-personalizado) y los [stickers de vinil](/productos/stickers-vinil-impermeable) puedes cubrir una boda, un bautizo, un baby shower o un cumpleaños. Cuéntanos la ocasión y los colores por WhatsApp y te decimos cuál opción encaja mejor. Si trabajas como planner, puedes pedir por evento.",
           "Para ver ideas por ocasión, revisa los [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
+        ],
+      },
+      {
+        heading: "Stickers personalizados con foto, mascota o personaje",
+        body: [
+          "Puedes convertir en sticker la foto de tu perro o gato, un personaje o un diseño propio. Para eso están los Stickers de Vinil Personalizados: nos envías la imagen o una referencia y te mandamos una prueba digital antes de imprimir, así revisas cómo queda tu idea.",
+          "La foto de tu mascota se convierte en un sticker troquelado con su silueta. Hay más ideas en la guía de [stickers de mascotas](/blog/stickers-personalizados-para-mascotas), y puedes ver ejemplos de trabajos anteriores en [nuestra galería](/galeria).",
         ],
       },
       {
         heading: "Para qué sirven las etiquetas personalizadas",
         body: [
-          "Los usos más comunes son sellar bolsas o cajas de empaque, pegar en el fondo de productos como velas, jabones o frascos, cerrar sobres de envíos o regalarlas sueltas como detalle en el pedido. Funcionan como una tarjeta de presentación pequeña que además decora, y también sirven como detalle para invitados en un evento.",
-          "Si vendes en bazares o mercados de Guadalajara, tener etiquetas con tu logo en cada bolsa de papel ayuda a que la gente te reconozca la próxima vez, sin gastar en empaque personalizado caro desde el arranque. Mira más ideas en la guía de [etiquetas para bazares](/blog/etiquetas-personalizadas-bazares-emprendedores-guadalajara).",
+          "Los usos más comunes son sellar bolsas o cajas de empaque, pegarlas en productos como velas, jabones o frascos, cerrar sobres de envíos o regalarlas sueltas como detalle en un pedido. También sirven como detalle para los invitados de un evento, con tu logo o un diseño propio.",
+          "Si vendes en bazares o mercados de Guadalajara, mira las ideas de [etiquetas para bazares](/blog/etiquetas-personalizadas-bazares-emprendedores-guadalajara). Para productos hechos a mano está la guía de [etiquetas para velas y jabones](/blog/etiquetas-personalizadas-velas-jabones-productos-artesanales), y para tus envíos, la de [stickers para empaques](/blog/stickers-para-empaques-de-negocio).",
         ],
       },
       {
         heading: "De qué depende el precio de los stickers personalizados",
         body: [
-          "Vendemos por cantidad de piezas, no por hoja. El precio depende de la opción que elijas, del tamaño (chico, mediano o grande), de la cantidad y del acabado: mate y brillante cuestan igual y el holográfico tiene un costo extra por pieza. La tabla de abajo muestra el precio según la cantidad.",
-          "Hay dos opciones: las Etiquetas con tu Logo, pensadas para el logo de tu negocio o tu evento (mínimo 50 piezas), y los Stickers de Vinil Personalizados, para cualquier diseño, personaje o foto (mínimo 40 piezas). Todos nuestros stickers llevan laminado BOPP de alta calidad. Todas son resistentes al agua.",
+          "El precio depende de la opción que elijas, del tamaño, de la cantidad de piezas y del acabado. Mate y brillante cuestan igual, mientras que el holográfico tiene un costo extra por pieza. Vendemos por pieza, no por hoja, y la tabla muestra el total según la cantidad.",
           `Primeras 100 piezas, en tamaño chico: 100 etiquetas con tu logo cuestan $${priceOf("stickers-logo-personalizado", 100)} y 100 stickers de vinil cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Para más contexto, lee [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).`,
         ],
         table: {
@@ -1399,87 +1405,59 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué cantidad pedir",
         body: [
-          "Como se vende por pieza, pides la cantidad exacta que necesitas en vez de planillas completas. El mínimo es de 50 piezas con tu logo y de 40 en stickers de vinil, así que puedes ajustar el pedido al tamaño real de tu evento o de tu emprendimiento sin comprar de más.",
-          "Cuéntanos la forma o el tamaño que prefieres al cotizar y te mandamos una prueba digital antes de imprimir. Si dudas entre formatos, revisa la guía de [rollo, hoja o por pieza](/blog/impresion-de-etiquetas-rollo-hoja-o-por-pieza).",
+          "Pide la cantidad exacta que necesitas: puedes elegir una de las cantidades sugeridas en la página del producto o escribir la tuya, siempre desde el mínimo de cada opción. Así ajustas el pedido al tamaño real de tu boda, tu fiesta o tu emprendimiento sin completar planillas.",
+          "Cuéntanos la forma que prefieres al cotizar. Si dudas entre formatos, revisa la guía de [rollo, hoja o por pieza](/blog/impresion-de-etiquetas-rollo-hoja-o-por-pieza).",
         ],
       },
       {
         heading: "Recoger en Guadalajara o recibir a domicilio",
         body: [
-          `No tenemos tienda física, pero producimos en Guadalajara. En la zona metropolitana puedes recoger tu pedido en una de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca por $${CASABLANCA_PRICE}, o recibirlo a domicilio en todo México por $${NATIONAL_SHIPPING_PRICE}. Desde $${FREE_SHIPPING_THRESHOLD} de compra, ambas opciones son gratis.`,
-          `Las sucursales de recolección son: ${casablancaBranchNames}. Eliges la sucursal al pagar.`,
-          `La prueba digital llega normalmente en un máximo de 24 horas después del pago. Desde que la apruebas, recoger en Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
+          `Puedes recoger tu pedido en una de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca de la zona metropolitana por $${CASABLANCA_PRICE}, o recibirlo a domicilio en todo México por $${NATIONAL_SHIPPING_PRICE}. Desde $${FREE_SHIPPING_THRESHOLD} de compra, ambas opciones son gratis. Eliges la sucursal al momento de pagar.`,
+          `Las sucursales de recolección son: ${casablancaBranchNames}.`,
+          `Desde que apruebas la prueba digital, recoger en Casa Blanca toma ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles y el envío a domicilio ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
           "Si tu evento tiene fecha, revisa [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados) antes de pedir.",
         ],
       },
       {
         heading: "Qué datos mandar para cotizar tu pedido",
         body: [
-          "Para cotizar, mándanos por WhatsApp tu logo o diseño, la cantidad de piezas, el uso que le darás y la fecha de tu evento. Con eso te decimos qué opción conviene y preparamos la prueba digital. Si todavía no tienes un logo, dínoslo al cotizar y vemos tu caso.",
-          "Si tu archivo necesita ajustes, te avisamos al preparar la prueba digital, antes de producir.",
+          "Para cotizar, mándanos por WhatsApp tu logo o diseño, la cantidad de piezas, el uso que le darás y la fecha de tu evento. Con esos datos te decimos qué opción conviene y preparamos la prueba digital. Si todavía no tienes un logo, dínoslo al cotizar y vemos tu caso.",
+          "Si tu archivo necesita ajustes, te avisamos al preparar la prueba, antes de producir. Encuentra cómo escribirnos en la [página de contacto](/contacto).",
         ],
       },
       {
         heading: "Cómo pedir stickers personalizados paso a paso",
         body: [
-          "Pedir es sencillo: eliges la opción y la cantidad, mandas tu logo o diseño y recibes una prueba digital antes de imprimir. Puedes comprar en la tienda en línea o cotizar primero por WhatsApp si tienes dudas. Nada se produce hasta que apruebas la prueba.",
-          "Paso 1: elige entre etiquetas con logo o stickers de vinil, el corte (troquelado o semitroquelado) y el acabado (mate, brillante u holográfico). Paso 2: escribe la cantidad exacta, desde 50 piezas con logo o 40 en vinil. Paso 3: sube tu diseño o mándalo por WhatsApp. Paso 4: revisa la prueba digital, con hasta 2 rondas de ajustes, y apruébala. Paso 5: recoge en una sucursal Casa Blanca o recíbelo en casa.",
-          "Si no sabes si te conviene vinil o papel, lee la comparación de [stickers de vinil y de papel](/blog/stickers-vinil-vs-papel-diferencias).",
+          "Pedir stickers personalizados toma cinco pasos: eliges la opción, defines cantidad, corte y acabado, mandas tu diseño, apruebas la prueba digital y recibes tu pedido. Puedes comprar en la tienda en línea o cotizar primero por WhatsApp si tienes dudas. Nada se produce hasta que apruebas la prueba.",
+          "Paso 1: elige entre etiquetas con logo o stickers de vinil. Paso 2: escribe la cantidad y elige tamaño, corte y acabado. Paso 3: sube tu diseño o mándalo por WhatsApp. Paso 4: revisa la prueba digital y apruébala. Paso 5: recoge en una sucursal Casa Blanca o recíbelo en casa.",
+          "Si no sabes qué material te conviene, lee la comparación de [stickers de vinil y de papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
     ],
     faq: [
       {
-        q: "¿Dónde puedo imprimir stickers y etiquetas personalizadas en Guadalajara?",
-        a: "Puedes elegir entre un estudio de diseño, una imprenta industrial o una plataforma en línea. Nosotros somos un estudio: producimos sobre pedido en Guadalajara, mandamos prueba digital y atendemos por WhatsApp, sin tienda física.",
-      },
-      {
         q: "¿Hacen pedidos industriales o en serie?",
-        a: "No es nuestro enfoque, pero escríbenos por WhatsApp y vemos tu caso. Trabajamos sobre todo piezas para un evento o una marca pequeña.",
+        a: "No es nuestro enfoque, pero escríbenos por WhatsApp y vemos tu caso.",
       },
       {
-        q: "¿Hacen etiquetas para bodas y eventos?",
-        a: "Sí, hacemos stickers y etiquetas para bodas y eventos. Cuéntanos la ocasión y los colores por WhatsApp y te ayudamos a elegir entre etiquetas con logo o stickers de vinil.",
-      },
-      {
-        q: "¿Puedo cotizar por WhatsApp antes de comprar?",
-        a: "Sí. Puedes cotizar por WhatsApp o comprar directo en la tienda en línea. En ambos casos recibes una prueba digital y no imprimimos nada hasta que la apruebas.",
+        q: "¿Cuándo recibo la prueba digital?",
+        a: "Normalmente llega en un máximo de 24 horas después del pago.",
       },
       {
         q: "¿Cuántas rondas de ajustes incluye la prueba digital?",
-        a: "La prueba digital incluye hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación.",
+        a: "La prueba digital incluye hasta 2 rondas de ajustes.",
       },
       {
         q: "¿Tienen tienda física en Guadalajara?",
-        a: `No. Producimos sobre pedido en Guadalajara y entregamos de dos formas: recolección en una de las ${CASABLANCA_BRANCHES.length} sucursales Casa Blanca de la zona metropolitana ($${CASABLANCA_PRICE}) o envío a domicilio ($${NATIONAL_SHIPPING_PRICE} a todo México). Las dos son gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
-      },
-      {
-        q: "¿Cuánto cuestan 100 etiquetas con mi logo?",
-        a: `Primeras 100 piezas, en tamaño chico: $${priceOf("stickers-logo-personalizado", 100)}.`,
-      },
-      {
-        q: "¿Cuánto cuestan 100 stickers de vinil?",
-        a: `Primeras 100 piezas, en tamaño chico: $${priceOf("stickers-vinil-impermeable", 100)}.`,
-      },
-      {
-        q: "¿De qué tamaños son los stickers?",
-        a: "Hay tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Si necesitas una medida mayor o específica, se cotiza por WhatsApp.",
-      },
-      {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "50 piezas en las Etiquetas con tu Logo y 40 piezas en los Stickers de Vinil Personalizados.",
-      },
-      {
-        q: "¿Cuánto tarda mi pedido si estoy en Guadalajara?",
-        a: `La prueba digital llega en un máximo de 24 horas después del pago. Desde que la apruebas, tu pedido está listo para recoger en Casa Blanca en ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles, o llega a tu domicilio en ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles.`,
+        a: "No, no tenemos tienda física. Tu pedido se entrega por recolección en paquetería o por envío a domicilio.",
       },
       {
         q: "¿Las etiquetas son resistentes al agua?",
-        a: "Sí, todas nuestras etiquetas y stickers son resistentes al agua.",
+        a: "Sí, todas nuestras etiquetas y stickers son resistentes al agua. Los stickers de vinil además resisten el sol y los rayones.",
       },
       {
-        q: "¿Hacen envíos fuera de Guadalajara?",
-        a: `Sí, enviamos a todo México por $${NATIONAL_SHIPPING_PRICE}, gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más.`,
+        q: "¿Qué es el laminado BOPP y se cobra aparte?",
+        a: "Es una película de alta calidad que llevan todos nuestros stickers. Va incluida sin costo extra.",
       },
       {
         q: "¿Emiten factura?",
@@ -1487,7 +1465,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "stickers-para-empaques-de-negocio", "impresion-de-etiquetas-rollo-hoja-o-por-pieza", "dulceros-personalizados-guadalajara", "etiquetas-stickers-personalizados-cerca-de-mi-guadalajara", "cuanto-cuesta-imprimir-stickers", "stickers-para-bodas-eventos-y-fiestas", "troquelado-vs-semitroquelado-stickers", "cuanto-tarda-un-pedido-de-stickers-personalizados"],
+    relatedBlogSlugs: ["stickers-vinil-vs-papel-diferencias", "stickers-para-empaques-de-negocio", "impresion-de-etiquetas-rollo-hoja-o-por-pieza", "dulceros-personalizados-guadalajara", "etiquetas-stickers-personalizados-cerca-de-mi-guadalajara", "cuanto-cuesta-imprimir-stickers", "stickers-para-bodas-eventos-y-fiestas", "troquelado-vs-semitroquelado-stickers", "cuanto-tarda-un-pedido-de-stickers-personalizados", "stickers-personalizados-para-mascotas", "etiquetas-personalizadas-velas-jabones-productos-artesanales"],
   },
   {
     slug: "papeleria-personalizada-para-negocios-jalisco",
