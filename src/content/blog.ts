@@ -6027,22 +6027,23 @@ export const blogPosts: BlogPost[] = [
       "Dulceros para 15 años mujer: ideas por tema y paleta, cómo integrar el nombre, qué personalizar, cuántos pedir y cómo aprobar la prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
-      "Si buscas dulceros para 15 años mujer, la pregunta no es solo qué poner dentro, sino cómo lograr que combinen con el nombre y el tema de la quinceañera. Aquí tienes ideas de tema por paleta, cómo integrar el nombre, qué personalizar, cómo presentar y etiquetar los dulces, cuántos dulceros pedir y cómo hacerlo con prueba digital. Está escrito para mamás, papás y planners que cuidan el detalle.",
+      "Si buscas dulceros para 15 años mujer, la pregunta no es solo qué poner dentro, sino cómo lograr que combinen con el nombre y el tema de la quinceañera. Aquí tienes ideas de tema por paleta, cómo integrar el nombre, qué personalizar, cómo presentar y etiquetar los dulces, cuántos dulceros pedir, con cuánta anticipación y cómo hacerlo con prueba digital. Está escrito para mamás, papás y planners que cuidan el detalle.",
     sections: [
       {
         heading: "Dulceros para 15 años mujer: qué ofrecer y cómo elegirlos",
         body: [
-          "Un dulcero para 15 años funciona mejor cuando el invitado se lo lleva cerrado, con el nombre de la quinceañera y un contenido que combine con la fiesta. Nuestro dulcero llega armado y vacío, tipo lunch box con asa, así que tú eliges si lleva golosinas, galletas o bombones.",
-          "Si quieres más ideas de relleno, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero), y mira los [dulceros personalizados](/productos/dulceros-personalizados) que preparamos con el nombre de la quinceañera.",
+          "Un dulcero para 15 años mujer se elige por tres cosas: que lleve el nombre de la quinceañera, que combine con los colores de la fiesta y que el invitado quiera conservarlo. Nuestro dulcero es tipo lunch box, con asa, y llega armado y vacío para que tú decidas qué lleva dentro.",
+          "Como criterio para recuerdos en general, El Imparcial señala que uno bueno tiene uso real, representa a la quinceañera y no se siente genérico. También sugiere preferir menos piezas, pero bonitas y útiles.",
+          "Si quieres ideas de relleno, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero), y mira los [dulceros personalizados](/productos/dulceros-personalizados) que preparamos con el nombre de la quinceañera.",
         ],
       },
       {
         heading: "Ideas de tema para dulceros de 15 años con nombre",
         body: [
           "Un tema se define con una paleta de color y un motivo, no con adornos sueltos. Elige dos o tres colores de la fiesta y un motivo, como flores o un monograma, y platícalo con nosotros por WhatsApp para llevarlo al dulcero junto con el nombre de la quinceañera.",
-          "Estas ideas son puntos de partida de paleta y motivo, no tendencias medidas. Mándanos los colores de tu invitación y adaptamos el diseño a ellos. Para ver ideas parecidas en otras fiestas, revisa los [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
+          "Estas ideas son puntos de partida de paleta y motivo, no tendencias medidas. Para ver ideas parecidas en otras fiestas, revisa los [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
         ],
         table: {
           headers: ["Idea de tema", "Paleta", "Cómo se integra el nombre"],
@@ -6058,15 +6059,15 @@ export const blogPosts: BlogPost[] = [
         heading: "¿Qué se puede personalizar en un dulcero de XV años?",
         body: [
           "En nuestro dulcero la personalización incluye el nombre de la quinceañera y la temática, que puede ser tan sencilla como los colores de su fiesta. Si quieres sumar otro detalle, como la fecha o las iniciales, escríbenos por WhatsApp y lo confirmamos antes de diseñar.",
+          "Para recuerdos en general, El Imparcial menciona foto, nombre, fecha, iniciales, mensajes cortos y colores de la fiesta. Si te interesa una foto o un mensaje en el dulcero, pregúntalo por WhatsApp antes de contar con ello.",
           "Una guía de candy bar para bodas sugiere cerrar los dulces con una etiqueta personalizada con fecha y nombres o iniciales, y adaptar todo al tema del evento. Es una idea que se traslada bien a un XV.",
         ],
       },
       {
         heading: "Qué hace elegante a un dulcero de XV años",
         body: [
-          "Un dulcero de XV años se ve elegante cuando usa pocos colores, un nombre legible y una tipografía discreta, y cuando combina con la invitación y la decoración de la mesa. La elegancia viene de la coordinación, no de sumar adornos. Si nos mandas una foto de la invitación, adaptamos el diseño a esos colores.",
-          "Para que el nombre no se vea genérico, decide si va solo el de pila o completo, y si lo acompañas de la fecha o las iniciales; lo confirmamos por WhatsApp antes de diseñar.",
-          "Antes de producir recibes una prueba digital y nada se produce hasta que la apruebas. Si coordinas el evento como planner, mándanos la paleta y la invitación de tu cliente y revisa la prueba directo por WhatsApp. Aquí explicamos [cómo funciona la prueba digital](/blog/prueba-digital-pedido-evento-planners).",
+          "Un dulcero de XV años se ve elegante cuando usa pocos colores, un nombre legible y una tipografía discreta, y cuando combina con la invitación y la decoración de la mesa. La elegancia viene de la coordinación, no de sumar adornos. Una foto de la invitación nos sirve para adaptar el diseño.",
+          "Para que el nombre se sienta propio, decide si va solo el de pila o completo. Si coordinas el evento como planner, conoce la [página para planners](/planners) y mándanos la paleta y la invitación de tu cliente.",
         ],
       },
       {
@@ -6088,75 +6089,62 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo etiquetar sabores y alérgenos en la mesa",
         body: [
-          "La guía de Bodas.net sugiere etiquetar los sabores y los alérgenos, e indicar qué opciones son sin gluten, sin azúcar o veganas. Así cada invitado sabe qué toma y nadie tiene que preguntar. Es una guía de candy bar para bodas, así que sirve como referencia para adaptar a un XV.",
+          "La guía de Bodas.net sugiere etiquetar los sabores y los alérgenos, e indicar qué opciones son sin gluten, sin azúcar o veganas. Así cada invitado sabe qué toma y nadie tiene que preguntar, algo que puedes llevar a las etiquetas de la mesa de tus XV.",
           "La nota de Diario de Yucatán recomienda al menos dos opciones sin gluten y una vegana, bien etiquetadas.",
         ],
       },
       {
-        heading: "Cuántos dulceros pedir y cuántos dulces calcular",
+        heading: "Cuántos dulceros pedir para unos XV años",
         body: [
-          "Pide un dulcero por cada persona que quieras que se lleve el detalle: toda la lista, solo la familia cercana o la mesa principal. El pedido mínimo es de 10 piezas y puedes escribir la cantidad exacta. Para calcular el relleno, usa como orientación una guía de bodas, no una regla de XV.",
-          "Esa guía de candy bar calcula unos 150 g por invitado en eventos pequeños, 100 g en medianos y 80 g en grandes, y unos 10 kg para 100 personas si solo hay golosinas. Con brownies, galletas o bombones se puede reducir. Es una referencia española para bodas, no una cifra de XV.",
-          "Para ver cómo se calcula en otro evento, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
+          "La cantidad depende de a quién quieras entregar el detalle. Para recuerdos en general, El Imparcial propone uno por familia o pareja, más algunos extras. Nuestro dulcero tiene un pedido mínimo de 10 piezas y a partir de ahí puedes escribir la cantidad exacta que necesitas.",
+          "El ejemplo de ese medio es de 60 a 70 recuerdos para 100 invitados. No es una regla ni una cifra específica de dulceros: si quieres que cada invitado se lleve el suyo, cuenta uno por persona.",
+          "Para ver otro caso, revisa cuántos [dulceros para una boda](/blog/cuantos-dulceros-pedir-para-una-boda) conviene pedir.",
+        ],
+      },
+      {
+        heading: "Con cuánta anticipación pedir dulceros para 15 años",
+        body: [
+          "Pide tus dulceros con al menos 3 a 4 semanas de anticipación a la fiesta. Ese margen es la referencia para pedidos de evento en Yume. El Imparcial también recomienda encargar los recuerdos con varias semanas de anticipación y solicitar una muestra antes de confirmar, sobre todo si llevan foto.",
+          "Si coordinas varios detalles para la misma fiesta, consulta el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
         ],
       },
       {
         heading: "Cómo pedir tus dulceros para 15 años con prueba digital",
         body: [
-          "Cuéntanos por WhatsApp el nombre de la quinceañera, los colores de la fiesta y cuántos dulceros necesitas. Te enviamos una prueba digital del diseño antes de producir, y nada se produce hasta que la apruebas. Puedes mandarnos una foto de la invitación como referencia.",
-          "Trabajamos por pedido desde Guadalajara, Jalisco, con envío a todo México. Ve la ficha de los [dulceros personalizados](/productos/dulceros-personalizados) o, si estás cerca, mira los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+          "Cuéntanos por WhatsApp el nombre de la quinceañera, los colores de la fiesta y cuántos dulceros necesitas. Te enviamos una prueba digital del diseño antes de producir, y nada se produce hasta que la apruebas. Revísala con calma y pídenos los ajustes que hagan falta.",
+          "Aquí explicamos [cómo funciona la prueba digital](/blog/prueba-digital-pedido-evento-planners). Trabajamos por pedido desde Guadalajara, Jalisco, con envío a todo México. Si estás cerca, mira los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados"],
-    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "cuantos-dulceros-pedir-para-una-boda", "mesa-de-dulces-para-boda", "dulceros-para-eventos-sociales-boda-xv-baby-shower"],
+    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "cuantos-dulceros-pedir-para-una-boda", "mesa-de-dulces-para-boda", "dulceros-para-eventos-sociales-boda-xv-baby-shower", "checklist-planners-pedido-detalles-evento"],
     faq: [
       {
-        q: "¿Los dulceros para 15 años incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces que tú elijas.",
+        q: "¿Puedo llenar los dulceros con dulces regionales?",
+        a: "Sí, tú eliges el relleno. El Imparcial propone bolsitas con dulces regionales para dar identidad local a la fiesta, con las coyotas mini como ejemplo sonorense, una idea que puedes adaptar a tu ciudad.",
       },
       {
-        q: "¿Cómo es el dulcero que ofrecen?",
-        a: "Es tipo lunch box, con asa, y llega armado y vacío para que tú elijas qué lleva dentro.",
+        q: "¿Cómo se paga un pedido hecho por WhatsApp?",
+        a: "La producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
       },
       {
-        q: "¿Qué incluye la personalización de un dulcero?",
-        a: "El nombre y la temática que elijas. Si quieres añadir la fecha o las iniciales, escríbenos por WhatsApp y lo confirmamos.",
+        q: "¿Qué pasa si mi pedido llega con un defecto de fábrica?",
+        a: "Aplica solo cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; el envío de regreso lo pagas tú.",
       },
       {
-        q: "¿Cómo elijo el tema y los colores del dulcero?",
-        a: "Parte de la invitación y la decoración: escoge dos o tres colores y un motivo, y mándanos una foto de la invitación. Con eso preparamos una prueba digital para que ajustes lo que haga falta.",
+        q: "¿También hacen números de mesa para XV años?",
+        a: "Sí hacemos números de mesa. Escríbenos por WhatsApp para cotizarlos junto con tus dulceros.",
       },
       {
-        q: "¿Cuál es el pedido mínimo de dulceros?",
-        a: "El pedido mínimo es de 10 piezas, y puedes escribir la cantidad exacta que necesitas a partir de ahí.",
-      },
-      {
-        q: "¿Cuántos gramos de dulce calculo por invitado?",
-        a: "Una guía española de candy bar para bodas habla de 80 a 150 g por invitado según el tamaño del evento. Es una referencia de bodas, úsala solo como orientación en un XV.",
-      },
-      {
-        q: "¿Cuántas piezas de postre calculo por invitado en una mesa?",
-        a: "Una nota de Diario de Yucatán sobre mesas de postres temáticas propone calcular de 3.5 a 4 piezas individuales por invitado. No es una guía de XV, úsala como orientación.",
-      },
-      {
-        q: "¿Conviene etiquetar los dulces?",
-        a: "Sí. La misma guía sugiere etiquetar sabores y alérgenos, e indicar las opciones sin gluten, sin azúcar o veganas.",
-      },
-      {
-        q: "¿Recibo una prueba antes de producir?",
-        a: "Sí. Te mandamos una prueba digital del diseño y nada se produce hasta que la apruebas.",
-      },
-      {
-        q: "¿Con cuánto tiempo debo pedirlos?",
-        a: "Escríbenos por WhatsApp con la fecha de tu evento y lo platicamos antes de diseñar.",
-      },
-      {
-        q: "¿Hacen envíos a todo México?",
-        a: "Sí. Producimos por pedido desde Guadalajara, Jalisco, y enviamos a todo México.",
+        q: "¿Dónde veo el precio vigente de los dulceros?",
+        a: "En la ficha de Dulceros Personalizados, dentro de la sección de productos de este sitio.",
       },
     ],
     sources: [
+      {
+        label: "Recuerdos para 15 años: ideas originales con fotos (El Imparcial)",
+        url: "https://www.elimparcial.com/locurioso/2026/05/14/recuerdos-para-15-anos-ideas-originales-con-fotos-que-las-quinceaneras-guardaran-para-siempre/",
+      },
       {
         label: "Todo lo que debéis saber antes de montar una candy bar (Bodas.net)",
         url: "https://www.bodas.net/articulos/todo-lo-que-debeis-saber-antes-de-montar-una-candy-bar--c2448",
