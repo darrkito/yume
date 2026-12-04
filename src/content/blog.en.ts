@@ -552,7 +552,7 @@ export const blogPostsEn: BlogPost[] = [
     "description": "How to get Google’s official review QR, what your Google review plate can say and where to place it in your salon or barbershop.",
     "category": "Guides",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
+    "modifiedAt": "2026-12-04",
     "intro": "A Google review plate for salons and barbershops makes a single business’s listing easier to reach. Place it near reception or the register to offer each customer a simple way to share their experience if they choose. Before ordering a piece, it helps to know three things: how to get the official link, what the plate can say under Google’s rules, and where to put it so it gets used without pressuring anyone. This guide covers them step by step.",
     "sections": [
       {
@@ -560,8 +560,7 @@ export const blogPostsEn: BlogPost[] = [
         "body": [
           "According to Google, the link and QR code for requesting reviews can only be generated from a desktop browser, not from a phone. Open your business profile, choose Read reviews, select Get more reviews and click the share icon. There you copy the link or save the QR code.",
           "To save the QR code, right-click the image and choose save image. Before using the link, open it on your own phone to confirm it leads to your business’s listing.",
-          "If your profile is not ready yet, the guide to [setting up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews) walks you through it.",
-          "With Yume, the NFC and QR on the [NFC review plate](/en/products/google-review-nfc-plate) are set up with your business’s review link before shipping."
+          "If your profile is not ready yet, the guide to [setting up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews) walks you through it."
         ]
       },
       {
@@ -569,7 +568,6 @@ export const blogPostsEn: BlogPost[] = [
         "body": [
           "The plate should invite every customer equally to share an honest opinion, without incentives. Google allows asking for genuine reviews, but prohibits offering free or discounted goods or services in exchange for them, discouraging negative reviews, or selectively asking for positive ones. So the wording should be neutral and open to any rating.",
           "Avoid text like “Scan and get 10% off”, which offers an incentive, “5 stars only”, which tries to influence the rating, or “Mention your barber”, which dictates what the review says.",
-          "The content policy also prohibits a business from asking its staff to request a set number of reviews, or reviews with specific content, such as an employee’s name. In salons and barbershops it is common to want clients to mention their stylist or barber, so the plate should include no names and no quotas.",
           "Google treats offering goods or services in exchange for reviews as fake engagement, and the rule also covers posting, editing or removing reviews.",
           "For more cases, see what you can and cannot do under the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do)."
         ]
@@ -578,7 +576,15 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "What short text can you put on the plate?",
         "body": [
           "A short, neutral text is enough: an invitation to share their experience on Google, with no promises or conditions. It should be the same for everyone, mention no discounts, ratings or staff names, and make clear that reviewing is each customer’s free choice, and that they can write whatever they want about their visit.",
-          "Examples that respect the rules: “Share your experience on Google”, “Your honest opinion helps us” or “If you wish, share your experience on Google”."
+          "Examples that respect the rules: “Share your experience on Google”, “Your honest opinion helps us” or “If you wish, share your experience on Google”.",
+          "If you want to add your business identity, see the guide to the [NFC plate with your logo](/en/blog/custom-nfc-plate-with-your-logo)."
+        ]
+      },
+      {
+        "heading": "What can your team ask for in a salon or barbershop?",
+        "body": [
+          "Your team can invite each customer to share an opinion, without dictating what to write. Google’s content policy prohibits a business from asking its staff to request a set number of reviews, or reviews with specific content, such as an employee’s name.",
+          "In salons and barbershops it is common to want clients to mention their stylist or barber, so it is best to leave names and quotas out, both on the plate and in instructions to your team."
         ]
       },
       {
@@ -593,7 +599,6 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "When is the right moment to ask for an opinion?",
         "body": [
           "At the end of an appointment or during payment, invite customers to share their experience without pressure. Offer the same opportunity to all real customers; each person decides whether they want to write and what they want to say about their visit. The invitation should not suggest a rating.",
-          "Do not pick only customers who seem satisfied: Google’s content policy prohibits selectively asking for positive reviews.",
           "If a customer prefers not to write, that is fine. The plate only makes it easier to reach the link."
         ]
       },
@@ -601,7 +606,8 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "When should you use the plate and when a WhatsApp message?",
         "body": [
           "The plate works for customers who are still at the shop, and a WhatsApp message works for those who have already left. Both use your business’s review link, so you can combine them without duplicating work. Each channel has a different role and neither requires offering anything in return.",
-          "A short message can be enough: thank them for the visit and share the link."
+          "A short message can be enough: thank them for the visit and share the link.",
+          "If you are comparing the piece with a code on paper, read [NFC plate vs printed QR code](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews)."
         ]
       },
       {
@@ -609,6 +615,7 @@ export const blogPostsEn: BlogPost[] = [
         "body": [
           "Yume’s plate costs MXN $140, or $155 with your logo, and includes adhesive. The stand costs MXN $200, or $215 with your logo, and sits upright without sticking. Both carry NFC and QR, come in white or black, are a one-time payment, and you can order a single piece.",
           "If you prefer a freestanding piece, see the [NFC review stand](/en/products/google-review-nfc-stand).",
+          "If you are also considering a card, see [NFC card or plate](/en/blog/nfc-review-card-or-plate-which-to-choose).",
           "To compare with monthly-subscription plates, read [one-time price vs subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
         ]
       },
@@ -616,8 +623,9 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "How do the NFC and QR on the plate work?",
         "body": [
           "Yume configures the NFC and QR with the business’s review link before shipping. Customers can tap their phone or scan the code to open that link on their own device. The piece needs no app or subscription and does not include a dashboard for managing reviews.",
-          "The backup QR is already printed on the piece.",
-          "If you wonder about phone compatibility, see [NFC on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android)."
+          "The backup QR is already printed on the piece. You can see the details on the [NFC review plate](/en/products/google-review-nfc-plate) page.",
+          "If you wonder about phone compatibility, see [NFC on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android).",
+          "Once you have your piece, check [how to use the plate](/en/blog/how-to-use-your-yume-google-review-plate)."
         ]
       },
       {
@@ -667,7 +675,10 @@ export const blogPostsEn: BlogPost[] = [
       "nfc-plate-vs-printed-qr-code-for-reviews",
       "how-to-use-your-yume-google-review-plate",
       "where-to-put-your-google-review-plate",
-      "google-review-policies-what-you-can-and-cannot-do"
+      "google-review-policies-what-you-can-and-cannot-do",
+      "does-nfc-plate-work-iphone-android",
+      "custom-nfc-plate-with-your-logo",
+      "nfc-review-card-or-plate-which-to-choose"
     ],
     "quoteMessage": "Hi, I am interested in the NFC plate and stand for Google reviews.",
     "sources": [
