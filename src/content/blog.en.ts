@@ -282,31 +282,37 @@ export const blogPostsEn: BlogPost[] = [
     "slug": "google-review-plate-for-medical-practices",
     "title": "Google review plate for medical practices",
     "metaTitle": "Google review plate for medical practices",
-    "description": "How to use a Google review plate in your medical practice: where to place it, how to get the QR, what not to offer patients and how to reply.",
+    "description": "Google review plate for medical practices: formats, where to place it, how to get the QR, what not to offer patients and how to reply.",
     "category": "Guides",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
-    "intro": "A Google review plate for medical practices makes the listing easier for each patient to find, without requiring anyone to write. This guide explains how to get the link and QR, where to place the plate, how to invite reviews without incentives, what Google may do if it detects fake engagement and how to reply without exposing health information.",
+    "modifiedAt": "2026-12-04",
+    "intro": "A Google review plate for medical practices makes the listing easier for each patient to find, without requiring anyone to write. This guide explains how to get the link and QR, where to place the plate, how to invite reviews without incentives, how to reply without exposing health information and which format to order.",
     "sections": [
       {
         "heading": "What is a Google review plate for medical practices?",
         "body": [
           "It is a physical piece with NFC and a QR code that takes the patient straight to the review box on your practice's Google listing. It does not write or rate for anyone: it only removes steps for people who choose to comment. It goes at reception or in the waiting room.",
-          "A plate does not guarantee more reviews: each person decides whether to comment and what to write. What it does is keep the link in sight inside your practice, so anyone who wants to share their experience does not have to search for your listing or remember its exact name."
+          "The piece keeps the link in sight inside your practice, so anyone who wants to share their experience does not have to search for your listing or remember its exact name."
+        ]
+      },
+      {
+        "heading": "NFC or QR code: how does the patient open the review?",
+        "body": [
+          "Yume's piece offers two paths to the same review link: the patient can bring their phone close to use NFC, or scan the QR code with the camera, which comes already printed as a backup. It is delivered programmed with your practice's link.",
+          "You can review the differences between an [NFC plate and printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews) and check [iPhone and Android compatibility](/en/blog/does-nfc-plate-work-iphone-android)."
         ]
       },
       {
         "heading": "How do you get the Google review link and QR?",
         "body": [
           "Sign in to your Business Profile on a computer, open “Read reviews” and choose “Get more reviews”. There you can copy the link or download the QR with “Save image as”. According to Google, the QR can only be generated from a desktop browser, not from a phone.",
-          "Some third-party sites, not official ones, say the short link usually ends in /review and that a QR made with the profile link opens the full listing instead of the review box. Google does not document that format and it could change, so test the link before producing the plate.",
           "If your listing is not set up yet, read how to [set up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews) before asking for reviews."
         ]
       },
       {
         "heading": "Where can a practice place the plate?",
         "body": [
-          "Reception and the waiting room are practical places if the piece is clearly visible without blocking access. Choose a surface patients can reach and test the link with a phone. The plate includes adhesive; the stand sits upright on a counter.",
+          "Reception and the waiting room are practical places if the piece is clearly visible without blocking access. Choose a surface patients can reach and test the link with a phone before you start inviting them to share their experience on Google.",
           "Google suggests sharing the link or QR on receipts, thank-you emails, chat or a QR printed at your location, and also by email, WhatsApp or Facebook. In a practice, that can mean the plate at reception and, if you prefer, the same link sent by WhatsApp after the appointment.",
           "For more placement ideas, see [where to put the plate](/en/blog/where-to-put-your-google-review-plate)."
         ]
@@ -315,14 +321,14 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "When should you invite patients to review?",
         "body": [
           "At the end of a visit or on leaving reception, offer the link discreetly and politely, and let each person decide. Avoid interrupting a private conversation or insisting if someone declines. Patients can also choose to respond later on their own phone.",
-          "Ask all patients, not only those who seem satisfied, so the reviews reflect the real care your practice provides. A short, friendly invitation, repeated with the same ease for everyone, works better than a long speech at the counter."
+          "Ask all patients, not only those who seem satisfied, so the reviews reflect the real care your practice provides."
         ]
       },
       {
         "heading": "How can you ask without pressure or incentives?",
         "body": [
-          "Ask all patients for an honest opinion, without suggesting a rating or offering discounts or gifts. For example: “If you wish, you can share your experience on Google.” According to Google, incentives in exchange for reviews are prohibited and count as fake engagement.",
-          "The same Google policy covers posting, changing or deleting negative reviews. If Google detects fake engagement, it may restrict the profile: block new reviews or ratings for a time, temporarily unpublish existing reviews or show a public notice. It emails you first and the restriction can be appealed.",
+          "Invite with a neutral sentence, without suggesting a rating or offering discounts or gifts. For example: “If you wish, you can share your experience on Google.” According to Google, incentives in exchange for reviews, such as free or discounted products or services, are prohibited and count as fake engagement.",
+          "If Google detects fake engagement, it may restrict the profile: block new reviews or ratings for a time, temporarily unpublish existing reviews or show a public notice. It emails you first and the restriction can be appealed.",
           "For a broader overview, read the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do)."
         ]
       },
@@ -337,17 +343,22 @@ export const blogPostsEn: BlogPost[] = [
       {
         "heading": "Which format can a practice use?",
         "body": [
-          "Yume offers two formats: the plate, with adhesive, and the stand, which sits upright on a counter. Both have NFC and QR, come in white or black and can be ordered one piece at a time, with no app or subscription. The current price is on each product page.",
-          "If your reception has little wall space, the stand on the counter means nothing needs to be stuck on. If you prefer a fixed piece next to the door or the front desk window, the plate with adhesive is the one that stays in place.",
+          "Yume offers two formats for your practice: the plate, meant to stay fixed with its adhesive, and the stand, which sits upright without being stuck on. Both have NFC and a QR code and are available in white or black, so you choose according to your reception.",
           "See the [Google review NFC plate](/en/products/google-review-nfc-plate) or the [Google review NFC stand](/en/products/google-review-nfc-stand)."
+        ]
+      },
+      {
+        "heading": "Is the review plate a one-time payment or a subscription?",
+        "body": [
+          "Yume's plate and stand are a one-time payment, with no monthly subscription. You buy the physical piece with NFC and QR, already prepared for your review link. The current price of each format can be checked on its product page before you order.",
+          "The difference between both pricing models is explained in [one-time price or subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
         ]
       },
       {
         "heading": "What should you check before ordering the plate?",
         "body": [
           "Before production, confirm that the listing belongs to your practice, that the link opens the review box and not just the profile, and that you tested it on an iPhone and an Android. Then send the link to Yume so the NFC and QR are configured before shipping.",
-          "Run the test on someone else's phone, without your account signed in, to see what a patient will see. If something does not open as expected, fix the link before ordering the piece.",
-          "If you have doubts about phones, read about [iPhone and Android compatibility](/en/blog/does-nfc-plate-work-iphone-android)."
+          "Run the test on someone else's phone, without your account signed in, to see what a patient will see. If something does not open as expected, fix the link before ordering the piece."
         ]
       },
       {
@@ -369,32 +380,24 @@ export const blogPostsEn: BlogPost[] = [
     ],
     "faq": [
       {
-        "q": "Can I order one piece?",
-        "a": "Yes. You can order one plate or stand; both have NFC and QR configured with your review link before shipping."
-      },
-      {
         "q": "Does the piece guarantee more reviews?",
         "a": "No. It makes the link easier to reach; each person decides whether to leave feedback and what to write."
       },
       {
-        "q": "Can I give a discount in exchange for a review?",
-        "a": "No. Google prohibits offering free or discounted products or services in exchange for reviews and treats it as fake engagement."
+        "q": "Can I order one piece?",
+        "a": "Yes. The plate and the stand can be ordered starting from 1 piece."
       },
       {
-        "q": "Can I generate the QR from my phone?",
-        "a": "According to Google, the QR can only be generated from a desktop browser. From there you download it with the “Save image as” option."
+        "q": "Is an app needed to use the plate?",
+        "a": "No. Yume's plate and stand work without an app of their own."
       },
       {
-        "q": "What can happen if Google detects fake engagement?",
-        "a": "Google may restrict the profile: block new reviews or ratings for a time, temporarily unpublish existing reviews or show a notice to the public. It emails you first and you can appeal."
+        "q": "Can I order it with my practice's logo?",
+        "a": "Yes. Both the plate and the stand have an option with your logo."
       },
       {
-        "q": "Should I ask only satisfied patients for a review?",
-        "a": "No. Ask all patients equally so the reviews reflect the real care your practice provides."
-      },
-      {
-        "q": "Does the plate require an app or a subscription?",
-        "a": "No. Yume's plate and stand are ordered one piece at a time, with no app or subscription."
+        "q": "Does it include an analytics dashboard or review alerts?",
+        "a": "No. The piece is for taking the patient to your review link; it does not include an analytics dashboard or negative review alerts."
       }
     ],
     "relatedProductSlugs": [
@@ -406,7 +409,10 @@ export const blogPostsEn: BlogPost[] = [
       "google-review-policies-what-you-can-and-cannot-do",
       "where-to-put-your-google-review-plate",
       "set-up-google-business-profile-and-ask-for-reviews",
-      "does-nfc-plate-work-iphone-android"
+      "does-nfc-plate-work-iphone-android",
+      "nfc-plate-vs-printed-qr-code-for-reviews",
+      "google-review-plates-one-time-price-vs-subscription",
+      "custom-nfc-plate-with-your-logo"
     ],
     "quoteMessage": "Hi, I am interested in the NFC plate and stand for Google reviews.",
     "sources": [

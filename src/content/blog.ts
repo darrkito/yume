@@ -332,32 +332,38 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "placa-resenas-google-para-consultorios",
     "title": "Placa de reseñas de Google para consultorios",
-    "metaTitle": "Placa de reseñas Google para consultorios",
-    "description": "Cómo usar una placa de reseñas de Google en tu consultorio: dónde ponerla, cómo sacar el QR, qué no ofrecer a pacientes y cómo responder.",
+    "metaTitle": "Placa de reseñas de Google para consultorios",
+    "description": "Placa de reseñas de Google para consultorios: formatos, dónde ponerla, cómo sacar el QR, qué no ofrecer a pacientes y cómo responder.",
     "category": "Guías",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
-    "intro": "Una placa de reseñas de Google para consultorios facilita que cada paciente encuentre el enlace de la ficha, sin obligarlo a escribir. Esta guía explica cómo obtener el enlace y el QR, dónde colocar la placa, cómo invitar sin ofrecer incentivos, qué puede pasar si Google detecta interacción falsa y cómo responder sin exponer datos de salud.",
+    "modifiedAt": "2026-12-04",
+    "intro": "Una placa de reseñas de Google para consultorios facilita que cada paciente encuentre el enlace de la ficha, sin obligarlo a escribir. Esta guía explica cómo obtener el enlace y el QR, dónde colocar la placa, cómo invitar sin ofrecer incentivos, cómo responder sin exponer datos de salud y qué formato pedir.",
     "sections": [
       {
         "heading": "¿Qué es una placa de reseñas de Google para consultorios?",
         "body": [
           "Es una pieza física, con NFC y código QR, que lleva al paciente directo al cuadro de reseña de la ficha de tu consultorio en Google. No escribe ni califica por nadie: solo quita pasos para quien decide opinar. Se coloca en recepción o en la sala de espera.",
-          "Una placa no garantiza más reseñas: cada persona decide si opina y qué escribe. Lo que sí hace es dejar el enlace a la vista dentro del consultorio, para que quien quiera compartir su experiencia no tenga que buscar tu ficha ni recordar el nombre exacto."
+          "La pieza deja el enlace a la vista dentro del consultorio, para que quien quiera compartir su experiencia no tenga que buscar tu ficha ni recordar el nombre exacto."
+        ]
+      },
+      {
+        "heading": "¿NFC o código QR: cómo abre el paciente la reseña?",
+        "body": [
+          "La pieza de Yume ofrece dos caminos hacia el mismo enlace de reseñas: el paciente puede acercar su teléfono para usar el NFC o escanear con la cámara el código QR, que ya va impreso como respaldo. Se entrega programada con el enlace de tu consultorio.",
+          "Puedes revisar las diferencias entre [placa NFC y QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas) y la [compatibilidad con iPhone y Android](/blog/placa-nfc-funciona-iphone-android)."
         ]
       },
       {
         "heading": "¿Cómo obtener el enlace y el QR de reseñas de Google?",
         "body": [
           "Entra a tu Perfil de Empresa desde una computadora, abre «Leer reseñas» y elige «Consigue más reseñas». Ahí puedes copiar el enlace o descargar el QR con «Guardar imagen como». Según Google, el QR solo se genera desde un navegador de computadora, no desde el móvil.",
-          "Algunos sitios de terceros, no oficiales, señalan que el enlace corto suele terminar en /review y que un QR hecho con el enlace del perfil abre la ficha completa en lugar del cuadro de reseña. Ese formato no está documentado por Google y podría cambiar, por eso conviene probar el enlace antes de producir la placa.",
           "Si aún no configuras tu ficha, revisa cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas) antes de pedir reseñas."
         ]
       },
       {
         "heading": "¿Dónde colocar la placa en un consultorio?",
         "body": [
-          "Recepción y sala de espera son lugares prácticos si la pieza queda visible sin obstaculizar el paso. Elige una superficie accesible y comprueba el enlace con un teléfono. La placa incluye adhesivo; el stand puede colocarse de pie sobre un mostrador.",
+          "Recepción y sala de espera son lugares prácticos si la pieza queda visible sin obstaculizar el paso. Elige una superficie accesible para los pacientes y comprueba el enlace con un teléfono antes de empezar a invitarlos a compartir su experiencia en Google.",
           "Google sugiere compartir el enlace o el QR en recibos, correos de agradecimiento, chat o en un QR impreso en el local, y también por correo, WhatsApp o Facebook. En un consultorio, eso puede significar la placa en recepción y, si lo prefieres, el mismo enlace enviado por WhatsApp después de la consulta.",
           "Para más ideas de ubicación, consulta [dónde poner la placa](/blog/donde-poner-placa-resenas-google)."
         ]
@@ -366,14 +372,14 @@ export const blogPosts: BlogPost[] = [
         "heading": "¿Cuándo pedir una opinión a los pacientes?",
         "body": [
           "Al terminar la visita o al salir de recepción puedes ofrecer el enlace con discreción, siempre dejando que la persona decida. Evita interrumpir una conversación privada o insistir cuando alguien no quiera participar; también puede responder más tarde desde su teléfono.",
-          "Pide la opinión a todos los pacientes, no solo a quienes parezcan satisfechos, para que las reseñas reflejen la atención real del consultorio. Una invitación breve y amable, repetida con la misma naturalidad para cada persona, funciona mejor que un discurso largo en el mostrador."
+          "Pide la opinión a todos los pacientes, no solo a quienes parezcan satisfechos, para que las reseñas reflejen la atención real del consultorio."
         ]
       },
       {
         "heading": "¿Cómo invitar sin presionar ni ofrecer incentivos?",
         "body": [
-          "Pide a todos los pacientes una opinión honesta, sin sugerir una calificación ni ofrecer descuentos o regalos. Por ejemplo: «Si lo desea, puede compartir su experiencia en Google». Según Google, los incentivos a cambio de reseñas están prohibidos y cuentan como interacción falsa.",
-          "La misma política de Google incluye publicar, cambiar o eliminar reseñas negativas. Si detecta interacción falsa, Google puede restringir el perfil: bloquear nuevas reseñas o calificaciones por un tiempo, despublicar reseñas existentes de forma temporal o mostrar un aviso público. Antes avisa por correo y la restricción se puede apelar.",
+          "Invita con una frase neutral, sin sugerir una calificación ni ofrecer descuentos o regalos. Por ejemplo: «Si lo desea, puede compartir su experiencia en Google». Según Google, los incentivos a cambio de reseñas, como productos o servicios gratuitos o con descuento, están prohibidos y cuentan como interacción falsa.",
+          "Si Google detecta interacción falsa, puede restringir el perfil: bloquear nuevas reseñas o calificaciones por un tiempo, despublicar reseñas existentes de forma temporal o mostrar un aviso público. Antes avisa por correo y la restricción se puede apelar.",
           "Para un repaso más amplio, lee las [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas)."
         ]
       },
@@ -388,17 +394,22 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "¿Qué formato puede usar un consultorio?",
         "body": [
-          "Yume ofrece dos formatos: la placa, con adhesivo, y el stand, que se coloca de pie sobre un mostrador. Ambos tienen NFC y QR, vienen en blanco o negro y se pueden pedir por pieza, sin app ni suscripción. El precio vigente aparece en la página de cada producto.",
-          "Si tu recepción tiene poco espacio de pared, el stand sobre el mostrador evita pegar nada. Si prefieres una pieza fija junto a la puerta o la ventanilla, la placa con adhesivo es la opción que se queda en su lugar.",
+          "Yume ofrece dos formatos para tu consultorio: la placa, pensada para quedar fija con su adhesivo, y el stand, que se mantiene de pie sin pegarse. Los dos tienen NFC y código QR y están disponibles en blanco o negro, así que eliges según tu recepción.",
           "Conoce la [placa NFC para reseñas](/productos/placa-resena-google-nfc) o el [stand NFC para reseñas](/productos/stand-resena-google-nfc)."
+        ]
+      },
+      {
+        "heading": "¿La placa de reseñas se paga una vez o con suscripción?",
+        "body": [
+          "La placa y el stand de Yume son de pago único, sin suscripción mensual. Compras la pieza física con NFC y QR ya preparada para tu enlace de reseñas. El precio vigente de cada formato se consulta en su página de producto antes de hacer el pedido.",
+          "La diferencia entre ambos modelos de cobro se explica en [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
         ]
       },
       {
         "heading": "¿Qué revisar antes de pedir la placa?",
         "body": [
           "Antes de producir, confirma que la ficha pertenece a tu consultorio, que el enlace abre el cuadro de reseña y no solo el perfil, y que lo probaste en iPhone y Android. Después envía el enlace a Yume para configurar el NFC y el QR antes del envío.",
-          "Haz la prueba con el teléfono de otra persona, sin tu sesión iniciada, para ver lo mismo que verá un paciente. Si algo no abre como esperabas, corrige el enlace antes de pedir la pieza.",
-          "Si tienes dudas sobre celulares, revisa la [compatibilidad con iPhone y Android](/blog/placa-nfc-funciona-iphone-android)."
+          "Haz la prueba con el teléfono de otra persona, sin tu sesión iniciada, para ver lo mismo que verá un paciente. Si algo no abre como esperabas, corrige el enlace antes de pedir la pieza."
         ]
       },
       {
@@ -420,32 +431,24 @@ export const blogPosts: BlogPost[] = [
     ],
     "faq": [
       {
-        "q": "¿Puedo pedir una sola pieza?",
-        "a": "Sí. Puedes pedir una placa o un stand; ambos tienen NFC y QR configurados con tu enlace de reseñas antes del envío."
-      },
-      {
         "q": "¿La pieza garantiza más reseñas?",
         "a": "No. Facilita el acceso al enlace; cada persona decide si deja una opinión y qué escribe."
       },
       {
-        "q": "¿Puedo dar un descuento a cambio de una reseña?",
-        "a": "No. Google prohíbe ofrecer productos o servicios gratuitos o con descuento a cambio de reseñas y lo considera interacción falsa."
+        "q": "¿Puedo pedir una sola pieza?",
+        "a": "Sí. La placa y el stand se pueden pedir desde 1 pieza."
       },
       {
-        "q": "¿Puedo generar el QR desde mi celular?",
-        "a": "Según Google, el QR solo se genera desde un navegador de computadora. Desde ahí se descarga con la opción «Guardar imagen como»."
+        "q": "¿Se necesita una app para usar la placa?",
+        "a": "No. La placa y el stand de Yume funcionan sin app propia."
       },
       {
-        "q": "¿Qué puede pasar si Google detecta interacción falsa?",
-        "a": "Google puede restringir el perfil: bloquear nuevas reseñas o calificaciones por un tiempo, despublicar reseñas existentes de forma temporal o mostrar un aviso al público. Avisa por correo antes y se puede apelar."
+        "q": "¿Puedo pedirla con el logo de mi consultorio?",
+        "a": "Sí. Tanto la placa como el stand tienen una opción con tu logo."
       },
       {
-        "q": "¿Debo pedir la reseña solo a los pacientes satisfechos?",
-        "a": "No. Pide la opinión a todos los pacientes por igual para que las reseñas reflejen la atención real del consultorio."
-      },
-      {
-        "q": "¿La placa requiere app o suscripción?",
-        "a": "No. La placa y el stand de Yume se piden por pieza, sin app ni suscripción."
+        "q": "¿Incluye panel de analíticas o alertas de reseñas?",
+        "a": "No. La pieza sirve para llevar al paciente a tu enlace de reseñas; no incluye panel de analíticas ni alertas de reseñas negativas."
       }
     ],
     "relatedProductSlugs": [
@@ -457,7 +460,10 @@ export const blogPosts: BlogPost[] = [
       "que-si-y-que-no-pedir-resenas-google-politicas",
       "donde-poner-placa-resenas-google",
       "como-configurar-perfil-de-google-y-pedir-resenas",
-      "placa-nfc-funciona-iphone-android"
+      "placa-nfc-funciona-iphone-android",
+      "placa-nfc-vs-codigo-qr-impreso-resenas",
+      "placas-resenas-google-pago-unico-vs-suscripcion",
+      "placa-nfc-personalizada-con-logo"
     ],
     "quoteMessage": "Hola, me interesan la placa y el stand NFC para reseñas de Google.",
     "sources": [
