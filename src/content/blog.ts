@@ -60,43 +60,56 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "tarjeta-nfc-resenas-google-que-elegir",
     "title": "Tarjeta NFC para reseñas de Google: ¿placa o stand?",
-    "metaTitle": "Tarjeta NFC para reseñas Google: ¿placa o stand?",
+    "metaTitle": "Tarjeta NFC para reseñas de Google: ¿placa o stand?",
     "description": "Tarjeta NFC para reseñas de Google: compara placa y stand de Yume por tamaño, ubicación, NFC y QR, y cuál conviene en un mostrador o evento.",
     "category": "Guías",
     "publishedAt": "2026-11-18",
-    "modifiedAt": "2026-11-19",
-    "intro": "Si buscas una tarjeta NFC para reseñas de Google, antes de elegir revisa qué formato necesitas en tu mostrador, en tu mesa de registro o en un evento. Algunas personas hablan de tarjeta, otras de placa o soporte. Aquí comparamos las dos piezas de Yume, dónde conviene cada una, cómo se colocan y qué ocurre cuando un cliente acerca su celular o escanea el código.",
+    "modifiedAt": "2026-12-04",
+    "intro": "Si buscas una tarjeta NFC para reseñas de Google, antes de elegir revisa qué formato necesitas en tu mostrador, en tu mesa de registro o en un evento. Algunas personas hablan de tarjeta, otras de placa o soporte. Aquí comparamos las dos piezas de Yume, dónde conviene cada una y qué ocurre cuando un cliente acerca su celular o escanea el código.",
     "sections": [
       {
-        "heading": "¿Una tarjeta NFC para reseñas es lo mismo que una placa o soporte?",
+        "heading": "Tarjeta NFC para reseñas de Google: ¿es lo mismo que una placa o un stand?",
         "body": [
-          "Tarjeta, placa y soporte son nombres que se usan para piezas que llevan al cliente al enlace de reseñas. En Yume puedes elegir una placa de 12 × 12 cm o un stand con base; no ofrecemos aquí una tarjeta del tamaño de una tarjeta bancaria. Ambos incluyen NFC y QR.",
-          "La diferencia importa si imaginabas una pieza pequeña para llevar en la cartera. La placa está pensada para fijarse con el adhesivo incluido, mientras que el stand se apoya de pie. Al ser piezas más grandes que una tarjeta bancaria, ofrecen una superficie más fácil de ver y acercar al celular en un mostrador.",
-          "Google permite pedir reseñas con un enlace directo o un código QR creado desde el Perfil de Empresa. De ahí sale el enlace que Yume configura en tu pieza.",
-          "No necesitas elegir por el nombre que viste en una búsqueda. Piensa primero en el espacio que tienes y en si quieres dejar la pieza fija o cambiarla de lugar. Después compara las medidas y las opciones disponibles en cada producto."
+          "Tarjeta, placa y soporte son nombres que se usan para piezas que llevan al cliente al enlace de reseñas. En Yume puedes elegir entre una placa adhesiva y un stand con base; no ofrecemos aquí una tarjeta del tamaño de una tarjeta bancaria. Ambas opciones incluyen NFC y código QR.",
+          "La diferencia importa si imaginabas una pieza pequeña para llevar en la cartera. No necesitas elegir por el nombre que viste en una búsqueda: piensa primero en el espacio que tienes y en si quieres dejar la pieza fija o cambiarla de lugar."
         ]
+      },
+      {
+        "heading": "Placa o stand NFC para reseñas: comparación rápida",
+        "body": [
+          "La diferencia principal está en la forma de colocarlos: la placa se fija con el adhesivo incluido y el stand se apoya de pie sobre su base. La tabla reúne medidas, colocación, colores y forma de lectura para que compares ambas piezas antes de pedir."
+        ],
+        "table": {
+          "headers": ["Característica", "Placa", "Stand"],
+          "rows": [
+            ["Medidas", "12 × 12 cm, 0.2 cm de grosor", "12.75 cm de alto, 7.6 cm de ancho, base de 5 cm de profundidad"],
+            ["Colocación", "Con adhesivo incluido", "De pie sobre su base, sin pegamento"],
+            ["Colores", "Blanco o negro", "Blanco o negro"],
+            ["Lectura", "NFC y código QR", "NFC y código QR"]
+          ]
+        }
       },
       {
         "heading": "¿Cuándo conviene elegir la placa?",
         "body": [
-          "Elige la placa si tienes un punto donde quieres dejar visible el enlace de reseñas. Mide 12 × 12 cm y tiene 0.2 cm de grosor; incluye adhesivo para fijarla. Está disponible en blanco o negro y combina NFC y código QR en una sola pieza.",
-          "Por ejemplo, puedes considerar un espacio en caja, mostrador o mesa donde tus clientes puedan acercar el celular. Antes de pegarla, revisa el lugar y prueba la lectura allí. Así puedes comprobar que el enlace abre como esperas y que el QR queda a la vista.",
-          "La [placa NFC para reseñas](/productos/placa-resena-google-nfc) se entrega configurada con el enlace de tu negocio. Primeras 100 piezas: $140 MXN por pieza sin logo y $155 MXN con tu logo. Arriba de 100 piezas es precio mayoreo. Consulta su página para ver las variantes antes de decidir."
+          "Elige la placa si tienes un punto fijo donde quieres dejar a la vista el enlace de reseñas, como la caja, el mostrador o una mesa donde tus clientes puedan acercar el celular. Reúne NFC y código QR en una sola pieza que se queda en su lugar.",
+          "Antes de pegarla, revisa el lugar y prueba la lectura allí. Así compruebas que el enlace abre como esperas y que el QR queda a la vista.",
+          "Conoce la [placa NFC para reseñas](/productos/placa-resena-google-nfc). Primeras 100 piezas: $140 MXN por pieza sin logo y $155 MXN con tu logo. Arriba de 100 piezas es precio mayoreo. Consulta su página para ver las variantes antes de decidir."
         ]
       },
       {
         "heading": "¿Cuándo conviene elegir el stand o soporte NFC?",
         "body": [
-          "El stand conviene si prefieres una pieza de pie que puedas mover sin despegarla. Tiene una base independiente, mide 12.75 cm de alto y 7.6 cm de ancho, con una base de 5 cm de profundidad. Se coloca sobre mostrador o mesa sin pegamento.",
-          "También está disponible en blanco o negro y lleva NFC y QR configurados con tu enlace. El formato de pie permite colocar el código a la vista sobre una superficie plana. Considera tanto el espacio de la base como la altura al elegir el sitio.",
-          "El [stand NFC para reseñas](/productos/stand-resena-google-nfc) se entrega configurado igual que la placa. Primeras 100 piezas: $200 MXN sin logo y $215 MXN con tu logo. Si necesitas moverlo entre una mesa y el mostrador, su base evita que tengas que fijarlo a cada superficie."
+          "El stand conviene si prefieres una pieza de pie que puedas mover sin despegarla, por ejemplo entre una mesa y el mostrador. Su base independiente se apoya sobre una superficie plana sin pegamento, así que no tienes que fijarlo en cada lugar donde lo uses.",
+          "Considera tanto el espacio de la base como la altura al elegir el sitio.",
+          "Revisa el [stand NFC para reseñas](/productos/stand-resena-google-nfc). Primeras 100 piezas: $200 MXN sin logo y $215 MXN con tu logo. Arriba de 100 piezas es precio mayoreo."
         ]
       },
       {
         "heading": "¿Placa o stand para una boda, unos XV años o un evento?",
         "body": [
-          "Para un evento, la placa funciona mejor en un punto fijo, como la mesa de registro, porque se pega con adhesivo. El stand conviene cuando quieres moverlo entre mesas o del mostrador a la barra, porque se apoya de pie sin pegamento. En ambos casos el QR sirve de respaldo.",
-          "Si trabajas como planner o tienes un salón de eventos, la pieza también sirve para pedir una opinión sobre tu servicio. Tienes más contexto en la guía de [placa de reseñas para planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos) y en la página de [planners](/planners)."
+          "Para una boda, unos XV años u otro evento, decide según el lugar: una mesa de registro que no cambia apunta a la placa, y un punto que se mueve durante la celebración apunta al stand. Si organizas eventos, la pieza sirve para pedir opinión sobre tu servicio.",
+          "Si trabajas como planner o tienes un salón de eventos, hay más contexto en la guía de [placa de reseñas para planners y eventos](/blog/placa-resenas-google-para-planners-y-eventos) y en la página de [planners](/planners)."
         ]
       },
       {
@@ -110,18 +123,25 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "¿Cómo abren la reseña con iPhone o Android?",
         "body": [
-          "El cliente acerca su celular para leer el NFC o escanea el QR con la cámara; ambos llevan al enlace de reseñas configurado para tu negocio. No se necesita una app de Yume ni una suscripción. La lectura NFC depende del teléfono y sus ajustes, así que el QR ofrece otra vía.",
-          "Según proveedores de tarjetas NFC, algunos Android traen el NFC desactivado de fábrica y una funda metálica o gruesa puede impedir la lectura; en iPhone la zona de lectura está en la parte superior trasera. Son datos de vendedores, no de Yume, y no hay cifras de compatibilidad verificadas. Por eso conviene probar con varios teléfonos, con y sin funda.",
+          "El cliente acerca su celular para leer el NFC o escanea el código QR con la cámara; ambos caminos llevan al enlace de reseñas de tu negocio, sin instalar una app de Yume. La lectura NFC depende del teléfono y sus ajustes, así que el QR ofrece otra vía.",
           "La guía sobre [cómo funciona la placa NFC con iPhone y Android](/blog/placa-nfc-funciona-iphone-android) explica las condiciones de lectura y qué revisar si un teléfono no responde. No hace falta prometer que todos los equipos funcionarán igual."
+        ]
+      },
+      {
+        "heading": "¿Qué guía de placa de reseñas revisar según tu negocio?",
+        "body": [
+          "Si ya tienes clara la pieza, el siguiente paso depende de tu giro y de tu duda. Hay guías de reseñas para restaurantes, consultorios, salones y barberías, además de textos sobre dónde colocar la placa, cómo usarla y la diferencia entre pago único y suscripción.",
+          "Por giro: [reseñas para restaurantes](/blog/placa-resenas-google-para-restaurantes), [placa para consultorios](/blog/placa-resenas-google-para-consultorios) y [placa para salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias).",
+          "Por duda: [dónde poner la placa](/blog/donde-poner-placa-resenas-google), [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume) y [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
         ]
       },
       {
         "heading": "¿Qué debes revisar antes de pedir?",
         "body": [
-          "Decide dónde irá la pieza, mide el espacio y elige entre adhesivo y base. Después selecciona blanco o negro y, si quieres, la variante con logo. Yume configura el NFC y el QR con el enlace de reseñas de tu negocio antes de enviar la pieza.",
-          "La placa y el stand se hacen sobre pedido y están sujetos a disponibilidad. Por la alta demanda, la producción puede tardar de 2 a 3 semanas; conviene preguntar disponibilidad antes de pagar. Ten presente ese plazo al decidir cuándo pedir.",
+          "Decide dónde irá la pieza, mide el espacio y elige entre adhesivo y base. Después selecciona blanco o negro y, si quieres, la variante con logo. Como ambas se hacen sobre pedido y sujetas a disponibilidad, pregunta por WhatsApp antes de pagar.",
+          "Por la alta demanda, la producción puede tardar de 2 a 3 semanas. Ten presente ese plazo al decidir cuándo pedir.",
           "Al recibirla, prueba el enlace con un iPhone y un Android, con y sin funda, y también escaneando el QR.",
-          "El formato facilita compartir el enlace, pero tu cliente decide si quiere escribir y qué opinión dejar. Para ampliar el contexto, lee [cómo conseguir más reseñas con NFC y QR](/blog/como-conseguir-mas-resenas-de-google-nfc-qr) y la [comparación entre placa NFC y QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas)."
+          "Para ampliar el contexto, revisa la [placa NFC con logo](/blog/placa-nfc-personalizada-con-logo), [cómo conseguir más reseñas](/blog/como-conseguir-mas-resenas-de-google-nfc-qr) y la [comparación con QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas)."
         ]
       }
     ],
@@ -133,7 +153,9 @@ export const blogPosts: BlogPost[] = [
       "como-conseguir-mas-resenas-de-google-nfc-qr",
       "placa-nfc-vs-codigo-qr-impreso-resenas",
       "placa-nfc-funciona-iphone-android",
-      "placa-nfc-personalizada-con-logo"
+      "placa-nfc-personalizada-con-logo",
+      "donde-poner-placa-resenas-google",
+      "placas-resenas-google-pago-unico-vs-suscripcion"
     ],
     "sources": [
       {
@@ -147,28 +169,24 @@ export const blogPosts: BlogPost[] = [
     ],
     "faq": [
       {
-        "q": "¿Yume vende una tarjeta del tamaño de una tarjeta bancaria?",
-        "a": "No. Ofrece una placa de 12 × 12 cm y un stand con base; ambos incluyen NFC y QR."
+        "q": "¿Puedo pedir una sola pieza?",
+        "a": "Sí. La placa y el stand se pueden pedir desde 1 pieza."
       },
       {
         "q": "¿La placa y el stand requieren suscripción?",
-        "a": "No. Ambos se entregan configurados y funcionan sin app ni suscripción."
+        "a": "No. Son de pago único, sin mensualidades."
       },
       {
-        "q": "¿Puedo ofrecer un descuento a cambio de una reseña?",
-        "a": "No. La política de contenido de Google prohíbe ofrecer incentivos, como pagos, descuentos o productos gratis, a cambio de reseñas."
+        "q": "¿Tengo que programar el NFC o generar el QR?",
+        "a": "No. La pieza se entrega programada con el enlace de reseñas de tu negocio y con el QR de respaldo ya impreso."
       },
       {
         "q": "¿De dónde sale el enlace de reseñas?",
-        "a": "Google permite crear un enlace directo o un código QR para pedir reseñas desde el Perfil de Empresa. Yume configura ese enlace en tu pieza."
+        "a": "Google permite crear un enlace directo o un código QR para pedir reseñas desde el Perfil de Empresa."
       },
       {
-        "q": "¿Cuánto cuestan la placa y el stand?",
-        "a": "Primeras 100 piezas: la placa cuesta $140 MXN sin logo y $155 MXN con logo; el stand cuesta $200 MXN sin logo y $215 MXN con logo. Arriba de 100 piezas es precio mayoreo."
-      },
-      {
-        "q": "¿En qué colores están disponibles?",
-        "a": "La placa y el stand están disponibles en blanco o negro."
+        "q": "¿La placa o el stand garantizan más reseñas?",
+        "a": "No. Facilitan compartir el enlace, pero tu cliente decide si quiere escribir y qué opinión dejar."
       }
     ]
   },
