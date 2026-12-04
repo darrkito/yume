@@ -6411,7 +6411,7 @@ export const blogPosts: BlogPost[] = [
       "Cómo elegir detalles personalizados de aniversario para tu empresa: según el hito, el destinatario, con logo y prueba digital. Para empresas y planners.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
       "Un aniversario de empresa se recuerda por detalles pequeños que llevan el nombre correcto: la cifra de los años, el logo y un mensaje breve. Aquí verás cómo elegir el detalle según el hito (5, 10, 20, 30, 40 o 50 años) y según quién lo recibe, cuándo conviene un dulcero con logo o un sticker, qué consultar con tu contador y cómo planear un pedido pequeño por evento, con prueba digital antes de producir. Está pensado para la empresa que organiza y para la planner que coordina.",
     sections: [
@@ -6425,8 +6425,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué personalizar según el hito del aniversario",
         body: [
-          "En cada hito cambia la cifra y el mensaje, mientras el logo y los colores de marca se mantienen. Los hitos más habituales son 5, 10, 20, 30, 40 y 50 años. Para tu pedido define tres datos: la cifra o fecha del aniversario, un mensaje breve y el nombre del evento.",
-          "Con esos tres datos y tu logo, el diseño queda listo para la prueba digital que recibes antes de producir. Si el aniversario es de 5 o de 50 años, solo cambias la cifra y el texto; la identidad de marca es la misma en todas las piezas.",
+          "En cada hito del aniversario cambian la cifra y el mensaje, mientras el logo y los colores de tu marca se mantienen. Para tu pedido define tres datos: la cifra o fecha del aniversario, un mensaje breve y el nombre del evento. Con eso y tu logo se arma el diseño.",
+          "Antes de producir recibes una prueba digital, y nada se produce sin tu aprobación. Para ver ese paso con más detalle, revisa la [prueba digital de un pedido](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
@@ -6439,7 +6439,8 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué pieza elegir: dulcero, sticker con logo o sticker de vinil",
         body: [
-          "Para un aniversario de empresa tienes tres piezas: dulcero personalizado desde 10 piezas, stickers con tu logo desde 50 y stickers de vinil desde 40. El dulcero se entrega con tu relleno; los stickers lo acompañan o decoran otras piezas. Esta tabla resume el mínimo y la personalización de cada una.",
+          "Para un aniversario de empresa tienes tres piezas: dulcero personalizado desde 10 piezas, stickers con tu logo desde 50 y stickers de vinil desde 40. El dulcero se llena con lo que tú elijas; los stickers lo acompañan o decoran otras piezas. Esta tabla resume el mínimo y la personalización de cada una.",
+          "A partir de cada mínimo puedes pedir la cantidad exacta que necesitas, en números enteros.",
         ],
         table: {
           headers: ["Pieza", "Mínimo", "Para qué sirve", "Qué se personaliza"],
@@ -6453,34 +6454,41 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Dulcero personalizado con logo para el aniversario de tu empresa",
         body: [
-          "El dulcero personalizado es una opción concreta para un evento de empresa. Es tipo lunch box, con asa, llega armado y vacío para que tú elijas qué lleva dentro, y la personalización incluye el nombre y la temática, además del logo de tu empresa. El pedido mínimo es de 10 piezas.",
-          "Como llega vacío, el relleno lo decides tú. Pon en el diseño el nombre del evento, la cifra del aniversario y los colores de tu marca, y tendrás una pieza que se ve planeada para esa ocasión. Conoce los [dulceros personalizados](/productos/dulceros-personalizados) y lee [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) para ideas de relleno. Para otros eventos de empresa, mira los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales). Si tu evento es en Guadalajara, revisa [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
+          "El dulcero personalizado es una opción concreta para un evento de empresa. Es tipo lunch box, con asa, llega armado y vacío para que tú elijas qué lleva dentro, y la personalización incluye el nombre y la temática, además del logo de tu empresa. El precio por pieza es el mismo en cualquier cantidad.",
+          "Pon en el diseño el nombre del evento, la cifra del aniversario y los colores de tu marca, y tendrás una pieza que se ve planeada para esa ocasión. Conoce los [dulceros personalizados](/productos/dulceros-personalizados) y lee [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) para ideas de relleno. Para otros eventos de empresa, mira los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales). Si tu evento es en Guadalajara, revisa [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
       {
         heading: "Stickers con logo para acompañar el detalle de aniversario",
         body: [
-          "Los stickers con logo sirven para acompañar el dulcero o decorar una botella de bienvenida. Puedes pedirlos con el logo de tu empresa o con un diseño del aniversario. Los [stickers con tu logo](/productos/stickers-logo-personalizado) piden mínimo de 50 piezas, se cortan troquelados o semitroquelados y se imprimen en mate, brillante u holográfico.",
-          "Si prefieres una ilustración del evento en lugar del logo, existen los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), con mínimo de 40 piezas. Todos nuestros stickers llevan laminado BOPP de alta calidad. Los de vinil pasan por prueba digital antes de imprimir.",
+          "Los stickers con logo sirven para acompañar el dulcero o decorar una botella de bienvenida. Puedes pedirlos con el logo de tu empresa o con un diseño del aniversario. Los [stickers con tu logo](/productos/stickers-logo-personalizado) tienen un mínimo de 50 piezas y su precio por pieza depende del tamaño que elijas.",
+          "Si prefieres una ilustración del evento en lugar del logo, existen los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Todos nuestros stickers llevan laminado BOPP de alta calidad.",
+        ],
+      },
+      {
+        heading: "Tamaños, corte y acabado de los stickers de aniversario",
+        body: [
+          "Los stickers se piden en tres tamaños: chico, hasta 4 cm; mediano, de 5 a 6 cm, y grande, de 7 a 8 cm. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo adicional por pieza.",
+          "En los stickers de vinil, una medida más grande o algo específico se cotiza por WhatsApp. Para decidir el corte, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
         heading: "¿Es deducible un detalle de aniversario? Qué consultar con tu contador",
         body: [
           "La deducibilidad depende de a quién entregas el detalle y de cómo lo documentas, y puede cambiar según el caso. Antes de comprar, pregunta a tu contador si el detalle es para clientes, empleados o aliados, y qué comprobantes necesitas. En Yume no damos asesoría fiscal.",
-          "Lleva a tu contador el tipo de detalle, la cantidad de piezas y quiénes lo recibirán. Con esos datos puede orientarte sobre cómo documentarlo. Esto es orientación general, no asesoría fiscal.",
+          "Lleva a tu contador el tipo de detalle, la cantidad de piezas y quiénes lo recibirán. Con esos datos puede orientarte sobre cómo documentarlo.",
         ],
       },
       {
         heading: "Cómo planear el pedido del aniversario con tu planner",
         body: [
-          "Planea el pedido desde la lista de invitados y el mínimo de cada pieza: 10 dulceros, 50 stickers con logo o 40 stickers de vinil. Define el nombre del evento, la cifra o fecha del aniversario y un mensaje breve. Antes de producir recibes una prueba digital, y nada se produce sin tu aprobación.",
-          "Si coordinas el evento como planner, mándanos por WhatsApp una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Para confirmar fechas de producción y envío, [contáctanos](/contacto) antes de fijar el día del evento. Si tu aniversario cae en temporada de posadas, revisa los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
+          "Planea el pedido del aniversario a partir de tu lista de invitados y de las piezas que elegiste. Si coordinas el evento como planner, mándanos por WhatsApp una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Confirma fechas antes de fijar el día.",
+          "Para preguntar por producción y envío, usa la [página de contacto](/contacto). Si tu aniversario cae en temporada de posadas, mira los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados) y los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
         ],
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados", "stickers-logo-personalizado", "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "dulceros-navidenos-personalizados", "dulceros-para-eventos-empresariales", "detalles-evento-con-clientes-personalizados"],
+    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "dulceros-navidenos-personalizados", "dulceros-para-eventos-empresariales", "detalles-evento-con-clientes-personalizados", "detalles-posada-empresa-personalizados"],
     faq: [
       {
         q: "¿Puedo poner el logo de mi empresa en el dulcero?",
@@ -6497,6 +6505,18 @@ export const blogPosts: BlogPost[] = [
       {
         q: "¿En qué se diferencian los stickers con logo y los de vinil?",
         a: "Los stickers con tu logo están pensados para el logo de tu negocio. Los de vinil sirven para cualquier diseño, personaje o foto.",
+      },
+      {
+        q: "¿El laminado BOPP de los stickers tiene costo extra?",
+        a: "No. El laminado BOPP va incluido en todos nuestros stickers; lo que tú eliges es el acabado.",
+      },
+      {
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Son de vinil premium, resistente al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Los stickers de vinil se venden por planilla o por pieza?",
+        a: "Se venden por cantidad de piezas, no por planilla.",
       },
     ],
     sources: [],

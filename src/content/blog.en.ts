@@ -5962,7 +5962,7 @@ export const blogPostsEn: BlogPost[] = [
       "How to choose custom company anniversary details by milestone and recipient, with your logo and a digital proof. For companies and planners.",
     category: "Guides",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
       "A company anniversary is remembered through small details that carry the right name: the number of years, the logo and a short message. Here you will see how to choose the detail by milestone (5, 10, 20, 30, 40 or 50 years) and by who receives it, when a candy box with your logo or a sticker makes sense, what to ask your accountant, and how to plan a small order per event, with a digital proof before production. It is written for the company that hosts and for the planner who coordinates.",
     sections: [
@@ -5976,8 +5976,8 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "What to personalize for each anniversary milestone",
         body: [
-          "At each milestone the number and the message change, while the logo and brand colors stay the same. The most common milestones are 5, 10, 20, 30, 40 and 50 years. For your order, define three things: the anniversary number or date, a short message and the event name.",
-          "With those three things and your logo, the design is ready for the digital proof you receive before production. Whether it is a 5 or a 50 year anniversary, you only change the number and the text; the brand identity is the same on every piece.",
+          "At each anniversary milestone the number and the message change, while your logo and brand colors stay the same. For your order, define three things: the anniversary number or date, a short message and the event name. With those and your logo, the design takes shape.",
+          "Before production you receive a digital proof, and nothing is produced without your approval. For more on that step, see the [digital proof for an order](/en/blog/digital-proof-event-order-planners).",
         ],
       },
       {
@@ -5990,7 +5990,8 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Which piece to choose: candy box, logo sticker or vinyl sticker",
         body: [
-          "For a company anniversary you have three pieces: a custom candy box from 10 pieces, logo stickers from 50 and vinyl stickers from 40. The candy box is handed out with your filling; the stickers go with it or decorate other items. This table summarizes each minimum and what you can personalize.",
+          "For a company anniversary you have three pieces: a custom candy box from 10 pieces, logo stickers from 50 and vinyl stickers from 40. You fill the candy box with whatever you choose; the stickers go with it or decorate other items. This table summarizes each minimum and what you can personalize.",
+          "From each minimum up, you can order the exact quantity you need, in whole numbers.",
         ],
         table: {
           headers: ["Piece", "Minimum", "What it is for", "What is personalized"],
@@ -6004,29 +6005,36 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Custom candy box with your logo for your company anniversary",
         body: [
-          "The custom candy box is a concrete option for a company event. It is a lunch box style with a handle, arrives assembled and empty so you choose what goes inside, and the personalization includes the name and theme, plus your company logo. The minimum order is 10 pieces.",
-          "Because it arrives empty, the filling is up to you. Add the event name, the anniversary number and your brand colors in the design, and you get a piece that looks planned for that occasion. See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) and read [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box) for filling ideas. For other company events, see [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo). If your event is in Guadalajara, check [party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
+          "The custom candy box is a concrete option for a company event. It is a lunch box style with a handle, arrives assembled and empty so you choose what goes inside, and the personalization includes the name and theme, plus your company logo. The price per piece is the same at any quantity.",
+          "Add the event name, the anniversary number and your brand colors in the design, and you get a piece that looks planned for that occasion. See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) and read [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box) for filling ideas. For other company events, see [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo). If your event is in Guadalajara, check [party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
         ],
       },
       {
         heading: "Logo stickers to go with the anniversary detail",
         body: [
-          "Logo stickers can go alongside the candy box or decorate a welcome bottle. You can order them with your company logo or an anniversary design. [Custom logo stickers](/en/products/custom-logo-stickers) have a 50-piece minimum, come die cut or kiss cut, and are printed in matte, glossy or holographic.",
-          "If you prefer an illustration for the event instead of the logo, there are [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with a 40-piece minimum. All our stickers have high-quality BOPP laminate. Vinyl stickers go through a digital proof before printing.",
+          "Logo stickers can go alongside the candy box or decorate a welcome bottle. You can order them with your company logo or an anniversary design. [Custom logo stickers](/en/products/custom-logo-stickers) have a 50-piece minimum, and the price per piece depends on the size you choose.",
+          "If you prefer an illustration for the event instead of the logo, there are [custom vinyl stickers](/en/products/waterproof-vinyl-stickers). All our stickers have high-quality BOPP laminate.",
+        ],
+      },
+      {
+        heading: "Sizes, cuts and finishes for anniversary stickers",
+        body: [
+          "Stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. You choose die cut or kiss cut and a matte, glossy or holographic finish. Holographic has an extra cost per piece.",
+          "For vinyl stickers, a larger size or something specific is quoted on WhatsApp. To decide on the cut, compare [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
       {
         heading: "Is an anniversary gift deductible? What to ask your accountant",
         body: [
           "Deductibility depends on who receives the detail and how you document it, and it can change case by case. Before buying, ask your accountant whether the detail is for clients, employees or partners, and what paperwork you need. Yume does not give tax advice.",
-          "Bring your accountant the type of detail, the number of pieces and who will receive them. With that, they can advise you on how to document it. This is general guidance, not tax advice.",
+          "Bring your accountant the type of detail, the number of pieces and who will receive them. With that, they can advise you on how to document it.",
         ],
       },
       {
         heading: "How to plan the anniversary order with your planner",
         body: [
-          "Plan the order from the guest list and each piece's minimum: 10 candy boxes, 50 logo stickers or 40 vinyl stickers. Define the event name, the anniversary date or number and a short message. Before production you receive a digital proof, and nothing is produced without your approval.",
-          "If you coordinate the event as a planner, send us a photo of the invitation or the decoration on WhatsApp and we will adapt the design to those colors. To confirm production and shipping dates, [contact us](/en/contact) before you set the event day. If your anniversary falls during posada season, see [personalized Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes).",
+          "Plan the anniversary order from your guest list and the pieces you chose. If you coordinate the event as a planner, send us a photo of the invitation or the decoration on WhatsApp and we will adapt the design to those colors. Confirm dates before you set the day.",
+          "To ask about production and shipping, use the [contact page](/en/contact). If your anniversary falls during posada season, see [company posada favors](/en/blog/personalized-company-posada-favors) and [personalized Christmas treat boxes](/en/blog/personalized-christmas-treat-boxes).",
         ],
       },
     ],
@@ -6048,8 +6056,20 @@ export const blogPostsEn: BlogPost[] = [
         q: "What is the difference between logo stickers and vinyl stickers?",
         a: "Logo stickers are meant for your business logo. Vinyl stickers work for any design, character or photo.",
       },
+      {
+        q: "Does the BOPP laminate on the stickers cost extra?",
+        a: "No. BOPP laminate is included on all our stickers; what you choose is the finish.",
+      },
+      {
+        q: "Are the vinyl stickers resistant to water and sun?",
+        a: "Yes. They are premium vinyl, resistant to water, sun and scratches.",
+      },
+      {
+        q: "Are vinyl stickers sold by the sheet or by the piece?",
+        a: "They are sold by number of pieces, not by the sheet.",
+      },
     ],
-    relatedBlogSlugs: [BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["dulceros-navidenos-personalizados"], "corporate-event-favor-boxes-with-logo", "custom-details-for-client-events"],
+    relatedBlogSlugs: [BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["dulceros-navidenos-personalizados"], "corporate-event-favor-boxes-with-logo", "custom-details-for-client-events", "personalized-company-posada-favors"],
   },
   {
     slug: "wedding-planner-custom-details-guadalajara",
