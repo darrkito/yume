@@ -5701,27 +5701,36 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized birthday favors for adults turning 30, 40, 50 or 60: what to choose, what to personalize, when to order and how to avoid mistakes.",
     category: "Guides",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
-      "Turning 30, 40, 50 or 60 deserves a detail that feels thought out, not a party-store joke. If you are planning a surprise for your mom, dad or partner, or a client's celebration, here are ideas for personalized birthday favors for adults: a visual style for each decade, what to personalize, how to combine pieces and how to avoid mistakes with the digital proof.",
+      "Turning 30, 40, 50 or 60 deserves a detail that feels thought out, not a party-store joke. If you are planning a surprise for your mom, dad or partner, or a client's celebration, here are ideas for personalized birthday favors for adults: a visual style for each decade, what to personalize, how to combine pieces and how to review the digital proof.",
     sections: [
       {
         heading: "Which personalized birthday favors for adults to choose by milestone",
         body: [
           "For an adult birthday, choose an understated favor that carries the guest of honor's name and the year, and repeat the same design on every piece. At Yume you can combine candy boxes, vinyl stickers and temporary tattoos for events, all with a digital proof before production.",
-          "If you are planning a surprise for your mom, dad or partner, think about the whole set before choosing separate pieces. A set with the same name, year and palette looks planned; pieces from different shops look improvised.",
-          "For more ideas, see these [surprise gift ideas with candy boxes](/en/blog/personalized-surprise-gift-ideas-candy-boxes).",
+          "If you are planning a surprise for your mom, dad or partner, think about the whole set before choosing separate pieces. For more inspiration, see these [surprise gift ideas with candy boxes](/en/blog/personalized-surprise-gift-ideas-candy-boxes).",
+          "The table compares the three pieces by minimum order and by what you can personalize on each one.",
         ],
+        table: {
+          headers: ["Piece", "Minimum order", "What you can personalize"],
+          rows: [
+            ["Candy box", "10 pieces", "Name and theme"],
+            ["Vinyl stickers", "40 pieces", "Your design, character or photo"],
+            ["Temporary tattoos for events", "By quote", "The party design"],
+          ],
+        },
       },
       {
         heading: "A refined visual style for each decade",
         body: [
           "A simple way to get it right is to give each decade its own personality. For 40, choose a modern, clean design. For 50, a sophisticated one with few elements. For 60, a warm one that tells a story with photos or keepsakes. It is a design guide, not a rule.",
-          "The table sums up one style idea for each age. Use it as a starting point and adjust it to the taste of the birthday guest. For a 30th birthday, you can start from the 40 style and add more color.",
+          "The table sums up one style idea for each age. Use it as a starting point and adjust it to the taste of the birthday guest. For a 30th birthday, you can start from the modern style and add more color.",
         ],
         table: {
           headers: ["Decade", "Visual style", "What to personalize"],
           rows: [
+            ["30 years", "Modern with more color", "Name and year in a simple typeface, with a bright palette"],
             ["40 years", "Modern and clean", "Name and year in a simple typeface, with two colors"],
             ["50 years", "Sophisticated", "Name and year with few elements and understated colors"],
             ["60 years", "Warm, with a story", "A photo or a family detail, with a warm palette"],
@@ -5731,24 +5740,33 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "What to personalize: name, year, photo or palette",
         body: [
-          "Each piece can carry one or more of these elements: the guest of honor's name, the age they are turning, a photo or the party colors. What matters is repeating the same elements on every piece, so it reads as one set and not as favors from different shops.",
+          "Each piece can carry the guest of honor's name, the age they are turning, a photo or the party colors. Decide first which of those elements will lead the design and use them the same way on every piece, so candy boxes, stickers and tattoos read as one set.",
           "If you already have the invitation, use it as a reference so everything looks like it belongs to the same party: send us a photo and we adapt the design to those colors.",
-          "At Yume you can order [personalized party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara) with a name and theme, [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with your design or photo, and temporary tattoos for events by quote. Everything comes with a digital proof before production.",
+          "If your party is in the city, see the ideas for [personalized party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara) with a name and theme.",
+        ],
+      },
+      {
+        heading: "Vinyl stickers for adult birthdays: size, cut and finish",
+        body: [
+          "Yume vinyl stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. You choose a die cut or kiss cut and a matte, glossy or holographic finish, and you get a digital proof before printing.",
+          "They are made of premium vinyl and all of them have BOPP lamination. The price depends on the size, and the holographic finish has an extra cost per piece. You can check the options on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page.",
+          "To understand the difference between the two cuts, read about [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers). To see real examples of our work, visit the [Yume gallery](/en/gallery).",
         ],
       },
       {
         heading: "How to combine candy boxes, stickers and temporary tattoos",
         body: [
           "Think of three pieces with the same design: the candy box as the main favor, a sticker as an extra keepsake and a temporary tattoo to liven up the party. If they repeat the name, year and palette, the three read as a polished set and not as party filler.",
-          "The candy box arrives assembled and empty, so you choose what goes inside. For ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box). Keep the minimums in mind: candy boxes start at 10 pieces and vinyl stickers at 40.",
-          "To see how tattoos work at a party, read about [custom temporary tattoos for events](/en/blog/custom-temporary-tattoos-for-events-and-brands).",
+          "The candy box arrives assembled and empty, so you choose what goes inside. For ideas, see [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box).",
+          "For the third piece, see our [custom temporary tattoos](/en/products/custom-temporary-tattoos). To see how they work at a party, read about [temporary tattoos for events](/en/blog/custom-temporary-tattoos-for-events-and-brands).",
         ],
       },
       {
         heading: "When to order and how to avoid mistakes with the digital proof",
         body: [
           "Order with room to spare rather than at the last minute, so there is time to review the digital proof with the guest of honor or whoever is helping you organize. For your exact dates, message us on WhatsApp and we will confirm them for the pieces you choose.",
-          "Before approving, check the name, year and colors on the digital proof. Yume sends it before production. To see how it works, read about the [digital proof for event orders](/en/blog/digital-proof-event-order-planners).",
+          "Production runs from the moment you approve the digital proof and shipping comes after it, so allow for both stages before the party date.",
+          "Before approving, check the name, year and colors. To see how this step works, read about the [digital proof for event orders](/en/blog/digital-proof-event-order-planners).",
         ],
       },
       {
@@ -5756,18 +5774,19 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "If you organize a client's celebration or your company's event, think in pieces per event: one design with name, year and palette for every guest. Yume works with a digital proof and direct contact on WhatsApp, so you can adjust the design before production.",
           "For planners, an adult birthday works like any other event: you define the name, year and palette with your client, send us that reference and we send the digital proof for them to approve. For a company, the same applies with the group name or your logo.",
-          "If you work with suppliers, read the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) and [how many favors to order per event](/en/blog/how-many-party-favors-to-order-per-event). For larger quantities, message us on WhatsApp and we will quote it.",
+          "If you work with suppliers, read the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) and [how many favors to order per event](/en/blog/how-many-party-favors-to-order-per-event).",
         ],
       },
       {
         heading: "How to order: design, digital proof and WhatsApp",
         body: [
           "The process is simple: you message us on WhatsApp, tell us who it is for and the style you imagine, and we prepare the design. Before producing, we send you a digital proof, and nothing is produced until you approve it. You arrive at the party with a favor you have already seen and approved.",
-          "To choose pieces and quantities, see the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) or message us on WhatsApp.",
+          "In your first message you can include the guest of honor's name, the age they are turning, the colors or a photo of the invitation, the pieces you are interested in and how many of each you need.",
+          "If the candy box will be the main favor, start with the [personalized party favor boxes](/en/products/personalized-party-favor-boxes) page.",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable", "tatuajes-temporales-personalizados"],
     faq: [
       {
         q: "Which pieces can I combine for an adult birthday?",
@@ -5790,12 +5809,24 @@ export const blogPostsEn: BlogPost[] = [
         a: "Candy boxes start at 10 pieces and custom vinyl stickers at 40 pieces.",
       },
       {
-        q: "What can I personalize on each piece?",
-        a: "The guest of honor's name, the age they are turning, a photo or the party colors. It works best to repeat the same elements on every piece.",
+        q: "Are the vinyl stickers water and sun resistant?",
+        a: "Yes. They are made of premium vinyl that resists water, sun and scratches.",
+      },
+      {
+        q: "Can I order a sticker larger than 8 cm?",
+        a: "Yes, as a separate quote. Message us on WhatsApp with the size and quantity.",
+      },
+      {
+        q: "Are the stickers sold by the sheet?",
+        a: "No. They are sold by piece count, and you can order the exact quantity you need from the minimum up.",
+      },
+      {
+        q: "Do you ship outside Guadalajara?",
+        a: "Yes. We serve Guadalajara and Zapopan and ship anywhere in Mexico.",
       },
       {
         q: "Can I order for a client's birthday or for my company?",
-        a: "Yes. You define the name, year and palette, send us the reference and we send the digital proof. For larger quantities, message us on WhatsApp and we will quote it.",
+        a: "Yes. You define the name, year and palette, send us the reference and we send the digital proof. For larger quantities, message us on WhatsApp.",
       },
     ],
     relatedBlogSlugs: [BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["regalo-sorpresa-personalizado-ideas-con-dulceros"], BLOG_SLUG_EN["tatuajes-temporales-personalizados-para-eventos"], BLOG_SLUG_EN["prueba-digital-pedido-evento-planners"]],

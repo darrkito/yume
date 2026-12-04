@@ -6164,27 +6164,36 @@ export const blogPosts: BlogPost[] = [
       "Recuerdos personalizados para cumpleaños de adultos: qué elegir para los 30, 40, 50 y 60, qué personalizar, cuándo pedir y cómo evitar errores.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
-      "Cumplir 30, 40, 50 o 60 años merece un detalle que se sienta pensado, no una broma de cotillón. Si preparas una sorpresa para tu mamá, tu papá o tu pareja, o el festejo de un cliente, aquí tienes ideas de recuerdos personalizados para cumpleaños de adultos: una línea visual por década, qué personalizar, cómo combinar piezas y cómo evitar errores con la prueba digital.",
+      "Cumplir 30, 40, 50 o 60 años merece un detalle que se sienta pensado, no una broma de cotillón. Si preparas una sorpresa para tu mamá, tu papá o tu pareja, o el festejo de un cliente, aquí tienes ideas de recuerdos personalizados para cumpleaños de adultos: una línea visual por década, qué personalizar, cómo combinar piezas y cómo revisar la prueba digital.",
     sections: [
       {
         heading: "Qué recuerdos personalizados para cumpleaños de adultos elegir por hito",
         body: [
           "Para un cumpleaños de adulto conviene elegir un recuerdo sobrio que lleve el nombre y el año del festejado, y repetir el mismo diseño en todas las piezas. En Yume puedes combinar dulceros, stickers de vinil y tatuajes temporales para eventos, todos con prueba digital antes de producir.",
-          "Si organizas una sorpresa para tu mamá, tu papá o tu pareja, conviene pensar el conjunto completo antes de elegir piezas sueltas. Un conjunto con el mismo nombre, año y paleta se ve planeado; piezas de distintas tiendas se ven improvisadas.",
-          "Si buscas más ideas, revisa estas propuestas de [regalo sorpresa con dulceros](/blog/regalo-sorpresa-personalizado-ideas-con-dulceros).",
+          "Si organizas una sorpresa para tu mamá, tu papá o tu pareja, conviene pensar el conjunto completo antes de elegir piezas sueltas. Para más inspiración, revisa estas propuestas de [regalo sorpresa con dulceros](/blog/regalo-sorpresa-personalizado-ideas-con-dulceros).",
+          "La tabla compara las tres piezas por pedido mínimo y por lo que puedes personalizar en cada una.",
         ],
+        table: {
+          headers: ["Pieza", "Pedido mínimo", "Qué puedes personalizar"],
+          rows: [
+            ["Dulcero", "10 piezas", "Nombre y temática"],
+            ["Stickers de vinil", "40 piezas", "Tu diseño, personaje o foto"],
+            ["Tatuajes temporales para eventos", "Por cotización", "El diseño de la fiesta"],
+          ],
+        },
       },
       {
         heading: "Una línea visual elegante para cada década",
         body: [
           "Una forma sencilla de acertar es darle una personalidad a cada década. Para los 40 conviene un diseño moderno y limpio, para los 50 uno sofisticado con pocos elementos, y para los 60 uno cálido que cuente una historia con fotos o recuerdos. Es una guía de diseño, no una regla.",
-          "La tabla resume una idea de estilo para cada edad. Úsala como punto de partida y ajústala a los gustos de quien cumple años. Si el hito es de 30 años, puedes partir de la línea de los 40 y darle más color.",
+          "La tabla resume una idea de estilo para cada edad. Úsala como punto de partida y ajústala a los gustos de quien cumple años. Para los 30, puedes partir de la línea moderna y darle más color.",
         ],
         table: {
           headers: ["Década", "Línea visual", "Qué personalizar"],
           rows: [
+            ["30 años", "Moderna y con más color", "Nombre y año en una tipografía sencilla, con una paleta viva"],
             ["40 años", "Moderna y limpia", "Nombre y año en una tipografía sencilla, con dos colores"],
             ["50 años", "Sofisticada", "Nombre y año con pocos elementos y colores sobrios"],
             ["60 años", "Cálida y con historia", "Una foto o un detalle familiar, con una paleta cálida"],
@@ -6194,24 +6203,33 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué personalizar: nombre, año, foto o paleta",
         body: [
-          "Cada pieza puede llevar uno o varios de estos elementos: el nombre del festejado, el año que cumple, una foto o los colores de la fiesta. Lo importante es repetir los mismos elementos en todas las piezas para que se vea como un solo conjunto y no como detalles de distintas tiendas.",
+          "Cada pieza puede llevar el nombre del festejado, el año que cumple, una foto o los colores de la fiesta. Elige primero cuáles de esos elementos van a mandar en el diseño y úsalos igual en cada pieza, para que dulceros, stickers y tatuajes se lean como un solo conjunto.",
           "Si ya tienes la invitación, úsala como referencia para que todo se vea de la misma fiesta: mándanos una foto y adaptamos el diseño a esos colores.",
-          "En Yume puedes pedir [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara) con nombre y temática, [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) con tu diseño o foto, y tatuajes temporales para eventos por cotización. Todo con prueba digital antes de producir.",
+          "Si tu festejo es en la ciudad, revisa las ideas de [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara) con nombre y temática.",
+        ],
+      },
+      {
+        heading: "Stickers de vinil para cumpleaños de adultos: tamaño, corte y acabado",
+        body: [
+          "Los stickers de vinil de Yume vienen en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Tú eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, con prueba digital antes de imprimir.",
+          "Son de vinil premium y todos llevan laminado BOPP. El precio depende del tamaño y el acabado holográfico tiene un costo extra por pieza. Puedes revisar las opciones en la ficha de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
+          "Para entender la diferencia entre los dos cortes, lee sobre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Para ver ejemplos reales de trabajos, visita la [galería de Yume](/galeria).",
         ],
       },
       {
         heading: "Cómo combinar dulceros, stickers y tatuajes temporales",
         body: [
           "Piensa en tres piezas con el mismo diseño: el dulcero como detalle principal, un sticker como recuerdo adicional y un tatuaje temporal para animar la fiesta. Si repiten nombre, año y paleta, los tres se leen como un conjunto cuidado y no como cotillón.",
-          "El dulcero llega armado y vacío, así que tú eliges qué lleva dentro. Si necesitas ideas, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Ten en cuenta los mínimos: el dulcero se pide desde 10 piezas y los stickers de vinil desde 40.",
-          "Para ver cómo se usan los tatuajes en una fiesta, lee sobre [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos).",
+          "El dulcero llega armado y vacío, así que tú eliges qué lleva dentro. Si necesitas ideas, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Para la tercera pieza, conoce los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados). Para ver cómo se usan en una fiesta, lee sobre [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos).",
         ],
       },
       {
         heading: "Cuándo pedir y cómo evitar errores con la prueba digital",
         body: [
           "Pide con calma y no a última hora, para que haya tiempo de revisar la prueba digital con quien cumple años o con quien te ayuda a organizar. Para tus tiempos exactos, escríbenos por WhatsApp y te los confirmamos según las piezas que elijas.",
-          "Antes de aprobar, revisa en la prueba digital el nombre, el año y los colores. Yume te la envía antes de producir. Para ver cómo funciona, lee sobre la [prueba digital en pedidos de evento](/blog/prueba-digital-pedido-evento-planners).",
+          "La producción corre a partir de que apruebas la prueba digital y después viene el envío, así que considera ambos tramos antes de la fecha de la fiesta.",
+          "Antes de aprobar, revisa el nombre, el año y los colores. Para ver cómo funciona este paso, lee sobre la [prueba digital en pedidos de evento](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
@@ -6219,18 +6237,19 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Si organizas el festejo de un cliente o de tu empresa, piensa en piezas por evento: un mismo diseño con nombre, año y paleta para todos los invitados. Yume trabaja con prueba digital y trato directo por WhatsApp, así que puedes ajustar el diseño antes de producir.",
           "Para planners, el cumpleaños de un adulto se resuelve como cualquier evento: defines nombre, año y paleta con tu cliente, nos mandas esa referencia y te enviamos la prueba digital para que la apruebe. Para una empresa, aplica lo mismo con el nombre del grupo o tu logo.",
-          "Si trabajas con proveedores, revisa la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) y [cuántos recuerdos pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento). Si la cantidad es grande, escríbenos por WhatsApp y te cotizamos.",
+          "Si trabajas con proveedores, revisa la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) y [cuántos recuerdos pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
         ],
       },
       {
         heading: "Cómo pedirlo: diseño, prueba digital y WhatsApp",
         body: [
           "El proceso es directo: nos escribes por WhatsApp, nos cuentas para quién es y qué estilo imaginas, y preparamos el diseño. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas. Así llegas a la fiesta con un detalle que ya viste y aprobaste.",
-          "Para elegir piezas y cantidades, conoce los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) o escríbenos por WhatsApp.",
+          "En tu primer mensaje puedes incluir el nombre del festejado, el año que cumple, los colores o una foto de la invitación, las piezas que te interesan y cuántas necesitas de cada una.",
+          "Si el detalle principal será el dulcero, empieza por la ficha de [dulceros personalizados](/productos/dulceros-personalizados).",
         ],
       },
     ],
-    relatedProductSlugs: ["stickers-vinil-impermeable"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable", "tatuajes-temporales-personalizados"],
     relatedBlogSlugs: ["dulceros-personalizados-guadalajara", "que-poner-en-un-dulcero", "regalo-sorpresa-personalizado-ideas-con-dulceros", "tatuajes-temporales-personalizados-para-eventos", "prueba-digital-pedido-evento-planners"],
     faq: [
       {
@@ -6254,12 +6273,24 @@ export const blogPosts: BlogPost[] = [
         a: "El dulcero se pide desde 10 piezas y los stickers de vinil personalizados desde 40 piezas.",
       },
       {
-        q: "¿Qué puedo personalizar en cada pieza?",
-        a: "El nombre del festejado, el año que cumple, una foto o los colores de la fiesta. Conviene repetir los mismos elementos en todas las piezas.",
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Son de vinil premium resistente al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        a: "Sí, como cotización aparte. Escríbenos por WhatsApp con la medida y la cantidad.",
+      },
+      {
+        q: "¿Los stickers se venden por planilla?",
+        a: "No. Se venden por cantidad de piezas y puedes pedir la cantidad exacta que necesitas a partir del mínimo.",
+      },
+      {
+        q: "¿Hacen envíos fuera de Guadalajara?",
+        a: "Sí. Atendemos Guadalajara y Zapopan y hacemos envíos a todo México.",
       },
       {
         q: "¿Puedo pedir para el cumpleaños de un cliente o de mi empresa?",
-        a: "Sí. Defines nombre, año y paleta, nos mandas la referencia y te enviamos la prueba digital. Con cantidades grandes, escríbenos por WhatsApp y te cotizamos.",
+        a: "Sí. Defines nombre, año y paleta, nos mandas la referencia y te enviamos la prueba digital. Con cantidades grandes, escríbenos por WhatsApp.",
       },
     ],
     sources: [],
