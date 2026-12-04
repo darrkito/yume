@@ -761,37 +761,37 @@ export const blogPosts: BlogPost[] = [
     "slug": "placa-resenas-google-para-planners-y-eventos",
     "title": "Placa de reseñas de Google para planners y eventos",
     "metaTitle": "Placa de reseñas de Google para planners y eventos",
-    "description": "Cómo usar una placa de reseñas de Google en eventos: obtener el enlace oficial, qué texto poner, cuándo pedir la reseña y qué no ofrecer a cambio.",
+    "description": "Placa de reseñas de Google para planners y eventos: enlace oficial, dónde mostrarla, cuándo pedir la reseña y qué no ofrecer a cambio.",
     "category": "Guías",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
+    "modifiedAt": "2026-12-04",
     "intro": "Una placa de reseñas de Google para planners y eventos acerca el enlace de tu ficha a tus clientes. Las opiniones honestas sirven como prueba social para quienes buscan un planner, recinto o proveedor para su celebración. Aquí verás cómo obtener el enlace oficial, dónde mostrar la placa, cuándo pedir la reseña y qué no ofrecer a cambio, para que la invitación sea cuidada y honesta.",
     "sections": [
       {
         "heading": "¿Para qué sirve una placa de reseñas en tu negocio de eventos?",
         "body": [
-          "Las opiniones honestas funcionan como prueba social para quienes buscan un planner, recinto o proveedor para su celebración. Una placa de reseñas de Google para planners y eventos acerca el enlace de tu ficha a tus clientes, pero no garantiza reseñas: cada persona decide si opina y qué escribe.",
-          "Si quieres ver el flujo completo antes de decidir, revisa [cómo usar la placa de Yume](/blog/como-usar-placa-resenas-google-yume) y las [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas)."
+          "Sirve para acercar el enlace de tu ficha de Google a tus clientes: lo abren con NFC o con código QR. Las opiniones honestas funcionan como prueba social para quienes buscan un planner, recinto o proveedor. La placa no garantiza reseñas: cada persona decide si opina.",
+          "Si quieres ver el flujo completo antes de decidir, revisa [cómo usar la placa](/blog/como-usar-placa-resenas-google-yume) y las [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas)."
         ]
       },
       {
         "heading": "Placa de reseñas de Google: ¿qué perfil debe recibirlas?",
         "body": [
-          "La placa debe llevar al perfil del negocio que prestó el servicio: el planner, el recinto o el proveedor, siempre que cumpla los requisitos de Google para tener ficha. Si una planner coordina y otro proveedor ejecuta, cada quien usa su propio enlace, para que la opinión llegue al negocio correcto.",
-          "Antes de producir cualquier pieza, confirma que el enlace sea el de tu propio negocio y que abra la ficha correcta."
+          "Debe recibirlas el perfil del negocio que prestó el servicio: el planner, el recinto o el proveedor, siempre que cumpla los requisitos de Google para tener ficha. Si una planner coordina y otro proveedor ejecuta, cada quien usa su propio enlace para que la opinión llegue al negocio correcto.",
+          "Antes de producir cualquier pieza, confirma que el enlace sea el de tu propio negocio y que abra la ficha correcta. Si todavía estás preparando tu ficha, revisa [cómo configurar tu perfil](/blog/como-configurar-perfil-de-google-y-pedir-resenas)."
         ]
       },
       {
         "heading": "¿Cómo obtener el enlace y el QR oficial de reseñas?",
         "body": [
-          "Desde tu Perfil de Negocio de Google entra a «Leer reseñas», elige «Obtener más reseñas» y copia el enlace o descarga el código QR con clic derecho y guardar imagen. Google indica que el QR solo se genera desde un navegador de computadora, no desde el celular.",
-          "Copia el enlace tal como lo entrega Google, sin escribirlo a mano, y compártelo con Yume para configurar tu pieza."
+          "Entra a tu Perfil de Negocio de Google, abre «Leer reseñas» y elige «Obtener más reseñas». Ahí puedes copiar el enlace de reseñas o descargar el código QR con clic derecho y guardar imagen. Para tu pieza, comparte con Yume el enlace de tu propio negocio.",
+          "Copia el enlace tal como lo entrega Google, sin escribirlo a mano."
         ]
       },
       {
         "heading": "¿Dónde mostrar la placa durante un evento?",
         "body": [
-          "Colócala donde las personas la vean sin que interrumpa la celebración: en recepción si eres recinto, o en tu mesa de atención si eres proveedor. Google sugiere mostrar el QR o el enlace en recibos, correos de agradecimiento, al final de un chat o impreso en el local.",
+          "Colócala donde las personas la vean sin interrumpir la celebración: en recepción si eres recinto, o en tu mesa de atención si eres proveedor. Fuera del evento, Google sugiere mostrar el QR o el enlace en recibos, correos de agradecimiento, al final de un chat o impreso en el local.",
           "Si trabajas con clientes por WhatsApp, también puedes enviar la solicitud por ese medio, por correo o por Facebook, según Google. La placa en el evento y el mensaje posterior se complementan.",
           "Para más ideas sobre ubicación, revisa [dónde poner la placa](/blog/donde-poner-placa-resenas-google)."
         ]
@@ -799,7 +799,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "¿Cuándo pedir la reseña sin saturar el evento?",
         "body": [
-          "Pídela después del servicio o al cerrar la coordinación, no en medio de los momentos importantes. La participación es voluntaria y cada persona decide qué escribir. Un reporte sobre las políticas de Google señala que no se debe presionar a calificar en el local ni dictar lo que debe decir la reseña.",
+          "Pídela después del servicio o al cerrar la coordinación, no en medio de los momentos importantes. La participación es voluntaria y cada persona decide qué escribir. Un reporte sobre las políticas de Google señala que no se debe presionar a calificar en el local ni dictar el contenido.",
           "Ese mismo reporte indica que Google vigila volúmenes o patrones inusuales de reseñas. Si muchos invitados reseñan el mismo día, puede verse atípico, así que conviene espaciar las solicitudes en lugar de concentrarlas en una sola noche."
         ]
       },
@@ -807,21 +807,28 @@ export const blogPosts: BlogPost[] = [
         "heading": "¿Cómo pedir reseñas honestas, sin incentivos?",
         "body": [
           "Invita a todos tus clientes reales, no solo a quienes creas satisfechos, y no sugieras una calificación. Google prohíbe ofrecer bienes o servicios gratis o con descuento a cambio de una reseña, y las opiniones deben venir de experiencias reales. Acepta las positivas y las negativas.",
-          "Esto aplica también si eres planner y regalas o descuentas parte del evento a cambio de reseñas: no lo hagas. Para el texto cerca de la placa, usa una invitación neutra como «Cuéntanos tu experiencia», sin guion y sin «déjanos 5 estrellas»."
+          "Esto aplica también si eres planner y regalas o descuentas parte del evento a cambio de reseñas: no lo hagas."
         ]
       },
       {
         "heading": "¿Qué mensaje acompaña a la placa?",
         "body": [
-          "Usa un mensaje breve y neutro cerca de la placa, como «Cuéntanos tu experiencia», sin pedir cinco estrellas ni indicar qué escribir. La pieza trae NFC y QR para que el cliente elija: acercar el celular al NFC o escanear el código, ambos con el mismo enlace de reseñas.",
-          "Evita textos largos o promesas. La placa facilita el acceso al enlace, pero no garantiza más reseñas: cada persona decide si opina y qué escribe. Si quieres explicar el propósito, basta una frase que invite a compartir la experiencia con honestidad."
+          "Acompáñala con una invitación breve y neutra, como «Cuéntanos tu experiencia», sin pedir cinco estrellas, sin guion y sin indicar qué escribir. Basta una frase que invite a compartir con honestidad. Evita textos largos o promesas, para que cada cliente decida libremente si opina y qué cuenta."
+        ]
+      },
+      {
+        "heading": "¿Cómo abre tu cliente el enlace: NFC o QR?",
+        "body": [
+          "Tu cliente elige: acerca el celular para usar el NFC o escanea el código QR, y ambos llevan al mismo enlace de reseñas. El QR de respaldo ya viene impreso en la pieza, así que queda como alternativa cuando alguien prefiere usar la cámara o el NFC no responde.",
+          "Prueba la pieza al recibirla y no la cubras con metal, porque el metal interfiere con el NFC. Si tienes dudas sobre teléfonos, revisa la guía de [NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android)."
         ]
       },
       {
         "heading": "Placa o stand: ¿qué pieza se adapta a tu forma de trabajo?",
         "body": [
           "La placa de 12 × 12 cm incluye adhesivo y cuesta $140 MXN; el stand se coloca de pie y cuesta $200 MXN. Ambos tienen NFC y QR, están disponibles en blanco o negro y se pueden pedir desde una pieza con pago único.",
-          "Si buscas un lugar fijo, como una recepción, revisa la [placa de reseñas NFC y QR](/productos/placa-resena-google-nfc). Si prefieres algo que se apoye sobre una mesa, el [stand de reseñas NFC](/productos/stand-resena-google-nfc) se coloca de pie."
+          "Si buscas un lugar fijo, como una recepción, revisa la [placa de reseñas NFC](/productos/placa-resena-google-nfc). Si prefieres algo que se apoye sobre una mesa, el [stand de reseñas NFC](/productos/stand-resena-google-nfc) se coloca de pie.",
+          "La placa y el stand también tienen versión con tu logo. Conoce las opciones de la [placa NFC con logo](/blog/placa-nfc-personalizada-con-logo)."
         ],
         "table": {
           "headers": ["Pieza", "Formato", "Precio", "Colores"],
@@ -834,7 +841,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "¿Cómo prepara Yume tu pieza?",
         "body": [
-          "Yume configura el NFC y el QR con el enlace de reseñas de tu negocio antes de enviar la pieza. No requiere app ni suscripción: el pago es único. Si quieres cotizar o resolver dudas, escríbenos por WhatsApp y te ayudamos a definir qué pieza te conviene.",
+          "Yume configura el NFC y el QR con el enlace de reseñas de tu negocio antes de enviar la pieza, así que la recibes lista para usar. Si quieres cotizar o resolver dudas, escríbenos por WhatsApp con tu enlace y te ayudamos a definir si te conviene placa o stand.",
           "Para comparar modelos de cobro, lee [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion).",
           "Si además preparas detalles para tus invitados, mira nuestros [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara) y la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) para complementar a tu proveedor de detalles."
         ]
@@ -842,40 +849,20 @@ export const blogPosts: BlogPost[] = [
     ],
     "faq": [
       {
-        "q": "¿Puedo pedir una sola pieza?",
-        "a": "Sí. Tanto la placa como el stand se pueden pedir desde una pieza, con pago único, y llegan con NFC y QR configurados con tu enlace de reseñas."
-      },
-      {
-        "q": "¿La pieza garantiza más reseñas?",
-        "a": "No. Facilita el acceso al enlace; cada persona decide si deja una opinión y qué escribe."
+        "q": "¿Necesito app o suscripción para usar la placa?",
+        "a": "No. La placa y el stand funcionan sin app y sin suscripción: haces un solo pago."
       },
       {
         "q": "¿Puedo generar el QR de reseñas desde mi celular?",
         "a": "Según Google, los QR de reseñas solo se pueden generar desde un navegador de computadora. Desde el celular puedes copiar el enlace, pero no descargar el QR."
       },
       {
-        "q": "¿Puedo ofrecer un descuento a cambio de una reseña?",
-        "a": "No. Google prohíbe ofrecer bienes o servicios gratis o con descuento a cambio de una reseña, y las reseñas deben venir de experiencias reales."
+        "q": "¿Cómo se paga el pedido?",
+        "a": "Si pides por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total."
       },
       {
-        "q": "¿Debo pedir reseñas solo a los clientes contentos?",
-        "a": "No. Lo correcto es invitar a todos tus clientes reales, sin filtrar y sin sugerir una calificación."
-      },
-      {
-        "q": "¿Necesito app o suscripción para usar la placa?",
-        "a": "No. Yume configura el NFC y el QR con tu enlace antes del envío, con pago único y sin suscripción."
-      },
-      {
-        "q": "¿Cuánto cuestan la placa y el stand?",
-        "a": "La placa de 12 × 12 cm con adhesivo cuesta $140 MXN y el stand de pie cuesta $200 MXN. Ambos están disponibles en blanco o negro."
-      },
-      {
-        "q": "¿Qué enlace debo dar a Yume para configurar mi pieza?",
-        "a": "El enlace de reseñas de tu propio negocio, copiado tal como lo entrega Google. Yume configura el NFC y el QR con ese enlace antes del envío."
-      },
-      {
-        "q": "Si somos varios proveedores en un evento, ¿qué perfil recibe la reseña?",
-        "a": "Cada negocio usa su propio enlace, para que la opinión llegue al perfil de quien prestó el servicio."
+        "q": "¿Qué pasa si mi pieza llega con un defecto de fábrica?",
+        "a": "Aplica solo cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; el envío de regreso lo pagas tú."
       }
     ],
     "relatedProductSlugs": [

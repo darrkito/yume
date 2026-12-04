@@ -696,38 +696,38 @@ export const blogPostsEn: BlogPost[] = [
     "slug": "google-review-plate-for-event-planners-and-venues",
     "title": "Google review plate for event planners and venues",
     "metaTitle": "Google review plate for event planners and venues",
-    "description": "How to use a Google review plate at events: get the official link, what text to print, when to ask for reviews and what not to offer in return.",
+    "description": "Google review plate for event planners and venues: official link, where to show it, when to ask for a review and what not to offer in return.",
     "category": "Guides",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
+    "modifiedAt": "2026-12-04",
     "intro": "A Google review plate for event planners and venues makes your business listing easier for clients to reach. Honest reviews provide social proof for people looking for a planner, venue or vendor for their own celebration. Here is how to get the official link, where to display the plate, when to ask for a review and what not to offer in return, so the invitation stays careful and honest.",
     "sections": [
       {
         "heading": "Why do event planners and venues need Google reviews?",
         "body": [
-          "Honest reviews work as social proof for people looking for a planner, venue or vendor for their celebration. A Google review plate for event planners and venues makes your listing link easier for clients to reach, but it does not guarantee reviews: each person decides whether to leave feedback.",
-          "If you want to see the full flow before deciding, read [how to use your Yume plate](/en/blog/how-to-use-your-yume-google-review-plate) and the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do)."
+          "A review plate makes your Google listing link easier for clients to reach, either by NFC or by QR code. Honest reviews work as social proof for people looking for a planner, venue or vendor. The plate does not guarantee reviews: each person decides whether to leave feedback.",
+          "If you want to see the full flow before deciding, read [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate) and the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do)."
         ]
       },
       {
         "heading": "Google review plate: which profile should receive the reviews?",
         "body": [
-          "The plate should lead to the profile of the business that provided the service: the planner, the venue or the vendor, as long as it meets Google’s requirements for a listing. If one planner coordinates and another vendor delivers, each uses their own link so the review reaches the right business.",
-          "Before producing any piece, confirm that the link belongs to your own business and opens the right listing."
+          "The reviews should go to the profile of the business that provided the service: the planner, the venue or the vendor, as long as it meets Google’s requirements for a listing. If one planner coordinates and another vendor delivers, each uses their own link so reviews reach the right business.",
+          "Before producing any piece, confirm that the link belongs to your own business and opens the right listing. If you are still preparing your listing, see [how to set up your profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews)."
         ]
       },
       {
         "heading": "How do you get the official review link and QR code?",
         "body": [
-          "From your Google Business Profile, go to “Read reviews”, choose “Get more reviews” and copy the link or download the QR code by right-clicking and saving the image. Google states that review QR codes can only be generated from a desktop browser, not from a phone.",
-          "Copy the link exactly as Google provides it instead of typing it by hand, and share it with Yume so the piece can be configured."
+          "Open your Google Business Profile, go to “Read reviews” and choose “Get more reviews”. There you can copy your review link or download the QR code by right-clicking and saving the image. For your piece, share with Yume the link of your own business.",
+          "Copy the link exactly as Google provides it instead of typing it by hand."
         ]
       },
       {
         "heading": "Where should you display the plate during an event?",
         "body": [
-          "Place it where people can see it without interrupting the celebration: at reception if you run a venue, or at your service table if you are a vendor. Google suggests showing the QR code or link on receipts, thank-you emails, at the end of a chat or printed in your location.",
-          "If you work with clients over WhatsApp, Google also lets you send the request by that channel or by email. The plate at the event and a later message work together.",
+          "Place it where people can see it without interrupting the celebration: at reception if you run a venue, or at your service table if you are a vendor. Beyond the event, Google suggests showing the QR code or link on receipts, thank-you emails, at the end of a chat or printed in your location.",
+          "If you work with clients over WhatsApp, Google also lets you send the request by that channel, by email or through Facebook. The plate at the event and a later message work together.",
           "For more placement ideas, see [where to put the plate](/en/blog/where-to-put-your-google-review-plate)."
         ]
       },
@@ -742,21 +742,28 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "How do you ask for honest reviews without incentives?",
         "body": [
           "Invite all your real clients, not just those you think are satisfied, and do not suggest a rating. Google prohibits offering free or discounted goods or services in exchange for a review, and reviews must come from real experiences. Accept both positive and negative ones.",
-          "This also applies if you are a planner who gifts or discounts part of an event in exchange for reviews: do not do it. For the text near the plate, use a neutral invitation such as “Tell us about your experience”, with no script and no “give us 5 stars”."
+          "This also applies if you are a planner who gifts or discounts part of an event in exchange for reviews: do not do it."
         ]
       },
       {
         "heading": "What message should go with the plate?",
         "body": [
-          "Use a short, neutral message near the plate, such as “Tell us about your experience”, without asking for five stars or telling people what to write. The piece has NFC and QR so the client can choose: tap the phone on the NFC or scan the code, both with the same review link.",
-          "Avoid long texts or promises. The plate makes the link easier to reach, but it does not guarantee more reviews: each person decides whether to leave feedback and what to write. If you want to explain the purpose, one sentence inviting people to share their experience honestly is enough."
+          "Pair it with a short, neutral invitation such as “Tell us about your experience”, without asking for five stars, giving a script or telling people what to write. One sentence inviting honest feedback is enough. Avoid long texts or promises, so each client freely decides whether to comment."
+        ]
+      },
+      {
+        "heading": "How does your client open the link: NFC or QR?",
+        "body": [
+          "Your client chooses: tap the phone to use NFC or scan the QR code, and both lead to the same review link. The backup QR code comes already printed on the piece, so it remains an alternative when someone prefers the camera or NFC does not respond.",
+          "Test the piece when you receive it and do not cover it with metal, because metal interferes with NFC. If you have questions about phones, read the guide to [NFC on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android)."
         ]
       },
       {
         "heading": "Plate or stand: which piece fits the way you work?",
         "body": [
           "The 12 × 12 cm plate includes adhesive and costs MXN $140; the stand sits upright and costs MXN $200. Both have NFC and QR, are available in white or black and can be ordered from one piece with one-time payment.",
-          "If you need a fixed spot, such as a reception desk, consider the [NFC and QR review plate](/en/products/google-review-nfc-plate). If you prefer something that stands on a table, the [NFC review stand](/en/products/google-review-nfc-stand) sits upright."
+          "If you need a fixed spot, such as a reception desk, consider the [NFC and QR review plate](/en/products/google-review-nfc-plate). If you prefer something that stands on a table, the [NFC review stand](/en/products/google-review-nfc-stand) sits upright.",
+          "The plate and the stand also come in a version with your logo. See the options for an [NFC plate with logo](/en/blog/custom-nfc-plate-with-your-logo)."
         ],
         "table": {
           "headers": ["Piece", "Format", "Price", "Colors"],
@@ -769,48 +776,28 @@ export const blogPostsEn: BlogPost[] = [
       {
         "heading": "How does Yume prepare your piece?",
         "body": [
-          "Yume configures the NFC and QR with your business’s review link before shipping the piece. It requires no app or subscription: payment is one-time. If you want a quote or have questions, message us on WhatsApp and we will help you choose the right piece.",
+          "Yume configures the NFC and QR with your business’s review link before shipping the piece, so you receive it ready to use. If you want a quote or have questions, message us on WhatsApp with your link and we will help you decide between the plate and the stand.",
           "To compare pricing models, read [one-time price or subscription](/en/blog/google-review-plates-one-time-price-vs-subscription).",
-          "If you are also preparing favors for your guests, see our [personalized party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara) and the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) to complement your favor supplier."
+          "If you are also preparing favors for your guests, see our [party favor boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara) and the [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier) to complement your favor supplier."
         ]
       }
     ],
     "faq": [
       {
-        "q": "Can I order one piece?",
-        "a": "Yes. Both the plate and the stand can be ordered from one piece, with one-time payment, and arrive with NFC and QR configured with your review link."
-      },
-      {
-        "q": "Does the piece guarantee more reviews?",
-        "a": "No. It makes the link easier to reach; each person decides whether to leave feedback and what to write."
+        "q": "Do I need an app or subscription to use the plate?",
+        "a": "No. The plate and the stand work with no app and no subscription: you pay once."
       },
       {
         "q": "Can I generate the review QR code from my phone?",
         "a": "According to Google, review QR codes can only be generated from a desktop browser. From a phone you can copy the link, but not download the QR code."
       },
       {
-        "q": "Can I offer a discount in exchange for a review?",
-        "a": "No. Google prohibits offering free or discounted goods or services in exchange for a review, and reviews must come from real experiences."
+        "q": "How do I pay for my order?",
+        "a": "If you order through WhatsApp, production starts with a 50% deposit. Online checkout charges the full amount."
       },
       {
-        "q": "Should I only ask happy clients for reviews?",
-        "a": "No. The right approach is to invite all your real clients, without filtering and without suggesting a rating."
-      },
-      {
-        "q": "Do I need an app or subscription to use the plate?",
-        "a": "No. Yume configures the NFC and QR with your link before shipping, with one-time payment and no subscription."
-      },
-      {
-        "q": "How much do the plate and the stand cost?",
-        "a": "The 12 × 12 cm plate with adhesive costs MXN $140 and the upright stand costs MXN $200. Both are available in white or black."
-      },
-      {
-        "q": "Which link should I give Yume to configure my piece?",
-        "a": "The review link of your own business, copied exactly as Google provides it. Yume configures the NFC and QR with that link before shipping."
-      },
-      {
-        "q": "If several vendors work at one event, which profile receives the review?",
-        "a": "Each business uses its own link, so the review reaches the profile of whoever provided the service."
+        "q": "What if my piece arrives with a factory defect?",
+        "a": "It is exchange only, with no refund. Report it within 48 hours of delivery with photos or video and send the item back; you pay the return shipping."
       }
     ],
     relatedBlogSlugs: [
