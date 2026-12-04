@@ -125,77 +125,89 @@ export const blogPostsEn: BlogPost[] = [
     "slug": "custom-nfc-plate-with-your-logo",
     "title": "Custom NFC plate with your logo for Google reviews",
     "metaTitle": "Custom NFC plate with your logo for reviews",
-    "description": "Custom NFC plate with your logo for Google reviews: plate and stand prices, how to send your logo, iPhone compatibility and where to place it.",
+    "description": "Custom NFC plate with your logo for Google reviews: how to send your logo, iPhone compatibility and where to place it.",
     "category": "Guides",
     "publishedAt": "2026-11-18",
-    "modifiedAt": "2026-11-19",
-    "intro": "A custom NFC plate can carry your business logo and your Google review link. At Yume you can choose an adhesive plate or an upright stand. This guide brings together the catalog options, their prices, iPhone and Android compatibility, where to place it, and how to ask for reviews within Google's rules.",
+    "modifiedAt": "2026-12-04",
+    "intro": "A custom NFC plate can carry your business logo and your Google review link. At Yume you can choose an adhesive plate or an upright stand. This guide brings together the catalog options, iPhone and Android compatibility, where to place it, and how to ask for reviews within Google's rules.",
     "sections": [
       {
         "heading": "What does a custom NFC plate with a logo include?",
         "body": [
-          "The plate with a logo includes NFC and a QR code configured with your business review link. It measures 12 × 12 cm, includes adhesive, and is available in white or black. The logo version costs $155 MXN per piece; the version without a logo costs $140 MXN.",
-          "Your customer can tap their phone or scan the QR to open the link. The piece arrives configured, with no app to install and no subscription to pay for. The logo is a customization option; the NFC and QR still lead to your business review link.",
-          "You can check the variants and format on the [NFC review plate](/en/products/google-review-nfc-plate) page. Before choosing, consider where you will put it and whether you want to fix it with the included adhesive."
+          "The plate with a logo includes NFC and a QR code configured with your business review link. It measures 12 × 12 cm, comes with adhesive, and is available in white or black. Your customer taps their phone or scans the QR to open the link, with no Yume app to install.",
+          "The piece arrives configured. The logo is a customization option; the NFC and QR still lead to your business review link. You can check the variants on the [NFC review plate](/en/products/google-review-nfc-plate) page."
         ]
       },
       {
         "heading": "Is there also a custom stand with a logo?",
         "body": [
-          "Yes. The stand with a logo costs $215 MXN per piece; without a logo it costs $200 MXN. It includes NFC and QR configured with your review link and is available in white or black. Its base holds it upright on a table or counter without sticking it down.",
-          "The choice depends on where you want to use it. The plate is fixed with adhesive; the stand has an independent base and can be moved. Both options arrive ready to use, with your business link already configured.",
-          "See the [NFC review stand](/en/products/google-review-nfc-stand) to choose the color and logo option. Check the available space on your table or counter before selecting the format you prefer."
-        ]
+          "Yes. The stand with a logo includes NFC and a QR code configured with your review link and is available in white or black. Its base holds it upright on a table or counter without sticking it down, so you can move it. It also arrives ready to use.",
+          "On the [NFC review stand](/en/products/google-review-nfc-stand) page you choose the color and variant.",
+          "If you are also considering another format, see the guide on [NFC card or plate](/en/blog/nfc-review-card-or-plate-which-to-choose)."
+        ],
+        "table": {
+          "headers": ["Feature", "Plate", "Stand"],
+          "rows": [
+            ["How it is placed", "With included adhesive", "Upright on its base, no sticking"],
+            ["Access to the link", "NFC and QR", "NFC and QR"],
+            ["Colors", "White or black", "White or black"],
+            ["Logo option", "Yes", "Yes"]
+          ]
+        }
       },
       {
         "heading": "How do I send my logo for the piece?",
         "body": [
-          "When you choose a logo variant, you can optionally upload your file during the purchase or send it later via WhatsApp. If you do not have the file at hand when placing your order, you can use the option to send it later that way.",
-          "First select the format, color, and logo option. Review the order information to confirm you chose the variant you want. Sending the image and configuring the link are separate things: both relate to your customized piece.",
-          "If you have questions before paying, you can ask via WhatsApp. You do not need to assume that the logo and link are the same file: the logo visually identifies your business, while the link is the destination configured in the NFC and QR."
+          "Choose a logo variant and upload your file during the purchase, if you like, or send it later via WhatsApp. Uploading it at that moment is optional: if you do not have it at hand when placing your order, you can use the option to send it later that way.",
+          "On the product page you select the format, color and logo option. The logo visually identifies your business, while the review link is the destination configured in the NFC and QR."
         ]
       },
       {
         "heading": "How is the review link configured?",
         "body": [
-          "Yume programs the NFC and generates the QR with your business review link before shipping. After purchase, Yume asks you via WhatsApp for your review link or your business’s exact name on Google so it can configure your piece. The setup applies to both the plate and the stand.",
-          "When your piece arrives, you can tap a phone or scan the QR and check that it opens the expected link. If you choose the plate, check it in the place where you plan to put it.",
-          "Customers use NFC or QR to reach the link; they do not need to install a Yume app. The product does not require a subscription either. To compare costs, see [one-time price vs subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
+          "Yume programs the NFC and generates the QR with your business review link before shipping. After purchase, Yume asks you via WhatsApp for your review link or your business's exact name on Google. The setup works the same way for the plate and the stand.",
+          "When your piece arrives, you can tap a phone or scan the QR and check that it opens the expected link. To compare pricing models, see [one-time price vs subscription](/en/blog/google-review-plates-one-time-price-vs-subscription).",
+          "You can also check [how to use your plate](/en/blog/how-to-use-your-yume-google-review-plate) and the guide to [set up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews)."
         ]
       },
       {
         "heading": "Does the NFC plate work with iPhone and Android?",
         "body": [
-          "It depends on the model. According to Wakdev, background reading on iPhone works from the XS and XR, and iPhones from the 7 can read with an app by starting the scan manually. Android reads natively on practically every phone with NFC. That is why the plate has a backup QR.",
-          "If your customer's phone cannot read NFC, they can open the link with the piece's backup QR. For more detail, see how the [NFC plate works on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android)."
+          "It depends on the model. According to Wakdev, background reading on iPhone works from the XS and XR, and iPhones from the 7 can read with an app by starting the scan manually. Android reads natively on practically every phone with NFC.",
+          "That is why the piece has a backup QR: if your customer's phone cannot read NFC, they can open the link by scanning it. There is more detail on the [NFC plate on iPhone and Android](/en/blog/does-nfc-plate-work-iphone-android) and on the difference between [NFC and printed QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews)."
         ]
       },
       {
         "heading": "Where should you place the plate with your logo?",
         "body": [
           "Avoid placing it on metal. According to ShopNFC, standard NFC tags do not work on metal surfaces, and on-metal tags with an anti-metal layer exist for those cases. Before sticking the plate on a cash register, a metal counter or a steel holder, test it in that spot with your phone.",
-          "For location ideas by type of business, see [where to put your review plate](/en/blog/where-to-put-your-google-review-plate)."
+          "Some spots to consider are the checkout, next to the payment terminal, the table or the exit. For ideas by type of business, see [where to put your review plate](/en/blog/where-to-put-your-google-review-plate)."
+        ]
+      },
+      {
+        "heading": "Which businesses can use an NFC plate with a logo?",
+        "body": [
+          "A plate with your logo is meant for local businesses that want to make leaving a Google review easier, such as restaurants, cafés, medical practices, salons, barbershops, or wedding and event vendors. The plate takes your customer to the link, but it does not guarantee they will leave a review.",
+          "There are guides by business type: [plate for restaurants](/en/blog/google-review-plate-for-restaurants), [plate for medical practices](/en/blog/google-review-plate-for-medical-practices), [plate for salons and barbershops](/en/blog/google-review-plate-for-salons-and-barbershops) and [plate for planners](/en/blog/google-review-plate-for-event-planners-and-venues)."
         ]
       },
       {
         "heading": "Does the NFC chip need more memory for a review link?",
         "body": [
-          "According to Wakdev, the user memory of NXP chips is 144 bytes on the NTAG213, 504 on the NTAG215 and 888 on the NTAG216. A short URL fits on the NTAG213. This guide does not state which chip each piece uses, so confirm that detail via WhatsApp before buying."
+          "A short URL fits on the NTAG213. According to Wakdev, the user memory of NXP chips is 144 bytes on the NTAG213, 504 on the NTAG215 and 888 on the NTAG216. This guide does not state which chip each piece uses, so confirm that detail via WhatsApp before buying."
         ]
       },
       {
         "heading": "How do you ask for reviews with the plate without breaking Google's rules?",
         "body": [
           "Google prohibits offering incentives, such as payments, discounts or free products and services, in exchange for posting, changing or removing a review. It also does not allow discouraging negative reviews or asking only certain customers. The plate should invite everyone equally, without trying to influence the rating.",
-          "A short, neutral script for every customer fits this: invite anyone who wishes to share their opinion, with no prize and no filtering. For details, see the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do). If you run events, see the [review plate for planners](/en/blog/google-review-plate-for-event-planners-and-venues)."
+          "A short, neutral script could be: “If you would like to share your opinion, tap your phone on the plate.” For details, see the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do) and the guide to [getting more reviews](/en/blog/how-to-get-more-google-reviews-nfc-qr)."
         ]
       },
       {
-        "heading": "How long does a plate or stand with a logo take?",
+        "heading": "Are the plate and stand with a logo made to order?",
         "body": [
-          "The plate and stand are made to order and subject to availability. Because of high demand, production can take 2 to 3 weeks. It is best to ask about availability before paying, especially if you need the piece for a particular date.",
-          "When planning your order, consider the production time and prepare your business information. You can upload the logo during the purchase or send it later via WhatsApp; you will also be asked for the review link or exact business name for setup.",
-          "Before confirming, check the format and variant price: plate without logo $140, plate with logo $155, stand without logo $200, and stand with logo $215, in Mexican pesos. Both pieces are offered in white or black."
+          "Yes. The plate and stand are made to order and subject to availability. It is best to ask about availability before paying, especially if you need the piece for a particular date. You can write to us from the [contact page](/en/contact) to ask about your plate or stand."
         ]
       }
     ],
@@ -230,20 +242,20 @@ export const blogPostsEn: BlogPost[] = [
     ],
     "faq": [
       {
-        "q": "Can I send the logo after buying?",
-        "a": "Yes. You can optionally upload it during the purchase or send it later via WhatsApp."
+        "q": "Can I order just one plate or one stand?",
+        "a": "Yes. You can order from 1 piece."
       },
       {
         "q": "Does the logo version need a subscription?",
-        "a": "No. The plate and stand work without an app or subscription and arrive configured with your link."
+        "a": "No. It is a one-time payment, with no subscription."
       },
       {
-        "q": "What colors is it available in?",
-        "a": "The plate and the stand are offered in white or black, with or without a logo."
+        "q": "How do I pay for the order?",
+        "a": "Online checkout charges the full amount. For orders placed via WhatsApp, production starts with a 50% deposit."
       },
       {
-        "q": "Can I give something to customers who leave a review?",
-        "a": "No. Under Google's policy, offering payments, discounts or free products and services in exchange for a review is a prohibited incentive."
+        "q": "What happens if my piece has a factory defect?",
+        "a": "It is exchange only, with no refund. Let us know within 48 hours of delivery with photos or video and send the item back; you pay that return shipping."
       }
     ]
   },

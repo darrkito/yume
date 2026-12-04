@@ -176,77 +176,89 @@ export const blogPosts: BlogPost[] = [
     "slug": "placa-nfc-personalizada-con-logo",
     "title": "Placa NFC personalizada con logo para reseñas de Google",
     "metaTitle": "Placa NFC personalizada con tu logo para reseñas",
-    "description": "Placa NFC personalizada con logo para reseñas de Google: precios de placa y stand, cómo enviar tu logo, compatibilidad con iPhone y dónde colocarla.",
+    "description": "Placa NFC personalizada con logo para reseñas de Google: cómo enviar tu logo, compatibilidad con iPhone y dónde colocarla.",
     "category": "Guías",
     "publishedAt": "2026-11-18",
-    "modifiedAt": "2026-11-19",
-    "intro": "Una placa NFC personalizada puede llevar el logo de tu negocio y el enlace de reseñas de Google. En Yume puedes elegir una placa adhesiva o un stand de pie. Esta guía reúne las opciones del catálogo, sus precios, la compatibilidad con iPhone y Android, dónde colocarla y cómo pedir reseñas dentro de las reglas de Google.",
+    "modifiedAt": "2026-12-04",
+    "intro": "Una placa NFC personalizada puede llevar el logo de tu negocio y el enlace de reseñas de Google. En Yume puedes elegir una placa adhesiva o un stand de pie. Esta guía reúne las opciones del catálogo, la compatibilidad con iPhone y Android, dónde colocarla y cómo pedir reseñas dentro de las reglas de Google.",
     "sections": [
       {
         "heading": "¿Qué incluye una placa NFC personalizada con logo?",
         "body": [
-          "La placa con logo incluye NFC y código QR configurados con el enlace de reseñas de tu negocio. Mide 12 × 12 cm, incluye adhesivo y está disponible en blanco o negro. La versión con logo cuesta $155 MXN por pieza; la versión sin logo cuesta $140 MXN.",
-          "Tu cliente puede acercar el celular o escanear el QR para abrir el enlace. La pieza se entrega ya configurada, sin necesidad de instalar una app ni pagar una suscripción. El logo es una opción de personalización; el destino del NFC y del QR sigue siendo el enlace de reseñas de tu negocio.",
-          "Puedes revisar las variantes y el formato en la página de la [placa NFC para reseñas](/productos/placa-resena-google-nfc). Antes de elegir, considera dónde la vas a colocar y si quieres fijarla con el adhesivo incluido."
+          "La placa con logo incluye NFC y código QR configurados con el enlace de reseñas de tu negocio. Mide 12 × 12 cm, trae adhesivo y está disponible en blanco o negro. Tu cliente acerca el celular o escanea el QR para abrir el enlace, sin instalar una app de Yume.",
+          "La pieza se entrega ya configurada. El logo es una opción de personalización; el destino del NFC y del QR sigue siendo el enlace de reseñas de tu negocio. Puedes revisar las variantes en la página de la [placa NFC para reseñas](/productos/placa-resena-google-nfc)."
         ]
       },
       {
         "heading": "¿También hay un stand personalizado con logo?",
         "body": [
-          "Sí. El stand con logo cuesta $215 MXN por pieza; sin logo cuesta $200 MXN. Incluye NFC y QR configurados con tu enlace de reseñas y está disponible en blanco o negro. Su base lo mantiene de pie sobre una mesa o mostrador sin pegarlo.",
-          "La elección depende del lugar donde lo quieras usar. La placa se fija con adhesivo; el stand tiene una base independiente y se puede mover. Ambas opciones se entregan listas para usar, con el enlace de tu negocio ya configurado.",
-          "Consulta el [stand NFC para reseñas](/productos/stand-resena-google-nfc) para elegir el color y la opción con logo. Revisa también el espacio disponible sobre la mesa o el mostrador antes de seleccionar el formato que prefieras."
-        ]
+          "Sí. El stand con logo incluye NFC y código QR configurados con tu enlace de reseñas y está disponible en blanco o negro. Su base lo mantiene de pie sobre una mesa o mostrador sin pegarlo, así que puedes moverlo. También se entrega listo para usar.",
+          "En la ficha del [stand NFC para reseñas](/productos/stand-resena-google-nfc) eliges color y variante.",
+          "Si también estás considerando otro formato, revisa la guía sobre [tarjeta o placa NFC](/blog/tarjeta-nfc-resenas-google-que-elegir)."
+        ],
+        "table": {
+          "headers": ["Característica", "Placa", "Stand"],
+          "rows": [
+            ["Cómo se coloca", "Con adhesivo incluido", "De pie sobre su base, sin pegar"],
+            ["Acceso al enlace", "NFC y QR", "NFC y QR"],
+            ["Colores", "Blanco o negro", "Blanco o negro"],
+            ["Opción con logo", "Sí", "Sí"]
+          ]
+        }
       },
       {
         "heading": "¿Cómo envío mi logo para personalizar la pieza?",
         "body": [
-          "Al elegir una variante con logo, puedes subir tu archivo opcionalmente durante la compra o enviarlo después por WhatsApp. Si todavía no tienes el archivo a la mano al hacer tu pedido, puedes usar la opción de enviarlo más tarde por ese medio.",
-          "Selecciona primero el formato, el color y la opción con logo. Revisa la información del pedido para confirmar que elegiste la variante que quieres. El envío de la imagen y la configuración del enlace son dos cosas distintas: ambas corresponden a tu pieza personalizada.",
-          "Si tienes dudas antes de pagar, puedes consultar por WhatsApp. No necesitas suponer que el logo y el enlace son el mismo archivo: el logo identifica visualmente tu negocio y el enlace es el destino que se configura en el NFC y en el QR."
+          "Elige una variante con logo y sube tu archivo durante la compra, si quieres, o envíalo después por WhatsApp. Subirlo en ese momento es opcional: si todavía no lo tienes a la mano al hacer tu pedido, puedes usar la opción de enviarlo más tarde por ese medio.",
+          "En la ficha seleccionas el formato, el color y la opción con logo. El logo identifica visualmente tu negocio, mientras que el enlace de reseñas es el destino que se configura en el NFC y en el QR."
         ]
       },
       {
         "heading": "¿Cómo se configura el enlace de reseñas?",
         "body": [
-          "Yume programa el NFC y genera el QR con el enlace de reseñas de tu negocio antes del envío. Después de la compra, te pide por WhatsApp el enlace de tu reseña o el nombre exacto de tu negocio en Google para configurar la pieza.",
-          "La configuración se aplica tanto a la placa como al stand. Al recibir la pieza puedes acercar un teléfono o escanear el QR y comprobar que abre el enlace esperado. Si eliges la placa, haz la comprobación en el lugar donde piensas colocarla.",
-          "Tus clientes usan el NFC o el QR para llegar al enlace; no necesitan instalar una app de Yume. El producto tampoco requiere suscripción. Si quieres comparar costos, mira [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
+          "Yume programa el NFC y genera el QR con el enlace de reseñas de tu negocio antes del envío. Después de la compra, te pide por WhatsApp el enlace de tu reseña o el nombre exacto de tu negocio en Google. La configuración aplica igual a la placa y al stand.",
+          "Al recibir la pieza puedes acercar un teléfono o escanear el QR y comprobar que abre el enlace esperado. Para comparar modelos de cobro, mira [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion).",
+          "También puedes revisar [cómo usar tu placa](/blog/como-usar-placa-resenas-google-yume) y la guía para [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas)."
         ]
       },
       {
         "heading": "¿Funciona la placa NFC con iPhone y con Android?",
         "body": [
-          "Depende del modelo. Según Wakdev, en iPhone la lectura en segundo plano funciona desde el XS y el XR, y los iPhone desde el 7 pueden leer con una app, iniciando el escaneo a mano. Android lee de forma nativa en prácticamente todos los teléfonos con NFC. Por eso la placa trae QR de respaldo.",
-          "Si el celular de tu cliente no lee NFC, puede abrir el enlace con el QR de respaldo de la pieza. Para ver más detalle, revisa cómo funciona la [placa NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android)."
+          "Depende del modelo. Según Wakdev, en iPhone la lectura en segundo plano funciona desde el XS y el XR, y los iPhone desde el 7 pueden leer con una app, iniciando el escaneo a mano. Android lee de forma nativa en prácticamente todos los teléfonos con NFC.",
+          "Por eso la pieza trae QR de respaldo: si el celular de tu cliente no lee NFC, puede abrir el enlace escaneándolo. Hay más detalle sobre la [placa NFC en iPhone y Android](/blog/placa-nfc-funciona-iphone-android) y sobre la diferencia entre [NFC y QR impreso](/blog/placa-nfc-vs-codigo-qr-impreso-resenas)."
         ]
       },
       {
         "heading": "¿Dónde conviene colocar la placa con logo?",
         "body": [
           "Evita colocarla sobre metal. Según ShopNFC, las etiquetas NFC estándar no funcionan sobre superficies metálicas y para esos casos existen etiquetas on-metal con capa antimetal. Antes de pegar la placa en una caja registradora, un mostrador metálico o un soporte de acero, pruébala en ese lugar con tu celular.",
-          "Para ideas de ubicación según el tipo de negocio, consulta [dónde poner la placa de reseñas](/blog/donde-poner-placa-resenas-google)."
+          "Algunos puntos a considerar son la caja, junto a la terminal de pago, la mesa o la salida. Para ideas según el tipo de negocio, consulta [dónde poner la placa de reseñas](/blog/donde-poner-placa-resenas-google)."
+        ]
+      },
+      {
+        "heading": "¿Qué negocios pueden usar una placa NFC con logo?",
+        "body": [
+          "La placa con tu logo está pensada para negocios locales que quieren facilitar el paso a la reseña en Google, como restaurantes, cafeterías, consultorios, salones, barberías o proveedores de bodas y eventos. La placa acerca a tu cliente al enlace, pero no garantiza que deje una reseña.",
+          "Hay guías por giro: [placa para restaurantes](/blog/placa-resenas-google-para-restaurantes), [placa para consultorios](/blog/placa-resenas-google-para-consultorios), [placa para salones y barberías](/blog/placa-resenas-google-para-salones-esteticas-y-barberias) y [placa para planners](/blog/placa-resenas-google-para-planners-y-eventos)."
         ]
       },
       {
         "heading": "¿El chip NFC necesita más memoria para un enlace de reseñas?",
         "body": [
-          "Según Wakdev, la memoria de usuario de los chips NXP es de 144 bytes en el NTAG213, 504 en el NTAG215 y 888 en el NTAG216. Una URL corta cabe en el NTAG213. Esta guía no indica qué chip lleva cada pieza, así que confirma ese dato por WhatsApp antes de comprar."
+          "Una URL corta cabe en el NTAG213. Según Wakdev, la memoria de usuario de los chips NXP es de 144 bytes en el NTAG213, 504 en el NTAG215 y 888 en el NTAG216. Esta guía no indica qué chip lleva cada pieza, así que confirma ese dato por WhatsApp antes de comprar."
         ]
       },
       {
         "heading": "¿Cómo pedir reseñas con la placa sin romper las reglas de Google?",
         "body": [
           "Google prohíbe ofrecer incentivos, como pagos, descuentos o productos y servicios gratis, a cambio de publicar, cambiar o retirar una reseña. Tampoco permite desalentar reseñas negativas ni pedirlas solo a ciertos clientes. La placa debe invitar a todos por igual, sin intentar influir en la calificación.",
-          "Un guion corto y neutral para todos los clientes cumple con esto: invita a quien quiera a dejar su opinión, sin premio y sin filtrar. Para el detalle, consulta las [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas). Si organizas eventos, mira la [placa de reseñas para planners](/blog/placa-resenas-google-para-planners-y-eventos)."
+          "Un guion corto y neutral puede ser: «Si quieres compartir tu opinión, acerca tu celular a la placa». Para el detalle, consulta las [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas) y la guía para [conseguir más reseñas](/blog/como-conseguir-mas-resenas-de-google-nfc-qr)."
         ]
       },
       {
-        "heading": "¿Cuánto tarda una placa o stand con logo?",
+        "heading": "¿La placa y el stand con logo se hacen sobre pedido?",
         "body": [
-          "La placa y el stand se hacen sobre pedido y están sujetos a disponibilidad. Por la alta demanda, la producción puede tardar de 2 a 3 semanas. Es mejor preguntar disponibilidad antes de pagar, especialmente si necesitas la pieza para una fecha concreta.",
-          "Al planear tu pedido, considera el tiempo de producción y prepara la información de tu negocio. Puedes subir el logo al comprar o enviarlo después por WhatsApp; también te pedirán el enlace de reseñas o el nombre exacto para la configuración.",
-          "Antes de confirmar, revisa el formato y el precio de la variante: placa sin logo $140, placa con logo $155, stand sin logo $200 y stand con logo $215, en pesos mexicanos. Ambas piezas se ofrecen en blanco o negro."
+          "Sí. La placa y el stand se hacen sobre pedido y están sujetos a disponibilidad. Es mejor preguntar disponibilidad antes de pagar, especialmente si necesitas la pieza para una fecha concreta. Puedes escribirnos desde la [página de contacto](/contacto) para preguntar por tu placa o tu stand."
         ]
       }
     ],
@@ -281,20 +293,20 @@ export const blogPosts: BlogPost[] = [
     ],
     "faq": [
       {
-        "q": "¿Puedo enviar el logo después de comprar?",
-        "a": "Sí. Puedes subirlo opcionalmente durante la compra o enviarlo después por WhatsApp."
+        "q": "¿Puedo pedir una sola placa o un solo stand?",
+        "a": "Sí. Puedes pedir desde 1 pieza."
       },
       {
         "q": "¿La versión con logo necesita una suscripción?",
-        "a": "No. La placa y el stand funcionan sin app ni suscripción y se entregan configurados con tu enlace."
+        "a": "No. Es un pago único, sin suscripción."
       },
       {
-        "q": "¿En qué colores está disponible?",
-        "a": "La placa y el stand se ofrecen en blanco o negro, con o sin logo."
+        "q": "¿Cómo se paga el pedido?",
+        "a": "La compra en línea cobra el total. En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%."
       },
       {
-        "q": "¿Puedo regalar algo a quien deje una reseña?",
-        "a": "No. Según la política de Google, ofrecer pagos, descuentos o productos y servicios gratis a cambio de una reseña es un incentivo prohibido."
+        "q": "¿Qué pasa si mi pieza tiene un defecto de fábrica?",
+        "a": "Se hace solo cambio, sin reembolso. Avisa dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; ese envío lo pagas tú."
       }
     ]
   },
