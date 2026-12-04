@@ -656,6 +656,9 @@ summary {
   body:has(.tabbar) {
     padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
   }
+  body:has(.quotebar) {
+    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+  }
 }
 .tabbar a:active,
 .tabbar button:active {

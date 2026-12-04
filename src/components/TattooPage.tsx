@@ -38,6 +38,13 @@ const COPY = {
       "Te mandamos la prueba digital y la apruebas (hasta 2 rondas de ajustes).",
       "Producimos en 2-3 días hábiles y te lo enviamos a todo México o lo recoges en Casa Blanca, Guadalajara.",
     ],
+    usesTitle: "Para qué eventos",
+    uses: [
+      ["Bodas", "Iniciales, la fecha o la foto de la pareja para tus invitados."],
+      ["XV años y cumpleaños", "El nombre, un personaje o la foto de quien festeja."],
+      ["Eventos de empresa y activaciones", "Tu logo para lanzamientos, stands y posadas."],
+      ["Fiestas infantiles", "Personajes favoritos, siempre aplicados con supervisión de un adulto."],
+    ],
     galleryTitle: "Tatuajes que hemos hecho",
     galleryBody: "Fotos reales de pedidos recientes, aplicados en piel: estampillas, personajes y fotos personalizadas.",
     photosTitle: "Tu foto, hecha tatuaje",
@@ -98,6 +105,13 @@ const COPY = {
       "You pay the 50% deposit: it is the first step before production.",
       "We send the digital proof and you approve it (up to 2 rounds of adjustments).",
       "We produce in 2-3 business days and ship across Mexico, or you pick up at Casa Blanca, Guadalajara.",
+    ],
+    usesTitle: "What events they suit",
+    uses: [
+      ["Weddings", "Initials, the date, or a photo of the couple for your guests."],
+      ["XV años and birthdays", "A name, a character, or a photo of the guest of honor."],
+      ["Company events and activations", "Your logo for launches, booths, and year-end parties."],
+      ["Kids' parties", "Favorite characters, always applied with adult supervision."],
     ],
     galleryTitle: "Tattoos we have made",
     galleryBody: "Real photos of recent orders, applied on skin: stamps, characters, and custom photos.",
@@ -190,6 +204,16 @@ export function TattooPage({ lang }: { lang: Lang }) {
         )}
       </div>
 
+      <h2 className="mt-14 font-display text-2xl text-ink">{c.usesTitle}</h2>
+      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        {c.uses.map(([name, text]) => (
+          <li key={name} className="rounded-xl border border-line bg-paper-raised p-4">
+            <h3 className="text-sm font-semibold text-ink">{name}</h3>
+            <p className="mt-1 text-sm leading-relaxed text-ink-soft">{text}</p>
+          </li>
+        ))}
+      </ul>
+
       <h2 className="mt-14 font-display text-2xl text-ink">{c.galleryTitle}</h2>
       <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">{c.galleryBody}</p>
       <div className="mt-6">
@@ -252,6 +276,9 @@ export function TattooPage({ lang }: { lang: Lang }) {
       </ul>
 
       <ShopCta lang={lang} />
+      <div className="quotebar fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper-raised px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:hidden">
+        <a href={waLink(c.wa)} target="_blank" rel="noopener noreferrer" className="btn-soft btn-soft-solid w-full gap-2"><WhatsAppIcon size={20} />{c.cta}</a>
+      </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />

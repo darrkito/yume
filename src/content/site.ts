@@ -21,7 +21,7 @@ export const SITE = {
    * city its commercial queries carry ("... en Guadalajara"). Temporary
    * tattoos are quote-only (no product page), so they stay in the
    * description, not the title. */
-  homeTitle: "Studio Yume | Stickers, Etiquetas y Dulceros Personalizados",
+  homeTitle: "Stickers, Etiquetas y Dulceros en Guadalajara | Studio Yume",
   homeTitleEn: "Custom Vinyl Stickers & Stationery in Guadalajara | Yume",
   description:
     "Stickers y etiquetas personalizadas con laminado BOPP desde $140, dulceros para fiestas, tatuajes temporales y recetarios médicos. Hechos en Guadalajara, envíos a todo México.",
