@@ -427,15 +427,15 @@ export const blogPostsEn: BlogPost[] = [
     "description": "How to use a Google review plate for restaurants: where to place it, what the text can say, how to make the QR and ask without incentives.",
     "category": "Guides",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
-    "intro": "A Google review plate for restaurants brings your listing link closer to customers at a single location, right when they finish eating or pick up an order. This guide covers where to place it, how to generate and test the QR before printing, what text it can carry, what your team can say, how to choose between a plate and a stand, and how to reply to what comes in, following Google’s official help pages.",
+    "modifiedAt": "2026-12-04",
+    "intro": "A Google review plate for restaurants brings your listing link closer to customers at your venue, right when they finish eating or pick up an order. This guide covers where to place it, how to generate and test the QR, what text it can carry, what your team can say, how to choose between a plate and a stand, whether it can carry your logo and how to reply to what comes in.",
     "sections": [
       {
         "heading": "Where should a restaurant place its Google review plate?",
         "body": [
           "Place the plate where customers have a calm moment at the end of the visit: on the table, next to the register or at the takeout pickup area. Google suggests sharing the link or QR printed in the venue. Choose a visible spot that does not block service and test that it opens your listing.",
           "Each spot plays a different role. On the table, the plate sits with customers while they linger and they decide whether to scan it. At the register, it is visible while the bill is paid. At the takeout pickup area, it reaches people who never sat down. You can combine two spots if your service allows it, always using the same link.",
-          "Google also suggests sharing the link on receipts, in thank-you emails or at the end of a chat, and lets you send the request by email or WhatsApp. So the [NFC review plate](/en/products/google-review-nfc-plate) is one channel among several, not the only one, and the same link works in all of them.",
+          "Google also suggests sharing the link on receipts, in thank-you emails or at the end of a chat, and lets you send the request by email, WhatsApp or Facebook. So the [NFC review plate](/en/products/google-review-nfc-plate) is one channel among several, not the only one, and the same link works in all of them.",
           "For more spots in the venue, read [where to put the plate](/en/blog/where-to-put-your-google-review-plate). If you run a café, also see [reviews for restaurants and cafés](/en/blog/how-to-get-google-reviews-restaurant-cafe)."
         ]
       },
@@ -453,7 +453,7 @@ export const blogPostsEn: BlogPost[] = [
         "body": [
           "Use a neutral, friendly invitation, such as “If you enjoyed your visit, tell us about your experience.” Do not offer discounts, desserts or free products in exchange for a review, because Google prohibits incentives and treats them as deceptive content. Do not ask for a number of stars either: ask for an honest opinion.",
           "Other phrases that work without conditions: “Your opinion helps us improve” or “Tell us how it went.” All of them invite without promising anything in return and without steering what the person writes.",
-          "Offer the link to all your real customers, not only those who seem happy. For the full list, see [what you can and cannot ask](/en/blog/google-review-policies-what-you-can-and-cannot-do)."
+          "Offer the link to all your real customers, not only those who seem happy. For the limits in more detail, see [what you can and cannot ask](/en/blog/google-review-policies-what-you-can-and-cannot-do)."
         ]
       },
       {
@@ -468,7 +468,14 @@ export const blogPostsEn: BlogPost[] = [
         "body": [
           "The plate includes adhesive to fix it at one spot in the venue; the stand sits upright on a surface. Both have NFC and QR, with a one-time payment and orders from one piece. Current prices are on each product page.",
           "Use the [NFC review plate](/en/products/google-review-nfc-plate) for a fixed spot, such as the register, and the [NFC review stand](/en/products/google-review-nfc-stand) for a table or counter where you may want to move it.",
-          "If you are unsure about NFC and a printed QR code, read the [comparison of NFC and QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews). If cost is your concern, see the guide on [one-time price versus subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
+          "If you are unsure about NFC and a printed QR code, read the [comparison of NFC and QR](/en/blog/nfc-plate-vs-printed-qr-code-for-reviews). You can also see how to choose between an [NFC card or plate](/en/blog/nfc-review-card-or-plate-which-to-choose). If cost is your concern, see the guide on [one-time price versus subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
+        ]
+      },
+      {
+        "heading": "Can the review plate carry your restaurant’s logo?",
+        "body": [
+          "Yes. Both the Google review plate and the stand can be ordered with or without your logo, in white or black. That way you pick the version that suits your restaurant. Check both product pages to see each version before deciding which one to order for your venue.",
+          "To learn more about this option, read about the [NFC plate with logo](/en/blog/custom-nfc-plate-with-your-logo)."
         ]
       },
       {
@@ -481,7 +488,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         "heading": "How is the piece prepared for your restaurant?",
         "body": [
-          "Share your restaurant listing’s review link when placing the order. Yume configures the NFC and QR with that link before shipping. Choose white or black, and use the piece without an app or subscription, so you pay no monthly fee for it.",
+          "Share your restaurant listing’s review link when placing the order. Yume configures the NFC and QR with that link before shipping. The piece works without an app or subscription, so you pay no monthly fee for it, and it arrives ready for you to test.",
           "When it arrives, scan the QR and tap your phone to confirm that both open the correct listing before placing it in front of customers. For a step-by-step guide, see [how to use the plate](/en/blog/how-to-use-your-yume-google-review-plate)."
         ]
       },
@@ -517,7 +524,7 @@ export const blogPostsEn: BlogPost[] = [
       }
     ],
     "relatedProductSlugs": ["placa-resena-google-nfc", "stand-resena-google-nfc"],
-    "relatedBlogSlugs": [BLOG_SLUG_EN["placas-resenas-google-pago-unico-vs-suscripcion"], BLOG_SLUG_EN["como-conseguir-mas-resenas-de-google-nfc-qr"], BLOG_SLUG_EN["placa-nfc-vs-codigo-qr-impreso-resenas"], BLOG_SLUG_EN["como-usar-placa-resenas-google-yume"], "where-to-put-your-google-review-plate", "how-to-get-google-reviews-restaurant-cafe", "google-review-policies-what-you-can-and-cannot-do", "does-nfc-plate-work-iphone-android"],
+    "relatedBlogSlugs": [BLOG_SLUG_EN["placas-resenas-google-pago-unico-vs-suscripcion"], BLOG_SLUG_EN["como-conseguir-mas-resenas-de-google-nfc-qr"], BLOG_SLUG_EN["placa-nfc-vs-codigo-qr-impreso-resenas"], BLOG_SLUG_EN["como-usar-placa-resenas-google-yume"], "where-to-put-your-google-review-plate", "how-to-get-google-reviews-restaurant-cafe", "google-review-policies-what-you-can-and-cannot-do", "does-nfc-plate-work-iphone-android", "custom-nfc-plate-with-your-logo", "nfc-review-card-or-plate-which-to-choose"],
     "quoteMessage": "Hi, I am interested in the NFC plate and stand for Google reviews.",
     "sources": [
       {

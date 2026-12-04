@@ -478,8 +478,8 @@ export const blogPosts: BlogPost[] = [
     "description": "Cómo usar una placa de reseñas de Google para restaurantes: dónde ponerla, qué texto lleva, cómo generar el QR y pedir opiniones sin incentivos.",
     "category": "Guías",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-19",
-    "intro": "Una placa de reseñas de Google para restaurantes acerca el enlace de tu ficha a quienes visitan un solo local, justo cuando terminan de comer o de recoger su pedido. Esta guía te dice dónde ponerla, cómo generar y probar el QR antes de imprimir, qué texto sí puede llevar, qué decir en el equipo, qué elegir entre placa y stand, y cómo responder lo que llegue, siguiendo la ayuda oficial de Google.",
+    "modifiedAt": "2026-12-04",
+    "intro": "Una placa de reseñas de Google para restaurantes acerca el enlace de tu ficha a quienes visitan tu local, justo cuando terminan de comer o de recoger su pedido. Esta guía te dice dónde ponerla, cómo generar y probar el QR, qué texto sí puede llevar, qué decir en el equipo, qué elegir entre placa y stand, si puede llevar tu logo y cómo responder lo que llegue.",
     "sections": [
       {
         "heading": "¿Dónde colocar la placa de reseñas de Google en un restaurante?",
@@ -504,7 +504,7 @@ export const blogPosts: BlogPost[] = [
         "body": [
           "Usa una invitación neutra y amable, como «Si disfrutaste tu visita, cuéntanos tu experiencia». No ofrezcas descuentos, postres ni productos gratis a cambio de una reseña, porque Google prohíbe los incentivos y los trata como contenido engañoso. Tampoco pidas un número de estrellas: pide una opinión honesta.",
           "Otras frases que funcionan sin condicionar: «Tu opinión nos ayuda a mejorar» o «Cuéntanos cómo te fue». Todas invitan sin prometer nada a cambio y sin dirigir lo que la persona va a escribir.",
-          "Ofrece el enlace a todos tus clientes reales, no solo a quienes parecen satisfechos. Para ver qué sí y qué no, consulta [qué sí y qué no pedir en reseñas](/blog/que-si-y-que-no-pedir-resenas-google-politicas)."
+          "Ofrece el enlace a todos tus clientes reales, no solo a quienes parecen satisfechos. Para ver los límites con más detalle, consulta [qué sí y qué no pedir en reseñas](/blog/que-si-y-que-no-pedir-resenas-google-politicas)."
         ]
       },
       {
@@ -519,7 +519,14 @@ export const blogPosts: BlogPost[] = [
         "body": [
           "La placa incluye adhesivo para fijarla en un punto del local; el stand se coloca de pie sobre una superficie. Ambos tienen NFC y QR, con pago único y desde una pieza. Los precios vigentes están en la ficha de cada producto.",
           "Usa la [placa de reseñas NFC](/productos/placa-resena-google-nfc) para un lugar fijo, como la caja, y el [stand de reseñas NFC](/productos/stand-resena-google-nfc) para una mesa o un mostrador donde quizá quieras moverlo.",
-          "Si dudas entre NFC y un QR impreso, revisa la [comparación entre NFC y QR](/blog/placa-nfc-vs-codigo-qr-impreso-resenas). Y si te preocupa el costo, aquí está la guía de [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
+          "Si dudas entre NFC y un QR impreso, revisa la [comparación entre NFC y QR](/blog/placa-nfc-vs-codigo-qr-impreso-resenas). También puedes ver cómo elegir entre [tarjeta o placa NFC](/blog/tarjeta-nfc-resenas-google-que-elegir). Y si te preocupa el costo, aquí está la guía de [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
+        ]
+      },
+      {
+        "heading": "¿Puede la placa de reseñas llevar el logo de tu restaurante?",
+        "body": [
+          "Sí. Tanto la placa como el stand de reseñas de Google se pueden pedir con tu logo o sin él, en blanco o negro. Así eliges la versión que va con tu restaurante. Revisa las dos fichas de producto para ver cada versión antes de decidir cuál pedir para tu local.",
+          "Para profundizar en esta opción, lee sobre la [placa NFC con logo](/blog/placa-nfc-personalizada-con-logo)."
         ]
       },
       {
@@ -532,7 +539,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "¿Cómo se prepara la pieza para tu restaurante?",
         "body": [
-          "Comparte el enlace de reseñas de tu ficha al hacer el pedido. Yume configura el NFC y el QR con ese enlace antes del envío. Puedes elegir blanco o negro, y la pieza funciona sin app ni suscripción, así que no pagas mensualidad por ella.",
+          "Comparte el enlace de reseñas de tu ficha al hacer el pedido. Yume configura el NFC y el QR con ese enlace antes del envío. La pieza funciona sin app ni suscripción, así que no pagas mensualidad por ella y la recibes lista para probarla.",
           "Cuando te llegue, escanea el QR y acerca tu celular para comprobar que ambos abren la ficha correcta antes de ponerla frente a tus clientes. Para ver el uso paso a paso, consulta la guía de [cómo usar la placa](/blog/como-usar-placa-resenas-google-yume)."
         ]
       },
@@ -579,7 +586,9 @@ export const blogPosts: BlogPost[] = [
       "donde-poner-placa-resenas-google",
       "como-conseguir-resenas-google-restaurante-cafeteria",
       "que-si-y-que-no-pedir-resenas-google-politicas",
-      "placa-nfc-funciona-iphone-android"
+      "placa-nfc-funciona-iphone-android",
+      "placa-nfc-personalizada-con-logo",
+      "tarjeta-nfc-resenas-google-que-elegir"
     ],
     "quoteMessage": "Hola, me interesan la placa y el stand NFC para reseñas de Google.",
     "sources": [
