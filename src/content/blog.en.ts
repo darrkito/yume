@@ -5869,90 +5869,88 @@ export const blogPostsEn: BlogPost[] = [
       "Candy box ideas for kids at a wedding: what to put inside by age, how to match them to the wedding and when to hand them out.",
     category: "Guides",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
-      "Children are guests too, and a gift with their name makes them feel part of the day. An individual candy box, designed with the wedding colors, looks planned and gives each child something of their own. Here is what to choose, what to put inside by age, how to handle allergies, how to personalize it, when and who hands it out, and how many to order.",
+      "Children are guests too, and a gift with their name makes them feel part of the day. An individual candy box, designed with the wedding colors, looks planned and gives each child something of their own. Here is what to choose, what to put inside by age, how to handle allergies, how to personalize it, who hands it out, how many to order and how to plan the order.",
     sections: [
       {
         heading: "Candy boxes for kids at a wedding: what to choose",
         body: [
-          "For the children at a wedding, choose an individual candy box with each child's name and the wedding colors. Every child gets something of their own that looks like part of the design, not an afterthought. It arrives assembled and empty, so you decide what goes inside.",
-          "Our candy box is a lunch box style with a handle, and personalization includes the name and a theme. This is one piece per child, different from a [wedding candy table](/en/blog/" + BLOG_SLUG_EN["mesa-de-dulces-para-boda"] + ") shared by all the guests.",
-          "A wedding guide from 2012, which may be somewhat dated, recommends leaving a small gift on each child's plate, such as a bag of candy, a toy or a storybook, so they find it when they sit down. A named candy box serves the same purpose and looks like part of the decor.",
+          "For the children at a wedding, choose an individual candy box with each child's name and the wedding colors. Every child gets something of their own that looks like part of the design, not an afterthought. The piece is a lunch box style with a handle, personalized with name and theme.",
+          "This is one piece per child, different from a [wedding candy table](/en/blog/" + BLOG_SLUG_EN["mesa-de-dulces-para-boda"] + ") shared by all the guests.",
         ],
       },
       {
         heading: "What to put inside by each child's age",
         body: [
-          "A guide to children's activity bags for weddings in Italy adjusts the contents by age: for ages 2 to 5, a coloring book, crayons, finger puppets and modeling clay; for 6 to 10, pencils, origami, wooden cars and a puzzle; for 11 to 13, 3D puzzles and origami.",
-          "Those ideas are a starting point for filling a candy box that arrives empty. The same guide advises avoiding anything that stains, such as pencils instead of markers. A Spanish-language search result also warns against small objects children could swallow. For more filling ideas, read [what to put in a candy box](/en/blog/" + BLOG_SLUG_EN["que-poner-en-un-dulcero"] + ").",
+          "Match the filling to their age. As starting ideas: for ages 2 to 5, a coloring book, crayons, finger puppets and modeling clay; for 6 to 10, pencils, origami, wooden cars and a puzzle; for 11 to 13, a 3D puzzle and origami.",
+          "If you want to add something sweet, you can combine cookies, gummies, traditional Mexican candy and a small extra such as [vinyl stickers](/en/products/waterproof-vinyl-stickers) with the same design. For preschoolers, avoid hard candy and small pieces they could swallow.",
+          "For more inspiration, read these [candy box filling ideas](/en/blog/" + BLOG_SLUG_EN["que-poner-en-un-dulcero"] + ") and our ideas on [wedding candy dish sweets](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish).",
         ],
       },
       {
         heading: "Allergies and intolerances: ask before filling the box",
         body: [
-          "Before choosing the filling, ask parents about intolerances or allergies for each child. A wedding guide makes that recommendation for children's meals, and it applies to candy too: you can add the question when guests confirm attendance, or leave it to your planner, and flag the contents on a label.",
-          "Because the candy box arrives empty, you decide what goes inside and can adjust the filling for each child.",
+          "Before choosing the filling, ask parents about each child's allergies or intolerances. You can add that question to the RSVP or leave it to your planner. With the answers in hand, you decide what goes into each box before buying any candy.",
+          "You can adjust the filling child by child and flag the contents on a label.",
         ],
       },
       {
         heading: "How to personalize the box to match the wedding",
         body: [
           "Each candy box carries the child's name and a theme. To match the wedding, send us a photo of the invitation or the decoration and we adapt the design to those colors. Before producing, we send a digital proof, and nothing is produced until you approve it.",
-          "The Italian guide also suggests a printable activity book with the couple's names on the cover, and embroidered bibs with the wedding date for the youngest. Those are ideas from that guide, not from our catalog: our candy box is personalized with name and theme. If you also want a gift for the adults, see [personalized wedding favors](/en/blog/" + BLOG_SLUG_EN["souvenirs-de-boda-personalizados"] + ").",
+          "If you organize events for clients, see how the [digital proof for planners](/en/blog/digital-proof-event-order-planners) works. And if you also want a gift for the adults, see [personalized wedding favors](/en/blog/" + BLOG_SLUG_EN["souvenirs-de-boda-personalizados"] + ").",
         ],
       },
       {
         heading: "When and how to hand them out to the children",
         body: [
-          "A wedding guide from Italy prepares the children's bags ahead of time, sets them up at the venue, labels each with the child's name and hands them out. It also recommends a table just for children. Use it as a logistics reference.",
-          "With a named candy box that order gets simpler: each child finds their own.",
-          "There are three possible moments: on the plate so they find it when they sit down, in hand during the party, or at the end to take home. Pick the one that fits your wedding schedule.",
+          "You have three moments to hand them out: on the plate, so each child finds it when sitting down; in hand during the party; or at the end, to take home. Pick the one that fits the program and timing of your wedding.",
+          "A candy box on the plate looks like part of the table decor. At the end of the party it works as a keepsake with their name.",
         ],
       },
       {
-        heading: "Who hands out the candy boxes: monitor, planner or venue",
+        heading: "Who hands out the candy boxes: planner, venue or family",
         body: [
-          "Someone has to hand each candy box to the right child. A Spanish wedding guide from 2012 proposes one monitor for every four children to accompany them, help them eat and keep them entertained. That person, your wedding planner or the venue staff can hand them out, depending on what you agree with them.",
-          "If you work with a planner, share the list of names and the time you want them handed out. Since every candy box carries a name, whoever hands them out does not have to guess who each one is for. If you are looking for a planner in the city, see the [wedding planner guide](/en/blog/" + BLOG_SLUG_EN["guia-wedding-planners-detalles-personalizados-guadalajara"] + ").",
+          "Decide early who hands out each box: it can be your wedding planner, the venue staff or whoever accompanies the children, depending on what you agree with each of them. Share the list of names and the time you want them handed out during the celebration.",
+          "Since every candy box carries a name, whoever hands them out knows who each one is for. If you are looking for professional help in the city, see the [wedding planner guide](/en/blog/" + BLOG_SLUG_EN["guia-wedding-planners-detalles-personalizados-guadalajara"] + ").",
         ],
       },
       {
         heading: "How many candy boxes to order and how to get a quote",
         body: [
-          "The minimum order is 10 pieces. Count the confirmed children on your guest list, message us on WhatsApp with their names and a photo of the invitation, and we will quote it. If your wedding is in Guadalajara, Zapopan or anywhere in Mexico, we ship to you.",
-          "See the [personalized candy boxes](/en/products/personalized-party-favor-boxes) page for the product. If the wedding is close to home, read the guide to [candy boxes in Guadalajara](/en/blog/" + BLOG_SLUG_EN["dulceros-personalizados-guadalajara"] + "); to plan quantities per event, read [how many candy boxes to order](/en/blog/" + BLOG_SLUG_EN["cuantos-dulceros-pedir-para-una-boda"] + ").",
+          "Order one candy box for each confirmed child on your guest list, with a minimum of 10 pieces. To get a quote, message us on WhatsApp with the children's names and a photo of the invitation. We ship to Guadalajara, Zapopan and anywhere in Mexico.",
+          "On the [personalized candy boxes](/en/products/personalized-party-favor-boxes) page you can see the product and its current price. If the wedding is close to home, read the guide to [candy boxes in Guadalajara](/en/blog/" + BLOG_SLUG_EN["dulceros-personalizados-guadalajara"] + "); to plan quantities, read [how many boxes to order](/en/blog/" + BLOG_SLUG_EN["cuantos-dulceros-pedir-para-una-boda"] + ").",
+        ],
+      },
+      {
+        heading: "When to order the candy boxes for the wedding",
+        body: [
+          "Order the boxes early and do not count only manufacturing days: first you review and approve the digital proof, then production starts and finally comes shipping. Gathering the children's names and the invitation photo soon gives you room to review the design.",
+          "To plan the calendar for your other details, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
     faq: [
       {
         q: "Do the candy boxes include candy?",
         a: "No. The candy box arrives assembled and empty, ready to fill with the candy or gifts you choose.",
       },
       {
-        q: "What does personalization include?",
-        a: "The name and the theme you choose. We send a digital proof before producing and nothing is produced until you approve it.",
+        q: "Can I order an exact number of candy boxes?",
+        a: "Yes. From 10 pieces up you can order any whole number, so you match it to your list of children.",
       },
       {
-        q: "How many candy boxes should I order for a wedding?",
-        a: "One for each confirmed child on your list, with a minimum order of 10 pieces.",
+        q: "How do I pay for a candy box order?",
+        a: "For WhatsApp orders, production starts with a 50% deposit. Online purchases are charged in full.",
       },
       {
-        q: "When should each child get their candy box?",
-        a: "It can be on the plate when they sit down, in hand during the party, or at the end to take home. A wedding guide suggests leaving a small gift on each child's plate; set the moment with your planner or the venue.",
-      },
-      {
-        q: "How do I look after guests' allergies?",
-        a: "Ask parents about intolerances or allergies before choosing the filling, as a wedding guide suggests for children's meals. The candy box arrives empty, so you decide what goes inside.",
-      },
-      {
-        q: "Who can hand out the candy boxes at the wedding?",
-        a: "Whoever accompanies the children, your wedding planner or the venue staff. A wedding guide from 2012 proposes one monitor for every four children.",
+        q: "What happens if a candy box arrives with a factory defect?",
+        a: "It is exchanged, with no refund. Let us know within 48 hours of delivery with photos or video and send the item back; you pay for that shipment.",
       },
     ],
-    relatedBlogSlugs: [BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["cuantos-dulceros-pedir-para-una-boda"], BLOG_SLUG_EN["mesa-de-dulces-para-boda"], BLOG_SLUG_EN["souvenirs-de-boda-personalizados"], BLOG_SLUG_EN["guia-wedding-planners-detalles-personalizados-guadalajara"]],
+    relatedBlogSlugs: [BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["cuantos-dulceros-pedir-para-una-boda"], BLOG_SLUG_EN["mesa-de-dulces-para-boda"], BLOG_SLUG_EN["souvenirs-de-boda-personalizados"], BLOG_SLUG_EN["guia-wedding-planners-detalles-personalizados-guadalajara"], "when-to-order-wedding-favors", "what-sweets-to-put-in-a-wedding-candy-dish"],
   },
   {
     slug: "company-anniversary-custom-details",

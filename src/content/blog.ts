@@ -6317,88 +6317,86 @@ export const blogPosts: BlogPost[] = [
       "Ideas de dulceros para niños en una boda: qué poner según la edad, cómo combinarlos con la boda y cuándo entregarlos a cada niño.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-19",
+    modifiedAt: "2026-12-04",
     intro:
-      "Los niños también son invitados, y un detalle con su nombre los hace sentir parte del día. Un dulcero individual, pensado con los colores de la boda, se ve planeado y le da a cada niño algo propio. Aquí tienes qué elegir, qué poner dentro según la edad, cómo cuidar las alergias, cómo personalizarlo, cuándo y quién lo entrega, y cuántos pedir.",
+      "Los niños también son invitados, y un detalle con su nombre los hace sentir parte del día. Un dulcero individual, pensado con los colores de la boda, se ve planeado y le da a cada niño algo propio. Aquí tienes qué elegir, qué poner dentro según la edad, cómo cuidar las alergias, cómo personalizarlo, quién lo entrega, cuántos pedir y cómo organizar el pedido.",
     sections: [
       {
         heading: "Dulceros para niños en una boda: qué conviene elegir",
         body: [
-          "Para los niños de una boda conviene un dulcero individual con su nombre y los colores de la boda. Así cada niño recibe algo propio, que se ve como parte del diseño y no como un detalle suelto. Llega armado y vacío, y tú eliges qué lleva dentro.",
-          "Nuestro dulcero es tipo lunch box, con asa, y la personalización incluye nombre y temática. Aquí hablamos de una pieza por niño, distinta de una [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) compartida por todos los invitados.",
-          "Una guía del sector (de 2012, así que puede estar algo desactualizada) recomienda dejar un detalle sobre el plato de cada niño, como una bolsa de caramelos, un juguete o un cuento, para que lo encuentren al sentarse. Un dulcero con nombre cumple esa misma función y se ve como parte de la decoración.",
+          "Para los niños de una boda conviene un dulcero individual con su nombre y los colores de la boda. Así cada niño recibe algo propio, que se ve como parte del diseño y no como un detalle suelto. La pieza es tipo lunch box, con asa, y se personaliza con nombre y temática.",
+          "Aquí hablamos de una pieza por niño, distinta de una [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) compartida por todos los invitados.",
         ],
       },
       {
         heading: "Qué poner dentro según la edad de cada niño",
         body: [
-          "Una guía de bolsas de actividades para bodas en Italia propone ajustar el contenido por edad: de 2 a 5 años, libro para colorear, crayones, marionetas de dedo y plastilina; de 6 a 10, lápices, origami, coches de madera y un rompecabezas; de 11 a 13, rompecabezas 3D y origami.",
-          "Esas ideas son un punto de partida para llenar un dulcero que llega vacío. La misma guía aconseja evitar lo que manche, como lápices en lugar de rotuladores. Un resultado de búsqueda en español advierte evitar objetos pequeños que los niños puedan tragar. Para más ideas de relleno, lee [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Ajusta el relleno a la edad. Como ideas de partida: de 2 a 5 años, libro para colorear, crayones, marionetas de dedo y plastilina; de 6 a 10, lápices, origami, coches de madera y un rompecabezas; de 11 a 13, un rompecabezas 3D y origami.",
+          "Si quieres sumar algo dulce, puedes combinar galletas, gomitas, dulces tradicionales mexicanos y un detalle pequeño como [stickers de vinil](/productos/stickers-vinil-impermeable) del mismo diseño. Para preescolar, evita dulces duros y piezas pequeñas que se puedan tragar.",
+          "Para más inspiración, lee [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y las ideas de [dulces para dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda).",
         ],
       },
       {
         heading: "Alergias e intolerancias: pregunta antes de llenar el dulcero",
         body: [
-          "Antes de elegir el relleno, pregunta a los padres por intolerancias o alergias de cada niño. Una guía del sector hace esa recomendación para la comida infantil, y aplica igual a los dulces: puedes incluir la pregunta al confirmar asistencia o dejársela a tu planner, y avisar del contenido en una etiqueta.",
-          "Como el dulcero llega vacío, tú decides qué lleva dentro y puedes ajustar el relleno de cada niño.",
+          "Antes de elegir el relleno, pregunta a los padres por las alergias o intolerancias de cada niño. Puedes incluir esa pregunta en la confirmación de asistencia o encargársela a tu planner. Con las respuestas en mano, decides qué lleva cada dulcero antes de comprar los dulces.",
+          "Puedes ajustar el relleno niño por niño y avisar del contenido en una etiqueta.",
         ],
       },
       {
         heading: "Cómo personalizar el dulcero para que combine con la boda",
         body: [
           "Cada dulcero lleva el nombre del niño y una temática. Para que combine con la boda, mándanos una foto de la invitación o de la decoración y adaptamos el diseño a esos colores. Antes de producir te enviamos una prueba digital, y nada se produce hasta que la apruebas.",
-          "La guía de Italia también sugiere un libro de actividades imprimible con los nombres de los novios en la portada y baberos bordados con la fecha de la boda para los más pequeños. Son ideas de esa guía, no de nuestro catálogo: nuestro dulcero se personaliza con nombre y temática. Si también buscas un detalle para los adultos, revisa los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
+          "Si organizas eventos para tus clientes, conoce cómo funciona la [prueba digital con planners](/blog/prueba-digital-pedido-evento-planners). Y si también buscas un detalle para los adultos, revisa los [souvenirs de boda personalizados](/blog/souvenirs-de-boda-personalizados).",
         ],
       },
       {
         heading: "Cuándo y cómo entregar los dulceros a los niños",
         body: [
-          "Una guía de bodas en Italia prepara con antelación las bolsas de los niños, las monta en el lugar de la boda, las etiqueta con el nombre de cada niño y las reparte. También recomienda una mesa solo para niños. Sirve como referencia de logística.",
-          "Con un dulcero con nombre ese orden se simplifica: cada niño encuentra el suyo.",
-          "Hay tres momentos posibles: sobre el plato para que lo encuentren al sentarse, en mano durante la fiesta o al final para llevar a casa. Elige el que mejor encaje con el programa de tu boda.",
+          "Tienes tres momentos para entregarlos: sobre el plato, para que cada niño lo encuentre al sentarse; en mano durante la fiesta; o al final, para llevar a casa. Elige el que mejor encaje con el programa y el horario de tu boda.",
+          "Un dulcero sobre el plato se ve como parte de la decoración de la mesa. Al final de la fiesta funciona como recuerdo con su nombre.",
         ],
       },
       {
-        heading: "Quién reparte los dulceros: monitora, planner o salón",
+        heading: "Quién reparte los dulceros: planner, salón o familia",
         body: [
-          "Alguien debe encargarse de entregar cada dulcero a su niño. Una guía del sector propone una monitora por cada cuatro niños para acompañarlos, ayudarlos a comer y entretenerlos; es una guía española de 2012. Esa persona, tu wedding planner o el personal del salón pueden repartirlos, según lo que acuerdes con ellos.",
-          "Si trabajas con una planner, compártele la lista de nombres y la hora en que quieres que se entreguen. Como cada dulcero lleva un nombre, quien los reparta no tiene que adivinar para quién es cada uno. Si buscas planner en la ciudad, revisa la [guía de wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
+          "Define desde antes quién entrega cada dulcero: puede ser tu wedding planner, el personal del salón o la persona que acompañe a los niños, según lo que acuerdes con cada uno. Compártele la lista de nombres y la hora en que quieres que se repartan durante la celebración.",
+          "Como cada dulcero lleva un nombre, quien los reparta sabe para quién es cada uno. Si buscas apoyo profesional en la ciudad, revisa la [guía de wedding planners](/blog/guia-wedding-planners-detalles-personalizados-guadalajara).",
         ],
       },
       {
         heading: "Cuántos dulceros pedir y cómo cotizarlos",
         body: [
-          "El pedido mínimo es de 10 piezas. Cuenta los niños confirmados en tu lista de invitados, escríbenos por WhatsApp con sus nombres y una foto de la invitación, y te cotizamos. Si tu boda es en Guadalajara, Zapopan o en cualquier parte de México, te los enviamos.",
-          "Conoce los [dulceros personalizados](/productos/dulceros-personalizados) para ver el producto. Si la boda es cerca de casa, revisa la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara); para calcular cantidades por evento, lee [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda).",
+          "Pide un dulcero por cada niño confirmado en tu lista de invitados, con un mínimo de 10 piezas. Para cotizar, escríbenos por WhatsApp con los nombres de los niños y una foto de la invitación. Enviamos a Guadalajara, Zapopan y a cualquier parte de México.",
+          "En la página de [dulceros personalizados](/productos/dulceros-personalizados) ves el producto y su precio vigente. Si la boda es cerca de casa, revisa la guía de [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara); para calcular cantidades, lee [cuántos dulceros pedir](/blog/cuantos-dulceros-pedir-para-una-boda).",
+        ],
+      },
+      {
+        heading: "Cuándo pedir los dulceros para la boda",
+        body: [
+          "Pide los dulceros con anticipación y no cuentes solo los días de fabricación: primero revisas y apruebas la prueba digital, después empieza la producción y al final viene el envío. Reunir pronto los nombres de los niños y la foto de la invitación te da margen para revisar el diseño.",
+          "Para organizar el calendario de tus otros detalles, revisa [cuándo pedir recuerdos de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados"],
-    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "cuantos-dulceros-pedir-para-una-boda", "mesa-de-dulces-para-boda", "souvenirs-de-boda-personalizados", "guia-wedding-planners-detalles-personalizados-guadalajara"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
+    relatedBlogSlugs: ["que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "cuantos-dulceros-pedir-para-una-boda", "mesa-de-dulces-para-boda", "souvenirs-de-boda-personalizados", "guia-wedding-planners-detalles-personalizados-guadalajara", "cuando-pedir-souvenirs-de-boda", "que-dulces-poner-en-dulcero-de-boda"],
     faq: [
       {
         q: "¿Los dulceros incluyen dulces?",
         a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
       },
       {
-        q: "¿Qué incluye la personalización?",
-        a: "El nombre y la temática que elijas. Te mandamos una prueba digital antes de producir y nada se produce hasta que la apruebas.",
+        q: "¿Puedo pedir una cantidad exacta de dulceros?",
+        a: "Sí. A partir de 10 piezas puedes pedir cualquier cantidad entera, así la ajustas a tu lista de niños.",
       },
       {
-        q: "¿Cuántos dulceros pido para una boda?",
-        a: "Uno por cada niño confirmado en tu lista, con un pedido mínimo de 10 piezas.",
+        q: "¿Cómo se paga un pedido de dulceros?",
+        a: "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. En la compra en línea se cobra el total.",
       },
       {
-        q: "¿En qué momento se entrega el dulcero a cada niño?",
-        a: "Puede ser sobre el plato al sentarse, en mano durante la fiesta o al final para llevar a casa. Una guía del sector sugiere dejar un detalle sobre el plato de cada niño; define el momento con tu planner o con el salón.",
-      },
-      {
-        q: "¿Cómo cuido las alergias de los niños invitados?",
-        a: "Pregunta a los padres por intolerancias o alergias antes de elegir el relleno, como sugiere una guía del sector para la comida infantil. El dulcero llega vacío, así que tú decides qué lleva dentro.",
-      },
-      {
-        q: "¿Quién puede repartir los dulceros en la boda?",
-        a: "Quien acompañe a los niños, tu wedding planner o el personal del salón. Una guía del sector propone una monitora por cada cuatro niños en su guía de 2012.",
+        q: "¿Qué pasa si un dulcero llega con un defecto de fábrica?",
+        a: "Se cambia, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; ese envío corre por tu cuenta.",
       },
     ],
     sources: [],
