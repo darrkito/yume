@@ -4239,21 +4239,21 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "cuanto-tarda-un-pedido-de-stickers-personalizados",
-    title: "¿Cuánto tarda un pedido de stickers personalizados en llegar? Tiempos reales",
+    title: "Cuánto tarda un pedido de stickers personalizados",
     metaTitle: "Cuánto tarda un pedido de stickers personalizados",
     description:
       "Cuánto tarda un pedido de stickers personalizados en Yume: prueba digital, producción y envío a todo México o recolección en Guadalajara.",
     category: "Guías",
     publishedAt: "2026-10-06",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-04",
     intro:
-      "Si necesitas tus stickers para una fecha, ya sea una boda, un cumpleaños, un baby shower, un evento de tu empresa o un lanzamiento, lo primero es saber cuántos días tarda cada etapa. Estos son los tiempos reales de un pedido en Yume, desde que pagas hasta que lo tienes en tus manos, y cómo contar hacia atrás desde tu fecha para pedir a tiempo.",
+      "Si necesitas tus stickers para una fecha, ya sea una boda, un cumpleaños, un baby shower, un evento de tu empresa o un lanzamiento, lo primero es saber cuántos días tarda cada etapa. Estos son los tiempos de un pedido en Yume, desde que pagas hasta que lo tienes en tus manos, y cómo contar hacia atrás desde tu fecha para pedir a tiempo.",
     sections: [
       {
         heading: "¿Cuánto tarda en llegar un pedido de stickers personalizados?",
         body: [
-          `Desde que apruebas la prueba digital, un pedido tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en llegar a tu domicilio en cualquier parte de México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si lo recoges en una sucursal Casa Blanca en Guadalajara. La prueba digital llega normalmente en un máximo de 24 horas después del pago. ${EVENT_LEAD.es}`,
-          "La cuenta completa tiene cuatro partes: la prueba digital, tu aprobación, la producción y el envío o la recolección. La tabla muestra el tiempo de cada etapa; el total empieza a contar cuando apruebas la prueba, no cuando pagas.",
+          `Un pedido de stickers personalizados tarda de ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles en llegar a tu domicilio en México, contados desde que apruebas la prueba digital. Si lo recoges en una sucursal Casa Blanca de Guadalajara, tarda de ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles.`,
+          "La siguiente tabla separa el tiempo de cada etapa para que veas de dónde sale el total.",
         ],
         table: {
           headers: ["Etapa", "Tiempo"],
@@ -4267,69 +4267,53 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
-        heading: "Las etapas de tu pedido, una por una",
+        heading: "Las etapas de un pedido de stickers, una por una",
         body: [
-          "Un pedido de stickers pasa por la prueba digital, tu aprobación, la producción y la entrega, ya sea a domicilio o en sucursal. La prueba llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. Nada se imprime sin tu aprobación, y el reloj de producción empieza cuando la apruebas.",
-          "Prueba digital: es la imagen de cómo quedará tu sticker. Si quieres un cambio, puedes pedirlo, hasta 2 rondas de ajustes.",
-          `Producción: cuando apruebas la prueba, tu pedido entra a producción, que toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles. ${EVENT_LEAD.es}`,
-          `Entrega: el envío a domicilio a todo México suma de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles. Si recoges en una sucursal Casa Blanca de Guadalajara, se suma ${PICKUP_EXTRA_DAYS} día hábil.`,
+          "Un pedido de stickers pasa por cuatro etapas: prueba digital, aprobación, producción y entrega. La prueba llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. La producción arranca cuando la apruebas, y la entrega es a domicilio o en sucursal.",
+          "Prueba digital: es la imagen de cómo quedará tu sticker. Si quieres un cambio, puedes pedirlo antes de aprobarla.",
+          "Pago: si pides por WhatsApp, la producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
         ],
       },
       {
-        heading: "Qué hace que tarde más o menos",
+        heading: "Qué hace que tu pedido tarde más o menos",
         body: [
-          "Lo que más mueve el plazo es qué tan rápido apruebas la prueba digital, porque el reloj de producción empieza ahí y no cuando pagas. Los días son hábiles: los fines de semana no cuentan, y los festivos tampoco están contados en la estimación, así que es un cálculo aproximado.",
-          "Si pides ajustes en la prueba, tu aprobación puede llegar más tarde, y con ella el inicio de la producción.",
-          "Elegir envío a domicilio o recolección en Guadalajara también cambia el total, como ves en la tabla.",
+          "Lo que más mueve el plazo es qué tan rápido apruebas la prueba digital, porque la producción empieza ahí y no cuando pagas. También cambia el total si pides ajustes, ya que tu aprobación puede llegar más tarde, y si eliges envío a domicilio o recolección en Guadalajara.",
         ],
       },
       {
         heading: "Qué eliges antes de pagar: corte, acabado y tamaño",
         body: [
-          "Antes de pagar eliges la cantidad, el tamaño, el tipo de corte y el acabado de tus stickers. El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Decidirlo desde el primer mensaje te ayuda a planear tus fechas con claridad.",
-          "Los tamaños son chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Para elegir el corte, revisa [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers); para ver cuánto cuesta cada tamaño, consulta [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
+          "Antes de pagar eliges la cantidad, el tamaño, el tipo de corte y el acabado de tus stickers. El corte puede ser troquelado o semitroquelado; el acabado, mate, brillante u holográfico. Los tamaños son chico, mediano y grande, y decidirlo desde el primer mensaje ayuda a planear fechas.",
+          "El tamaño chico es de hasta 4 cm, el mediano de 5 a 6 cm y el grande de 7 a 8 cm. Todos nuestros stickers llevan laminado BOPP de alta calidad. Para decidir, revisa [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
       },
       {
         heading: "Cómo planear hacia atrás desde la fecha de tu evento",
         body: [
-          `Parte de la fecha de tu evento y cuenta hacia atrás: primero el envío o la recolección, luego los ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles de producción y, antes de todo, los días que tardes en aprobar la prueba digital. Con esa suma sabes qué día debes pagar, y conviene dejar un margen por si pides un ajuste. ${EVENT_LEAD.es}`,
-          `En un envío a domicilio, la estimación va de ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles desde la aprobación; en recolección, de ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS}. A esa cifra súmale los días que tardes tú en revisar y aprobar la prueba.`,
-          "Esta cuenta sirve para una boda, un cumpleaños, un baby shower o un evento de empresa. Si organizas varios eventos, haz la misma cuenta para cada uno, con su propia fecha.",
-          "Cuando tengas la fecha clara, elige entre [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), para cualquier diseño, personaje o foto, y [stickers con tu logo](/productos/stickers-logo-personalizado), para tu marca o tu evento. Todos nuestros stickers llevan laminado BOPP de alta calidad, y el acabado lo eliges tú.",
+          "Parte de la fecha de tu evento y cuenta hacia atrás: primero el envío o la recolección, después la producción y, antes de todo, los días que tardes en aprobar la prueba digital. Esa suma te muestra el calendario de tu pedido de stickers.",
+          `${EVENT_LEAD.es} Si organizas varios eventos, haz la misma cuenta para cada uno, con su propia fecha.`,
+          "Cuando tengas la fecha clara, elige entre [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), para cualquier diseño, personaje o foto, y [stickers con tu logo](/productos/stickers-logo-personalizado), para tu marca o tu evento.",
         ],
       },
       {
         heading: "Qué avisarnos si tu pedido es para un evento",
         body: [
-          "Si tu pedido es para una boda, un cumpleaños, un baby shower o un evento de tu empresa, avísanos la fecha desde el primer mensaje. Con ese dato revisamos contigo si el calendario alcanza, antes de que pagues. Es la forma más segura de evitar sorpresas cuando el evento no se puede mover.",
-          "Si tu fecha es muy justa, escríbenos por WhatsApp antes de pagar y revisamos juntos si alcanza. Cuéntanos también si prefieres envío a domicilio o recolección en Guadalajara, porque cambia la cuenta.",
-          "Para ideas de uso, revisa [stickers para bodas, eventos y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas) e [impresión de stickers para eventos](/blog/impresion-de-stickers-para-eventos). Si todavía estás comparando opciones, mira [dónde imprimir stickers en México](/blog/donde-imprimir-stickers-personalizados-mexico) y [Yume frente a otras imprentas](/blog/yume-vs-imprentas-online-stickers).",
+          "Avísanos la fecha de tu evento desde el primer mensaje, ya sea una boda, un cumpleaños, un baby shower o un evento de empresa. Con ese dato revisamos contigo si el calendario alcanza antes de que pagues. Cuéntanos también si prefieres envío a domicilio o recolección en Guadalajara.",
+          "Si tu fecha es muy justa, escríbenos por WhatsApp antes de pagar. Puedes encontrarnos en la [página de contacto](/contacto).",
+          "Para ideas de uso, revisa [stickers para bodas y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas) e [impresión de stickers para eventos](/blog/impresion-de-stickers-para-eventos). Si todavía estás comparando opciones, mira [dónde imprimir stickers en México](/blog/donde-imprimir-stickers-personalizados-mexico) y [Yume frente a otras imprentas](/blog/yume-vs-imprentas-online-stickers).",
         ],
       },
       {
-        heading: "¿Y si estoy en Guadalajara?",
+        heading: "Recoger tu pedido de stickers en Guadalajara",
         body: [
-          "Puedes elegir recoger tu pedido en una de las sucursales Casa Blanca de la zona metropolitana: se suma solo 1 día hábil a la producción. La recolección cuesta $20 MXN y es gratis en compras de $750 MXN o más, igual que el envío a domicilio.",
-          "Son 11 sucursales Casa Blanca en la zona metropolitana de Guadalajara, así que puedes elegir la que te quede más cerca.",
+          `Si estás en Guadalajara, puedes recoger tu pedido en una de las 11 sucursales Casa Blanca de la zona metropolitana. A la producción se suma solo ${PICKUP_EXTRA_DAYS} día hábil. La recolección cuesta $20 MXN y es gratis en compras de $750 MXN o más.`,
+          "Puedes elegir la sucursal que te quede más cerca. Si buscas opciones locales, visita la guía de [stickers cerca de ti](/blog/etiquetas-stickers-personalizados-cerca-de-mi-guadalajara).",
         ],
       },
     ],
     relatedProductSlugs: ["stickers-logo-personalizado", "stickers-vinil-impermeable"],
     relatedBlogSlugs: ["donde-imprimir-stickers-personalizados-mexico", "yume-vs-imprentas-online-stickers", "cuanto-cuesta-imprimir-stickers", "troquelado-vs-semitroquelado-stickers", "impresion-de-stickers-para-eventos"],
     faq: [
-      {
-        q: "¿Cuánto tarda un pedido de stickers personalizados?",
-        a: `Desde que apruebas la prueba digital, tarda ${PRODUCTION_DAYS.min + NATIONAL_TRANSIT_DAYS.min} a ${PRODUCTION_DAYS.max + NATIONAL_TRANSIT_DAYS.max} días hábiles a domicilio en cualquier parte de México, o ${PRODUCTION_DAYS.min + PICKUP_EXTRA_DAYS} a ${PRODUCTION_DAYS.max + PICKUP_EXTRA_DAYS} días hábiles si recoges en una sucursal Casa Blanca en Guadalajara. ${EVENT_LEAD.es}`,
-      },
-      {
-        q: "¿Cuándo empieza a contar el tiempo de producción?",
-        a: "Empieza cuando apruebas la prueba digital, no cuando pagas. Cuanto más rápido la revises y apruebes, antes entra tu pedido a producción.",
-      },
-      {
-        q: "¿Cuánto tarda la prueba digital?",
-        a: "La prueba digital llega normalmente en un máximo de 24 horas después de tu pago, e incluye hasta 2 rondas de ajustes.",
-      },
       {
         q: "¿Se imprime algo antes de que apruebe la prueba?",
         a: "No. No imprimimos nada sin tu aprobación de la prueba digital.",
@@ -4339,20 +4323,20 @@ export const blogPosts: BlogPost[] = [
         a: "Los plazos son en días hábiles, así que los fines de semana no cuentan. Los días festivos no están contados en la estimación, por eso es un cálculo aproximado.",
       },
       {
-        q: "¿Cuánto tarda si recojo mi pedido en Guadalajara?",
-        a: `Se suma ${PICKUP_EXTRA_DAYS} día hábil a la producción si recoges en una sucursal Casa Blanca de la zona metropolitana de Guadalajara. La recolección cuesta $20 MXN y es gratis en compras de $750 MXN o más.`,
+        q: "¿Cuál es el pedido mínimo de stickers?",
+        a: "Los stickers de vinil personalizados se piden desde 40 piezas y los stickers con tu logo desde 50 piezas.",
       },
       {
-        q: "¿Qué tipos de corte y acabado puedo elegir?",
-        a: "El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Todos los stickers llevan laminado BOPP de alta calidad.",
+        q: "¿Puedo pedir stickers de vinil de más de 8 cm?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad, y te cotizamos aparte.",
       },
       {
         q: "¿Cuánto cuesta el envío a domicilio?",
         a: "El envío a domicilio a todo México cuesta $199 MXN y es gratis en compras de $750 MXN o más.",
       },
       {
-        q: "¿Qué hago si mi evento tiene una fecha muy justa?",
-        a: "Escríbenos por WhatsApp antes de pagar, con la fecha de tu evento, y revisamos juntos si alcanza.",
+        q: "¿Qué pasa si mi pedido llega con un defecto de fábrica?",
+        a: "Aplica solo cambio, sin reembolso. Avísanos dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso. El envío de regreso lo pagas tú.",
       },
     ],
   },
