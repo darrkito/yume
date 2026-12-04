@@ -1083,21 +1083,21 @@ export const blogPosts: BlogPost[] = [
     description: "Recuerdos baby shower personalizados: dulceros, stickers y tatuajes temporales para tus invitados, cómo combinarlos, cuántos pedir y cuándo.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-04",
     intro: "Si buscas recuerdos de baby shower personalizados además de dulces, tienes tres opciones que Yume produce con el diseño de tu fiesta: dulcero, sticker y tatuaje temporal. Aquí las comparas, ves cuál conviene según el invitado, cuántos pedir con un ejemplo de cálculo y con qué tiempo hacerlo, tanto si organizas tú como si trabajas con una planner.",
     sections: [
       {
         heading: "Recuerdos baby shower personalizados: qué elegir",
         body: [
           "Para un baby shower, elige un recuerdo pequeño, igual para cada invitado y con el diseño de tu fiesta. Yume produce tres opciones personalizadas: dulcero, sticker de vinil y tatuaje temporal. Todas pueden compartir nombre, paleta e ilustración, así que combinan con la invitación y la decoración desde el primer momento.",
-          "Un [dulcero personalizado](/productos/dulceros-personalizados) llega armado y vacío, tiene asa y se llena con lo que tú decidas. Lo que lo hace especial es el diseño de tu fiesta, no solo el nombre del bebé. Para decidir el relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Un [dulcero personalizado](/productos/dulceros-personalizados) tiene asa y su diseño puede ir más allá del nombre del bebé, con la temática de tu fiesta. Para decidir el relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
         ],
       },
       {
         heading: "Qué regalar a los invitados de un baby shower además de dulces",
         body: [
           "Además de dulces, puedes regalar un sticker con el diseño de la fiesta o un tatuaje temporal con el nombre del bebé, solos o dentro de un dulcero. Las tres piezas se diseñan con la misma paleta, así que se ven como una sola propuesta y no como regalos sueltos de distintos lugares.",
-          "Un [sticker de vinil](/productos/stickers-vinil-impermeable) se hace con tu diseño, personaje o foto, y un [tatuaje temporal personalizado](/productos/tatuajes-temporales-personalizados) puede llevar el tema de la fiesta. Cada uno es una pieza que solo existe en tu baby shower.",
+          "Un [sticker de vinil](/productos/stickers-vinil-impermeable) se hace con tu diseño, personaje o foto, y un [tatuaje temporal personalizado](/productos/tatuajes-temporales-personalizados) puede llevar el tema de la fiesta.",
         ],
       },
       {
@@ -1125,84 +1125,96 @@ export const blogPosts: BlogPost[] = [
         heading: "Dulcero individual o mesa de dulces: cuál elegir",
         body: [
           "El dulcero individual es una pieza por invitado con empaque personalizado, y se lleva a casa. La mesa de dulces es compartida y se queda en la fiesta como parte de la decoración. Si quieres que cada persona se vaya con un recuerdo propio, elige el dulcero y deja la mesa como complemento.",
-          "Dos piezas distintas, dos papeles distintos: la mesa se disfruta durante la fiesta y el dulcero es lo último que se lleva cada invitado. Para ver la mesa en otros eventos, consulta [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda).",
+          "La mesa se disfruta durante la fiesta y el dulcero acompaña a cada invitado de regreso. Para ver la mesa en otros eventos, consulta [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda).",
         ],
       },
       {
         heading: "Recuerdos para baby shower de niña, de niño o neutros",
         body: [
           "Para niña, para niño o con paleta neutra, la regla es la misma: usa los colores de la fiesta y repite el diseño en cada pieza. El nombre del bebé o de la mamá va visible. Así dulcero, sticker y tatuaje se ven como parte de la misma celebración.",
-          "Para niña puedes usar rosa o crema; para niño, azul o verde; y para una propuesta neutral, beige, blanco o verde suave. Elige una temática propia y deja espacio para el nombre. Antes de producir recibes una prueba digital para revisar el resultado.",
+          "Para niña puedes usar rosa o crema; para niño, azul o verde; y para una propuesta neutral, beige, blanco o verde suave. Elige una temática propia y deja espacio para el nombre.",
         ],
       },
       {
         heading: "Qué recuerdo conviene según el tipo de invitado",
         body: [
           "Para adultos y abuelas funciona un dulcero con un sticker del mismo diseño, porque combina algo que se come con algo que se queda. Para niños invitados, el dulcero con un tatuaje temporal suma algo para jugar. Si hay de todo, repite el mismo diseño en todas las piezas.",
-          "Para más ideas con tatuajes, revisa [tatuajes temporales para fiestas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas) y [cuánto duran los tatuajes temporales](/blog/cuanto-duran-los-tatuajes-temporales-y-como-quitarlos).",
+          "Para más ideas, revisa [tatuajes temporales para fiestas](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas) y [cuánto duran los tatuajes temporales](/blog/cuanto-duran-los-tatuajes-temporales-y-como-quitarlos).",
         ],
       },
       {
         heading: "Cómo personalizar un recuerdo de baby shower",
         body: [
           "Personalizar bien es más que escribir un nombre. Define qué nombre va, el del bebé o el de la mamá, la paleta del evento y una ilustración sencilla. Antes de producir recibes una prueba digital para revisar el diseño, y nada se produce hasta que la apruebas.",
-          "Si ya tienes la invitación o fotos de la decoración, mándalas por WhatsApp y adaptamos el diseño a esos colores. Los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) se venden por cantidad de piezas, así que puedes repetir la ilustración del dulcero en cada uno.",
+          "Si ya tienes la invitación o fotos de la decoración, mándalas por WhatsApp y adaptamos el diseño a esos colores. Puedes repetir la ilustración del dulcero en tus [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
+        ],
+      },
+      {
+        heading: "Stickers para baby shower: tamaños, corte y acabado",
+        body: [
+          "Los stickers de vinil para tu baby shower se piden en tres tamaños: chico de hasta 4 cm, mediano de 5 a 6 cm o grande de 7 a 8 cm. También eliges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico.",
+          "El precio cambia según el tamaño y el acabado holográfico tiene un costo extra por pieza. Se venden por cantidad de piezas, con un mínimo de 40. Para decidir el corte, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
         heading: "Cuántos dulceros pedir para un baby shower y cuánto cuestan",
         body: [
-          "Pide un dulcero por invitado confirmado: así cada persona se lleva uno. Primeras 100 piezas: el pedido mínimo es de 10 dulceros y arriba de 100 piezas es precio mayoreo, que se cotiza por WhatsApp. Con la lista de confirmados cerrada, la cuenta es directa.",
-          `Ejemplo: con 40 invitados confirmados, 40 dulceros cuestan $${priceOf("dulceros-personalizados", 40)} MXN. Primeras 100 piezas: 10 dulceros cuestan $${priceOf("dulceros-personalizados", 10)} MXN y 50 cuestan $${priceOf("dulceros-personalizados", 50)} MXN.`,
-          `Primeras 100 piezas: los stickers de vinil tienen un mínimo de 40 piezas, que cuestan $${priceOf("stickers-vinil-impermeable", 40)} MXN. Cuando cierres la lista de confirmados, decide cuántos stickers sumar a los dulceros.`,
-          "Para otras celebraciones, consulta [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
+          "Pide un dulcero por invitado confirmado, así cada persona se lleva uno. El pedido mínimo es de 10 dulceros y puedes pedir la cantidad exacta a partir de ahí. Con la lista de confirmados cerrada, la cuenta es directa, y arriba de 100 piezas es precio mayoreo, que se cotiza por WhatsApp.",
+          "Primeras 100 piezas: la tabla muestra el total de dulceros según tu número de invitados confirmados.",
+          `Primeras 100 piezas: en tamaño chico, 40 stickers de vinil cuestan $${priceOf("stickers-vinil-impermeable", 40)} MXN y 60 cuestan $${priceOf("stickers-vinil-impermeable", 60)} MXN.`,
+          "Para planear otras cantidades, consulta [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento) y [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
         ],
+        table: {
+          headers: ["Invitados confirmados", "Total en dulceros (primeras 100 piezas)"],
+          rows: [
+            ["10", `$${priceOf("dulceros-personalizados", 10)} MXN`],
+            ["20", `$${priceOf("dulceros-personalizados", 20)} MXN`],
+            ["40", `$${priceOf("dulceros-personalizados", 40)} MXN`],
+            ["60", `$${priceOf("dulceros-personalizados", 60)} MXN`],
+          ],
+        },
       },
       {
         heading: "Cuándo pedir los recuerdos de baby shower",
         body: [
-          `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles desde la aprobación de la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional o ${PICKUP_EXTRA_DAYS} día hábil para recoger en Guadalajara. Suma esos tiempos a la fecha de tu baby shower y pide con holgura para definir nombre, temática y revisar la prueba. ${EVENT_LEAD.es}`,
+          "Pide tus recuerdos en cuanto tengas la fecha del baby shower. El tiempo total suma tres momentos: la aprobación de tu prueba digital, la producción y la entrega, ya sea por envío nacional o recolección en Guadalajara. La producción empieza a contarse desde que apruebas el diseño.",
+          `En dulceros, la producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles de envío nacional o ${PICKUP_EXTRA_DAYS} día hábil para recoger en Guadalajara. ${EVENT_LEAD.es}`,
           "Para stickers y tatuajes temporales, comparte la fecha del baby shower y la cantidad por WhatsApp y confirmamos la planificación antes de pedir.",
+        ],
+      },
+      {
+        heading: "Cómo se paga el pedido y qué pasa con un defecto de fábrica",
+        body: [
+          "Si pides por WhatsApp, la producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total. Ante un defecto de fábrica aplica solo cambio, sin reembolso: avisa dentro de las 48 horas posteriores a la entrega, con fotos o video del artículo.",
+          "Para el cambio, envías el artículo de regreso y el costo de ese envío corre por tu cuenta. Puedes consultar la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
       {
         heading: "Baby shower con planner: tiempos y trato directo",
         body: [
           "Si organizas el baby shower con una planner, o eres planner, el flujo es simple: compartes fecha, cantidad, nombre y paleta por WhatsApp, recibes una prueba digital y apruebas antes de producir. Así los tiempos quedan claros desde el inicio y el recuerdo combina con el resto del evento.",
-          "Atendemos Guadalajara y Zapopan, y enviamos a todo México. Si el evento es en la zona metropolitana de Guadalajara, puedes recoger en una sucursal. Para pedidos en tu ciudad, revisa [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara). Si eres planner, mira la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
+          "Si el evento es en la zona metropolitana de Guadalajara, puedes recoger en una sucursal. Para pedidos en la ciudad, revisa [dulceros en Guadalajara](/blog/dulceros-personalizados-guadalajara). Si eres planner, mira la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados) y cómo funciona la [prueba digital para eventos](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable", "tatuajes-temporales-personalizados"],
-    relatedBlogSlugs: ["dulceros-para-eventos-sociales-boda-xv-baby-shower", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "tatuajes-temporales-para-boda-eventos-y-fiestas", "guia-planners-proveedor-detalles-personalizados"],
+    relatedBlogSlugs: ["dulceros-para-eventos-sociales-boda-xv-baby-shower", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "tatuajes-temporales-para-boda-eventos-y-fiestas", "guia-planners-proveedor-detalles-personalizados", "cuantos-souvenirs-pedir-por-evento"],
     faq: [
-      {
-        q: "¿Qué puedo regalar a los invitados de un baby shower además de dulces?",
-        a: "Con Yume puedes elegir un dulcero personalizado, un sticker de vinil con el diseño de tu fiesta o un tatuaje temporal personalizado, solos o combinados con el mismo diseño.",
-      },
       {
         q: "¿Puedo combinar un dulcero con un sticker?",
         a: "Sí. Puedes repetir el mismo diseño en ambos. El dulcero se pide desde 10 piezas y el sticker de vinil desde 40.",
       },
       {
-        q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
+        q: "¿Puedo hacer los stickers del baby shower con una foto o un personaje?",
+        a: "Sí. Envíanos tu imagen, personaje o diseño y te mandamos una prueba digital antes de imprimir.",
       },
       {
-        q: "¿Cuántos dulceros pido si confirman 60 invitados?",
-        a: `Uno por invitado confirmado, es decir, 60 dulceros. Primeras 100 piezas: cuestan $${priceOf("dulceros-personalizados", 60)} MXN.`,
+        q: "¿El laminado de los stickers de vinil se cobra aparte?",
+        a: "No. Todos los stickers de vinil llevan laminado BOPP incluido, sin costo extra.",
       },
       {
-        q: "¿El sticker de vinil resiste el agua y el sol?",
-        a: "Sí. Es vinil premium resistente al agua, al sol y a rayones.",
-      },
-      {
-        q: "¿Puedo ver el diseño antes de que se produzca?",
-        a: "Sí. Te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas.",
-      },
-      {
-        q: "¿Cuánto tardan en llegar los dulceros?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal de Guadalajara. ${EVENT_LEAD.es}`,
+        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te lo cotizamos aparte.",
       },
       {
         q: "¿Envían fuera de Guadalajara?",
