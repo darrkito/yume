@@ -9660,6 +9660,91 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "cuantos-dulces-lleva-un-dulcero-por-invitado",
+    title: "Cuántos dulces lleva un dulcero por invitado",
+    description:
+      "Cuántos dulces lleva un dulcero: método en 3 pasos para calcular piezas por invitado, repartirlas por variedad y ajustar si hay pastel de boda.",
+    category: "Guías",
+    publishedAt: "2026-12-07",
+    intro:
+      "Antes de comprar los dulces para tus dulceros conviene saber cuántas piezas necesitas. Aquí tienes un método en 3 pasos para calcular cuántos dulces lleva un dulcero por invitado, cómo repartirlos entre variedades y qué cambia si hay pastel.",
+    sections: [
+      {
+        heading: "Cuántos dulces lleva un dulcero: la respuesta corta",
+        body: [
+          "No existe una cifra oficial de cuántos dulces lleva un dulcero. Lo que sí puedes hacer es calcularlo: decides cuántas piezas quieres que reciba cada invitado, lo multiplicas por el número de invitados y repartes el total entre las variedades que elijas. Así compras lo justo y todos los dulceros quedan iguales.",
+          "Las referencias que encontramos hablan de la mesa de dulces completa, no de un dulcero en particular. Por eso este post convierte esa lógica en un método que puedes aplicar a tu evento.",
+        ],
+      },
+      {
+        heading: "Método en 3 pasos para calcular las piezas",
+        body: [
+          "Paso 1: piezas totales igual a invitados por piezas por persona. Paso 2: divide ese total entre las variedades que vas a comprar. Paso 3: cuenta cuántas piezas de cada variedad compras y comprueba que todas caben en tu dulcero. Es un método propio de Yume, una guía práctica y no una norma.",
+          "Para saber qué cabe, llena un dulcero de muestra con las piezas que elegiste antes de comprar todo. La capacidad depende del tamaño del dulcero y de lo grandes que sean los dulces, y no hay una cifra fija.",
+          "Ejemplo de cálculo: con 5 variedades y 6 piezas por invitado, 100 invitados necesitan 120 piezas de cada variedad. La tabla muestra el total de piezas para 50, 100 y 150 invitados según cuántas piezas quieras dar a cada uno.",
+        ],
+        table: {
+          headers: ["Invitados", "Con 4 piezas c/u", "Con 6 piezas c/u", "Con 8 piezas c/u"],
+          rows: [
+            ["50", "200", "300", "400"],
+            ["100", "400", "600", "800"],
+            ["150", "600", "900", "1200"],
+          ],
+        },
+      },
+      {
+        heading: "Cómo repartir los dulces entre variedades",
+        body: [
+          "Reparte el total en partes iguales entre las variedades y ajusta después según lo que prefieran tus invitados. Como referencia, Bodas.net recomienda de 5 a 7 variedades de postres en una mesa dulce y Crehana sugiere 6 o más. Son cifras para mesas completas, no para un dulcero.",
+          "Si todavía no tienes definidos los dulces, la guía de [qué dulces poner en un dulcero de boda](/blog/que-dulces-poner-en-dulcero-de-boda) te ayuda a elegirlos.",
+        ],
+      },
+      {
+        heading: "¿Cambia la cantidad si hay pastel?",
+        body: [
+          "Sí cambia. Bodas.net da como referencia de 3 a 4 raciones de postre por invitado cuando no hay pastel de boda y unas 2 cuando sí lo hay. Es un dato para mesas de postres en España, pero muestra la lógica: si el pastel ya cubre el postre, el dulcero puede llevar menos piezas.",
+          "Una ración no es una pieza de dulcero, así que no uses esas cifras como número de piezas. Úsalas para decidir si tu dulcero es el postre principal o un detalle para llevar.",
+          "Si además tendrás mesa de dulces, revisa cómo armar la [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) y reparte el total entre ambas.",
+        ],
+      },
+      {
+        heading: "Boda, XV años y cumpleaños: cómo decidir las piezas",
+        body: [
+          "Para boda, XV años o cumpleaños, el método es el mismo; lo que cambia es el papel del dulcero. Si es el único dulce de la fiesta, pon más piezas por invitado. Si acompaña a un pastel o a una mesa de dulces, pon menos. No hay una cifra oficial por tipo de evento.",
+          "Para XV años, mira los [dulceros para XV años elegantes](/blog/dulceros-para-xv-anos-elegantes). Para fiestas infantiles, las [ideas de dulceros para fiesta infantil](/blog/ideas-de-dulceros-para-fiesta-infantil).",
+        ],
+      },
+      {
+        heading: "Cuántos dulceros pedir",
+        body: [
+          "Con las piezas por invitado ya definidas, falta saber cuántos dulceros pedir. En Yume el dulcero personalizado se pide desde 10 piezas y llega armado y vacío, así que tú eliges los dulces. Para calcular la cantidad de dulceros de una boda, revisa [cuántos dulceros pedir para una boda](/blog/cuantos-dulceros-pedir-para-una-boda).",
+          "Mira los [dulceros personalizados](/productos/dulceros-personalizados) y cotiza por WhatsApp. Para eventos, pide con al menos 3 a 4 semanas de anticipación.",
+        ],
+      },
+    ],
+    relatedProductSlugs: ["dulceros-personalizados"],
+    relatedBlogSlugs: ["cuantos-dulceros-pedir-para-una-boda", "que-dulces-poner-en-dulcero-de-boda", "mesa-de-dulces-para-boda", "que-poner-en-un-dulcero"],
+    sources: [
+      { label: "Bodas.net: todo lo que debéis saber antes de montar una candy bar", url: "https://www.bodas.net/articulos/todo-lo-que-debeis-saber-antes-de-montar-una-candy-bar--c2448" },
+      { label: "Crehana: cómo armar una mesa dulce", url: "https://www.crehana.com/blog/estilo-vida/como-armar-mesa-dulce/" },
+      { label: "Barcelona Urbana: mesa dulce en Barcelona", url: "https://barcelonaurbana.com/blog/mesa-dulce-barcelona" },
+    ],
+    faq: [
+      {
+        q: "¿Hay una cifra oficial de dulces por dulcero?",
+        a: "No encontramos una norma oficial. Las referencias disponibles son orientativas y hablan de mesas de postres completas, por eso este método parte de tus invitados y de tu dulcero.",
+      },
+      {
+        q: "¿Los dulceros de Yume incluyen los dulces?",
+        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces que tú elijas.",
+      },
+      {
+        q: "¿Cuál es el pedido mínimo de dulceros?",
+        a: "El pedido mínimo es de 10 piezas. Puedes pedir la cantidad exacta que necesitas a partir de ahí.",
+      },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string) {

@@ -109,6 +109,7 @@ export const BLOG_SLUG_EN: Record<string, string> = {
   "etiquetas-stickers-personalizados-cerca-de-mi-guadalajara": "custom-labels-and-stickers-near-me-guadalajara",
   "etiquetas-personalizadas-velas-jabones-productos-artesanales": "custom-labels-for-candles-soaps-and-handmade-products",
   "etiquetas-personalizadas-bazares-emprendedores-guadalajara": "custom-labels-for-bazaars-and-entrepreneurs-guadalajara",
+  "cuantos-dulces-lleva-un-dulcero-por-invitado": "how-many-sweets-per-candy-box-per-guest",
 };
 
 export const PRODUCT_SLUG_ES: Record<string, string> = Object.fromEntries(
