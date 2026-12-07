@@ -368,20 +368,20 @@ export const dulceroPosts: BlogPost[] = [
   },
   {
     slug: "dulceros-navidenos-personalizados",
-    title: "Dulceros para posada: casa, escuela y empresa",
-    metaTitle: "Dulceros para posada: casa, escuela y empresa",
+    title: "Dulceros navideños personalizados para posada",
+    metaTitle: "Dulceros navideños personalizados para posada",
     description:
-      "Dulceros para posada personalizados para casa, escuela y empresa: cuál elegir, qué poner dentro, cuántos pedir, factura y cuándo ordenarlos.",
+      "Dulceros navideños personalizados para posada en casa, escuela o empresa: diseño, relleno, precio, mínimo de 10 piezas y tiempos de entrega.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-07",
     intro:
-      "Las posadas se celebran del 16 al 24 de diciembre, y un dulcero para posada con el nombre de quien lo recibe convierte el clásico aguinaldo de dulces en un recuerdo. Esta guía separa tres casos: la posada en casa, en la escuela y en la empresa, con diseño, cantidades, factura y, sobre todo, con cuánto tiempo pedirlos.",
+      "Las posadas se celebran del 16 al 24 de diciembre, y los dulceros navideños personalizados con el nombre de quien los recibe convierten el clásico aguinaldo de dulces en un recuerdo. Esta guía separa la posada en casa, en la escuela y en la empresa, con ideas de diseño, relleno, precio, factura y tiempos de entrega.",
     sections: [
       {
         heading: "Dulceros para posada: qué cambia entre casa, escuela y empresa",
         body: [
-          "Un dulcero para posada funciona igual en casa, escuela o empresa: llega armado y vacío, con nombre y temática. Lo que cambia es quién lo recibe. En casa es un detalle para cada invitado, en la escuela es uno por alumno con diseño de grupo, y en la empresa es una pieza para un evento con diseño aprobado antes.",
+          "Un dulcero para posada funciona igual en casa, escuela o empresa: se personaliza con nombre y temática, y lo que cambia es quién lo recibe. En casa es un detalle para cada invitado, en la escuela es uno por alumno con diseño de grupo, y en la empresa es una pieza para un evento concreto.",
           `Todos parten de nuestro [dulcero personalizado](/productos/${DULCERO}). Esta tabla resume cómo se arma cada caso.`,
         ],
         table: {
@@ -394,83 +394,78 @@ export const dulceroPosts: BlogPost[] = [
         },
       },
       {
-        heading: "Qué dulcero navideño personalizado elegir",
+        heading: "Qué dulceros navideños personalizados elegir",
         body: [
-          "Un dulcero navideño personalizado funciona mejor con el nombre de quien lo recibe y una temática sencilla de la temporada, como rojo y verde con dorado, pinos o nieve. Sirve para posadas, el salón de clases o un intercambio, y llega armado y vacío para que tú elijas qué lleva dentro.",
-          "Los clásicos funcionan: rojo y verde con detalles dorados, nieve y pinos, estilo nórdico en blanco y rojo, o una temática infantil con Santa, renos y muñecos de nieve. Para la escuela va el nombre del grupo o del salón; para una posada familiar, el apellido de la familia o el nombre de cada niño.",
+          "Los dulceros navideños personalizados lucen mejor con el nombre de quien los recibe y una temática sencilla de la temporada. Puedes elegir rojo y verde con dorado, nieve y pinos, estilo nórdico en blanco y rojo, o una temática infantil con Santa, renos y muñecos de nieve.",
+          "Si todavía dudas del formato, revisa la comparación entre [cajas, bolsas o vasos](/blog/cajas-bolsas-o-vasos-dulceros-cual-elegir).",
         ],
       },
       {
         heading: "Dulceros para posada en casa y aguinaldos",
         body: [
-          "En una posada, el dulcero tipo lunch box con asa reemplaza la bolsa de aguinaldo tradicional: cabe una buena porción de dulces, cacahuates, colación o mandarinas pequeñas y los niños lo cargan fácil mientras rompen la piñata. Llega armado, así que el día de la posada solo lo llenas.",
-          "Mide 15.7 × 11.7 × 9.9 cm. Muchas oficinas, escuelas y familias han optado por simplificar sus posadas y reducir el gasto, y un detalle compacto con nombre encaja bien con esa idea.",
+          "En una posada en casa, el dulcero tipo lunch box con asa puede tomar el lugar de la bolsa de aguinaldo tradicional. Te llega armado, así que el día de la fiesta solo lo llenas, y puede llevar el apellido de la familia o el nombre de cada niño.",
+          "Mide 15.7 × 11.7 × 9.9 cm, un dato útil para calcular cuánto relleno comprar.",
         ],
       },
       {
         heading: "Qué poner dentro de un dulcero navideño",
         body: [
-          "El dulcero llega vacío, así que tú decides el relleno. Para una posada funcionan los dulces, los cacahuates, la colación y las mandarinas pequeñas, y puedes sumar un detalle como stickers del mismo diseño. Para más ideas por edad, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Dentro de un dulcero navideño para posada puedes poner dulces, cacahuates, colación y mandarinas pequeñas. Tú decides la combinación según tus invitados, y también puedes sumar un detalle como stickers con el mismo diseño, para que lo de adentro acompañe la temática que elegiste por fuera.",
+          "Encuentra más ideas en la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y mira los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
         ],
       },
       {
         heading: "Dulceros para la posada del salón de clases",
         body: [
-          "Para un salón, lo más sencillo es un solo diseño para todo el grupo, con el nombre del salón o de la escuela y una temática navideña. Pides un dulcero por alumno, y como el mínimo es de 10 piezas, el número se ajusta a la medida de tu grupo.",
-          "Antes de comprar el relleno, pregunta a la escuela o a la asociación de padres si hay reglas sobre dulces o alergias en el grupo.",
+          "Para la posada del salón de clases, lo más sencillo es un solo diseño para todo el grupo, con el nombre del salón o de la escuela y una temática navideña. Pides un dulcero por alumno y ajustas la cantidad al tamaño de tu grupo, a partir del pedido mínimo.",
         ],
       },
       {
         heading: "Dulceros navideños para un intercambio",
         body: [
-          "Para un intercambio, el dulcero personalizado es un detalle compacto con el nombre de quien lo recibe. Antes de pedir, el grupo debe acordar cuántos participantes hay y qué monto se maneja; como el mínimo es de 10 piezas, funciona mejor en intercambios de oficina, familia o salón con varias personas.",
+          "En un intercambio navideño, un dulcero con el nombre de quien lo recibe es un detalle compacto y personal. Como el pedido mínimo es de 10 piezas, funciona mejor cuando el intercambio de la oficina, la familia o el salón reúne a varias personas.",
+          "Si buscas otras opciones, revisa los [detalles para intercambio navideño](/blog/detalles-personalizados-intercambio-navideno).",
         ],
       },
       {
-        heading: "Dulceros para posada de empresa: diseño, trato y tiempos",
+        heading: "Dulceros para posada de empresa con tu logo",
         body: [
-          "Para la posada de una empresa, el dulcero se pide para un evento concreto: llevas los colores de tu marca, tu logo y un detalle navideño, y el diseño se aprueba con prueba digital antes de producir. El trato es directo por WhatsApp, así que las fechas y cantidades se acuerdan por ahí.",
-          "La personalización puede incluir el nombre de tu empresa, el de cada invitado o una temática de fin de año. Si organizas un evento con clientes o equipo, revisa la guía de [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales). Para la fiesta de fin de año, mira los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados). Si eres planner y coordinas varias posadas, consulta la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Para empaques o bolsas del mismo evento, mira las [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas).",
+          "Para la posada de empresa, el dulcero se personaliza con los colores de tu marca, tu logo y un detalle navideño. Puede incluir el nombre de tu empresa, el de cada invitado o una temática de fin de año, y las fechas y cantidades se acuerdan por WhatsApp.",
+          "Para un evento con clientes o equipo, revisa los [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales), los [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados) y los [detalles de fin de año](/blog/detalles-fin-de-ano-clientes-colaboradores-personalizados). Si eres planner, consulta la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Para empaques del mismo evento, mira las [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas).",
         ],
       },
       {
-        heading: "Por qué las empresas adelantan su posada: el aguinaldo",
+        heading: "Factura y aguinaldo en la posada de empresa",
         body: [
-          "Muchas empresas hacen su posada en las semanas en que se paga el aguinaldo, que por ley debe pagarse antes del 20 de diciembre. Por eso conviene cerrar el pedido de dulceros de empresa con bastante anticipación a esas fechas y a la posada.",
-          "Es solo una referencia de calendario, no una regla sobre cómo o cuándo hacer una posada.",
-        ],
-      },
-      {
-        heading: "Factura y gasto de la posada de empresa",
-        body: [
-          "Si el dulcero es para una posada de empresa, avisa desde el inicio que necesitas factura y confirma con tu contador si el gasto aplica. Según portales contables, la deducción de posadas y regalos a empleados depende de cada caso y del contrato de trabajo, así que no hay una respuesta única.",
-          "Escríbenos por WhatsApp antes de pagar para confirmar la facturación de tu pedido. Los CFDI originales deben conservarse cinco años, según el artículo 30 del Código Fiscal de la Federación.",
+          "Si necesitas factura para tu posada de empresa, avísalo desde el inicio y escríbenos por WhatsApp antes de pagar para confirmarla. Sobre la deducción, consulta a tu contador: según portales contables, el tratamiento de posadas y regalos a empleados depende de cada caso y del contrato de trabajo.",
+          "Como referencia para tu calendario de fin de año, el aguinaldo debe pagarse antes del 20 de diciembre.",
         ],
       },
       {
         heading: "Cuántos dulceros pedir y cuánto cuestan",
         body: [
-          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero, con pedido mínimo de 10 piezas, así que pides el número exacto de invitados o alumnos. 10 dulceros son $${dulceroTotal(10)}, 20 son $${dulceroTotal(20)} y 30 son $${dulceroTotal(30)}. Arriba de 100 piezas es precio mayoreo: escríbenos por WhatsApp y te cotizamos.`,
-          `Un salón de 30 alumnos pide 30 dulceros; una posada de 20 invitados, 20. Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
+          "Pide un dulcero por invitado, alumno o participante, con un pedido mínimo de 10 piezas. Un salón de 30 alumnos pide 30 y una posada de 20 invitados pide 20. El precio se calcula por pieza, y arriba de 100 piezas es precio mayoreo cotizado por WhatsApp.",
+          `Primeras 100 piezas: $${dulceroUnit} MXN por dulcero. 10 dulceros son $${dulceroTotal(10)}, 20 son $${dulceroTotal(20)} y 30 son $${dulceroTotal(30)}.`,
+          `Desde $${FREE_SHIPPING_THRESHOLD} de compra el envío nacional es gratis. Si estás en la zona metropolitana de Guadalajara, puedes recogerlos por $${CASABLANCA_PRICE} en cualquiera de las ${CASABLANCA_BRANCHES.length} sucursales de paquetería Casa Blanca.`,
         ],
       },
       {
         heading: "Cuándo pedir dulceros navideños para que lleguen a tiempo",
         body: [
-          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). Como las posadas son del 16 al 24 de diciembre, lo más seguro es pedir en noviembre. ${EVENT_LEAD.es}`,
-          "Si ya tienes la fecha de tu posada o de tu festival, cuenta hacia atrás desde ese día con los plazos de arriba.",
+          "Pide tus dulceros navideños en cuanto tengas la fecha de la posada. La prueba digital se aprueba primero, después se producen y al final se envían o se recogen. Si tu evento ya está cerca, escríbenos por WhatsApp antes de pagar para confirmar si el pedido alcanza a llegar.",
+          `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional (o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara). ${EVENT_LEAD.es}`,
         ],
       },
       {
         heading: "Cómo pedir tu dulcero personalizado",
         body: [
-          "Para pedir, mándanos por WhatsApp cuántos dulceros necesitas, el nombre que llevará cada uno, la temática o los colores que quieres y, si aplica, tu logo. Te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas.",
-          `Puedes ver el [dulcero personalizado](/productos/${DULCERO}) y sumar [stickers de vinil](/productos/stickers-vinil-impermeable) del mismo diseño como detalle dentro. Si estás en Zapopan o Guadalajara, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).`,
+          "Para pedir tu dulcero personalizado, mándanos por WhatsApp cuántas piezas necesitas, el nombre que llevará cada una, la temática o los colores que quieres y, si aplica, tu logo. Te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas.",
+          "Si estás en Zapopan o Guadalajara, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
     ],
     relatedProductSlugs: [DULCERO, "stickers-vinil-impermeable"],
-    relatedBlogSlugs: ["etiquetas-navidenas-personalizadas", "dulceros-para-eventos-empresariales", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "buen-fin-2026-stickers-y-dulceros-personalizados", "detalles-posada-empresa-personalizados", "guia-planners-proveedor-detalles-personalizados"],
+    relatedBlogSlugs: ["etiquetas-navidenas-personalizadas", "dulceros-para-eventos-empresariales", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara", "detalles-personalizados-intercambio-navideno", "detalles-posada-empresa-personalizados", "guia-planners-proveedor-detalles-personalizados"],
     sources: [
       {
         label: "Cuándo empiezan las posadas 2025 en México y cuánto cuesta hacer una posada (InformaBTL)",
@@ -491,44 +486,20 @@ export const dulceroPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas.",
+        q: "¿Los dulceros navideños incluyen dulces?",
+        a: "No. El dulcero llega vacío y el relleno corre por tu cuenta.",
       },
       {
-        q: "¿Cuánto cuesta un dulcero para posada?",
-        a: `Primeras 100 piezas: $${dulceroUnit} MXN por pieza, con pedido mínimo de 10. Arriba de 100 piezas es precio mayoreo y se cotiza por WhatsApp. Desde $${FREE_SHIPPING_THRESHOLD} el envío nacional es gratis.`,
+        q: "¿Puedo pedir una cantidad exacta, como 23 dulceros?",
+        a: "Sí. Puedes pedir cualquier número entero de piezas a partir de 10.",
       },
       {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "El pedido mínimo es de 10 piezas, así que puedes pedir el número exacto de invitados, alumnos o participantes del intercambio.",
+        q: "¿Cómo se paga el pedido?",
+        a: "En pedidos por WhatsApp, la producción empieza con un anticipo del 50%. La compra en línea cobra el total.",
       },
       {
-        q: "¿Qué incluye la personalización?",
-        a: "El nombre (del festejado, del grupo o de tu empresa) y la temática que elijas, incluido el logo de tu marca. Te mandamos una prueba digital antes de producir.",
-      },
-      {
-        q: "¿Puedo pedir un diseño para todo el salón de clases?",
-        a: "Sí. Lo más sencillo es un solo diseño para todo el grupo, con el nombre del salón o de la escuela y una temática navideña.",
-      },
-      {
-        q: "¿Puedo pedir dulceros para la posada de mi empresa?",
-        a: "Sí. Puedes llevar los colores de tu marca y tu logo, y el diseño se aprueba con prueba digital antes de producir. Las fechas y cantidades se acuerdan por WhatsApp.",
-      },
-      {
-        q: "¿Pueden dar factura por los dulceros de la empresa?",
-        a: "Escríbenos por WhatsApp antes de pagar para confirmar la facturación de tu pedido. Si el gasto es deducible depende de cada empresa, así que consúltalo con tu contador.",
-      },
-      {
-        q: "¿Cuánto mide el dulcero?",
-        a: "Es tipo lunch box, con asa, y mide 15.7 × 11.7 × 9.9 cm. Te llega armado.",
-      },
-      {
-        q: "¿Cuánto tardan en llegar?",
-        a: `La producción toma de ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba, más ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días de envío nacional, o ${PICKUP_EXTRA_DAYS} día hábil si recoges en una sucursal Casa Blanca de Guadalajara. ${EVENT_LEAD.es}`,
-      },
-      {
-        q: "¿Cuándo son las posadas?",
-        a: "Las posadas se celebran del 16 al 24 de diciembre, por eso conviene hacer el pedido en noviembre.",
+        q: "¿Qué pasa si un dulcero llega con defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avisa dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso; ese envío lo pagas tú.",
       },
     ],
   },
