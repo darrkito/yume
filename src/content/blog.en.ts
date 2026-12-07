@@ -9267,21 +9267,22 @@ export const blogPostsEn: BlogPost[] = [
       "How many sweets go in a candy box: a 3-step method to calculate pieces per guest, split them by variety and adjust if there is a wedding cake.",
     category: "Guides",
     publishedAt: "2026-12-07",
+    modifiedAt: "2026-12-07",
     intro:
-      "Before buying the sweets for your candy boxes it helps to know how many pieces you need. Here is a 3-step method to calculate how many sweets go in a candy box per guest, how to split them across varieties and what changes if there is a cake.",
+      "Before buying the sweets for your candy boxes it helps to know how many pieces you need. Here is a 3-step method to calculate how many sweets go in a candy box per guest, how to split them across varieties, what changes if there is a cake and what to leave out for the youngest guests.",
     sections: [
       {
         heading: "How many sweets go in a candy box: the short answer",
         body: [
-          "There is no official number for how many sweets go in a candy box. What you can do is calculate it: decide how many pieces each guest gets, multiply by the number of guests and split the total across the varieties you choose. That way you buy just enough and every box looks the same.",
-          "The references we found cover the whole dessert table, not one specific candy box. This post turns that logic into a method you can apply to your event.",
+          "We did not find an official number for how many sweets go in a candy box. What you can do is calculate it: decide how many pieces each guest gets, multiply by the number of guests and split the total across the varieties you choose. That way you buy just enough and every box looks the same.",
+          "The references we cite below cover the whole dessert table, not one specific candy box. So the amount you choose is a practical guide for your event, not a rule. You can adjust it to the age of your guests, the size of the box and what else the party will have, such as a cake or a sweet table.",
         ],
       },
       {
         heading: "3-step method to calculate the pieces",
         body: [
           "Step 1: total pieces equal guests times pieces per person. Step 2: divide that total by the number of varieties you will buy. Step 3: count how many pieces of each variety you buy and check that they all fit in your candy box. This is Yume's own method, a practical guide and not a rule.",
-          "To see what fits, fill one sample box with your chosen pieces before buying everything. Capacity depends on the box size and on how big the sweets are, and there is no fixed figure.",
+          "To see what fits, fill one sample box with your chosen pieces before buying everything. Capacity depends on the box size and on how big the sweets are, so six small candies and six large pieces do not take up the same room.",
           "Calculation example: with 5 varieties and 6 pieces per guest, 100 guests need 120 pieces of each variety. The table shows the total pieces for 50, 100 and 150 guests depending on how many pieces you want to give each one.",
         ],
         table: {
@@ -9296,52 +9297,88 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How to split the sweets across varieties",
         body: [
-          "Split the total evenly across the varieties and adjust afterwards to what your guests prefer. As a reference, Bodas.net recommends 5 to 7 dessert varieties on a sweet table and Crehana suggests 6 or more. These figures are for full tables, not for a candy box.",
-          "If you have not chosen the sweets yet, the guide on [what sweets to put in a wedding candy box](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish) helps you pick them.",
+          "Split the total evenly across the varieties: divide the total pieces by the number of different sweets you will buy. With 300 pieces and 4 varieties, that is 75 of each. Afterwards you can raise the amount of what your guests prefer and lower the rest.",
+          "As a reference, Bodas.net recommends 5 to 7 dessert varieties on a sweet table and Crehana suggests 6 or more. These figures are for full tables, so in a candy box you can use fewer varieties if you prefer a tidy look. The table helps you see how many pieces of each to buy based on your total.",
+          "If the division is not exact, round up so no piece is missing. If you have not chosen the sweets yet, the guide on [what sweets to put in a wedding candy box](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish) helps you pick them.",
         ],
+        table: {
+          headers: ["Total pieces", "4 varieties", "5 varieties", "6 varieties"],
+          rows: [
+            ["300", "75", "60", "50"],
+            ["600", "150", "120", "100"],
+            ["900", "225", "180", "150"],
+          ],
+        },
       },
       {
         heading: "Does a cake change how many sweets you put?",
         body: [
           "Yes. Bodas.net gives a reference of 3 to 4 dessert servings per guest when there is no wedding cake and about 2 when there is. It is a figure for dessert tables in Spain, but it shows the logic: if the cake already covers dessert, the candy box can hold fewer pieces.",
           "A serving is not a candy box piece, so do not use those figures as a piece count. Use them to decide whether your candy box is the main dessert or a take-home favor.",
-          "If you will also have a sweet table, see how to set up a [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes) and split the total between both.",
+          "If you will also have a sweet table, see how to set up a [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes) and decide which sweets go on the table and which go in the box, so you do not buy the same amount twice.",
+        ],
+      },
+      {
+        heading: "Sweets per candy box for young children",
+        body: [
+          "For children under 4, leave these out of the candy box: hard, sticky or gooey candy, chewing gum and marshmallows. The American Academy of Pediatrics lists them among foods that pose a choking risk, and advises also considering each child's development and maturity.",
+          "If your list includes young children, plan two versions of the filling: one without those sweets and one for the rest of the guests. Calculate each group separately and then add them up, so you know how much of each to buy.",
+          "For example, 80 guests with 6 pieces are 480 pieces, and 20 children with 4 pieces are 80, for a total of 560. The amounts only illustrate the calculation. For a wedding with children, see the ideas for [wedding candy boxes for kids](/en/blog/wedding-candy-boxes-for-kids).",
+        ],
+      },
+      {
+        heading: "Less sugar and a favor that is not food",
+        body: [
+          "You can include fewer sweets and complete the candy box with a favor that is not food. The WHO recommends limiting free sugars to less than 10% of daily energy intake throughout life, and notes that going down to 5% or less may bring additional benefits.",
+          "That recommendation is about the daily diet and does not say how many pieces go in a candy box. It is a good reason to choose a few sweets people really enjoy instead of filling just to fill.",
+          "As a favor, you can add [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) with the party design, ordered by the piece from 40. For more filling options, read [what to put in a party favor box](/en/blog/what-to-put-in-a-party-favor-box).",
         ],
       },
       {
         heading: "Wedding, quinceañera and birthday: how to decide the pieces",
         body: [
-          "For a wedding, a quinceañera or a birthday the method is the same; what changes is the role of the candy box. If it is the only sweet at the party, put more pieces per guest. If it comes with a cake or a sweet table, put fewer. There is no official figure per type of event.",
+          "For a wedding, a quinceañera or a birthday the method is the same; what changes is the role of the candy box. If it is the only sweet at the party, put more pieces per guest. If it comes with a cake or a sweet table, put fewer. Define that role before buying the sweets.",
+          "With adult guests, at a wedding or a company event, the candy box can work as a take-home favor: a few well chosen pieces and a design that matches the celebration. If it is for your company, see the [corporate event favor boxes](/en/blog/corporate-event-favor-boxes-with-logo).",
           "For a quinceañera, see the [elegant quinceañera candy boxes](/en/blog/elegant-quinceanera-candy-boxes). For kids parties, the [kids birthday candy box ideas](/en/blog/kids-birthday-party-favor-box-ideas).",
         ],
       },
       {
         heading: "How many candy boxes to order",
         body: [
-          "Once you know the pieces per guest, you still need to decide how many candy boxes to order. At Yume the personalized candy box is ordered from 10 pieces and arrives assembled and empty, so you choose the sweets. To calculate the quantity for a wedding, read [how many candy boxes to order for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding).",
-          "See the [personalized candy boxes](/en/products/personalized-party-favor-boxes) and ask for a quote on WhatsApp. For events, order at least 3 to 4 weeks ahead.",
+          "Order one candy box for each guest who will receive one and add 1 or 2 extra in case someone arrives at the last minute. It is our own practical criterion, not a standard. At Yume the personalized candy box is ordered from 10 pieces, so you can order the exact number.",
+          "Count the extras when buying the sweets too. For example, 80 guests plus 2 spare boxes make 82 boxes. With 5 pieces in each you need 410 pieces, which split into 5 varieties is 82 of each.",
+          "At a wedding you do not always hand out one per person, for example if you give one per family. To decide, read [how many candy boxes to order for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding). Once you have the number, visit the [personalized candy boxes](/en/products/personalized-party-favor-boxes) and ask for a quote on WhatsApp.",
         ],
       },
     ],
-    relatedProductSlugs: ["dulceros-personalizados"],
+    relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
     relatedBlogSlugs: ["how-many-candy-boxes-to-order-for-a-wedding", "what-sweets-to-put-in-a-wedding-candy-dish", "wedding-candy-table-custom-candy-boxes", "elegant-quinceanera-candy-boxes"],
     sources: [
       { label: "Bodas.net: everything to know before setting up a candy bar (Spanish)", url: "https://www.bodas.net/articulos/todo-lo-que-debeis-saber-antes-de-montar-una-candy-bar--c2448" },
       { label: "Crehana: how to set up a sweet table (Spanish)", url: "https://www.crehana.com/blog/estilo-vida/como-armar-mesa-dulce/" },
-      { label: "Barcelona Urbana: sweet table in Barcelona (Spanish)", url: "https://barcelonaurbana.com/blog/mesa-dulce-barcelona" },
+      { label: "HealthyChildren.org (American Academy of Pediatrics): choking prevention (Spanish)", url: "https://www.healthychildren.org/spanish/health-issues/injuries-emergencies/paginas/choking-prevention.aspx" },
+      { label: "WHO: healthy diet", url: "https://www.who.int/news-room/fact-sheets/detail/healthy-diet" },
     ],
     faq: [
-      {
-        q: "Is there an official number of sweets per candy box?",
-        a: "We did not find an official standard. The available references are approximate and cover full dessert tables, so this method starts from your guests and your candy box.",
-      },
       {
         q: "Do Yume candy boxes come with the sweets?",
         a: "No. The candy box arrives assembled and empty, ready to fill with the sweets you choose.",
       },
       {
-        q: "What is the minimum order of candy boxes?",
-        a: "The minimum order is 10 pieces. You can order the exact number you need from there.",
+        q: "Can I personalize the candy box with a name or logo?",
+        a: "Yes. Personalization includes the name and theme you choose, also your brand logo. We send you a digital proof before producing.",
+      },
+      {
+        q: "How far ahead should I order candy boxes for an event?",
+        a: "Order at least 3 to 4 weeks ahead, so there is room to review the digital proof, produce and receive your order.",
+      },
+      {
+        q: "How do I pay for a WhatsApp order?",
+        a: "Production starts with a 50% deposit. If you buy online, the full amount is charged.",
+      },
+      {
+        q: "Do you ship candy boxes outside Guadalajara?",
+        a: "Yes. We serve Guadalajara and Zapopan, and we ship anywhere in Mexico.",
       },
     ],
   },
