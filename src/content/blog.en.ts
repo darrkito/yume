@@ -6071,30 +6071,29 @@ export const blogPostsEn: BlogPost[] = [
   },
   {
     slug: "wedding-planner-custom-details-guadalajara",
-    title: "Custom details supplier for wedding planners in Guadalajara",
-    metaTitle: "Custom details supplier for wedding planners",
+    title: "Custom details for wedding planners in Guadalajara",
+    metaTitle: "Custom details for wedding planners",
     description:
-      "A guide for wedding planners in Guadalajara: how to quote custom details per event, approve digital proofs and coordinate matching wedding pieces.",
+      "Custom details for wedding planners in Guadalajara: quotes per wedding, digital proofs, minimums, deposit and what to put in writing.",
     category: "Guides",
     publishedAt: "2026-11-05",
-    modifiedAt: "2026-11-23",
+    modifiedAt: "2026-12-07",
     intro:
-      "You coordinate several weddings and need a supplier who delivers the same quality every time. This guide explains how to request a quote, approve digital proofs, set deadlines and bring candy boxes, stickers and temporary tattoos together in one visual line for your clients in Guadalajara, Zapopan and all of Mexico. We also look at which pieces fit the 2026 trend and what to put in writing.",
+      "Custom details for wedding planners start with a simple idea: every wedding you coordinate has its own names, date and palette. Here you will see how to request a quote, approve the proof, which pieces to combine and which terms to explain to your clients in Guadalajara, Zapopan and all of Mexico.",
     sections: [
       {
-        heading: "What a custom details supplier for wedding planners should offer",
+        heading: "Custom details for wedding planners: what your supplier should offer",
         body: [
           "A custom details supplier for wedding planners should give you a clear process: a quote per event, a design with a digital proof before production, direct communication and pieces that match each other. Your volume is per wedding, not industrial, so what matters is that every event looks planned and you know what to expect at each step.",
-          "This guide is for you, the planner who coordinates several weddings in Guadalajara, Zapopan or beyond. To see one of the pieces first, check our [custom candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
-          "For a wider view of working with a supplier, we have a [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier). To build the order step by step, use the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event).",
+          "To see one of the pieces first, check our [custom candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). For a wider view, we have a [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier).",
         ],
       },
       {
         heading: "How to request a quote per event",
         body: [
-          "To quote a wedding, message us on WhatsApp with the basics of the event: date, city, number of guests, color palette, the pieces you are interested in and the texts or names they will carry. With that we can guide you on quantities and minimums, and tell you if anything needs confirming before production.",
-          "Published minimums are 10 pieces for candy boxes, 40 pieces for [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and 50 pieces for logo labels. All our stickers carry high-quality BOPP lamination. Tell us about your whole event and we quote the pieces together.",
-          "To estimate how much you need per wedding, see [how many favors to order](/en/blog/how-many-party-favors-to-order-per-event).",
+          "To quote a wedding, message us on WhatsApp with the basics: date, city, number of guests, color palette, the pieces you are interested in and the texts or names they will carry. Each wedding is quoted as a separate order, with the event's pieces together, so we can guide you on quantities and minimums.",
+          "Published minimums are 10 pieces for candy boxes, 40 pieces for [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and 50 pieces for logo labels.",
+          "To estimate quantities, see [candy boxes for a wedding](/en/blog/how-many-candy-boxes-to-order-for-a-wedding) or [favors per event](/en/blog/how-many-party-favors-to-order-per-event). To talk money with the couple, there is a guide to the [favor budget per guest](/en/blog/wedding-favor-budget-per-guest).",
         ],
         table: {
           headers: ["Brief detail", "What it lets us define"],
@@ -6108,35 +6107,41 @@ export const blogPostsEn: BlogPost[] = [
         },
       },
       {
-        heading: "How a per-wedding order works",
-        body: [
-          "Each wedding is quoted as a separate order: you send us the brief over WhatsApp with date, city, guests, palette, pieces and texts, and we quote the event's pieces together. That way each wedding has its own quote and you can keep a consistent visual line across the weddings you coordinate.",
-          "Because the order is per event and not serial production, each wedding carries its own names, date and palette. You can keep your quality standard and still give each couple something different.",
-          "To talk budget with the couple, see the [favor budget per guest](/en/blog/wedding-favor-budget-per-guest).",
-        ],
-      },
-      {
         heading: "Digital proofs and text approval",
         body: [
-          "For vinyl stickers we send a digital proof before printing, and nothing is printed without your approval. Check names, dates, spelling and colors with the couple, because that is the control point of the order. It helps if one person, you or the couple, has the final say.",
-          "For vinyl stickers, the proof normally arrives within 24 hours after payment and includes up to 2 rounds of adjustments. For candy boxes we also send a digital proof before production, and nothing is produced until you approve it.",
-          "To see the full process, read about the [digital proof for event orders](/en/blog/digital-proof-event-order-planners).",
+          "For vinyl stickers and candy boxes we send a digital proof before production, and nothing is produced until you approve it. Check names, dates, spelling and colors with the couple in that proof, because it is the control point of the order for each wedding.",
+          "For vinyl stickers, the proof normally arrives within 24 hours after payment and includes up to 2 rounds of adjustments. The process is explained in [digital proof for events](/en/blog/digital-proof-event-order-planners).",
         ],
       },
       {
         heading: "Deadlines: when to lock texts and changes",
         body: [
-          "Lock texts and approval with room to spare, not the week of the wedding. We confirm production and shipping times for each piece over WhatsApp when we quote, once we know your event date. With that date in hand, you can set a change deadline with the couple before production starts.",
-          "To place your order date against the wedding date, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
+          "Lock texts and approval with room to spare, not the week of the wedding. We confirm production and shipping times for each piece over WhatsApp when we quote, once we know your event date. With that date, you can set a change deadline with the couple.",
+          "To place the order on your calendar, see [when to order wedding favors](/en/blog/when-to-order-wedding-favors).",
         ],
       },
       {
         heading: "A matching set: candy boxes, stickers and temporary tattoos",
         body: [
           "When candy boxes, stickers and temporary tattoos share a palette, typography and texts, the wedding looks planned from start to finish. Designing them together for one event gives you a consistent visual identity, and you coordinate a single supplier instead of several.",
-          "The [custom candy box](/en/products/personalized-party-favor-boxes) arrives assembled and empty, with a name and theme; you or the couple decide what goes inside. For filling ideas, see [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box). [Temporary tattoos for events](/en/products/custom-temporary-tattoos) are quoted over WhatsApp.",
-          "Vinyl stickers can be ordered with a die cut or kiss cut, and with a matte, glossy or holographic finish. If you also want to brand your own deliverables, we have [labels with your logo](/en/products/custom-logo-stickers).",
+          "The [custom candy box](/en/products/personalized-party-favor-boxes) is made with a name and theme. For filling ideas, see [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box). [Temporary tattoos for events](/en/products/custom-temporary-tattoos) are quoted over WhatsApp.",
+          "You can also request a quote for [custom wedding menus](/en/blog/custom-wedding-menus) and [event invitations](/en/blog/how-to-order-custom-event-invitations). If you also want to brand your own deliverables, we have [labels with your logo](/en/products/custom-logo-stickers).",
         ],
+      },
+      {
+        heading: "Vinyl stickers for weddings: sizes, cuts and finishes",
+        body: [
+          "Vinyl stickers for weddings come in three sizes, with a die cut or kiss cut and a matte, glossy or holographic finish. You choose the combination when you place the order, so each wedding can match its own design. The holographic finish has an extra cost per piece.",
+          "If you are unsure about the cut, see [die cut or kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers). For uses at celebrations, check [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties).",
+        ],
+        table: {
+          headers: ["Size", "Measurement"],
+          rows: [
+            ["Small", "Up to 4 cm"],
+            ["Medium", "5 to 6 cm"],
+            ["Large", "7 to 8 cm"],
+          ],
+        },
       },
       {
         heading: "Useful, custom-designed pieces: the 2026 trend",
@@ -6151,7 +6156,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What to ask your supplier to put in writing",
         body: [
           "Ask for what you agreed in writing: pieces and quantities, final texts, number of digital proofs included, change deadline, payment method, production time and delivery method. A summary over WhatsApp or email prevents misunderstandings and gives you backup when the couple changes their mind.",
-          "For a fuller list to build the order, use the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event).",
+          "For a fuller list, use the [planner checklist](/en/blog/planner-checklist-custom-favors-order-event).",
         ],
         table: {
           headers: ["What to confirm", "Why it matters"],
@@ -6165,10 +6170,17 @@ export const blogPostsEn: BlogPost[] = [
         },
       },
       {
+        heading: "Deposit and exchanges for factory defects",
+        body: [
+          "For WhatsApp orders, production starts with a 50% deposit, while online purchases are charged in full. These are terms you can include in your proposal to the couple for each wedding, together with the exchange policy for factory defects that we explain below.",
+          "Factory defects are resolved by exchange only, with no refund. You need to report them within 48 hours of delivery, with photos or video, and send the item back; the customer pays that shipping. See the [returns policy](/en/returns-policy).",
+        ],
+      },
+      {
         heading: "How to start with your next wedding",
         body: [
-          "Tell us the date, the number of guests and the palette of your next wedding, and we will put together a quote for the pieces you need. If you work several weddings a year, we can keep a consistent design and communication approach with you. Message us on WhatsApp from the quote button at the end of this page.",
-          "To learn more about how we work with event organizers, visit the [page for planners](/en/planners).",
+          "Tell us the date, the number of guests and the palette of your next wedding, and we will put together a quote for the pieces you need. If you work several weddings a year, we can keep a consistent design and communication approach with you. Message us on WhatsApp from our [contact page](/en/contact).",
+          "To learn how we work with event organizers, visit the [page for planners](/en/planners).",
         ],
       },
     ],
@@ -6192,31 +6204,27 @@ export const blogPostsEn: BlogPost[] = [
     faq: [
       {
         q: "Do you ship pieces outside Guadalajara?",
-        a: "Yes, we ship all over Mexico. Tell us your event city over WhatsApp and we confirm delivery.",
-      },
-      {
-        q: "Can I get a quote for temporary tattoos for a wedding?",
-        a: "Yes. Temporary tattoos for events are quoted over WhatsApp together with the rest of your event pieces.",
-      },
-      {
-        q: "Can I combine candy boxes and stickers in one order?",
-        a: "Yes. Tell us about your whole event over WhatsApp and we quote the pieces together.",
+        a: "Yes, we ship all over Mexico. In the Guadalajara metro area you can also pick them up at a Casa Blanca parcel branch.",
       },
       {
         q: "Do the candy boxes come with candy?",
-        a: "No. The candy box arrives assembled and empty, with a name and theme, so you or the couple decide what goes inside.",
+        a: "No. The candy box, a lunch box style with a handle, arrives assembled and empty so you or the couple decide what goes inside.",
       },
       {
-        q: "What are the order minimums?",
-        a: "Published minimums are 10 pieces for candy boxes, 40 pieces for custom vinyl stickers and 50 pieces for logo labels.",
-      },
-      {
-        q: "How long does the digital proof for stickers take?",
-        a: "For vinyl stickers, the proof normally arrives within 24 hours after payment and includes up to 2 rounds of adjustments.",
+        q: "Do you make table numbers for weddings?",
+        a: "Yes, we make table numbers. Tell us the wedding date and design over WhatsApp to get a quote.",
       },
       {
         q: "Do the stickers have lamination?",
-        a: "Yes. All our stickers carry high-quality BOPP lamination, and you choose the finish: matte, glossy or holographic.",
+        a: "Yes. All our stickers carry high-quality BOPP lamination.",
+      },
+      {
+        q: "Do the vinyl stickers resist water and sun?",
+        a: "Yes. The vinyl stickers are resistant to water, sun and scratches.",
+      },
+      {
+        q: "Can I order stickers larger than 8 cm?",
+        a: "Yes. Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
     ],
     relatedBlogSlugs: [BLOG_SLUG_EN["dulceros-personalizados-guadalajara"], BLOG_SLUG_EN["que-poner-en-un-dulcero"], BLOG_SLUG_EN["checklist-planners-pedido-detalles-evento"], BLOG_SLUG_EN["prueba-digital-pedido-evento-planners"], BLOG_SLUG_EN["cuando-pedir-souvenirs-de-boda"], BLOG_SLUG_EN["cuantos-souvenirs-pedir-por-evento"]],

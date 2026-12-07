@@ -6511,30 +6511,29 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "guia-wedding-planners-detalles-personalizados-guadalajara",
-    title: "Proveedor de detalles personalizados para wedding planners en Guadalajara",
-    metaTitle: "Proveedor de detalles personalizados para wedding planners",
+    title: "Detalles personalizados para wedding planners en Guadalajara",
+    metaTitle: "Detalles personalizados para wedding planners",
     description:
-      "Guía para wedding planners en Guadalajara: cómo cotizar detalles personalizados por evento, aprobar pruebas digitales y coordinar piezas para bodas.",
+      "Detalles personalizados para wedding planners en Guadalajara: cotización por boda, prueba digital, mínimos, anticipo y qué dejar por escrito.",
     category: "Guías",
     publishedAt: "2026-11-05",
-    modifiedAt: "2026-11-23",
+    modifiedAt: "2026-12-07",
     intro:
-      "Coordinas varias bodas y necesitas un proveedor que entregue la misma calidad en cada una. Esta guía te explica cómo pedir cotización, aprobar pruebas digitales, fijar fechas y reunir dulceros, stickers y tatuajes temporales en una misma línea visual para tus clientes en Guadalajara, Zapopan y todo México. También vemos qué piezas encajan con la tendencia de 2026 y qué conviene dejar por escrito.",
+      "Los detalles personalizados para wedding planners parten de una idea simple: cada boda que coordinas tiene sus propios nombres, fecha y paleta. Aquí ves cómo pedir cotización, aprobar la prueba, qué piezas combinar y qué condiciones explicar a tus clientes en Guadalajara, Zapopan y todo México.",
     sections: [
       {
-        heading: "Qué debe ofrecer un proveedor de detalles personalizados para wedding planners",
+        heading: "Detalles personalizados para wedding planners: qué debe ofrecer tu proveedor",
         body: [
           "Un proveedor de detalles personalizados para wedding planners debe darte un proceso claro: cotización por evento, diseño con prueba digital antes de producir, comunicación directa y piezas coherentes entre sí. Tu volumen es por boda, no industrial, así que lo importante es que cada evento se vea planeado y que sepas qué esperar en cada paso.",
-          "Esta guía es para ti, que coordinas varias bodas en Guadalajara, Zapopan o fuera de la ciudad. Si quieres ver primero una de las piezas, revisa nuestros [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
-          "Si buscas una visión más amplia de cómo trabajar con un proveedor, tenemos [la guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Y para armar el pedido paso a paso, un [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
+          "Si quieres ver primero una de las piezas, revisa nuestros [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Para una visión más amplia, tenemos [la guía para planners](/blog/guia-planners-proveedor-detalles-personalizados).",
         ],
       },
       {
         heading: "Cómo pedir una cotización por evento",
         body: [
-          "Para cotizar una boda escríbenos por WhatsApp con los datos básicos del evento: fecha, ciudad, número de invitados, paleta de colores, las piezas que te interesan y los textos o nombres que llevarán. Con eso podemos orientarte sobre cantidades y mínimos, y avisarte si algo necesita confirmarse antes de producir.",
-          "Los mínimos publicados son de 10 piezas para dulceros, de 40 piezas para [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y de 50 piezas para etiquetas con logo. Todos nuestros stickers llevan laminado BOPP de alta calidad. Cuéntanos tu evento completo y cotizamos las piezas juntas.",
-          "Para calcular cuánto necesitas por boda, revisa [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento).",
+          "Para cotizar una boda escríbenos por WhatsApp con los datos básicos: fecha, ciudad, número de invitados, paleta de colores, las piezas que te interesan y los textos o nombres que llevarán. Cada boda se cotiza como un pedido aparte, con las piezas del evento juntas, para orientarte sobre cantidades y mínimos.",
+          "Los mínimos publicados son de 10 piezas para dulceros, de 40 piezas para [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y de 50 piezas para etiquetas con logo.",
+          "Para calcular cantidades, revisa [cuántos dulceros para boda](/blog/cuantos-dulceros-pedir-para-una-boda) o [cuántos souvenirs por evento](/blog/cuantos-souvenirs-pedir-por-evento). Para hablar de dinero con la pareja, está la guía de [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
         ],
         table: {
           headers: ["Dato del brief", "Qué nos permite definir"],
@@ -6548,35 +6547,41 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
-        heading: "Cómo se maneja un pedido por boda",
-        body: [
-          "Cada boda se cotiza como un pedido aparte: tú nos mandas el brief por WhatsApp con fecha, ciudad, invitados, paleta, piezas y textos, y cotizamos las piezas del evento juntas. Así cada boda tiene su propia cotización y puedes mantener una línea visual constante entre las bodas que coordinas.",
-          "Como el pedido es por evento y no por producción en serie, cada boda lleva sus propios nombres, fecha y paleta. Puedes mantener tu criterio de calidad y aun así entregar a cada pareja algo distinto.",
-          "Para hablar de presupuesto con la pareja, revisa el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
-        ],
-      },
-      {
         heading: "Pruebas digitales y aprobación de textos",
         body: [
-          "Para los stickers de vinil te enviamos una prueba digital antes de imprimir, y no se imprime nada sin tu aprobación. Revisa en ella nombres, fechas, ortografía y colores con la pareja, porque ese es el punto de control del pedido. Conviene que una sola persona, tú o la pareja, tenga la última palabra.",
-          "En los stickers de vinil, la prueba llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. En los dulceros también te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas.",
-          "Si quieres ver cómo funciona el proceso completo, lee sobre la [prueba digital para pedidos de eventos](/blog/prueba-digital-pedido-evento-planners).",
+          "En los stickers de vinil y en los dulceros te enviamos una prueba digital antes de producir, y nada se produce hasta que la apruebas. Revisa en ella nombres, fechas, ortografía y colores con la pareja, porque ese es el punto de control del pedido de cada boda.",
+          "En los stickers de vinil, la prueba llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes. El proceso se explica en [prueba digital para eventos](/blog/prueba-digital-pedido-evento-planners).",
         ],
       },
       {
         heading: "Fechas límite: cuándo cerrar textos y cambios",
         body: [
-          "Cierra textos y aprobación con margen, no la semana de la boda. Los plazos de producción y envío de cada pieza se confirman por WhatsApp al cotizar, cuando ya conocemos la fecha de tu evento. Con esa fecha en mano puedes fijar con la pareja un día límite para cambios, antes de producir.",
-          "Para ubicar cuándo conviene hacer el pedido respecto a tu fecha, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
+          "Cierra textos y aprobación con margen, no la semana de la boda. Los plazos de producción y envío de cada pieza se confirman por WhatsApp al cotizar, cuando ya conocemos la fecha de tu evento. Con esa fecha puedes fijar con la pareja un día límite para cambios.",
+          "Para ubicar el pedido en tu calendario, revisa [cuándo pedir souvenirs de boda](/blog/cuando-pedir-souvenirs-de-boda).",
         ],
       },
       {
         heading: "Un paquete coherente: dulceros, stickers y tatuajes temporales",
         body: [
           "Cuando los dulceros, los stickers y los tatuajes temporales comparten paleta, tipografía y textos, la boda se ve planeada de principio a fin. Diseñarlos juntos para un mismo evento te da una identidad visual consistente, y tú coordinas un solo proveedor en lugar de varios.",
-          "El [dulcero personalizado](/productos/dulceros-personalizados) llega armado y vacío, con nombre y temática; tú o la pareja deciden qué lleva dentro. Para ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Los [tatuajes temporales para eventos](/productos/tatuajes-temporales-personalizados) se cotizan por WhatsApp.",
-          "Los stickers de vinil se pueden pedir con corte troquelado o semitroquelado, y con acabado mate, brillante u holográfico. Si además quieres marcar tus propios entregables, tenemos [etiquetas con tu logo](/productos/stickers-logo-personalizado).",
+          "El [dulcero personalizado](/productos/dulceros-personalizados) se hace con nombre y temática. Para ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Los [tatuajes temporales para eventos](/productos/tatuajes-temporales-personalizados) se cotizan por WhatsApp.",
+          "También puedes cotizar el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y las [invitaciones para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos). Si además quieres marcar tus propios entregables, tenemos [etiquetas con tu logo](/productos/stickers-logo-personalizado).",
         ],
+      },
+      {
+        heading: "Stickers de vinil para boda: tamaños, cortes y acabados",
+        body: [
+          "Los stickers de vinil para boda se piden en tres tamaños, con corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Tú eliges la combinación al hacer el pedido, así que puedes ajustar cada boda a su diseño. El acabado holográfico tiene un costo adicional por pieza.",
+          "Si dudas entre los dos cortes, mira [troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Para ver usos en celebraciones, revisa [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
+        ],
+        table: {
+          headers: ["Tamaño", "Medida"],
+          rows: [
+            ["Chico", "Hasta 4 cm"],
+            ["Mediano", "De 5 a 6 cm"],
+            ["Grande", "De 7 a 8 cm"],
+          ],
+        },
       },
       {
         heading: "Piezas útiles y con diseño propio: la tendencia de 2026",
@@ -6591,7 +6596,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué pedir por escrito a tu proveedor",
         body: [
           "Pide por escrito lo que acordaron: piezas y cantidades, textos finales, número de pruebas digitales incluidas, fecha límite de cambios, forma de pago, plazo de producción y forma de entrega. Un resumen por WhatsApp o correo evita malentendidos y te sirve de respaldo cuando la pareja cambia de opinión.",
-          "Si quieres una lista más completa para armar el pedido, usa el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
+          "Para una lista más completa, usa el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento).",
         ],
         table: {
           headers: ["Qué confirmar", "Para qué sirve"],
@@ -6605,10 +6610,17 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Anticipo y cambios por defecto de fábrica",
+        body: [
+          "En los pedidos por WhatsApp, la producción empieza con un anticipo del 50%, mientras que la compra en línea cobra el total. Son condiciones que puedes incluir en tu propuesta a la pareja, junto con la política de cambios por defectos que explicamos abajo.",
+          "Los defectos de fábrica se resuelven solo con cambio, sin reembolso. Hay que avisar dentro de las 48 horas de la entrega, con fotos o video, y enviar el artículo de regreso; ese envío lo paga el cliente. Consulta la [política de devoluciones](/politica-de-devoluciones).",
+        ],
+      },
+      {
         heading: "Cómo empezar con tu próxima boda",
         body: [
-          "Cuéntanos la fecha, el número de invitados y la paleta de tu próxima boda, y armamos una cotización de las piezas que necesites. Si trabajas varias bodas al año, podemos mantener un criterio de diseño y comunicación constante contigo. Escríbenos por WhatsApp desde el botón de cotización al final de esta página.",
-          "Si quieres conocer más sobre cómo trabajamos con organizadoras de eventos, visita la [página para planners](/planners).",
+          "Cuéntanos la fecha, el número de invitados y la paleta de tu próxima boda, y armamos una cotización de las piezas que necesites. Si trabajas varias bodas al año, podemos mantener un criterio de diseño y comunicación constante contigo. Escríbenos por WhatsApp desde nuestra [página de contacto](/contacto).",
+          "Para conocer cómo trabajamos con organizadoras de eventos, visita la [página para planners](/planners).",
         ],
       },
     ],
@@ -6633,31 +6645,27 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Envían las piezas fuera de Guadalajara?",
-        a: "Sí, enviamos a todo México. Cuéntanos la ciudad de tu evento por WhatsApp y te confirmamos la entrega.",
-      },
-      {
-        q: "¿Se pueden cotizar tatuajes temporales para una boda?",
-        a: "Sí. Los tatuajes temporales para eventos se cotizan por WhatsApp junto con las demás piezas de tu evento.",
-      },
-      {
-        q: "¿Puedo combinar dulceros y stickers en un mismo pedido?",
-        a: "Sí. Cuéntanos tu evento completo por WhatsApp y cotizamos las piezas juntas.",
+        a: "Sí, enviamos a todo México. En la zona metropolitana de Guadalajara también puedes recogerlas en una sucursal de paquetería Casa Blanca.",
       },
       {
         q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, con nombre y temática, para que tú o la pareja decidan qué lleva dentro.",
+        a: "No. El dulcero, tipo lunch box con asa, llega armado y vacío para que tú o la pareja decidan qué lleva dentro.",
       },
       {
-        q: "¿Cuáles son los mínimos de pedido?",
-        a: "Los mínimos publicados son de 10 piezas para dulceros, de 40 piezas para stickers de vinil personalizados y de 50 piezas para etiquetas con logo.",
-      },
-      {
-        q: "¿Cuánto tarda la prueba digital de los stickers?",
-        a: "En los stickers de vinil, la prueba llega normalmente en un máximo de 24 horas después del pago e incluye hasta 2 rondas de ajustes.",
+        q: "¿Hacen números de mesa para bodas?",
+        a: "Sí hacemos números de mesa. Cuéntanos por WhatsApp la fecha y el diseño de la boda para cotizarlos.",
       },
       {
         q: "¿Los stickers llevan laminado?",
-        a: "Sí. Todos nuestros stickers llevan laminado BOPP de alta calidad, y tú eliges el acabado: mate, brillante u holográfico.",
+        a: "Sí. Todos nuestros stickers llevan laminado BOPP de alta calidad.",
+      },
+      {
+        q: "¿Los stickers de vinil resisten el agua y el sol?",
+        a: "Sí. Los stickers de vinil son resistentes al agua, al sol y a rayones.",
+      },
+      {
+        q: "¿Puedo pedir stickers de más de 8 cm?",
+        a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
     ],
   },
