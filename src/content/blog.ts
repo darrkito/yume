@@ -5291,34 +5291,31 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "buen-fin-2026-stickers-y-dulceros-personalizados",
-    title: "Buen Fin 2026: stickers y dulceros personalizados con 15% de descuento",
-    metaTitle: "Buen Fin 2026: stickers y dulceros personalizados",
-    description: "Buen Fin 2026, del 13 al 17 de noviembre: 15% en stickers y dulceros personalizados con el cupón YumeBuenFin, sin mínimo de compra. Así se aplica.",
+    title: "Buen Fin 2026: stickers y dulceros personalizados",
+    description: "Buen Fin 2026: stickers y dulceros personalizados. El cupón YumeBuenFin terminó el 17 de noviembre. Mira cómo pedir hoy para tu evento.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-11-04",
-    intro: "El Buen Fin 2026 va del 13 al 17 de noviembre y en Studio Yume tienes 15% de descuento en stickers, dulceros y más productos de la tienda en línea con el cupón YumeBuenFin, sin monto mínimo. Aquí encuentras las fechas, cómo aplicar el cupón, qué productos entran, cómo funciona el envío y cómo comprar un pedido personalizado con calma, ya sea para una boda, un baby shower, unos XV años o la posada de tu empresa.",
+    modifiedAt: "2026-12-07",
+    intro: "Actualización: la promoción del Buen Fin 2026 ya terminó. Aquí queda lo que ofreció y, sobre todo, cómo pedir hoy stickers y dulceros personalizados para tu posada, boda, baby shower o XV años: productos, opciones, prueba digital y envío.",
     sections: [
       {
-        heading: "Buen Fin 2026: fechas reales y descuento en stickers y dulceros",
+        heading: "Buen Fin 2026: fechas del descuento en stickers y dulceros",
         body: [
-          "El Buen Fin 2026 va del 13 al 17 de noviembre, de viernes a martes, y coincide con el fin de semana largo por la Revolución Mexicana. En Studio Yume el cupón YumeBuenFin da 15% de descuento sobre los productos de la tienda en línea, sin monto mínimo, durante esos mismos cinco días.",
-          "El cupón es válido del 13 de noviembre a las 00:00 al 17 de noviembre a las 23:59, hora de Ciudad de México. Fuera de esas fechas la tienda no lo acepta. Aplica igual a un pedido chico que a uno grande.",
-          "El Buen Fin lo coordinan la Secretaría de Economía y Concanaco Servytur, y participan cadenas, micro, pequeñas y medianas empresas y comercios digitales. Como cae en puente largo, conviene tener definido tu pedido antes del viernes 13.",
+          "El Buen Fin 2026 fue del 13 al 17 de noviembre y ya terminó. En Studio Yume, el cupón YumeBuenFin dio 15% de descuento en los productos de la tienda en línea, sin monto mínimo, durante esos cinco días. Hoy la tienda ya no lo acepta, pero puedes pedir tus piezas personalizadas.",
+          "Fueron cinco días continuos, de viernes a martes, que coincidieron con el fin de semana largo por la Revolución Mexicana. El Buen Fin lo coordinan la Secretaría de Economía y Concanaco Servytur.",
         ],
       },
       {
-        heading: "Cómo aplicar el cupón YumeBuenFin en tu pedido",
+        heading: "¿Todavía sirve el cupón YumeBuenFin?",
         body: [
-          "Agrega tus productos al carrito, entra a la página de pago y busca el campo «¿Tienes un cupón?» en el resumen del pedido. Escribe YumeBuenFin, sin importar mayúsculas o minúsculas, y toca «Aplicar». El descuento aparece en tu total antes de pagar. Solo funciona del 13 al 17 de noviembre.",
-          "Si el cupón no se acepta, revisa la fecha: antes del 13 o después del 17 de noviembre no es válido.",
+          "No. El cupón YumeBuenFin fue válido del 13 de noviembre a las 00:00 al 17 de noviembre a las 23:59, hora de Ciudad de México, y fuera de esas fechas la tienda no lo acepta. Los precios vigentes están en la ficha de cada producto de la [tienda en línea](/productos).",
         ],
       },
       {
-        heading: "Qué stickers y dulceros personalizados entran en el Buen Fin",
+        heading: "Stickers y dulceros personalizados que puedes pedir hoy",
         body: [
-          "El cupón aplica a los productos de la tienda en línea, como [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), [etiquetas con tu logo](/productos/stickers-logo-personalizado) y [dulceros personalizados](/productos/dulceros-personalizados). Todos nuestros stickers llevan laminado BOPP de alta calidad, y el acabado lo eliges tú. Los tatuajes temporales se cotizan por WhatsApp según diseño y cantidad, por lo que no se pagan con el cupón en la tienda.",
-          "Esto es lo que ofrece cada uno y desde cuántas piezas se pide:",
+          "Puedes pedir [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) desde 40 piezas, [etiquetas con tu logo](/productos/stickers-logo-personalizado) desde 50 y [dulceros personalizados](/productos/dulceros-personalizados) desde 10. Los stickers de vinil aceptan cualquier diseño, personaje, mascota o foto, las etiquetas llevan el logo de tu marca y los dulceros, nombre y temática.",
+          "Los tatuajes temporales se cotizan por WhatsApp según diseño y cantidad.",
         ],
         table: {
           headers: ["Producto", "Pedido mínimo", "Para qué sirve"],
@@ -5330,52 +5327,45 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Tamaños, cortes y acabados de los stickers de vinil",
+        body: [
+          "Los stickers de vinil se piden en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo extra. Todos llevan laminado BOPP.",
+          "El vinil es resistente al agua, al sol y a rayones. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp. Para elegir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+        ],
+      },
+      {
         heading: "Cómo comprar tranquilo un pedido personalizado",
         body: [
-          "Un pedido personalizado se hace a tu medida, así que conviene comprarlo con calma. Antes de pagar, revisa los términos de entrega, devoluciones y costos de envío, y guarda tus comprobantes y confirmaciones electrónicas, como recomienda Profeco. En Studio Yume recibes una prueba digital antes de imprimir y nada se produce sin tu aprobación.",
-          "Antes del Buen Fin también ayuda definir un presupuesto y anotar el precio base de lo que quieres, para compararlo con la oferta. El micrositio «Quién es Quién en los Precios de El Buen Fin», según medios que citan a Profeco, muestra historial de precios de categorías como electrodomésticos, cómputo, televisores y línea blanca. No incluye artículos personalizados, así que en un pedido a la medida compara cotizaciones y condiciones directamente.",
-          "Si tienes dudas sobre tu pedido, escríbenos por WhatsApp antes de pagar.",
+          "Antes de pagar, revisa los términos de entrega, devoluciones y costos de envío, y guarda tus comprobantes y confirmaciones electrónicas, como recomienda Profeco. En Studio Yume recibes una prueba digital antes de imprimir, normalmente en un máximo de 24 horas después de tu pago, con hasta 2 rondas de ajustes.",
+          "Nada se produce sin tu aprobación. La compra en línea cobra el total; en los pedidos por WhatsApp, la producción empieza con un anticipo del 50%. Antes de comprar, consulta la [política de devoluciones](/politica-de-devoluciones).",
         ],
       },
       {
-        heading: "Envío y recolección durante el Buen Fin",
+        heading: "Envío y recolección de tu pedido",
         body: [
-          `El envío a todo México cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Esa regla se calcula con el total antes del descuento, así que el cupón no te quita el envío gratis. Si estás en Guadalajara, también puedes recoger en una sucursal Casa Blanca por $${CASABLANCA_PRICE}, gratis desde $${FREE_SHIPPING_THRESHOLD}.`,
-          "Como el Buen Fin cae en puente largo, pregúntanos por WhatsApp los tiempos para la fecha de tu evento antes de pagar.",
+          `El envío a todo México cuesta $${NATIONAL_SHIPPING_PRICE} y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Si estás en Guadalajara, también puedes recoger tu pedido en una sucursal Casa Blanca por $${CASABLANCA_PRICE}, o gratis desde $${FREE_SHIPPING_THRESHOLD} de compra. Si tu evento tiene fecha fija, pregúntanos los tiempos por WhatsApp antes de pagar.`,
         ],
       },
       {
-        heading: "Buen Fin para bodas, baby showers, XV años y posadas",
+        heading: "Detalles para posadas, Navidad, bodas y XV años",
         body: [
-          "El Buen Fin sirve para adelantar los detalles de eventos que ya tienes en el calendario: bodas, baby showers, bautizos, comuniones, XV años y posadas de empresa. Los dulceros y stickers personalizados con el nombre de quien celebra se pueden pedir con el descuento, siempre que tengas claros el diseño, el texto y la cantidad.",
-          "Si eres wedding planner o event planner, puedes aprovechar para pedir las piezas de un evento ya confirmado de tus clientes. Mándanos el diseño, el texto y la cantidad, y te enviamos la prueba digital antes de producir.",
-          "Para una posada o un evento de empresa, el dulcero lleva el nombre y el logo de tu marca. Si necesitas ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero), y si estás en la zona, consulta los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
-        ],
-      },
-      {
-        heading: "Qué tener listo antes del 13 de noviembre",
-        body: [
-          "Para pedir sin prisas, ten a la mano tu logo o diseño, el texto exacto que quieres imprimir, como nombres, fechas y mensajes, y la cantidad. Los pedidos mínimos son 10 piezas en dulceros y 40 piezas en stickers de vinil. Con eso listo, aplicas el cupón y pasas directo al pago.",
-          "Después de tu pago te enviamos la prueba digital normalmente en un máximo de 24 horas, con hasta 2 rondas de ajustes. No se imprime nada sin tu aprobación.",
-          "Si piensas en regalos o posadas de diciembre, revisa las guías de [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas) y de [dulceros navideños](/blog/dulceros-navidenos-personalizados).",
+          "Después del Buen Fin, puedes pedir stickers y dulceros personalizados para posadas, bodas, baby showers, bautizos, comuniones y XV años. Para empezar, ten a la mano el diseño o logo, el texto exacto, como nombres y fechas, y la cantidad. El dulcero puede llevar el nombre de quien celebra o de tu empresa.",
+          "Si eres wedding planner o event planner, mándanos el diseño, el texto y la cantidad de cada evento. Para el relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Para la temporada, tienes ideas de [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados), [etiquetas navideñas personalizadas](/blog/etiquetas-navidenas-personalizadas) y [dulceros navideños](/blog/dulceros-navidenos-personalizados). Si estás en la zona, consulta los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
     ],
     faq: [
-      { q: "¿Cuándo es el Buen Fin 2026 en Studio Yume?", a: "Del 13 al 17 de noviembre de 2026, hora de Ciudad de México." },
-      { q: "¿Cuántos días dura el Buen Fin 2026?", a: "Son cinco días continuos, de viernes a martes, y coincide con el fin de semana largo por la Revolución Mexicana." },
-      { q: "¿Quién coordina el Buen Fin?", a: "La Secretaría de Economía y Concanaco Servytur." },
-      { q: "¿Cuál es el cupón del Buen Fin?", a: "YumeBuenFin: 15% de descuento sobre los productos de la tienda en línea, sin monto mínimo." },
-      { q: "¿El cupón se puede usar después del 17 de noviembre?", a: "No. Solo es válido durante las fechas del Buen Fin." },
-      { q: "¿El cupón quita el envío gratis?", a: `No. El envío gratis desde $${FREE_SHIPPING_THRESHOLD} se calcula con el total antes del descuento.` },
-      { q: "¿Aplica a los tatuajes temporales?", a: "Los tatuajes temporales se cotizan por WhatsApp y no se pagan con el cupón de la tienda en línea." },
-      { q: "¿Puedo pedir detalles para una boda o un baby shower con el cupón?", a: "Sí, si el producto se compra en la tienda en línea, como los dulceros personalizados o los stickers. Para piezas que se cotizan por WhatsApp, escríbenos y te contestamos." },
+      { q: "¿Los dulceros incluyen dulces?", a: "No. El dulcero llega armado y vacío, listo para llenar con los dulces o detalles que tú elijas." },
+      { q: "¿El laminado BOPP de los stickers cuesta extra?", a: "No. Va incluido en todos los stickers; lo que eliges es el acabado." },
+      { q: "¿Puedo hacer stickers con la foto de mi mascota?", a: "Sí. Envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta." },
+      { q: "¿Los stickers se venden por planilla o por pieza?", a: "Se venden por cantidad de piezas, no por planilla." },
+      { q: "¿Qué pasa si mi pedido tiene un defecto de fábrica?", a: "Se cambia, sin reembolso. Avísanos con fotos o video dentro de las 48 horas posteriores a la entrega y envía el artículo de regreso; ese envío lo pagas tú." },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
-    relatedBlogSlugs: ["etiquetas-navidenas-personalizadas", "dulceros-navidenos-personalizados", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara"],
+    relatedBlogSlugs: ["etiquetas-navidenas-personalizadas", "dulceros-navidenos-personalizados", "detalles-posada-empresa-personalizados", "que-poner-en-un-dulcero", "dulceros-personalizados-guadalajara"],
     sources: [
       { label: "El Buen Fin 2026: fechas oficiales y recomendaciones de Profeco (Ruptura 360)", url: "https://ruptura360.mx/periodismo-de-servicio/el-buen-fin-2026-fechas-oficiales-mexico/" },
-      { label: "Profeco lanza micrositio para comparar precios en el Buen Fin 2026 (Publimetro)", url: "https://www.publimetro.com.mx/noticias/2026/10/27/profeco-lanza-micrositio-para-comparar-precios-en-el-buen-fin-2026/" },
     ],
   },
   // Dulceros cluster lives in its own file (blog-dulceros.ts).
