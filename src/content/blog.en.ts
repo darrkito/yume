@@ -830,8 +830,8 @@ export const blogPostsEn: BlogPost[] = [
     "description": "Create a customer satisfaction survey, choose useful questions and share it by QR code, receipt or WhatsApp.",
     "category": "Guides",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-23",
-    "intro": "A customer satisfaction survey helps you hear how the experience went and decide what to improve. In this guide you choose the metric (CSAT, NPS or CES), write a few clear questions, decide when to send it by WhatsApp, QR code or receipt and turn the answers into actions. Keep the survey separate from any invitation to post a public review.",
+    "modifiedAt": "2026-12-07",
+    "intro": "A customer satisfaction survey helps you hear how the experience went and decide what to improve. In this guide you choose the metric (CSAT, NPS or CES), see a calculation example, write clear questions, copy a WhatsApp template, decide when to share it and turn the answers into actions.",
     "sections": [
       {
         "heading": "What is a customer satisfaction survey for?",
@@ -844,7 +844,7 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "Which metric should you choose: CSAT, NPS or CES?",
         "body": [
           "CSAT asks how satisfied someone was with a specific interaction, on a scale from 1 to 5. NPS asks how likely they are to recommend you, from 0 to 10. CES measures how much effort it took to get something done. Choose the one that matches what you want to learn.",
-          "In NPS, a 9 or 10 makes someone a promoter and a score from 0 to 6 makes them a detractor; the result is the percentage of promoters minus the percentage of detractors. CSAT is calculated as the percentage of 4 and 5 answers. The references in the table come from one provider's guide, so use them as orientation, not as an industry standard."
+          "The references in the table come from one provider's guide, so use them as orientation, not as an industry standard."
         ],
         "table": {
           "headers": ["Metric", "Scale", "How it is calculated", "Orientative reference"],
@@ -856,19 +856,60 @@ export const blogPostsEn: BlogPost[] = [
         }
       },
       {
+        "heading": "Example: how to calculate CSAT, NPS and CES",
+        "body": [
+          "To calculate CSAT, divide the 4 and 5 answers by the total and multiply by 100. For NPS, subtract the percentage of detractors from the percentage of promoters. For CES, take the average. The numbers in the table are hypothetical and only show the math.",
+          "In NPS, a 9 or 10 makes someone a promoter and a score from 0 to 6 makes them a detractor. Answers of 7 and 8 count toward the total, but they are neither promoters nor detractors."
+        ],
+        "table": {
+          "headers": ["Metric", "Sample answers", "Math", "Result"],
+          "rows": [
+            ["CSAT", "16 of 20 are 4 or 5", "16 ÷ 20 × 100", "80%"],
+            ["NPS", "Out of 20: 10 promoters, 6 scoring 7 or 8 and 4 detractors", "50% minus 20%", "+30"],
+            ["CES", "5, 4, 4, 3 and 5", "21 ÷ 5", "4.2"]
+          ]
+        }
+      },
+      {
         "heading": "How many questions and what types should you use?",
         "body": [
-          "There is no single ideal length that works for every business. What helps is giving each question a purpose: one scale to measure, one to compare and one open question to understand why. If a question will not change any decision, remove it. On WhatsApp, send one question per message.",
-          "Use the same scale for similar questions and explain the endpoints, for example “1 is very dissatisfied and 5 is very satisfied”. On WhatsApp it works to give a simple instruction, such as “reply with the number only”, so answers are easy to compare."
+          "There is no single ideal length that works for every business. What helps is giving each question a purpose: one scale to measure, one to compare and one open question to understand why. If a question will not change any decision, remove it. Use the same scale for similar questions."
         ]
       },
       {
         "heading": "What customer satisfaction survey questions can you ask?",
         "body": [
           "Use simple questions about service, the product and waiting time, plus a recommendation scale and an open response so people can explain their answer. Adapt each question to what your business offers and explain the endpoints of the scales before you share the form with customers.",
-          "Try these seven questions: 1. How satisfied were you with the service, from 1 to 5? 2. With the product or service, from 1 to 5? 3. With the wait, from 1 to 5? 4. Was the information clear? 5. Did you find what you needed? 6. How likely are you to recommend us, from 0 to 10? 7. What could we improve?",
-          "If the survey is for the delivery of a custom order, you can swap in some of these: Does the piece look like the design you approved? Did it arrive in the agreed time? Did the packaging arrive in good condition? How was the service over WhatsApp?"
-        ]
+          "If the survey is for the delivery of a custom order, you can swap some of the seven questions in the table for these: Does the piece look like the design you approved? Did it arrive in the agreed time? Did the packaging arrive in good condition? How was the service over WhatsApp?"
+        ],
+        "table": {
+          "headers": ["Topic", "Question"],
+          "rows": [
+            ["Service", "How satisfied were you with the service, from 1 to 5?"],
+            ["Product or service", "How satisfied were you with the product or service, from 1 to 5?"],
+            ["Waiting time", "How satisfied were you with the wait, from 1 to 5?"],
+            ["Clarity", "Was the information clear?"],
+            ["Need", "Did you find what you needed?"],
+            ["Recommendation", "How likely are you to recommend us, from 0 to 10?"],
+            ["Improvement", "What could we improve?"]
+          ]
+        }
+      },
+      {
+        "heading": "Customer satisfaction survey template for WhatsApp",
+        "body": [
+          "A customer satisfaction survey template for WhatsApp can start with an invitation saying that replying is voluntary, continue with a rating from 1 to 5 and end with an open question. Send one question per message and leave the 0 to 10 recommendation question for another moment.",
+          "Asking people to reply with the number only helps keep ratings easy to compare."
+        ],
+        "table": {
+          "headers": ["Moment", "Message you can adapt"],
+          "rows": [
+            ["Invitation", "Hi, could you help us with two questions about your order? Replying is voluntary."],
+            ["Rating", "From 1 to 5, how satisfied were you with your order? 1 is very dissatisfied and 5 is very satisfied. Reply with the number only."],
+            ["Comment", "What could we improve?"],
+            ["Recommendation, sent separately", "From 0 to 10, how likely are you to recommend us? Reply with the number only."]
+          ]
+        }
       },
       {
         "heading": "Where and when can you use a QR survey?",
@@ -889,8 +930,8 @@ export const blogPostsEn: BlogPost[] = [
         "heading": "How can you invite reviews without filtering customers?",
         "body": [
           "Keep the survey and the review request separate and offer both to all customers. Sending only happy customers to Google or discouraging unhappy ones goes against its review policy. The plate gives everyone the same NFC or QR path to leave an honest review.",
-          "Yume sells the [Google review NFC plate](/en/products/google-review-nfc-plate) and the [review NFC stand](/en/products/google-review-nfc-stand), not a survey tool. Yume configures both paths with the review link before shipping; the plate costs MXN $140 and the stand MXN $200, one-time, from one piece.",
-          "For the next step, see how to [set up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews) and how to get [reviews with NFC and QR](/en/blog/how-to-get-more-google-reviews-nfc-qr). If you are comparing costs, read [one-time price or subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
+          "Yume sells the [Google review NFC plate](/en/products/google-review-nfc-plate) and the [review NFC stand](/en/products/google-review-nfc-stand), not a survey tool. The current price is shown on each product page.",
+          "For the next step, see the [Google review policies](/en/blog/google-review-policies-what-you-can-and-cannot-do), how to [set up your Google profile](/en/blog/set-up-google-business-profile-and-ask-for-reviews) and how to get [reviews with NFC and QR](/en/blog/how-to-get-more-google-reviews-nfc-qr). If you are comparing costs, read [one-time price or subscription](/en/blog/google-review-plates-one-time-price-vs-subscription)."
         ]
       }
     ],
@@ -912,6 +953,14 @@ export const blogPostsEn: BlogPost[] = [
         "a": "Yes. You can order one plate or stand; both have NFC and QR configured with your review link before shipping."
       },
       {
+        "q": "Do the plate or stand need a subscription or an app?",
+        "a": "No. They are a one-time purchase, with no subscription and no app."
+      },
+      {
+        "q": "What is the difference between the plate and the stand?",
+        "a": "The plate has an adhesive to attach it and the stand sits upright, with nothing to stick. Both are available in white or black."
+      },
+      {
         "q": "Does the piece guarantee more reviews?",
         "a": "No. It makes the link easier to reach; each person decides whether to leave feedback and what to write."
       }
@@ -922,6 +971,7 @@ export const blogPostsEn: BlogPost[] = [
     ],
     "relatedBlogSlugs": [
       "set-up-google-business-profile-and-ask-for-reviews",
+      "google-review-policies-what-you-can-and-cannot-do",
       "google-review-plates-one-time-price-vs-subscription",
       "how-to-get-more-google-reviews-nfc-qr",
       "nfc-plate-vs-printed-qr-code-for-reviews",

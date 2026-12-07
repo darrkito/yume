@@ -910,21 +910,21 @@ export const blogPosts: BlogPost[] = [
     "description": "Aprende a crear una encuesta de satisfacción del cliente, elegir preguntas y compartirla por QR, ticket o WhatsApp.",
     "category": "Guías",
     "publishedAt": "2026-11-03",
-    "modifiedAt": "2026-11-23",
-    "intro": "Una encuesta de satisfacción del cliente te ayuda a escuchar cómo fue la experiencia y a decidir qué mejorar. En esta guía eliges la métrica (CSAT, NPS o CES), armas pocas preguntas claras, decides cuándo enviarla por WhatsApp, QR o ticket y conviertes las respuestas en acciones. Mantén la encuesta separada de cualquier invitación a escribir una reseña pública.",
+    "modifiedAt": "2026-12-07",
+    "intro": "Una encuesta de satisfacción del cliente te ayuda a escuchar cómo fue la experiencia y a decidir qué mejorar. En esta guía eliges la métrica (CSAT, NPS o CES), ves un ejemplo de cálculo, armas preguntas claras, copias una plantilla para WhatsApp, decides cuándo compartirla y conviertes las respuestas en acciones.",
     "sections": [
       {
         "heading": "¿Qué es una encuesta de satisfacción del cliente y para qué sirve?",
         "body": [
           "Una encuesta de satisfacción del cliente es un conjunto breve de preguntas que mide cómo vivió alguien una compra, una entrega o un servicio. Sirve para detectar qué funcionó y qué falló, y para decidir una mejora concreta. Antes de escribirla, define qué decisión tomarás con las respuestas.",
-          "Si vendes piezas personalizadas por encargo, conviene separar dos momentos: una encuesta de entrega, para saber cómo llegó el pedido, y otra de recomendación, para saber si hablarías bien del negocio. Mezclarlas en un solo formulario confunde a quien responde. Y evita pedir datos que no vas a usar."
+          "Si vendes piezas personalizadas por encargo, conviene separar dos momentos: una encuesta de entrega, para saber cómo llegó el pedido, y otra de recomendación, para saber si hablarían bien del negocio. Mezclarlas en un solo formulario confunde a quien responde. Y evita pedir datos que no vas a usar."
         ]
       },
       {
         "heading": "¿Qué métrica elegir: CSAT, NPS o CES?",
         "body": [
           "CSAT pregunta qué tan satisfecho quedó la persona con una interacción concreta, en una escala de 1 a 5. NPS pregunta qué tan probable es que te recomiende, de 0 a 10. CES mide el esfuerzo que le costó resolver algo. Elige según lo que quieras saber.",
-          "En el NPS, quien responde 9 o 10 es promotor y quien responde de 0 a 6 es detractor; el resultado es el porcentaje de promotores menos el porcentaje de detractores. El CSAT se calcula como el porcentaje de respuestas 4 y 5. Las referencias de la tabla vienen de la guía de un solo proveedor, así que úsalas como orientación y no como estándar del sector."
+          "Las referencias de la tabla vienen de la guía de un solo proveedor, así que úsalas como orientación y no como estándar del sector."
         ],
         "table": {
           "headers": ["Métrica", "Escala", "Cómo se calcula", "Referencia orientativa"],
@@ -936,19 +936,60 @@ export const blogPosts: BlogPost[] = [
         }
       },
       {
+        "heading": "Ejemplo: cómo calcular CSAT, NPS y CES",
+        "body": [
+          "Para calcular el CSAT divide las respuestas 4 y 5 entre el total y multiplica por 100. Para el NPS resta el porcentaje de detractores al de promotores. Para el CES saca el promedio. Los números de la tabla son hipotéticos y solo muestran la operación.",
+          "En el NPS, quien responde 9 o 10 es promotor y quien responde de 0 a 6 es detractor. Las respuestas 7 y 8 cuentan en el total, pero no son de promotores ni de detractores."
+        ],
+        "table": {
+          "headers": ["Métrica", "Respuestas de ejemplo", "Operación", "Resultado"],
+          "rows": [
+            ["CSAT", "16 de 20 son 4 o 5", "16 ÷ 20 × 100", "80%"],
+            ["NPS", "De 20: 10 promotores, 6 con 7 u 8 y 4 detractores", "50% menos 20%", "+30"],
+            ["CES", "5, 4, 4, 3 y 5", "21 ÷ 5", "4.2"]
+          ]
+        }
+      },
+      {
         "heading": "¿Cuántas preguntas y de qué tipo conviene usar?",
         "body": [
-          "No hay una longitud ideal que sirva para todos los negocios. Lo que sí ayuda es que cada pregunta tenga un propósito: una escala para medir, otra para comparar y una abierta para entender el porqué. Si una pregunta no cambia ninguna decisión, quítala. Por WhatsApp, envía una pregunta por mensaje.",
-          "Usa la misma escala en preguntas parecidas y explica los extremos, por ejemplo «1 es muy insatisfecho y 5 es muy satisfecho». Por WhatsApp funciona dar una instrucción simple, como «responde solo con el número», para que las respuestas sean fáciles de comparar."
+          "No hay una longitud ideal que sirva para todos los negocios. Lo que sí ayuda es que cada pregunta tenga un propósito: una escala para medir, otra para comparar y una abierta para entender el porqué. Si una pregunta no cambia ninguna decisión, quítala. Usa la misma escala en preguntas parecidas."
         ]
       },
       {
         "heading": "¿Qué preguntas para encuesta de satisfacción puedes usar?",
         "body": [
           "Usa preguntas sencillas sobre la atención, el producto y el tiempo de espera, además de una escala de recomendación y un espacio abierto para que expliquen su respuesta. Ajusta cada pregunta a lo que ofreces y explica los extremos de las escalas antes de compartir el formulario con tus clientes.",
-          "Prueba estas siete preguntas: 1. ¿Qué tan satisfecho quedaste con la atención, de 1 a 5? 2. ¿Con el producto o servicio, de 1 a 5? 3. ¿Con el tiempo de espera, de 1 a 5? 4. ¿Fue clara la información? 5. ¿Encontraste lo que necesitabas? 6. ¿Qué tan probable es que nos recomiendes, de 0 a 10? 7. ¿Qué podríamos mejorar?",
-          "Si la encuesta es para la entrega de un pedido personalizado, puedes cambiar algunas por estas: ¿La pieza se parece al diseño que aprobaste? ¿Llegó en el tiempo acordado? ¿El empaque llegó en buen estado? ¿Cómo fue el trato por WhatsApp?"
-        ]
+          "Si la encuesta es para la entrega de un pedido personalizado, puedes cambiar algunas de las siete preguntas de la tabla por estas: ¿La pieza se parece al diseño que aprobaste? ¿Llegó en el tiempo acordado? ¿El empaque llegó en buen estado? ¿Cómo fue el trato por WhatsApp?"
+        ],
+        "table": {
+          "headers": ["Tema", "Pregunta"],
+          "rows": [
+            ["Atención", "¿Qué tan satisfecho quedaste con la atención, de 1 a 5?"],
+            ["Producto o servicio", "¿Qué tan satisfecho quedaste con el producto o servicio, de 1 a 5?"],
+            ["Tiempo de espera", "¿Qué tan satisfecho quedaste con el tiempo de espera, de 1 a 5?"],
+            ["Claridad", "¿Fue clara la información?"],
+            ["Necesidad", "¿Encontraste lo que necesitabas?"],
+            ["Recomendación", "¿Qué tan probable es que nos recomiendes, de 0 a 10?"],
+            ["Mejora", "¿Qué podríamos mejorar?"]
+          ]
+        }
+      },
+      {
+        "heading": "Plantilla de encuesta de satisfacción del cliente por WhatsApp",
+        "body": [
+          "Una plantilla de encuesta de satisfacción del cliente por WhatsApp puede empezar con una invitación que aclare que responder es voluntario, seguir con una calificación de 1 a 5 y cerrar con una pregunta abierta. Envía una pregunta por mensaje y deja la recomendación de 0 a 10 para otro momento.",
+          "Pedir que respondan solo con el número ayuda a que las calificaciones sean fáciles de comparar."
+        ],
+        "table": {
+          "headers": ["Momento", "Mensaje que puedes adaptar"],
+          "rows": [
+            ["Invitación", "Hola, ¿nos ayudas con dos preguntas sobre tu pedido? Responder es voluntario."],
+            ["Calificación", "Del 1 al 5, ¿qué tan satisfecho quedaste con tu pedido? 1 es muy insatisfecho y 5 es muy satisfecho. Responde solo con el número."],
+            ["Comentario", "¿Qué podríamos mejorar?"],
+            ["Recomendación, por separado", "Del 0 al 10, ¿qué tan probable es que nos recomiendes? Responde solo con el número."]
+          ]
+        }
       },
       {
         "heading": "¿Dónde y cuándo aplicar la encuesta con código QR?",
@@ -969,8 +1010,8 @@ export const blogPosts: BlogPost[] = [
         "heading": "¿Cómo invitar a una reseña sin filtrar clientes?",
         "body": [
           "Mantén la encuesta y la petición de reseña separadas y ofrece ambas a todos los clientes. Enviar solo a clientes satisfechos a Google o desalentar a los insatisfechos va contra su política de reseñas. La placa ofrece a todos la misma vía por NFC o QR para dejar una opinión honesta.",
-          "Yume vende la [placa NFC para reseñas](/productos/placa-resena-google-nfc) y el [stand NFC para reseñas](/productos/stand-resena-google-nfc), no una herramienta de encuestas. Yume configura ambas vías con el enlace de reseñas antes del envío; la placa cuesta $140 MXN y el stand $200 MXN, pago único, desde una pieza.",
-          "Para dar el siguiente paso, revisa cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas) y cómo conseguir [reseñas con NFC y QR](/blog/como-conseguir-mas-resenas-de-google-nfc-qr). Si comparas costos, mira [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
+          "Yume vende la [placa NFC para reseñas](/productos/placa-resena-google-nfc) y el [stand NFC para reseñas](/productos/stand-resena-google-nfc), no una herramienta de encuestas. El precio vigente aparece en cada ficha.",
+          "Para dar el siguiente paso, revisa las [políticas de reseñas de Google](/blog/que-si-y-que-no-pedir-resenas-google-politicas), cómo [configurar tu perfil de Google](/blog/como-configurar-perfil-de-google-y-pedir-resenas) y cómo conseguir [reseñas con NFC y QR](/blog/como-conseguir-mas-resenas-de-google-nfc-qr). Si comparas costos, mira [pago único o suscripción](/blog/placas-resenas-google-pago-unico-vs-suscripcion)."
         ]
       }
     ],
@@ -992,6 +1033,14 @@ export const blogPosts: BlogPost[] = [
         "a": "Sí. Puedes pedir una placa o un stand; ambos tienen NFC y QR configurados con tu enlace de reseñas antes del envío."
       },
       {
+        "q": "¿La placa o el stand necesitan suscripción o app?",
+        "a": "No. Se compran con un pago único, sin suscripción ni app."
+      },
+      {
+        "q": "¿En qué se diferencian la placa y el stand?",
+        "a": "La placa lleva adhesivo para fijarse y el stand se mantiene de pie, sin pegar. Los dos están disponibles en blanco o negro."
+      },
+      {
         "q": "¿La pieza garantiza más reseñas?",
         "a": "No. Facilita el acceso al enlace; cada persona decide si deja una opinión y qué escribe."
       }
@@ -1002,6 +1051,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "relatedBlogSlugs": [
       "como-configurar-perfil-de-google-y-pedir-resenas",
+      "que-si-y-que-no-pedir-resenas-google-politicas",
       "placas-resenas-google-pago-unico-vs-suscripcion",
       "como-conseguir-mas-resenas-de-google-nfc-qr",
       "placa-nfc-vs-codigo-qr-impreso-resenas",
