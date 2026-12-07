@@ -6726,14 +6726,14 @@ export const blogPosts: BlogPost[] = [
       "Ideas de regalo sorpresa personalizado con dulceros para mamá, pareja o boda: qué poner dentro, qué personalizar y cómo planear la entrega.",
     category: "Guías",
     publishedAt: "2026-11-05",
-    modifiedAt: "2026-11-23",
+    modifiedAt: "2026-12-07",
     intro:
-      "Regalar dulces es fácil; lograr que se sientan como un regalo sorpresa personalizado es lo difícil. Un dulcero con nombre y temática convierte los dulces favoritos de mamá, de tu pareja o de tus invitados en un detalle que se ve pensado. Aquí van ideas por ocasión y por persona, qué personalizar, qué poner dentro y cómo pedirlo con tiempo.",
+      "Regalar dulces es fácil; lograr que se sientan como un regalo sorpresa personalizado es lo difícil. Un dulcero con nombre y temática convierte los dulces favoritos de mamá, de tu pareja o de tus invitados en un detalle que se ve pensado. Aquí van ideas por ocasión y por persona, qué personalizar, qué poner dentro y cómo pedirlo.",
     sections: [
       {
         heading: "¿Qué es un regalo sorpresa personalizado con dulcero?",
         body: [
-          "Un regalo sorpresa personalizado con dulcero es un contenedor tipo lunch box, con asa, que lleva el nombre y la temática que elijas. Llega armado y vacío, así que tú lo llenas con los dulces de esa persona. Sirve para cumpleaños, aniversarios, bodas y como detalle de mesa en un evento.",
+          "Un regalo sorpresa personalizado con dulcero es un contenedor tipo lunch box, con asa, que lleva el nombre y la temática que elijas, y que llenas con los dulces de esa persona. Sirve para cumpleaños, aniversarios, bodas y como detalle de mesa en un evento.",
           "Funciona cuando lleva algo que solo tiene sentido para esa persona: su nombre, una temática o un detalle que le encante. Un dulcero junta las dos cosas: son dulces que disfruta y un diseño hecho solo para ella o para él.",
         ],
       },
@@ -6741,14 +6741,20 @@ export const blogPosts: BlogPost[] = [
         heading: "Ideas de regalo sorpresa con dulces para mamá",
         body: [
           "Para mamá funciona un dulcero con su nombre y una temática que ella reconozca, como flores o sus colores favoritos. Tú eliges qué lleva dentro: sus dulces de siempre, chocolates o galletas. Así el regalo se ve cuidado y sabe a lo que a ella le gusta.",
-          "Si la sorpresa es de parte de varios hijos, puedes pedir un dulcero para cada hermana, tía o abuela, cada uno con su nombre. El pedido mínimo es de 10 piezas, así que esta idea encaja mejor cuando el regalo se reparte entre varias personas. Si no sabes qué llevar dentro, revisa la guía de [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
+          "Si la sorpresa es de parte de varios hijos, puedes pedir un dulcero para cada hermana, tía o abuela, cada uno con su nombre. El pedido mínimo es de 10 piezas, así que esta idea encaja mejor cuando el regalo se reparte entre varias personas.",
         ],
       },
       {
         heading: "Ideas para tu pareja: aniversario, cumpleaños y San Valentín",
         body: [
           "Para tu pareja, el dulcero puede llevar sus nombres juntos y una temática que recuerde algo de ustedes, como un viaje o un color. Funciona para un aniversario, un cumpleaños o San Valentín. Adentro van sus dulces favoritos, y el diseño es lo que lo vuelve un regalo y no solo una caja de dulces.",
-          "Para un aniversario, un dulcero con los dos nombres y los colores que los representan se ve como un detalle planeado.",
+        ],
+      },
+      {
+        heading: "Regalo sorpresa para cumpleaños, baby shower, bautizo o graduación",
+        body: [
+          "Para estas celebraciones, el regalo sorpresa se arma igual: eliges un nombre y una temática ligada a la ocasión, como los colores de la fiesta o algo que le encante a quien festejas. Como son eventos con invitados, cada dulcero puede quedarse como recuerdo de ese día.",
+          "Para inspirarte según la ocasión, tenemos ideas de [detalles para cumpleaños de adultos](/blog/detalles-cumpleanos-adultos-personalizados), [recuerdos de baby shower](/blog/recuerdos-baby-shower-personalizados), [dulceros para bautizo](/blog/dulceros-para-bautizo-y-primera-comunion) y [dulceros para graduación](/blog/dulceros-para-graduacion).",
         ],
       },
       {
@@ -6772,29 +6778,31 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué poner dentro del dulcero de regalo",
         body: [
           "El dulcero llega armado y vacío, así que tú decides el relleno y ahí está la sorpresa. Elige los dulces favoritos de quien lo recibe: chocolates, galletas, gomitas o dulces tradicionales mexicanos. Lo importante es que el relleno se parezca a esa persona y que el diseño del dulcero haga el resto.",
-          "Si la persona homenajeada es de otro estado, puedes rellenar con dulces tradicionales de ahí para que el regalo le recuerde su casa. Para más opciones, revisa [qué dulces le puedo poner a un dulcero](/blog/que-dulces-le-puedo-poner-a-un-dulcero).",
+          "Para más opciones, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero) y [qué dulces le puedo poner a un dulcero](/blog/que-dulces-le-puedo-poner-a-un-dulcero).",
         ],
       },
       {
         heading: "Qué personalizar: nombre, temática y detalles",
         body: [
           "La personalización de nuestro dulcero incluye el nombre y la temática que elijas. Con eso puedes armar un regalo para una persona concreta, con un tema que le guste. Cualquier otro detalle, como una fecha o una frase, se consulta por WhatsApp al cotizar, porque depende del diseño.",
-          "Mándanos una referencia de los colores o del estilo que le gusta a esa persona y adaptamos el diseño. Puedes ver la ficha de los [dulceros personalizados](/productos/dulceros-personalizados). Si quieres sumar un detalle pequeño con el mismo diseño, también puedes pedir [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
+          "Mándanos una referencia de los colores o del estilo que le gusta a esa persona y adaptamos el diseño. Puedes ver la ficha de los [dulceros personalizados](/productos/dulceros-personalizados).",
+          "Si quieres sumar un detalle pequeño, los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) admiten cualquier diseño, personaje, mascota o foto. Se piden desde 40 piezas y también llevan prueba digital antes de imprimir.",
         ],
       },
       {
         heading: "Para bodas, planners y eventos de empresa",
         body: [
           "Un dulcero también funciona como detalle de mesa o recuerdo para una boda, un cumpleaños o un evento de empresa. Si eres planner o organizas un evento, puedes pedir varios con el nombre y la temática del evento, siempre con prueba digital antes de producir.",
-          "La cantidad exacta y los tiempos de tu evento se confirman por WhatsApp al cotizar. Para bodas, mira la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) o las ideas de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower). Si tu fecha cae en temporada, revisa los [dulceros para Día de Muertos](/blog/dulceros-dia-de-muertos-noviembre) o los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
+          "Para bodas, mira la guía de [mesa de dulces para boda](/blog/mesa-de-dulces-para-boda) o las ideas de [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower). Si organizas eventos para otros, está la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados), y para tu empresa, los [detalles de aniversario empresarial](/blog/aniversario-empresa-detalles-personalizados).",
+          "Si tu fecha cae en temporada, revisa los [dulceros para Día de Muertos](/blog/dulceros-dia-de-muertos-noviembre) o los [dulceros navideños personalizados](/blog/dulceros-navidenos-personalizados).",
         ],
       },
       {
         heading: "Cómo coordinar la sorpresa y pedirlo con anticipación",
         body: [
-          "Para coordinar la sorpresa, primero cotizas por WhatsApp, te enviamos una prueba digital del diseño y nada se produce hasta que la apruebas. Para fechas concretas, como un aniversario o San Valentín, pregunta por los tiempos de producción y envío antes de decidir.",
-          "Un orden sencillo: define a quién va dirigida la sorpresa y la ocasión, elige el nombre y la temática, manda una referencia de colores, cotiza por WhatsApp, aprueba la prueba digital y, cuando llegue, rellena el dulcero con los dulces que elegiste.",
-          "Atendemos Guadalajara, Zapopan y enviamos a todo México. Si estás en la zona, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara). Escríbenos por WhatsApp con la ocasión, el nombre y la fecha en que lo necesitas, y te decimos qué se puede hacer.",
+          "Para coordinar la sorpresa, primero cotizas por WhatsApp con la ocasión, el nombre y la fecha en que lo necesitas. Después te enviamos una prueba digital del diseño y nada se produce hasta que la apruebas. Así revisas el nombre y la temática antes de la producción.",
+          "El precio vigente por pieza está en la ficha de [dulceros para regalar](/productos/dulceros-personalizados), donde puedes elegir la cantidad o escribirla.",
+          "Atendemos Guadalajara, Zapopan y enviamos a todo México. Si estás en la zona, revisa los [dulceros personalizados en Guadalajara](/blog/dulceros-personalizados-guadalajara).",
         ],
       },
     ],
@@ -6803,24 +6811,24 @@ export const blogPosts: BlogPost[] = [
     sources: [],
     faq: [
       {
-        q: "¿Los dulceros incluyen dulces?",
-        a: "No. El dulcero llega armado y vacío, listo para que lo llenes con los dulces que elijas.",
-      },
-      {
-        q: "¿Qué se puede personalizar en el dulcero?",
-        a: "El nombre y la temática que elijas. Si quieres sumar una fecha o una frase, escríbenos por WhatsApp al cotizar y te confirmamos.",
-      },
-      {
-        q: "¿Cuál es el pedido mínimo?",
-        a: "El pedido mínimo es de 10 piezas.",
-      },
-      {
-        q: "¿Veo el diseño antes de que se produzca?",
-        a: "Sí. Te enviamos una prueba digital del diseño y nada se produce hasta que la apruebas.",
-      },
-      {
         q: "¿Con cuánto tiempo debo pedirlo para una fecha especial?",
         a: "Depende de la fecha. Escríbenos por WhatsApp con el día en que lo necesitas y te confirmamos los tiempos de producción y envío.",
+      },
+      {
+        q: "¿Cómo se paga el pedido?",
+        a: "Si pides por WhatsApp, la producción empieza con un anticipo del 50%. Si compras en línea, se cobra el total.",
+      },
+      {
+        q: "¿Puedo poner el logo de mi empresa en el dulcero?",
+        a: "Sí. La personalización puede incluir el logo de tu marca, útil para un regalo a colaboradores o clientes.",
+      },
+      {
+        q: "¿También hacen números de mesa para bodas?",
+        a: "Sí, hacemos números de mesa. Escríbenos por WhatsApp para cotizarlos.",
+      },
+      {
+        q: "¿Qué pasa si llega con un defecto de fábrica?",
+        a: "Se hace cambio, sin reembolso. Avisa dentro de las 48 horas posteriores a la entrega con fotos o video y envía el artículo de regreso; ese envío lo pagas tú.",
       },
     ],
   },

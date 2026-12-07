@@ -6286,14 +6286,14 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized surprise gift ideas with candy boxes for mom, your partner or a wedding: what goes inside, what to personalize and how to plan delivery.",
     category: "Guides",
     publishedAt: "2026-11-05",
-    modifiedAt: "2026-11-23",
+    modifiedAt: "2026-12-07",
     intro:
-      "Giving candy is easy; making it feel like a personalized surprise gift is the hard part. A candy box (dulcero) with a name and a theme turns the favorite sweets of your mom, your partner or your guests into a gift that looks planned. Here are ideas by occasion and by person, what to personalize, what to put inside and how to order with time to spare.",
+      "Giving candy is easy; making it feel like a personalized surprise gift is the hard part. A candy box (dulcero) with a name and a theme turns the favorite sweets of your mom, your partner or your guests into a gift that looks planned. Here are ideas by occasion and by person, what to personalize, what to put inside and how to order.",
     sections: [
       {
         heading: "What is a personalized surprise gift with a candy box?",
         body: [
-          "A personalized surprise gift with a candy box is a lunch box style container with a handle that carries the name and theme you choose. It arrives assembled and empty, so you fill it with that person's favorite sweets. It works for birthdays, anniversaries, weddings and as a table detail at an event.",
+          "A personalized surprise gift with a candy box is a lunch box style container with a handle that carries the name and theme you choose, and that you fill with that person's favorite sweets. It works for birthdays, anniversaries, weddings and as a table detail at an event.",
           "It works when it carries something that only makes sense for that person: a name, a theme or a detail they love. A candy box brings both together: sweets they enjoy and a design made just for them.",
         ],
       },
@@ -6301,14 +6301,20 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Surprise gift ideas with candy for mom",
         body: [
           "For mom, a candy box with her name and a theme she recognizes, like flowers or her favorite colors, works well. You choose what goes inside: her usual sweets, chocolates or cookies. That way the gift looks cared for and tastes like what she loves.",
-          "If the surprise comes from several children, you can order one candy box for each sister, aunt or grandmother, each with her own name. The minimum order is 10 pieces, so this idea fits best when the gift is shared among several people. If you are unsure what to put inside, see the guide to [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box).",
+          "If the surprise comes from several children, you can order one candy box for each sister, aunt or grandmother, each with her own name. The minimum order is 10 pieces, so this idea fits best when the gift is shared among several people.",
         ],
       },
       {
         heading: "Ideas for your partner: anniversary, birthday and Valentine's Day",
         body: [
           "For your partner, the candy box can carry both your names and a theme that recalls something about you two, like a trip or a color. It works for an anniversary, a birthday or Valentine's Day. The sweets inside are their favorites, and the design is what turns it into a gift and not just a box of candy.",
-          "For an anniversary, a candy box with both names and the colors that represent you two looks like a planned detail.",
+        ],
+      },
+      {
+        heading: "Surprise gifts for birthdays, baby showers, baptisms or graduations",
+        body: [
+          "For these celebrations, the surprise gift comes together the same way: you choose a name and a theme tied to the occasion, like the party colors or something the person you are celebrating loves. Since these are events with guests, each candy box can stay as a keepsake of the day.",
+          "For inspiration by occasion, see our ideas for [adult birthday favors](/en/blog/personalized-adult-birthday-favors), [baby shower favors](/en/blog/personalized-baby-shower-favors), [baptism favor boxes](/en/blog/baptism-and-first-communion-favor-boxes) and [graduation favor boxes](/en/blog/graduation-favor-boxes).",
         ],
       },
       {
@@ -6332,29 +6338,31 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What to put inside the gift candy box",
         body: [
           "The candy box arrives assembled and empty, so you decide what goes inside, and that is where the surprise is. Pick the recipient's favorite sweets: chocolates, cookies, gummies or traditional Mexican candy. What matters is that the filling feels like that person and the design of the candy box does the rest.",
-          "If the honoree is from another state, you can fill the box with traditional sweets from there so the gift reminds them of home. For more options, see [what candy to put in a candy box](/en/blog/what-candy-to-put-in-a-candy-box-by-occasion).",
+          "For more options, see [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box) and [what candy to put in a candy box](/en/blog/what-candy-to-put-in-a-candy-box-by-occasion).",
         ],
       },
       {
         heading: "What to personalize: name, theme and details",
         body: [
           "The personalization of our candy box includes the name and the theme you choose. With that you can build a gift for one person, with a theme they like. Any other detail, like a date or a phrase, is checked over WhatsApp when you request a quote, because it depends on the design.",
-          "Send us a reference of the colors or the style that person likes and we adapt the design. You can see the page for our [personalized candy boxes](/en/products/personalized-party-favor-boxes). If you want to add a small detail with the same design, you can also order [personalized vinyl stickers](/en/products/waterproof-vinyl-stickers).",
+          "Send us a reference of the colors or the style that person likes and we adapt the design. You can see the page for our [personalized candy boxes](/en/products/personalized-party-favor-boxes).",
+          "If you want to add a small detail, our [personalized vinyl stickers](/en/products/waterproof-vinyl-stickers) take any design, character, pet or photo. They start at 40 pieces and also come with a digital proof before printing.",
         ],
       },
       {
         heading: "For weddings, planners and company events",
         body: [
           "A candy box can also work as a table detail or keepsake for a wedding, a birthday or a company event. If you are a planner or you organize an event, you can order several with the event's name and theme, always with a digital proof before production.",
-          "The exact quantity and the timing for your event are confirmed over WhatsApp when you request a quote. For weddings, see the guide to a [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes) or ideas for [wedding, quinceañera and baby shower favor boxes](/en/blog/wedding-quinceanera-baby-shower-favor-boxes). If your date falls in season, see [Day of the Dead and November candy boxes](/en/blog/day-of-the-dead-and-november-party-favor-boxes) or [personalized Christmas candy boxes](/en/blog/personalized-christmas-treat-boxes).",
+          "For weddings, see the guide to a [wedding candy table](/en/blog/wedding-candy-table-custom-candy-boxes) or ideas for [wedding, quinceañera and baby shower favor boxes](/en/blog/wedding-quinceanera-baby-shower-favor-boxes). If you plan events for others, there is a [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier), and for your company, [company anniversary details](/en/blog/company-anniversary-custom-details).",
+          "If your date falls in season, see [Day of the Dead and November candy boxes](/en/blog/day-of-the-dead-and-november-party-favor-boxes) or [personalized Christmas candy boxes](/en/blog/personalized-christmas-treat-boxes).",
         ],
       },
       {
         heading: "How to coordinate the surprise and order ahead",
         body: [
-          "To coordinate the surprise, you quote over WhatsApp first, we send a digital proof of the design, and nothing is produced until you approve it. For a specific date, like an anniversary or Valentine's Day, ask about production and shipping times before you decide.",
-          "A simple order: define who the surprise is for and the occasion, choose the name and the theme, send a color reference, quote over WhatsApp, approve the digital proof and, when it arrives, fill the candy box with the sweets you chose.",
-          "We serve Guadalajara, Zapopan and ship across Mexico. If you are in the area, see [personalized candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara). Write to us on WhatsApp with the occasion, the name and the date you need it, and we will tell you what is possible.",
+          "To coordinate the surprise, you first quote over WhatsApp with the occasion, the name and the date you need it. Then we send a digital proof of the design, and nothing is produced until you approve it. That way you check the name and theme before production.",
+          "The current price per piece is on the page for [candy boxes to gift](/en/products/personalized-party-favor-boxes), where you can pick the quantity or type it in.",
+          "We serve Guadalajara, Zapopan and ship across Mexico. If you are in the area, see [personalized candy boxes in Guadalajara](/en/blog/personalized-party-favor-boxes-guadalajara).",
         ],
       },
     ],
@@ -6363,24 +6371,24 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "Do the candy boxes come with candy?",
-        a: "No. The candy box arrives assembled and empty, ready for you to fill with the sweets you choose.",
-      },
-      {
-        q: "What can be personalized on the candy box?",
-        a: "The name and the theme you choose. If you want to add a date or a phrase, write to us on WhatsApp when you quote and we will confirm.",
-      },
-      {
-        q: "What is the minimum order?",
-        a: "The minimum order is 10 pieces.",
-      },
-      {
-        q: "Do I see the design before it is produced?",
-        a: "Yes. We send a digital proof of the design and nothing is produced until you approve it.",
-      },
-      {
         q: "How far ahead should I order for a special date?",
         a: "It depends on the date. Write to us on WhatsApp with the day you need it and we will confirm production and shipping times.",
+      },
+      {
+        q: "How do I pay for the order?",
+        a: "If you order over WhatsApp, production starts with a 50% deposit. If you buy online, the full amount is charged.",
+      },
+      {
+        q: "Can I put my company logo on the candy box?",
+        a: "Yes. The personalization can include your brand's logo, useful for a gift to your team or clients.",
+      },
+      {
+        q: "Do you also make table numbers for weddings?",
+        a: "Yes, we make table numbers. Write to us on WhatsApp to get a quote.",
+      },
+      {
+        q: "What if it arrives with a factory defect?",
+        a: "We exchange it, with no refund. Tell us within 48 hours of delivery with photos or video and send the item back; you pay that return shipping.",
       },
     ],
     relatedBlogSlugs: ["what-to-put-in-a-party-favor-box", "what-candy-to-put-in-a-candy-box-by-occasion", "personalized-party-favor-boxes-guadalajara", "wedding-candy-table-custom-candy-boxes", "wedding-quinceanera-baby-shower-favor-boxes", "day-of-the-dead-and-november-party-favor-boxes", "personalized-christmas-treat-boxes"],
