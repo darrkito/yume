@@ -9387,6 +9387,73 @@ export const blogPostsEn: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "candy-variety-for-favor-boxes-planner-guide",
+    title: "Candy variety for favor boxes: a guide for planners",
+    description:
+      "Candy variety for favor boxes at weddings and events: build the mix, ask about allergies and set the kids' assortment apart. A guide for planners.",
+    category: "Guides",
+    publishedAt: "2026-12-08",
+    intro:
+      "Yume delivers each favor box assembled and empty, with a 10-piece minimum order, so you define the assortment with your client. To decide it, match flavors against your guests' allergies and ages.",
+    sections: [
+      {
+        heading: "How to build the candy variety for each event",
+        body: [
+          "Build the mix by groups and decide with your client which ones go in: chili candy, gummies, chocolates and traditional Mexican sweets. Traditional options include amaranth alegría, quince, guava, tejocote or mango fruit paste (ate), coconut sweets and palanqueta, which contains peanut.",
+          "For a wedding, see these [wedding candy ideas](/en/blog/what-sweets-to-put-in-a-wedding-candy-dish). To work out the filling, check [how many sweets per box](/en/blog/how-many-sweets-per-candy-box-per-guest).",
+        ],
+      },
+      {
+        heading: "What to ask about allergies before buying",
+        body: [
+          "Ask in the RSVP whether anyone is allergic to peanut, tree nuts, egg, cow's milk, wheat or soy. CEVECE, a State of Mexico health agency, lists them among the foods most often linked to childhood allergies.",
+          "It is not a complete list, so leave a space for each guest to write down other allergies.",
+        ],
+      },
+      {
+        heading: "What to change if young children will attend",
+        body: [
+          "Keep the children's assortment separate from the adults'. HealthyChildren, from the American Academy of Pediatrics, says to keep these out of reach of children under 4, or according to each child's development: hard, sticky or gooey candy, marshmallows, chewing gum, nuts, seeds and popcorn.",
+          "The Spanish Association of Pediatrics rates hard candy, gummies, chewing gum, sugared almonds and popcorn as high risk up to ages 3 to 6.",
+        ],
+        table: {
+          headers: ["Candy", "What to check before including it"],
+          rows: [
+            ["Hard candy and chewing gum", "Choking risk for young children"],
+            ["Gummies", "High risk up to ages 3 to 6 according to the AEP"],
+            ["Marshmallows", "Choking risk according to HealthyChildren"],
+            ["Sugared almonds", "Contain almond and carry a choking risk"],
+            ["Palanqueta", "Contains peanut"],
+          ],
+        },
+      },
+      {
+        heading: "Labels and allergens: what to tell your client",
+        body: [
+          "Keep the original label of every candy and do not promise allergen-free favor boxes. In Mexico, prepackaged foods declare allergens preceded by 'Contiene' (contains) or 'Puede contener' (may contain), according to the Garrigues law firm's summary of the NOM-051 standard.",
+          "If you combine several candies in one box, tell your client that cross-contact is possible.",
+        ],
+      },
+      {
+        heading: "How to order the boxes: proof, payment and exchanges",
+        body: [
+          "Order your [personalized favor boxes](/en/products/personalized-party-favor-boxes) with a name and theme or logo; they are lunch box style, with a handle, and the current price is on the product page. We send you a digital proof first, and nothing is produced until you approve it.",
+          "For WhatsApp orders, production starts with a 50% deposit; online checkout charges the full amount. A factory defect is resolved with an exchange, with no refund: report it within 48 hours of delivery with photos or video and send the item back, with return shipping paid by you.",
+          "To organize your timeline use the [planner order checklist](/en/blog/planner-checklist-custom-favors-order-event), and to talk about your event go to the [contact page](/en/contact).",
+        ],
+      },
+    ],
+    relatedProductSlugs: ["dulceros-personalizados"],
+    relatedBlogSlugs: ["what-sweets-to-put-in-a-wedding-candy-dish", "how-many-sweets-per-candy-box-per-guest", "planner-checklist-custom-favors-order-event", "digital-proof-event-order-planners"],
+    sources: [
+      { label: "HealthyChildren (AAP): choking prevention (in Spanish)", url: "https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/Paginas/Choking-Prevention.aspx" },
+      { label: "EnFamilia (AEP): choking truths and myths (in Spanish)", url: "https://enfamilia.aeped.es/printpdf/noticias/5-verdades-5-mitos-sobre-atragantamientos" },
+      { label: "CEVECE State of Mexico: allergy leaflet (in Spanish)", url: "https://cevece.edomex.gob.mx/sites/cevece.edomex.gob.mx/files/files/docs/tripticos/2019/Semana15.pdf" },
+      { label: "Garrigues: food and beverage labeling in Mexico (in Spanish)", url: "https://www.garrigues.com/sites/default/files/noticias/files/mexico_etiquetado_alimentos_bebidas.pdf" },
+      { label: "Tus Buenas Noticias: Mexican sweets (in Spanish)", url: "https://www.tusbuenasnoticias.com/noticias/mexico/2023/01/04/17261-conoce-algunos-dulces-100-por_ciento-mexicanos" },
+    ],
+  },
 ];
 
 export function getBlogPostEn(slug: string) {

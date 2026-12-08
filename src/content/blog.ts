@@ -9846,6 +9846,73 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "variedad-dulces-dulceros-guia-planners",
+    title: "Variedad de dulces para dulceros: guía para planners",
+    description:
+      "Variedad de dulces para dulceros en bodas y eventos: cómo armar la mezcla, preguntar alergias y separar el surtido infantil. Guía para planners.",
+    category: "Guías",
+    publishedAt: "2026-12-08",
+    intro:
+      "En Yume el dulcero se entrega armado y vacío, con pedido mínimo de 10 piezas, así que el surtido lo defines tú con tu cliente. Para decidirlo, cruza sabores con las alergias y edades de los invitados.",
+    sections: [
+      {
+        heading: "Cómo armar la variedad de cada evento",
+        body: [
+          "Arma la mezcla por grupos y decide con tu cliente cuáles entran: enchilados, gomitas, chocolates y tradicionales mexicanos. Entre los tradicionales están la alegría de amaranto, los ates de membrillo, guayaba, tejocote o mango, los dulces de coco y la palanqueta, que lleva cacahuate.",
+          "Si es una boda, revisa estas [ideas de dulces para boda](/blog/que-dulces-poner-en-dulcero-de-boda). Para calcular el relleno, consulta [cuántos dulces por dulcero](/blog/cuantos-dulces-lleva-un-dulcero-por-invitado).",
+        ],
+      },
+      {
+        heading: "Qué preguntar sobre alergias antes de comprar",
+        body: [
+          "Pregunta en la confirmación de asistencia si alguien tiene alergia a cacahuate, frutos de cáscara, huevo, leche de vaca, trigo o soya. El CEVECE del Estado de México los incluye entre los alimentos que con más frecuencia se asocian a alergias infantiles.",
+          "No es una lista completa, así que deja un espacio para que cada invitado escriba otras alergias.",
+        ],
+      },
+      {
+        heading: "Qué cambiar si habrá niños pequeños",
+        body: [
+          "Separa el surtido infantil del de adultos. HealthyChildren, de la Academia Americana de Pediatría, pide mantener fuera del alcance de menores de 4 años, o según el desarrollo de cada niño, los caramelos duros, pegajosos o viscosos, los malvaviscos, la goma de mascar, los frutos secos, las semillas y las palomitas.",
+          "La Asociación Española de Pediatría marca como riesgo alto hasta los 3 a 6 años los caramelos duros, las gomitas, los chicles, las peladillas y las palomitas.",
+        ],
+        table: {
+          headers: ["Dulce", "Qué revisar antes de incluirlo"],
+          rows: [
+            ["Caramelos duros y chicles", "Riesgo de atragantamiento en niños pequeños"],
+            ["Gomitas", "Riesgo alto hasta los 3 a 6 años según la AEP"],
+            ["Malvaviscos", "Riesgo de atragantamiento según HealthyChildren"],
+            ["Peladillas", "Llevan almendra y tienen riesgo de atragantamiento"],
+            ["Palanqueta", "Lleva cacahuate"],
+          ],
+        },
+      },
+      {
+        heading: "Etiquetas y alérgenos: qué decirle a tu cliente",
+        body: [
+          "Guarda la etiqueta original de cada dulce y no prometas dulceros libres de alérgenos. En México, los alimentos preenvasados declaran sus alérgenos precedidos de 'Contiene' o 'Puede contener', según el resumen del despacho Garrigues sobre la NOM-051.",
+          "Si juntas varios dulces en un mismo dulcero, avisa a tu cliente que puede haber contacto cruzado.",
+        ],
+      },
+      {
+        heading: "Cómo pedir los dulceros: prueba, pago y cambios",
+        body: [
+          "Pide tus [dulceros personalizados](/productos/dulceros-personalizados) con nombre y temática o logo; son tipo lunch box, con asa, y el precio vigente está en su ficha. Antes de producir te enviamos una prueba digital y nada se produce hasta que la apruebas.",
+          "En pedidos por WhatsApp, la producción empieza con un anticipo del 50%; la compra en línea cobra el total. Un defecto de fábrica se resuelve con cambio, sin reembolso: avisa dentro de las 48 horas de la entrega con fotos o video y envía el artículo de regreso, con el envío a tu cargo.",
+          "Para ordenar tu cronograma usa el [checklist para planners](/blog/checklist-planners-pedido-detalles-evento), y para hablar de tu evento entra a la [página de contacto](/contacto).",
+        ],
+      },
+    ],
+    relatedProductSlugs: ["dulceros-personalizados"],
+    relatedBlogSlugs: ["que-dulces-poner-en-dulcero-de-boda", "cuantos-dulces-lleva-un-dulcero-por-invitado", "checklist-planners-pedido-detalles-evento", "prueba-digital-pedido-evento-planners"],
+    sources: [
+      { label: "HealthyChildren (AAP): prevención de atragantamientos", url: "https://www.healthychildren.org/Spanish/health-issues/injuries-emergencies/Paginas/Choking-Prevention.aspx" },
+      { label: "EnFamilia (AEP): verdades y mitos sobre atragantamientos", url: "https://enfamilia.aeped.es/printpdf/noticias/5-verdades-5-mitos-sobre-atragantamientos" },
+      { label: "CEVECE Estado de México: tríptico sobre alergias", url: "https://cevece.edomex.gob.mx/sites/cevece.edomex.gob.mx/files/files/docs/tripticos/2019/Semana15.pdf" },
+      { label: "Garrigues: etiquetado de alimentos y bebidas en México", url: "https://www.garrigues.com/sites/default/files/noticias/files/mexico_etiquetado_alimentos_bebidas.pdf" },
+      { label: "Tus Buenas Noticias: dulces mexicanos", url: "https://www.tusbuenasnoticias.com/noticias/mexico/2023/01/04/17261-conoce-algunos-dulces-100-por_ciento-mexicanos" },
+    ],
+  },
 ];
 
 export function getBlogPost(slug: string) {

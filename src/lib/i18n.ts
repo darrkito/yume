@@ -110,6 +110,7 @@ export const BLOG_SLUG_EN: Record<string, string> = {
   "etiquetas-personalizadas-velas-jabones-productos-artesanales": "custom-labels-for-candles-soaps-and-handmade-products",
   "etiquetas-personalizadas-bazares-emprendedores-guadalajara": "custom-labels-for-bazaars-and-entrepreneurs-guadalajara",
   "cuantos-dulces-lleva-un-dulcero-por-invitado": "how-many-sweets-per-candy-box-per-guest",
+  "variedad-dulces-dulceros-guia-planners": "candy-variety-for-favor-boxes-planner-guide",
 };
 
 export const PRODUCT_SLUG_ES: Record<string, string> = Object.fromEntries(
