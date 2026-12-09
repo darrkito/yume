@@ -4288,7 +4288,7 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: BLOG_SLUG_EN["cuanto-duran-los-tatuajes-temporales-y-como-quitarlos"],
     title: "How long do temporary tattoos last and how do you remove them?",
-    metaTitle: "How long temporary tattoos last and how to remove them",
+    metaTitle: "Temporary tattoo duration and how to remove them",
     description:
       "How long temporary tattoos last, what affects their duration, how to apply and remove them with oil, and why to avoid black henna.",
     category: "Guides",
@@ -5118,6 +5118,7 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: "guide-for-planners-working-with-custom-favors-supplier",
     title: "Custom Favors Supplier for Wedding Planners in Guadalajara",
+    metaTitle: "Custom Favors Supplier for Wedding Planners",
     description:
       "Custom favors supplier for wedding planners in Guadalajara: brief, digital proof, written approval, deposit and delivery on WhatsApp.",
     category: "Guides",
@@ -5398,6 +5399,7 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: "wedding-candy-table-custom-candy-boxes",
     title: "Wedding candy table: how to set it up and personalize it",
+    metaTitle: "Wedding candy table: set up and personalize",
     description:
       "How to set up a wedding candy table: how many sweets to plan, what to put in each candy box and how to personalize them with a digital proof.",
     category: "Guides",
@@ -7531,6 +7533,7 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: "google-review-policies-what-you-can-and-cannot-do",
     title: "Rules for Google reviews: what you can and can't ask for",
+    metaTitle: "Google review rules: what you can and can't do",
     description:
       "Rules for Google reviews made clear: what you can do when asking, what is prohibited, what happens if you are penalized, and how to ask everyone equally.",
     category: "Guides",
@@ -8239,6 +8242,7 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: "custom-details-for-christmas-gift-exchange",
     title: "Personalized Details for a Christmas Gift Exchange: Ideas",
+    metaTitle: "Personalized Details for a Christmas Gift Exchange",
     description:
       "Ideas for personalized details for your Christmas gift exchange: what to personalize for secret Santa, stolen gift and posada, and when to order.",
     category: "Guides",
@@ -8708,6 +8712,7 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: "year-end-gifts-for-employees-and-clients-personalized",
     title: "Year-End Gifts for Employees and Clients, Personalized",
+    metaTitle: "Year-End Gifts for Employees and Clients",
     description:
       "Year-end gifts for employees and clients: budget by level, restrained personalization, tax basics and when to order them.",
     category: "Guides",

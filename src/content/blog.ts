@@ -906,7 +906,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "como-hacer-una-encuesta-de-satisfaccion-del-cliente",
     "title": "Cómo hacer una encuesta de satisfacción del cliente",
-    "metaTitle": "Encuesta de satisfacción del cliente: guía y preguntas",
+    "metaTitle": "Encuesta de satisfacción del cliente: preguntas",
     "description": "Aprende a crear una encuesta de satisfacción del cliente, elegir preguntas y compartirla por QR, ticket o WhatsApp.",
     "category": "Guías",
     "publishedAt": "2026-11-03",
@@ -1159,7 +1159,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "recuerdos-baby-shower-personalizados",
     title: "Recuerdos baby shower personalizados: ideas y cuánto pedir",
-    metaTitle: "Recuerdos baby shower personalizados: ideas y cuánto pedir",
+    metaTitle: "Recuerdos baby shower personalizados: ideas",
     description: "Recuerdos baby shower personalizados: dulceros, stickers y tatuajes temporales para tus invitados, cómo combinarlos, cuántos pedir y cuándo.",
     category: "Guías",
     publishedAt: "2026-11-03",
@@ -1440,6 +1440,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "stickers-personalizados-para-negocios-guadalajara",
     title: "Stickers personalizados en Guadalajara: guía para pedir",
+    metaTitle: "Stickers personalizados en Guadalajara",
     description:
       "Stickers personalizados en Guadalajara para bodas, eventos y marcas pequeñas: cómo elegir, de qué depende el precio y cómo pedir con prueba digital.",
     category: "Guías",
@@ -2949,6 +2950,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "tarjetas-de-presentacion-consultorio",
     title: "Tarjetas de presentación para consultorio: cómo pedirlas",
+    metaTitle: "Tarjetas de presentación para consultorio",
     description:
       "Tarjetas de presentación para consultorio: qué datos necesitas, cómo verificar tu cédula, la prueba digital y cómo cotizarlas junto con tu recetario.",
     category: "Guías",
@@ -3191,7 +3193,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-conseguir-mas-resenas-de-google-nfc-qr",
     title: "Placa de reseñas de Google con NFC: qué es y cuánto cuesta",
-    metaTitle: "Placa de reseñas de Google con NFC: qué es y cuánto cuesta",
+    metaTitle: "Placa de reseñas de Google con NFC: qué es y precio",
     description:
       "Qué es una placa de reseñas de Google con NFC y QR, cómo funciona, qué incluye su precio y qué reglas de Google debes respetar al pedir reseñas.",
     category: "Guías",
@@ -4817,6 +4819,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "etiquetas-con-nombre-para-botellas-loncheras-y-mochilas",
     title: "Etiquetas con nombre para botellas, loncheras y mochilas",
+    metaTitle: "Etiquetas con nombre: botellas, loncheras, mochilas",
     description:
       "Etiquetas con nombre para botellas, loncheras y mochilas: dónde pegarlas, cómo cuidarlas, cuántas pedir y cuánto cuestan en vinil resistente al agua.",
     category: "Guías",
@@ -5048,7 +5051,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "etiquetas-navidenas-personalizadas",
     title: "Etiquetas navideñas personalizadas para posada",
-    metaTitle: "Etiquetas navideñas personalizadas: vinil y PDF gratis",
+    metaTitle: "Etiquetas navideñas personalizadas: vinil y PDF",
     description:
       "Etiquetas navideñas personalizadas para regalos, botellas, aguinaldos y posadas: en vinil con tu diseño y prueba digital, o en PDF gratis.",
     category: "Guías",
@@ -5558,6 +5561,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "guia-planners-proveedor-detalles-personalizados",
     title: "Proveedor de detalles para wedding planner en Guadalajara",
+    metaTitle: "Proveedor de detalles para wedding planners",
     description:
       "Proveedor de detalles para wedding planner en Guadalajara: brief, prueba digital, aprobación por escrito, anticipo y entrega por WhatsApp.",
     category: "Guías",
@@ -5698,7 +5702,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "detalles-de-mesa-boda-personalizados",
     title: "Detalles personalizados para mesa de boda: menú y stickers",
-    metaTitle: "Detalles personalizados para mesa de boda: menú y stickers",
+    metaTitle: "Detalles personalizados para mesa de boda",
     description:
       "Detalles personalizados para mesa de boda: cómo unir menú, dulcero y stickers con un mismo diseño para que la mesa se vea planeada.",
     category: "Guías",
@@ -5838,6 +5842,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "mesa-de-dulces-para-boda",
     title: "Mesa de dulces para boda: cómo armarla y personalizarla",
+    metaTitle: "Mesa de dulces para boda: cómo armarla",
     description:
       "Cómo armar una mesa de dulces para boda: cuántos dulces calcular, qué poner en cada dulcero, cómo montarla y personalizar dulceros con prueba digital.",
     category: "Guías",
@@ -5955,6 +5960,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cuando-enviar-invitaciones-de-boda",
     title: "Cuándo enviar invitaciones de boda y qué datos incluir",
+    metaTitle: "Cuándo enviar invitaciones de boda y qué incluir",
     description:
       "Cuándo enviar invitaciones de boda: plazos para el save the date, la invitación y el RSVP según guías del sector, con tabla y qué datos incluir.",
     category: "Guías",
@@ -6352,6 +6358,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dulceros-para-ninos-invitados-boda",
     title: "Dulceros para niños en una boda: ideas y cómo entregarlos",
+    metaTitle: "Dulceros para niños en una boda: ideas",
     description:
       "Ideas de dulceros para niños en una boda: qué poner según la edad, cómo combinarlos con la boda y cuándo entregarlos a cada niño.",
     category: "Guías",
@@ -8250,6 +8257,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-conseguir-resenas-google-restaurante-cafeteria",
     title: "Cómo conseguir reseñas Google en restaurante y cafetería",
+    metaTitle: "Reseñas de Google para restaurante y cafetería",
     description:
       "Cómo conseguir reseñas Google en tu restaurante o cafetería: dónde pedirlas en mesa y caja, guion para tu equipo, qué prohíbe Google y cómo responder.",
     category: "Guías",
@@ -8489,7 +8497,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "que-dulces-le-puedo-poner-a-un-dulcero",
     title: "Qué dulces ponerle a un dulcero: guía por ocasión y edad",
-    metaTitle: "Qué dulces ponerle a un dulcero: guía por ocasión y edad",
+    metaTitle: "Qué dulces ponerle a un dulcero: por ocasión y edad",
     description:
       "Qué dulces ponerle a un dulcero según la ocasión y la edad: ideas para niños, adultos, boda, XV años y bautizo, cantidades y aviso de alérgenos.",
     category: "Guías",
@@ -8676,6 +8684,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "detalles-personalizados-intercambio-navideno",
     title: "Detalles personalizados para intercambio navideño: ideas",
+    metaTitle: "Detalles personalizados para intercambio navideño",
     description:
       "Ideas de detalles personalizados para tu intercambio navideño: qué personalizar en amigo secreto, regalo robado y posada, y cuándo pedirlos.",
     category: "Guías",

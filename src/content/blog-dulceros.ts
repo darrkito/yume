@@ -22,6 +22,7 @@ export const dulceroPosts: BlogPost[] = [
   {
     slug: "dulceros-personalizados-guadalajara",
     title: "Dulceros personalizados en Guadalajara: precio y medidas",
+    metaTitle: "Dulceros personalizados en Guadalajara: precio",
     description: `Dulceros personalizados en Guadalajara: primeras 100 piezas a $${dulceroUnit} c/u, mínimo 10, con nombre y temática. Envíos a todo México y presupuesto por invitado.`,
     category: "Guías",
     publishedAt: PUBLISHED,
@@ -222,7 +223,7 @@ export const dulceroPosts: BlogPost[] = [
   {
     slug: "ideas-de-dulceros-para-fiesta-infantil",
     title: "Ideas de dulceros para fiesta infantil y cumpleaños de niña",
-    metaTitle: "Ideas de dulceros para fiesta infantil: temas y colores",
+    metaTitle: "Ideas de dulceros para fiesta infantil: temas",
     description:
       "Ideas de dulceros para fiesta infantil: temas y colores para niña y niño, qué poner dentro, cantidades y cómo pedirlos con prueba digital.",
     category: "Guías",
@@ -992,7 +993,7 @@ export const dulceroPosts: BlogPost[] = [
   {
     slug: "dulceros-para-eventos-sociales-boda-xv-baby-shower",
     title: "Recuerdos para XV años personalizados: dulceros y detalles",
-    metaTitle: "Recuerdos para XV años personalizados: dulceros y detalles",
+    metaTitle: "Recuerdos para XV años personalizados: dulceros",
     description:
       "Recuerdos para XV años personalizados: cuántos pedir, cómo combinar el dulcero con la mesa de dulces, tiempos y prueba digital.",
     category: "Guías",

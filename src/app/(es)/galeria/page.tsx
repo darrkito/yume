@@ -8,7 +8,7 @@ import { UI } from "@/lib/i18n";
 import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Galería de Stickers y Tatuajes Temporales en Guadalajara",
+  title: "Galería de Stickers y Tatuajes Temporales",
   description:
     "Galería real de stickers de vinil y tatuajes temporales que hemos hecho: Sanrio, Pokémon, Ghibli, mascotas, logos de negocios y fotos personalizadas. Desde Guadalajara.",
   path: "/galeria",
