@@ -4,7 +4,7 @@ const CATEGORY_PRODUCT: Record<string, "logos" | "stickers"> = {
   Logos: "logos",
 };
 
-// Tattoo photos link to the quote-only tattoo page. Every other sticker
+// Tattoo photos link to the tattoo product page. Every other sticker
 // category (Sanrio, Videojuegos, Anime y Terror, Mascotas, Ternurines,
 // Religiosos, En uso) is custom vinyl sticker work.
 export function productHrefFor(category: string, lang: "es" | "en", type: GalleryType = "sticker") {

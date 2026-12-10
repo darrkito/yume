@@ -12,7 +12,6 @@ import { formatMXN } from "@/lib/format";
 import { HeroJarLazy } from "@/components/HeroJarLazy";
 import { HeroPhotos } from "@/components/HeroPhotos";
 import { CartReminder } from "@/components/CartReminder";
-import { QuoteCard } from "@/components/QuoteCard";
 import { QuoteBand } from "@/components/QuoteBand";
 import { ProductRail } from "@/components/ProductRail";
 import { CtaFillLink } from "@/components/CtaFillLink";
@@ -208,7 +207,6 @@ export default function HomeEn() {
           <div className="mt-12 grid gap-8 sm:grid-cols-2">
             {rest.flatMap((p, i) => [
               <ProductCard key={p.slug} product={p} index={i} lang="en" />,
-              ...(p.slug === "stickers-logo-personalizado" ? [<QuoteCard key="tattoos" index={i + 1} lang="en" />] : []),
             ])}
           </div>
           <QuoteBand lang="en" className="mt-10" />

@@ -25,7 +25,7 @@ export function itemName(item: CartItem, lang: Lang): string {
 }
 
 // Per-piece products (stickers) keep ONE cart line whose piece count grows:
-// adding 300 twice gives "600 piezas" at the wholesale price, not two
+// adding 300 twice gives "600 piezas" priced on the graduated per-piece brackets, not two
 // separate 300-piece lines. Everything else adds `units` of the option.
 export function useAddProduct(lang: Lang) {
   const { items, addItem, replaceLine } = useCart();

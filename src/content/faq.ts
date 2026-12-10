@@ -27,7 +27,7 @@ export const generalFaq: FaqItem[] = [
   },
   {
     q: "¿Puedo pedir un producto personalizado que no está en el catálogo?",
-    a: "Sí, también personalizamos tatuajes temporales, invitaciones para eventos, menús y más: cuéntanos qué necesitas al cotizar.",
+    a: "Sí. Los tatuajes temporales de 5 x 5 cm se compran en línea desde $7.50 c/u, mínimo 40; otras medidas, invitaciones y menús se cotizan por WhatsApp.",
     cta: { label: "Cuéntanos qué necesitas por WhatsApp", href: waLink("Hola, me interesa cotizar un producto a la medida."), external: true },
   },
   {

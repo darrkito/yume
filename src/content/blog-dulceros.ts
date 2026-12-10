@@ -746,7 +746,7 @@ export const dulceroPosts: BlogPost[] = [
       "Qué regalar a los invitados de un bautizo: dulceros y detalles personalizados, cómo elegir según el invitado, cuántos pedir, precio y fechas.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Si te preguntas qué regalar a los invitados de un bautizo, aquí tienes un criterio para elegir y la forma de convertir un dulcero personalizado en el recuerdo. Esta guía de dulceros para bautizo y primera comunión cubre diseño, relleno, cantidad, precio y fechas, para familias en Guadalajara y todo México, y para planners que coordinan el detalle de sus clientes.",
     sections: [
@@ -796,7 +796,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "Stickers con el nombre para completar el recuerdo",
         body: [
           "Los stickers personalizados del mismo diseño llevan el nombre y la fecha para que el dulcero y la mesa de dulces se vean como un solo conjunto. En vinil, el pedido mínimo es de 40 piezas y eliges tamaño, tipo de corte y acabado al pedir.",
-          "Los [stickers de vinil](/productos/stickers-vinil-impermeable) vienen en tamaño chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm), con corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo adicional por pieza. Antes de imprimir recibes una prueba digital.",
+          "Los [stickers de vinil](/productos/stickers-vinil-impermeable) vienen en tamaño chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm), con corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo adicional por pieza. Antes de imprimir recibes una prueba digital.",
         ],
       },
       {
@@ -885,7 +885,7 @@ export const dulceroPosts: BlogPost[] = [
       "Dulceros para eventos empresariales con el logo de tu empresa: ocasiones, diseño, cantidades, precio y tiempos de entrega para posadas y aniversarios.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Los dulceros no son solo para fiestas infantiles. Con el logo y los colores de tu empresa, una cajita tipo lunch box es un detalle corporativo que se ve cuidado: para la posada de fin de año, el aniversario de la empresa, la bienvenida de nuevos colaboradores o un evento con clientes. Esta guía explica cómo pedir dulceros para eventos empresariales en Guadalajara o con envío a todo México: ocasiones, diseño, qué meter dentro, cantidades, precio y tiempos.",
     sections: [
@@ -946,7 +946,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "Si organizas eventos para empresas: cómo trabajar con nosotros",
         body: [
           "Si organizas eventos para empresas, puedes pedir dulceros por evento: la cantidad exacta de cada uno y un diseño con la identidad de cada cliente. Revisa la prueba digital con tu cliente antes de autorizarla y haz el pedido con margen para el envío.",
-          "Conoce más en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Además de dulceros, cotizamos stickers con logo, [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos) e [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos), para que todo el evento tenga un mismo estilo visual.",
+          "Conoce más en la [guía para planners](/blog/guia-planners-proveedor-detalles-personalizados). Además de dulceros, puedes comprar stickers con logo y [tatuajes temporales de 5 x 5 cm para eventos](/blog/tatuajes-temporales-personalizados-para-eventos) y cotizar [invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos), para que todo el evento tenga un mismo estilo visual.",
         ],
       },
     ],
@@ -1370,7 +1370,7 @@ export const dulceroPosts: BlogPost[] = [
       "Cajas, bolsas o vasos dulceros: compara presentación, personalización, precio y tiempos para elegir el dulcero que mejor va con tu fiesta o evento.",
     category: "Guías",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Cuando buscas dulceros aparecen muchas opciones: bolsas, vasos dulceros, morralitos de tela y cajitas de cartón. Ninguna es mejor en todo; depende de la ocasión, la edad de los invitados y qué tanto quieres que el dulcero se vea como parte de la decoración. Esta comparación de cajas, bolsas o vasos dulceros te ayuda a decidir, con el precio, las medidas y los tiempos de nuestra caja personalizada para que compares con datos reales.",
     sections: [
@@ -1394,7 +1394,7 @@ export const dulceroPosts: BlogPost[] = [
         heading: "Bolsas para dulceros: cuándo sí funcionan",
         body: [
           "Las bolsas para dulceros son la opción más fácil de conseguir, pero no se sostienen solas en la mesa y casi siempre se personalizan solo con una etiqueta o un sticker al frente. Funcionan para fiestas muy grandes o como relleno dentro de otro dulcero.",
-          "Si te quedas con bolsas, un sticker con el nombre y la temática ayuda a que se vean más cuidadas. Nuestros [stickers de vinil impermeable](/productos/stickers-vinil-impermeable) se piden desde 40 piezas, en tamaño chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm).",
+          "Si te quedas con bolsas, un sticker con el nombre y la temática ayuda a que se vean más cuidadas. Nuestros [stickers de vinil impermeable](/productos/stickers-vinil-impermeable) se piden desde 40 piezas, en tamaño chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm).",
           "Al pedirlos eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Si dudas entre los dos cortes, revisa la comparación de [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },

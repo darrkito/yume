@@ -1491,17 +1491,17 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Which stationery pieces you can order at Yume",
         body: [
-          "At Yume you can order medical prescription pads, logo stickers and labels, and vinyl stickers, all with prices published in the shop. All of our stickers come with high-quality BOPP lamination. We also quote invitations, menus and temporary tattoos for events on WhatsApp. Every order goes through a digital proof before it is printed.",
+          "At Yume you can order medical prescription pads, logo stickers and labels, and vinyl stickers, all with prices published in the shop. All of our stickers come with high-quality BOPP lamination. 5 x 5 cm temporary tattoos are available online from $7.50 per piece, with a 40-piece minimum; other sizes, invitations and menus are quoted on WhatsApp. Every order goes through a digital proof before it is printed.",
           "For practices in Guadalajara, Zapopan or anywhere in Jalisco, you can order a [custom medical prescription pad](/en/products/medical-prescription-pads) without design, if you already have yours, or with design, if we build it with you. There is a full guide to [custom medical prescription pads in Guadalajara](/en/blog/custom-medical-prescription-pads-guadalajara) covering what goes on the letterhead.",
           "[Logo Stickers & Labels](/en/products/custom-logo-stickers) and [vinyl stickers](/en/products/waterproof-vinyl-stickers) work for sealing packaging, identifying products or giving customers a branded detail. They're sold by piece count, not by sheet. If you sell products, we also have a guide to [custom stickers for businesses in Guadalajara](/en/blog/custom-stickers-for-businesses-guadalajara).",
-          "Event pieces: invitations, menus and temporary tattoos don't have a fixed shop price because they depend on the design and quantity. They are quoted on WhatsApp, and the design goes through the same digital proof as every other order.",
+          "Invitations and menus are quoted on WhatsApp. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. Each design goes through a digital proof before production.",
         ],
       },
       {
         heading: "Vinyl stickers: choose your size, cut and finish",
         body: [
-          "When ordering Custom Vinyl Stickers, you choose the size, cut and finish. Sizes are small (up to 4 cm), medium (5 to 6 cm) and large (7 to 8 cm). The cut can be die-cut or kiss-cut, and the finish matte, glossy or holographic. All have BOPP lamination.",
-          "If you are deciding between the two cuts, see the guide to [die-cut vs. kiss-cut stickers](/en/blog/die-cut-vs-kiss-cut-stickers). If you need a size larger than 8 cm or something more specific, request a quote on WhatsApp.",
+          "When ordering Custom Vinyl Stickers, you choose the size, cut and finish. Sizes are small (up to 4 cm), medium (up to 5.5 cm) and large (up to 7 cm). The cut can be die-cut or kiss-cut, and the finish matte, glossy or holographic. All have BOPP lamination.",
+          "If you are deciding between the two cuts, see the guide to [die-cut vs. kiss-cut stickers](/en/blog/die-cut-vs-kiss-cut-stickers). If you need a size larger than 7 cm or something more specific, request a quote on WhatsApp.",
         ],
       },
       {
@@ -1526,7 +1526,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Stationery for your business events",
         body: [
-          "If your business hosts a holiday party, an anniversary or a launch, you can add pieces with the same design: stickers, invitations, menus or temporary tattoos. Invitations, menus and tattoos are quoted on WhatsApp based on quantity and design, so message us with the date and guest count.",
+          "If your business hosts a holiday party, an anniversary or a launch, you can add pieces with the same design: stickers, invitations, menus or temporary tattoos. Invitations and menus are quoted on WhatsApp. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp.",
           "The same consistency logic applies to an event: when the invitation, the menu and the keepsake guests take home share a design, everything looks planned. For ideas on each piece, see our guides to [custom event invitations](/en/blog/how-to-order-custom-event-invitations), [custom wedding menus](/en/blog/custom-wedding-menus) and [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties).",
           "If it is a company holiday party or anniversary, see our guides to [company posada favors](/en/blog/personalized-company-posada-favors) and [company anniversary details](/en/blog/company-anniversary-custom-details).",
           "If you're a planner or coordinate events for other people, tell us on WhatsApp the quantity per event and the date, and we'll tell you how to schedule the digital proof with enough time. Here is a [guide for planners](/en/blog/guide-for-planners-working-with-custom-favors-supplier).",
@@ -1544,7 +1544,7 @@ export const blogPostsEn: BlogPost[] = [
     faq: [
       {
         q: "What custom stationery can I order for my business in Jalisco?",
-        a: "Medical prescription pads, logo stickers and labels, and vinyl stickers, with prices published in the shop. We also quote invitations, menus and temporary tattoos for events on WhatsApp.",
+        a: "Medical prescription pads, logo stickers and labels, and vinyl stickers, with prices published in the shop. 5 x 5 cm temporary tattoos are available online from $7.50 per piece, with a 40-piece minimum; other sizes, invitations and menus are quoted on WhatsApp.",
       },
       {
         q: "How much do stickers with my logo cost?",
@@ -1823,7 +1823,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How to order custom temporary tattoos for events",
         body: [
-          "Custom temporary tattoos for events are ordered through WhatsApp because they don't have a published fixed price: we quote them based on your design, size, and quantity. We send you a digital proof before production, usually within 24 hours, with up to 2 rounds of adjustments, and we don't print anything without your approval.",
+          "Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. We send you a digital proof before production, usually within 24 hours, with up to 2 rounds of adjustments, and we don't print anything without your approval.",
           "We don't issue invoices (CFDI); if your company needs one, let us know when requesting a quote.",
           "To get started, message us on WhatsApp with the event date, approximate quantity, and your logo or a design reference. With that, we'll prepare a quote and explain the next steps.",
         ],
@@ -2639,14 +2639,14 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "With vinyl you choose two things when ordering: the cut, which can be die-cut or kiss-cut, and the finish, which can be matte, glossy or holographic. All our stickers have high-quality BOPP lamination. Holographic has an extra cost per piece.",
           `The material doesn't change: it's still the same premium vinyl, so these are design decisions. If you're unsure which cut suits you, read our [die-cut vs. kiss-cut comparison](/en/blog/${BLOG_SLUG_EN["troquelado-vs-semitroquelado-stickers"]}). Before printing you receive a digital proof to confirm how the design looks.`,
-          "You also choose the size: small up to 4 cm, medium from 5 to 6 cm, and large from 7 to 8 cm. If you need a larger size or something specific, we can quote it on WhatsApp.",
+          "You also choose the size: small up to 4 cm, medium from up to 5.5 cm, and large from up to 7 cm. If you need a larger size or something specific, we can quote it on WhatsApp.",
         ],
       },
       {
         heading: "How much vinyl stickers cost",
         body: [
           `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} for Custom Vinyl Stickers and $${priceOf("stickers-logo-personalizado", 100)} for labels with your logo. The minimum is 40 vinyl pieces and 50 logo labels, and you order the exact quantity you need, because they are sold by piece.`,
-          `Orders above 100 pieces receive wholesale pricing: 150 vinyl pieces cost $${priceOf("stickers-vinil-impermeable", 150)} and 200 pieces cost $${priceOf("stickers-vinil-impermeable", 200)}. See all the options on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page.`,
+          `The per-piece price drops from piece 80 and again from piece 500: 150 vinyl pieces cost $${priceOf("stickers-vinil-impermeable", 150)} and 200 pieces cost $${priceOf("stickers-vinil-impermeable", 200)}. See all the options on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page.`,
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 150, 200, 300], "en"),
@@ -2680,11 +2680,11 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "What sticker sizes are available?",
-        a: "Small (up to 4 cm), medium (5 to 6 cm), and large (7 to 8 cm). If you need a larger size or something specific, we can quote it on WhatsApp.",
+        a: "Small (up to 4 cm), medium (up to 5.5 cm), and large (up to 7 cm). If you need a larger size or something specific, we can quote it on WhatsApp.",
       },
       {
         q: "How much do vinyl stickers cost?",
-        a: `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)}. Orders above 100 pieces receive wholesale pricing. The minimum order is 40 pieces.`,
+        a: `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)}. The per-piece price drops from piece 80 and again from piece 500. The minimum order is 40 pieces.`,
       },
       {
         q: "Are they sold by sheet or by piece?",
@@ -3459,6 +3459,7 @@ export const blogPostsEn: BlogPost[] = [
       "How to use stickers for business and event packaging: sealing boxes and bags, what to order, what file to send, and how to request your digital proof.",
     category: "Guides",
     publishedAt: "2026-09-23",
+    modifiedAt: "2026-12-10",
     intro:
       "Packaging is one of the easiest touchpoints to improve: you don't need to change your box or bag, just seal or decorate it with a sticker bearing your logo, your name, or the names of the people being celebrated. This guide covers the most common uses for business and event packaging stickers, what to order, what file to send, and how to get a quote.",
     sections: [
@@ -3628,7 +3629,7 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "Does the price change with size?",
-        a: `Yes: the per-piece price depends on size. Small (up to 4 cm) is the base price, medium (5 to 6 cm) adds $1.50 per piece and large (7 to 8 cm) adds $3. For example, 200 small vinyl pieces cost $${priceOf("stickers-vinil-impermeable", 200)} MXN.`,
+        a: `Yes: the per-piece price depends on size. Each size has its own per-piece price. For example, 200 small vinyl pieces cost $${priceOf("stickers-vinil-impermeable", 200)} MXN.`,
       },
       {
         q: "Can I use the stickers for an event instead of a business?",
@@ -3852,7 +3853,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What we need to quote temporary tattoos for your party",
         body: [
           "We need the design, name or phrase you want, or a reference to the theme if you do not have a design yet, the approximate size and the quantity based on your guest count. With those details we prepare your quote and, before production, send a digital proof for you to approve how it will look.",
-          "We produce in Guadalajara and ship anywhere in Mexico, so you can request a quote wherever the celebration takes place. Write to us with your event date and we will confirm the timing. Temporary tattoos are quoted via WhatsApp and do not have a published price. Visit the [custom temporary tattoos](/en/products/custom-temporary-tattoos) page to start your quote.",
+          "We produce in Guadalajara and ship anywhere in Mexico, so you can request a quote wherever the celebration takes place. Write to us with your event date and we will confirm the timing. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. Visit the [custom temporary tattoos](/en/products/custom-temporary-tattoos) page to order.",
         ],
       },
       {
@@ -3872,7 +3873,7 @@ export const blogPostsEn: BlogPost[] = [
       { q: "Can they be used at children's parties?", a: "Yes, they can be an activity at a children's party, with characters or designs from the theme. Test a small area first, especially if a child has sensitive skin." },
       { q: "Is black henna a good idea for a party?", a: "The FDA says black henna may contain hair dye or other colorants to make it last longer, and has not approved henna or hair dye for use on skin. For a party, choose decal tattoos." },
       { q: "What do I need to request a quote for temporary tattoos?", a: "The design, name or phrase (or a reference to the theme), the approximate size and the quantity based on the number of guests." },
-      { q: "How much do temporary tattoos cost?", a: "They are quoted via WhatsApp based on your design and quantity, because there is no published price on the site." },
+      { q: "How much do temporary tattoos cost?", a: "Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp." },
       { q: "Do you ship throughout Mexico?", a: "Yes. We produce in Guadalajara and ship anywhere in Mexico." },
     ],
     sources: [
@@ -3888,7 +3889,7 @@ export const blogPostsEn: BlogPost[] = [
     slug: BLOG_SLUG_EN["donde-imprimir-stickers-personalizados-mexico"],
     title: "Where to Print Custom Stickers in Mexico: What You Need and How to Order",
     metaTitle: "Where to Print Custom Stickers: 2026 Prices",
-    description: "Where to print custom stickers in Mexico and how much they cost: from $3 per piece depending on size, what file to send, and shipping nationwide.",
+    description: "Where to print custom stickers in Mexico and how much they cost: from $5 per piece depending on size, what file to send, and shipping nationwide.",
     category: "Guides",
     publishedAt: "2026-09-29",
     modifiedAt: "2026-11-17",
@@ -3898,7 +3899,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How much does it cost to print custom stickers in Mexico?",
         body: [
-          "Vinyl stickers start at $3.50 each (minimum 40) and logo labels at $3 each (minimum 50), depending on size. They are sold per piece, not per sheet. For the quantity table, examples and shipping, read [how much it costs to print stickers](/en/blog/how-much-does-it-cost-to-print-stickers).",
+          "Vinyl stickers start at $5.50, $8 and $11 per piece for small, medium and large sizes; logo labels start at $5, $7.50 and $10.50. The minimum is 40 vinyl stickers and 50 logo labels. The per-piece price drops from piece 80 and again from piece 500.",
         ],
       },
       {
@@ -4009,7 +4010,7 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "How much do 100 custom stickers cost?",
-        a: "Vinyl stickers start at $3.50 each and labels with your logo at $3 each, depending on size (small up to 4 cm, medium 5 to 6 cm, large 7 to 8 cm). For example, 100 small vinyl stickers cost $350 and 100 medium ones cost $500.",
+        a: `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} MXN.`,
       },
       {
         q: "What should I send to order my stickers?",
@@ -4351,7 +4352,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Custom temporary tattoos for parties and events",
         body: [
-          "At Yume we make custom temporary tattoos with your logo, your design, or your photos: stamps, characters, couple or childhood photos. They are quoted on WhatsApp based on design, size, and quantity. Production takes 2 to 3 business days after the 50% deposit, and we ship across Mexico or you can pick them up in Guadalajara.",
+          "At Yume we make custom temporary tattoos with your logo, your design, or your photos: stamps, characters, couple or childhood photos. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. Production takes 2 to 3 business days after the 50% deposit, and we ship across Mexico or you can pick them up in Guadalajara.",
           "See the service at [custom temporary tattoos](/en/products/custom-temporary-tattoos).",
           `More ideas: [tattoos for events](/en/blog/${BLOG_SLUG_EN["tatuajes-temporales-personalizados-para-eventos"]}), [tattoos for weddings](/en/blog/${BLOG_SLUG_EN["tatuajes-temporales-para-boda-eventos-y-fiestas"]}), and [vinyl stickers](/en/products/waterproof-vinyl-stickers) with the same design.`,
         ],
@@ -4705,7 +4706,7 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "How much do 100 custom labels cost?",
-        a: `100 pieces (small size): 100 labels with your logo cost $${priceOf("stickers-logo-personalizado", 100)} MXN and 100 vinyl stickers with your design cost $${priceOf("stickers-vinil-impermeable", 100)} MXN.`,
+        a: `In the small size, 100 labels with your logo cost $${priceOf("stickers-logo-personalizado", 100)} MXN and 100 vinyl stickers with your design cost $${priceOf("stickers-vinil-impermeable", 100)} MXN.`,
       },
       {
         q: "Do you print roll labels?",
@@ -4775,7 +4776,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Shape, finish and price of vinyl labels",
         body: [
           "The cut follows your design's shape: round, ornament-shaped, star-shaped or square. Choose die-cut or kiss-cut when ordering. The finish can be matte, glossy or holographic, with an extra cost per piece for holographic. All our stickers have high-quality BOPP lamination.",
-          `First 100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} for [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), with a 40-piece minimum, and $${priceOf("stickers-logo-personalizado", 100)} for [custom logo labels](/en/products/custom-logo-stickers), with a 50-piece minimum.`,
+          `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} for [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), with a 40-piece minimum, and $${priceOf("stickers-logo-personalizado", 100)} for [custom logo labels](/en/products/custom-logo-stickers), with a 50-piece minimum.`,
           `If you're unsure which cut to choose, compare [die-cut and kiss-cut stickers](/en/blog/${BLOG_SLUG_EN["troquelado-vs-semitroquelado-stickers"]}).`,
         ],
         table: {
@@ -4794,7 +4795,7 @@ export const blogPostsEn: BlogPost[] = [
     faq: [
       {
         q: "How much do custom Christmas labels cost?",
-        a: `First 100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} for custom vinyl stickers (40-piece minimum) and $${priceOf("stickers-logo-personalizado", 100)} for custom logo labels (50-piece minimum).`,
+        a: `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} for custom vinyl stickers (40-piece minimum) and $${priceOf("stickers-logo-personalizado", 100)} for custom logo labels (50-piece minimum).`,
       },
       {
         q: "Are there free printable Christmas labels?",
@@ -4869,13 +4870,13 @@ export const blogPostsEn: BlogPost[] = [
           "At Yume you can make three kinds of wedding favor: favor boxes with the couple's names, stickers with initials and date to seal your details, and temporary tattoos for the dance floor. All three are designed with you and we show you a digital proof before producing.",
           `Favor boxes: a small handled box in opalina cardstock, with the couple's names and your wedding's theme. It arrives assembled and empty, ready to fill. It can go on the candy table so each guest builds their own, or be placed already filled at each place setting. Explore [personalized favor boxes](/en/products/personalized-party-favor-boxes) and the guide to [favor boxes for weddings, quinceañeras and baby showers](/en/blog/${BLOG_SLUG_EN["dulceros-para-eventos-sociales-boda-xv-baby-shower"]}).`,
           `Stickers: initials and date on water-resistant [vinyl stickers](/en/products/waterproof-vinyl-stickers) to seal gift bags, close invitation envelopes or decorate candy table jars. For more ideas, see [stickers for weddings and events](/en/blog/${BLOG_SLUG_EN["stickers-para-bodas-eventos-y-fiestas"]}).`,
-          `Temporary tattoos: the couple's initials or the date as a detail at the welcome table or on the dance floor. Guests wear them for the rest of the party and they show up in photos. They are quoted by design and quantity. See [custom temporary tattoos](/en/products/custom-temporary-tattoos) and the guide to [temporary tattoos for weddings](/en/blog/${BLOG_SLUG_EN["tatuajes-temporales-para-boda-eventos-y-fiestas"]}).`,
+          `Temporary tattoos: the couple's initials or the date as a detail at the welcome table or on the dance floor. Guests wear them for the rest of the party and they show up in photos. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. See [custom temporary tattoos](/en/products/custom-temporary-tattoos) and the guide to [temporary tattoos for weddings](/en/blog/${BLOG_SLUG_EN["tatuajes-temporales-para-boda-eventos-y-fiestas"]}).`,
         ],
       },
       {
         heading: "How many wedding favors to order and what do they cost?",
         body: [
-          "Order one favor per confirmed guest. At Yume pieces are sold in exact quantities, so start with your guest list: the minimum is 10 favor boxes and 40 vinyl stickers, and temporary tattoos are quoted over WhatsApp by design and quantity.",
+          "Order one favor per confirmed guest. At Yume pieces are sold in exact quantities, so start with your guest list: the minimum is 10 favor boxes and 40 vinyl stickers, and 5 x 5 cm temporary tattoos can be bought online from $7.50 per piece, with a 40-piece minimum; other sizes are quoted on WhatsApp.",
           `To decide on quantities and budget, see [how many favors to order per event](/en/blog/${BLOG_SLUG_EN["cuantos-souvenirs-pedir-por-evento"]}) and the [wedding favor budget per guest](/en/blog/${BLOG_SLUG_EN["presupuesto-recuerdos-de-boda-por-invitado"]}).`,
           `100 favor boxes cost $${priceOf("dulceros-personalizados", 100)} and 100 small vinyl stickers (up to 4 cm) cost $${priceOf("stickers-vinil-impermeable", 100)}. Price by quantity:`,
         ],
@@ -4910,14 +4911,14 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Wedding favors for civil and church ceremonies",
         body: [
           "For a civil wedding or a church ceremony, the favor can reflect the style the couple chose for their celebration. A favor box with a name and theme lets you prepare a detail for each guest; it arrives assembled and empty so you can decide what to put inside. You can also choose vinyl stickers with your design to complete the presentation.",
-          "If a reception follows the ceremony, consider when you want to hand out the pieces and how many people will attend. Temporary tattoos are another option for the party and are quoted over WhatsApp by design and quantity. Share your date when you get in touch so you can organize your order in advance.",
+          "If a reception follows the ceremony, consider when you want to hand out the pieces and how many people will attend. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. Share your date when you get in touch so you can organize your order in advance.",
         ],
       },
       {
         heading: "Wedding favors for guests: what to give",
         body: [
           `To choose what to give, start with your guest list and the moment in the celebration. You can prepare one favor box per person and fill it with what you choose, or place the boxes on a table for guests to pick up. The [wedding candy table guide](/en/blog/${BLOG_SLUG_EN["mesa-de-dulces-para-boda"]}) offers ideas for organizing that space.`,
-          "Another option is vinyl stickers with your wedding design, on their own or to close a detail you already have. If you prefer temporary tattoos, request a quote over WhatsApp with your design and quantity. Review the digital proof before approving it so the names and date appear as you want them.",
+          "Another option is vinyl stickers with your wedding design, on their own or to close a detail you already have. Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. Review the digital proof before approving it so the names and date appear as you want them.",
         ],
       },
       {
@@ -4935,7 +4936,7 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "What wedding favors can I give my guests?",
-        a: "You can give personalized favor boxes to fill, vinyl stickers with your design or temporary tattoos, which are quoted over WhatsApp by design and quantity.",
+        a: "You can give personalized favor boxes to fill, vinyl stickers with your design or temporary tattoos, with 5 x 5 cm tattoos available online from $7.50 per piece and a 40-piece minimum; other sizes are quoted on WhatsApp.",
       },
       {
         q: "What are some simple wedding favors?",
@@ -4967,7 +4968,7 @@ export const blogPostsEn: BlogPost[] = [
       },
       {
         q: "How much do temporary tattoos for a wedding cost?",
-        a: "They are quoted by design and quantity. Message us on WhatsApp with your wedding date and guest count and we will prepare the quote.",
+        a: "Buy 5 x 5 cm temporary tattoos online from $7.50 per piece, with a 40-piece minimum; the per-piece price drops from pieces 200, 1,000, 1,500 and 3,000. Other sizes are quoted on WhatsApp. Message us on WhatsApp with your wedding date and guest count and we will prepare the quote.",
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
@@ -4987,7 +4988,7 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized company posada favors: candy boxes with your logo, stickers, how many to order, when to order and what to ask your accountant.",
     category: "Guías",
     publishedAt: "2026-11-04",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Personalized company posada favors, with each person's name or your logo, help the celebration feel planned for your team and your clients. Here you have candy box and sticker options, how many to order, a budget reference per person, how to count back from the date and what to check with your accountant.",
     sections: [
@@ -5024,8 +5025,8 @@ export const blogPostsEn: BlogPost[] = [
           headers: ["Size", "Measurement"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
           ],
         },
       },
@@ -5123,7 +5124,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom favors supplier for wedding planners in Guadalajara: brief, digital proof, written approval, deposit and delivery on WhatsApp.",
     category: "Guides",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "If you plan weddings in Guadalajara, your job is to have everything arrive on time and the couple happy. This guide explains how we work with wedding planners at Yume: what you can order, what details to gather, how the digital proof is approved, how payment works and how each event is coordinated on WhatsApp.",
     sections: [
@@ -5137,7 +5138,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Which products you can order for an event",
         body: [
-          "For an event you can order candy boxes with a name and theme, stickers with the wedding design, temporary tattoos, wedding menus and invitations. Stickers and candy boxes have prices listed on the site, while menus, invitations and tattoos are quoted on WhatsApp.",
+          "For an event you can order candy boxes with a name and theme, stickers with the wedding design, temporary tattoos, wedding menus and invitations. Stickers, candy boxes and 5 x 5 cm tattoos have prices listed online. Menus, invitations and other tattoo sizes are quoted on WhatsApp.",
           "See the [personalized party favor boxes](/en/products/personalized-party-favor-boxes), the [waterproof vinyl stickers](/en/products/waterproof-vinyl-stickers), the [custom logo stickers](/en/products/custom-logo-stickers) and the [custom temporary tattoos](/en/products/custom-temporary-tattoos). For wedding stationery, look at [custom wedding menus](/en/blog/custom-wedding-menus) and how to [order custom event invitations](/en/blog/how-to-order-custom-event-invitations).",
         ],
         table: {
@@ -5146,14 +5147,15 @@ export const blogPostsEn: BlogPost[] = [
             ["Personalized favor boxes", "10 pieces", "Name and theme"],
             ["Vinyl stickers", "40 pieces", "Design, size, cut and finish"],
             ["Logo stickers", "50 pieces", "Logo and size"],
-            ["Tattoos, menus and invitations", "Confirmed on WhatsApp", "Quote based on your event"],
+            ["5 x 5 cm tattoos", "From $7.50 per piece", "40-piece minimum"],
+            ["Menus and invitations", "Confirmed on WhatsApp", "Quote based on your event"],
           ],
         },
       },
       {
         heading: "How to choose size, cut and finish for wedding stickers",
         body: [
-          "With vinyl stickers you choose three things: size, cut type and finish. There is small up to 4 cm, medium from 5 to 6 cm and large from 7 to 8 cm, with die cut or kiss cut and a matte, glossy or holographic finish.",
+          "With vinyl stickers you choose three things: size, cut type and finish. There is small up to 4 cm, medium from up to 5.5 cm and large from up to 7 cm, with die cut or kiss cut and a matte, glossy or holographic finish.",
           "The price depends on the size, and the holographic finish has an extra cost per piece. All of them carry high quality BOPP lamination. To compare cuts, read about [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers), and for uses at the celebration, see [stickers for weddings](/en/blog/stickers-for-weddings-events-and-parties).",
         ],
       },
@@ -5168,7 +5170,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "How an order flows from quote to delivery",
         body: [
           "The flow is straightforward: you send the brief on WhatsApp, we prepare the digital proof, the couple reviews it, approval is given in writing, then the order is produced and delivered. For store products, production time counts from the proof approval, not from when you order.",
-          "For menus, invitations and temporary tattoos, which are quoted case by case, the process and timing are confirmed on WhatsApp based on your event.",
+          "For menus, invitations and other tattoo sizes, the process and timing are confirmed on WhatsApp based on your event.",
         ],
         table: {
           headers: ["Step", "What happens"],
@@ -5243,7 +5245,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. They are premium vinyl that resists water, sun and scratches.",
       },
       {
-        q: "Can I order stickers larger than 8 cm for a wedding?",
+        q: "Can I order stickers larger than 7 cm for a wedding?",
         a: "Yes. Write to us on WhatsApp with the size and quantity and we quote them separately.",
       },
       {
@@ -5264,7 +5266,7 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized wedding table details: how to match menu, favor box and stickers in one design so the table looks planned.",
     category: "Guides",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "A wedding table looks planned when every piece seems to belong to the same set. Menu, table numbers, favor box and stickers can share the same color, the same lettering and the same symbol, and the whole table feels cared for. Here is how to combine them, what goes on the menu card, how to handle allergies, which sticker options you can choose, and what to check per guest and per table before asking for a quote.",
     sections: [
@@ -5329,8 +5331,8 @@ export const blogPostsEn: BlogPost[] = [
           headers: ["Size", "Measure"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
           ],
         },
       },
@@ -5404,7 +5406,7 @@ export const blogPostsEn: BlogPost[] = [
       "How to set up a wedding candy table: how many sweets to plan, what to put in each candy box and how to personalize them with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "A well-planned wedding candy table looks good, photographs well and gets enjoyed. This guide covers how many sweets and containers to estimate, what to put in them, how to set up the table, what the labels should say and how to personalize candy boxes and stickers to match your wedding. There is also a section for wedding planners.",
     sections: [
@@ -5449,7 +5451,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Custom stickers for your wedding candy table",
         body: [
           "Yume vinyl stickers take your own design, character or photo, so you can carry the names or the artwork from your invitation onto them. You choose small, medium or large, die cut or kiss cut, and a matte, glossy or holographic finish. You get a digital proof before printing.",
-          "Small goes up to 4 cm, medium is 5 to 6 cm and large is 7 to 8 cm. The minimum order is 40 pieces; the price depends on the size and the holographic finish costs extra. Check it on [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and find more ideas in [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties).",
+          "Small goes up to 4 cm, medium is up to 5.5 cm and large is up to 7 cm. The minimum order is 40 pieces; the price depends on the size and the holographic finish costs extra. Check it on [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) and find more ideas in [stickers for weddings and events](/en/blog/stickers-for-weddings-events-and-parties).",
         ],
       },
       {
@@ -5497,7 +5499,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Message us on WhatsApp with the detail you want to include and we will confirm it before quoting.",
       },
       {
-        q: "Can I order stickers larger than 8 cm?",
+        q: "Can I order stickers larger than 7 cm?",
         a: "Yes, they are quoted separately. Send us the size and quantity on WhatsApp.",
       },
       {
@@ -5629,7 +5631,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Which custom stickers and favor boxes are included in Buen Fin",
         body: [
-          "The code applies to products in the online store, such as [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), [labels with your logo](/en/products/custom-logo-stickers) and [personalized party favor boxes](/en/products/personalized-party-favor-boxes). All our stickers have high-quality BOPP lamination, and you choose the finish. Temporary tattoos are quoted through our messaging service according to design and quantity, so they are not paid for with the store code.",
+          "The code applies to products in the online store, such as [custom vinyl stickers](/en/products/waterproof-vinyl-stickers), [labels with your logo](/en/products/custom-logo-stickers) and [personalized party favor boxes](/en/products/personalized-party-favor-boxes). All our stickers have high-quality BOPP lamination, and you choose the finish. 5 x 5 cm temporary tattoos are available in the online store; other sizes are quoted by message.",
           "Here is what each product offers and the minimum number of pieces you can order:",
         ],
         table: {
@@ -5680,7 +5682,7 @@ export const blogPostsEn: BlogPost[] = [
       { q: "What is the Buen Fin code?", a: "YumeBuenFin: 15% off products in the online store, with no minimum." },
       { q: "Can the code be used after November 17?", a: "No. It is only valid during the Buen Fin dates." },
       { q: "Does the code take away free shipping?", a: `No. Free shipping from $${FREE_SHIPPING_THRESHOLD} is calculated using the total before the discount.` },
-      { q: "Does it apply to temporary tattoos?", a: "Temporary tattoos are quoted through our messaging service and are not paid for with the online store code." },
+      { q: "Does it apply to temporary tattoos?", a: "5 x 5 cm temporary tattoos are available in the online store. Check the offer terms at checkout; other sizes are quoted by message." },
       { q: "Can I order wedding or baby shower details with the code?", a: "Yes, if the product is purchased in the online store, such as personalized favor boxes or stickers. For pieces quoted through our messaging service, write to us and we will reply." },
     ],
     relatedProductSlugs: ["stickers-vinil-impermeable", "stickers-logo-personalizado", "dulceros-personalizados"],
@@ -5782,7 +5784,7 @@ export const blogPostsEn: BlogPost[] = [
       "Personalized birthday favors for adults turning 30, 40, 50 or 60: what to choose, what to personalize, when to order and how to avoid mistakes.",
     category: "Guides",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro:
       "Turning 30, 40, 50 or 60 deserves a detail that feels thought out, not a party-store joke. If you are planning a surprise for your mom, dad or partner, or a client's celebration, here are ideas for personalized birthday favors for adults: a visual style for each decade, what to personalize, how to combine pieces and how to review the digital proof.",
     sections: [
@@ -5798,7 +5800,7 @@ export const blogPostsEn: BlogPost[] = [
           rows: [
             ["Candy box", "10 pieces", "Name and theme"],
             ["Vinyl stickers", "40 pieces", "Your design, character or photo"],
-            ["Temporary tattoos for events", "By quote", "The party design"],
+            ["5 x 5 cm temporary tattoos", "From $7.50 per piece, minimum 40", "The party design"],
           ],
         },
       },
@@ -5829,7 +5831,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Vinyl stickers for adult birthdays: size, cut and finish",
         body: [
-          "Yume vinyl stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. You choose a die cut or kiss cut and a matte, glossy or holographic finish, and you get a digital proof before printing.",
+          "Yume vinyl stickers come in three sizes: small, up to 4 cm; medium, up to 5.5 cm; and large, up to 7 cm. You choose a die cut or kiss cut and a matte, glossy or holographic finish, and you get a digital proof before printing.",
           "They are made of premium vinyl and all of them have BOPP lamination. The price depends on the size, and the holographic finish has an extra cost per piece. You can check the options on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page.",
           "To understand the difference between the two cuts, read about [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers). To see real examples of our work, visit the [Yume gallery](/en/gallery).",
         ],
@@ -5894,7 +5896,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. They are made of premium vinyl that resists water, sun and scratches.",
       },
       {
-        q: "Can I order a sticker larger than 8 cm?",
+        q: "Can I order a sticker larger than 7 cm?",
         a: "Yes, as a separate quote. Message us on WhatsApp with the size and quantity.",
       },
       {
@@ -6012,7 +6014,7 @@ export const blogPostsEn: BlogPost[] = [
       "How to choose custom company anniversary details by milestone and recipient, with your logo and a digital proof. For companies and planners.",
     category: "Guides",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro:
       "A company anniversary is remembered through small details that carry the right name: the number of years, the logo and a short message. Here you will see how to choose the detail by milestone (5, 10, 20, 30, 40 or 50 years) and by who receives it, when a candy box with your logo or a sticker makes sense, what to ask your accountant, and how to plan a small order per event, with a digital proof before production. It is written for the company that hosts and for the planner who coordinates.",
     sections: [
@@ -6069,7 +6071,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Sizes, cuts and finishes for anniversary stickers",
         body: [
-          "Stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. You choose die cut or kiss cut and a matte, glossy or holographic finish. Holographic has an extra cost per piece.",
+          "Stickers come in three sizes: small, up to 4 cm; medium, up to 5.5 cm; and large, up to 7 cm. You choose die cut or kiss cut and a matte, glossy or holographic finish. Holographic has an extra cost per piece.",
           "For vinyl stickers, a larger size or something specific is quoted on WhatsApp. To decide on the cut, compare [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
@@ -6129,7 +6131,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom details for wedding planners in Guadalajara: quotes per wedding, digital proofs, minimums, deposit and what to put in writing.",
     category: "Guides",
     publishedAt: "2026-11-05",
-    modifiedAt: "2026-12-07",
+    modifiedAt: "2026-12-10",
     intro:
       "Custom details for wedding planners start with a simple idea: every wedding you coordinate has its own names, date and palette. Here you will see how to request a quote, approve the proof, which pieces to combine and which terms to explain to your clients in Guadalajara, Zapopan and all of Mexico.",
     sections: [
@@ -6176,7 +6178,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "A matching set: candy boxes, stickers and temporary tattoos",
         body: [
           "When candy boxes, stickers and temporary tattoos share a palette, typography and texts, the wedding looks planned from start to finish. Designing them together for one event gives you a consistent visual identity, and you coordinate a single supplier instead of several.",
-          "The [custom candy box](/en/products/personalized-party-favor-boxes) is made with a name and theme. For filling ideas, see [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box). [Temporary tattoos for events](/en/products/custom-temporary-tattoos) are quoted over WhatsApp.",
+          "The [custom candy box](/en/products/personalized-party-favor-boxes) is made with a name and theme. For filling ideas, see [what to put in a candy box](/en/blog/what-to-put-in-a-party-favor-box). [Temporary tattoos for events](/en/products/custom-temporary-tattoos) in 5 x 5 cm are available online from $7.50 per piece, with a 40-piece minimum. Other sizes are quoted on WhatsApp.",
           "You can also request a quote for [custom wedding menus](/en/blog/custom-wedding-menus) and [event invitations](/en/blog/how-to-order-custom-event-invitations). If you also want to brand your own deliverables, we have [labels with your logo](/en/products/custom-logo-stickers).",
         ],
       },
@@ -6190,8 +6192,8 @@ export const blogPostsEn: BlogPost[] = [
           headers: ["Size", "Measurement"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
           ],
         },
       },
@@ -6275,7 +6277,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. The vinyl stickers are resistant to water, sun and scratches.",
       },
       {
-        q: "Can I order stickers larger than 8 cm?",
+        q: "Can I order stickers larger than 7 cm?",
         a: "Yes. Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
     ],
@@ -6682,7 +6684,7 @@ export const blogPostsEn: BlogPost[] = [
       "How to approve a digital proof for an event order without delays: what to send, change rounds, screen color and a timeline for planners.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "For a planner, the digital proof is the last filter before production. If it arrives with complete details and organized comments, there are fewer rounds; if not, it can move the whole event date. Here is what to send, how to protect your change rounds, what to check on vinyl stickers and party favor boxes, what to expect from screen color and how to plan your timeline backwards from the event date.",
     sections: [
@@ -6732,12 +6734,12 @@ export const blogPostsEn: BlogPost[] = [
         heading: "What to confirm in a digital proof for vinyl stickers",
         body: [
           "On Yume's vinyl stickers, confirm four things along with the design: size, cut type, finish and quantity. The cut can be die cut or kiss cut, the finish matte, glossy or holographic, and orders start at 40 pieces. That way the planner approves knowing what will arrive.",
-          "You can order the exact quantity you need from the minimum up. A size larger than 8 cm or something more specific is quoted on WhatsApp. If you are unsure about the cut, see the differences between [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
+          "You can order the exact quantity you need from the minimum up. A size larger than 7 cm or something more specific is quoted on WhatsApp. If you are unsure about the cut, see the differences between [die cut and kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
         table: {
           headers: ["Decision", "Options"],
           rows: [
-            ["Size", "Small (up to 4 cm), medium (5 to 6 cm) or large (7 to 8 cm)"],
+            ["Size", "Small (up to 4 cm), medium (up to 5.5 cm) or large (up to 7 cm)"],
             ["Cut", "Die cut or kiss cut"],
             ["Finish", "Matte, glossy or holographic (holographic has an extra cost per piece)"],
             ["Quantity", "From 40 pieces"],
@@ -6800,7 +6802,7 @@ export const blogPostsEn: BlogPost[] = [
       "When to order wedding favors: a calendar counted back from your wedding date, what to decide first, and what to do if time is short.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Wedding favors need to be ordered earlier than it seems, but there is no single date: it depends on the supplier and on how much you personalize the piece. This guide breaks the process into stages: what to decide, when to reserve with an estimated quantity, when to close the final count and which delivery date to mark. It is designed for brides and wedding planners who want every detail to arrive without rushing.",
     sections: [
@@ -6852,7 +6854,7 @@ export const blogPostsEn: BlogPost[] = [
         table: {
           headers: ["Choice", "Options"],
           rows: [
-            ["Size", "Small (up to 4 cm), medium (5 to 6 cm) or large (7 to 8 cm)"],
+            ["Size", "Small (up to 4 cm), medium (up to 5.5 cm) or large (up to 7 cm)"],
             ["Cut", "Die cut or kiss cut"],
             ["Finish", "Matte, glossy or holographic (holographic has an extra cost per piece)"],
             ["Lamination", "BOPP, included on all of them"],
@@ -6899,7 +6901,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. They are made of premium vinyl that resists water, sun and scratches.",
       },
       {
-        q: "Can I order a wedding sticker larger than 8 cm?",
+        q: "Can I order a wedding sticker larger than 7 cm?",
         a: "Yes, larger or specific sizes are quoted separately. Message us on WhatsApp with the size and the quantity you need.",
       },
       {
@@ -6915,7 +6917,7 @@ export const blogPostsEn: BlogPost[] = [
       "Learn how to calculate how much wedding favors cost per guest: a simple formula, a sample budget and what moves the price, with no invented prices.",
     category: "Guides",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Wedding favors have no fixed price. Here is a step-by-step method to work out yours: set a limit per guest, decide how many pieces you need, add up what moves the price of each one, check minimum orders and bring a clear number to request a quote.",
     sections: [
@@ -6975,7 +6977,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "Minimum order: how it affects your budget per guest",
         body: [
           "The minimum order sets the number of pieces your math starts from: at Yume it is 10 for personalized candy boxes and 40 for custom vinyl stickers. If you need fewer pieces than the minimum, work out the cost per guest with the total for the pieces you pay for, even if you give fewer.",
-          "Stickers come in three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. The price per piece depends on the size, and the holographic finish adds an extra charge per piece.",
+          "Stickers come in three sizes: small, up to 4 cm; medium, up to 5.5 cm; and large, up to 7 cm. The price per piece depends on the size, and the holographic finish adds an extra charge per piece.",
         ],
         table: {
           headers: ["Product", "Minimum order", "What changes the total"],
@@ -7033,7 +7035,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "They are premium vinyl and all of them have BOPP lamination. They resist water, sun and scratches.",
       },
       {
-        q: "Can I order a sticker larger than 8 cm?",
+        q: "Can I order a sticker larger than 7 cm?",
         a: "Yes. Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
       {
@@ -7049,7 +7051,7 @@ export const blogPostsEn: BlogPost[] = [
       "Planner checklist with the details a supplier needs to quote and produce custom event favors: quantity, texts, colors, proof and delivery.",
     category: "Guides",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "An order of custom favors moves faster when the supplier has every detail from the start. This checklist gathers what a planner should have ready before asking for a quote: quantity, product, texts, design, a timeline by type of piece, digital proof, the deadline to lock the order and delivery.",
     sections: [
@@ -7078,7 +7080,7 @@ export const blogPostsEn: BlogPost[] = [
         body: [
           "Before asking for a quote, decide which product your event needs, because the minimum order and options change. At Yume, party favor boxes start at 10 pieces, custom vinyl stickers at 40 and logo stickers at 50. Also note the design for each one and, for vinyl stickers, size, cut and finish.",
           "For [personalized party favor boxes](/en/products/personalized-party-favor-boxes), the personalization includes the name and the theme you choose, with your brand logo if you need it. The box is lunch box style, with a handle. To plan the filling, see [what to put inside](/en/blog/what-to-put-in-a-party-favor-box).",
-          "[Custom vinyl stickers](/en/products/waterproof-vinyl-stickers) are ordered in small (up to 4 cm), medium (5 to 6 cm) or large (7 to 8 cm), with a [die cut or kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers) and a matte, glossy or holographic finish (holographic has an extra cost per piece). If the piece will carry your brand or your client's, see [custom logo stickers](/en/products/custom-logo-stickers).",
+          "[Custom vinyl stickers](/en/products/waterproof-vinyl-stickers) are ordered in small (up to 4 cm), medium (up to 5.5 cm) or large (up to 7 cm), with a [die cut or kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers) and a matte, glossy or holographic finish (holographic has an extra cost per piece). If the piece will carry your brand or your client's, see [custom logo stickers](/en/products/custom-logo-stickers).",
         ],
         table: {
           headers: ["Product", "Minimum order", "What to define"],
@@ -7174,7 +7176,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. They are premium vinyl with BOPP lamination, resistant to water, sun and scratches.",
       },
       {
-        q: "What if I need a sticker larger than 8 cm or a specific size?",
+        q: "What if I need a sticker larger than 7 cm or a specific size?",
         a: "Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
     ],
@@ -7186,7 +7188,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom details for a client event: what to hand out by event type, how many to order and how to plan the calendar with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-11",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "A client event is a chance to say thank you, and a detail with your logo or company name helps the event look planned. This guide helps you choose the detail by event type, check the minimum orders, see the sticker options and plan the calendar backward from your date.",
     sections: [
@@ -7227,8 +7229,8 @@ export const blogPostsEn: BlogPost[] = [
           headers: ["Size", "Measurement"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
           ],
         },
       },
@@ -7276,7 +7278,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. All our stickers have BOPP lamination, included at no extra cost.",
       },
       {
-        q: "Can I order a sticker larger than 8 cm?",
+        q: "Can I order a sticker larger than 7 cm?",
         a: "Yes. Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
       {
@@ -7928,7 +7930,7 @@ export const blogPostsEn: BlogPost[] = [
       "A guide to sticker printing for events and weddings: where to use them, vinyl or paper, readable sizes, quantities and how to order with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Sticker printing for events and weddings is not a catalog decision: what matters is where each sticker goes, which material, which size stays readable and how many you need. This guide helps you decide calmly and order with the digital proof in hand.",
     sections: [
@@ -7956,15 +7958,15 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "What sticker size keeps names and dates readable",
         body: [
-          "Our vinyl stickers come in three sizes: small up to 4 cm, medium from 5 to 6 cm and large from 7 to 8 cm. If the design has names, a date or a phrase, the medium and large sizes give the text more room than the small one.",
+          "Our vinyl stickers come in three sizes: small up to 4 cm, medium from up to 5.5 cm and large from up to 7 cm. If the design has names, a date or a phrase, the medium and large sizes give the text more room than the small one.",
           "The size sets the price per piece, which you can check on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page. If you are unsure which size fits your piece, send us a photo on WhatsApp.",
         ],
         table: {
           headers: ["Size", "Measure"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
             ["Larger", "Quoted by WhatsApp"],
           ],
         },
@@ -8047,7 +8049,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. The holographic finish adds an extra cost per piece on top of the price for the size.",
       },
       {
-        q: "Can I order a size larger than 8 cm?",
+        q: "Can I order a size larger than 7 cm?",
         a: "Yes. Write to us on WhatsApp with the size and quantity and we quote it separately.",
       },
     ],
@@ -8368,7 +8370,7 @@ export const blogPostsEn: BlogPost[] = [
       "New Year's Eve party favor ideas: grapes, candles, lentils and toasts turned into personalized details for your guests.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Year-end parties already come with their own rituals: the 12 grapes, colored candles and lentils. This guide shows you how to turn them into personalized favors for your guests, which 2026 trends you can adapt, what Yume can do for each one and how to order.",
     sections: [
@@ -8411,8 +8413,8 @@ export const blogPostsEn: BlogPost[] = [
           headers: ["Sticker size", "Measurement"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
           ],
         },
       },
@@ -8463,7 +8465,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Favor boxes start at 10 pieces and vinyl stickers at 40. For both, you can order the exact quantity from the minimum up.",
       },
       {
-        q: "Can I order a sticker larger than 8 cm?",
+        q: "Can I order a sticker larger than 7 cm?",
         a: "Yes. Message us on WhatsApp with the size and the quantity and we quote it separately.",
       },
       {
@@ -8499,7 +8501,7 @@ export const blogPostsEn: BlogPost[] = [
       "Three Kings gift labels for gifts, rosca and Candlemas: what text to print, which size to pick and when to order with a digital proof.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "January brings the Three Kings gifts, the rosca and, a few weeks later, Candlemas. A label or sticker with a name and a message turns an ordinary gift into a detail that looks planned. Here is what to put on Three Kings gift labels for gifts, rosca and tamales, how to pick product, size and finish, and when to order so they arrive on time.",
     sections: [
@@ -8558,7 +8560,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Size, cut and finish: how to choose your sticker",
         body: [
-          "With vinyl stickers you choose size, cut and finish. There are three sizes: small up to 4 cm, medium 5 to 6 cm and large 7 to 8 cm. The cut is die cut or kiss cut, and the finish is matte, glossy or holographic.",
+          "With vinyl stickers you choose size, cut and finish. There are three sizes: small up to 4 cm, medium up to 5.5 cm and large up to 7 cm. The cut is die cut or kiss cut, and the finish is matte, glossy or holographic.",
           "All vinyl stickers carry a BOPP laminate, whichever finish you choose. To decide the cut, read [die cut vs kiss cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
@@ -8824,8 +8826,8 @@ export const blogPostsEn: BlogPost[] = [
   {
     slug: BLOG_SLUG_EN["cuanto-cuesta-imprimir-stickers"],
     title: "How Much Does It Cost to Print Custom Stickers",
-    metaTitle: "How Much to Print Stickers: Prices From $3",
-    description: "How much it costs to print custom stickers: from $3 per piece by size and quantity, 40-piece minimum, what changes the price and shipping cost.",
+    metaTitle: "How Much to Print Stickers: Prices From $5",
+    description: "How much it costs to print custom stickers: from $5 per piece by size and quantity, 40-piece minimum, what changes the price and shipping cost.",
     category: "Guides",
     publishedAt: "2026-11-17",
     modifiedAt: "2026-11-17",
@@ -8835,7 +8837,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "How much does it cost to print custom stickers?",
         body: [
-          "Vinyl stickers start at $3.50 per piece and logo labels at $3, depending on size: small up to 4 cm, medium 5 to 6 cm and large 7 to 8 cm. The minimum is 40 pieces for vinyl and 50 for logo labels. They are sold per piece, not per sheet.",
+          "Vinyl stickers start at $5.50, $8 and $11 per piece for small, medium and large sizes; logo labels start at $5, $7.50 and $10.50. The minimum is 40 vinyl stickers and 50 logo labels. The per-piece price drops from piece 80 and again from piece 500.",
           "Price by quantity in each size:",
         ],
         table: {
@@ -8845,14 +8847,14 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "What the price of stickers depends on",
         body: [
-          "Three things matter: the size of the sticker, how many pieces you order and the finish. The more you order, the lower the price per piece, as the table shows. Both cuts (die-cut and kiss-cut) and the matte and glossy finishes cost the same; holographic adds $0.50 per piece.",
+          "Three things matter: the size of the sticker, how many pieces you order and the finish. The per-piece price drops from piece 80 and again from piece 500. Both cuts (die-cut and kiss-cut) and the matte and glossy finishes cost the same; holographic adds $0.50 per piece.",
           "All of them have high-quality BOPP lamination and premium vinyl that resists water, sun and scratches, so you don't pay extra for that. To choose a cut, read [die-cut vs kiss-cut](/en/blog/die-cut-vs-kiss-cut-stickers).",
         ],
       },
       {
         heading: "Examples of what an order costs",
         body: [
-          "With the price per piece the math is simple: 100 small vinyl stickers are $350 and 100 medium ones are $500, before shipping. If you choose the holographic finish, add $0.50 per piece.",
+          `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} MXN before shipping. Holographic adds $0.50 per piece.`,
           "If you need your business logo on labels, see [custom logo labels](/en/products/custom-logo-stickers), from 50 pieces. For a design, a character or your pet's photo, [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) start at 40 pieces.",
         ],
       },
@@ -8860,7 +8862,7 @@ export const blogPostsEn: BlogPost[] = [
         heading: "How much shipping costs",
         body: [
           `Home delivery across Mexico costs $${NATIONAL_SHIPPING_PRICE} MXN and is free on purchases of $${FREE_SHIPPING_THRESHOLD} MXN or more. If you are in the Guadalajara, Jalisco metro area, you can pick up your order for $${CASABLANCA_PRICE} at one of ${CASABLANCA_BRANCHES.length} Casa Blanca courier branches.`,
-          "Sizes over 8 cm or anything specific are not in the table: message us on WhatsApp with the size and quantity and we'll quote it separately.",
+          "Sizes over 7 cm or anything specific are not in the table: message us on WhatsApp with the size and quantity and we'll quote it separately.",
         ],
       },
       {
@@ -8876,7 +8878,7 @@ export const blogPostsEn: BlogPost[] = [
     faq: [
       {
         q: "How much does it cost to print 100 stickers?",
-        a: "100 small vinyl stickers (up to 4 cm) cost $350 and 100 medium ones (5 to 6 cm) cost $500, before shipping. The holographic finish adds $0.50 per piece.",
+        a: `100 pieces (small size): $${priceOf("stickers-vinil-impermeable", 100)} MXN. Holographic adds $0.50 per piece.`,
       },
       {
         q: "What is the minimum order for stickers?",
@@ -8891,7 +8893,7 @@ export const blogPostsEn: BlogPost[] = [
         a: `Shipping across Mexico costs $${NATIONAL_SHIPPING_PRICE} MXN and is free on purchases of $${FREE_SHIPPING_THRESHOLD} MXN or more. In the Guadalajara metro area you can pick up for $${CASABLANCA_PRICE} at Casa Blanca branches.`,
       },
       {
-        q: "What if I need a size over 8 cm?",
+        q: "What if I need a size over 7 cm?",
         a: "Message us on WhatsApp with the size and quantity and we'll quote it separately.",
       },
     ],
@@ -8903,7 +8905,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom labels and stickers near me in Guadalajara: no physical store, digital proof, pickup at Casa Blanca or shipping across Mexico.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "If you searched for custom labels near me in Guadalajara, here is the honest answer: Yume has no physical store, but it produces here, offers pickup at Casa Blanca and ships across the country. This guide explains how to order step by step, which material to choose and what to check before deciding, so your labels and stickers arrive ready for your wedding, baby shower, birthday or company event.",
     sections: [
@@ -8948,8 +8950,8 @@ export const blogPostsEn: BlogPost[] = [
           headers: ["Size", "Measurement"],
           rows: [
             ["Small", "Up to 4 cm"],
-            ["Medium", "5 to 6 cm"],
-            ["Large", "7 to 8 cm"],
+            ["Medium", "up to 5.5 cm"],
+            ["Large", "up to 7 cm"],
           ],
         },
       },
@@ -9015,7 +9017,7 @@ export const blogPostsEn: BlogPost[] = [
         a: "Yes. Send us a reference of the character or design you want and we prepare the proof.",
       },
       {
-        q: "What if I need a size larger than 8 cm?",
+        q: "What if I need a size larger than 7 cm?",
         a: "Message us on WhatsApp with the size and quantity and we will quote it separately.",
       },
     ],
@@ -9027,7 +9029,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom candle labels for soaps and handmade pieces at events: sizes, finishes, cut type, 40-piece minimum and a digital proof before printing.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "A candle or a soap with a label that carries a name and a date stops being a product and becomes a keepsake. If you are looking for custom candle labels for a wedding, a baby shower, a welcome kit or a corporate gift, here is which Yume label fits, which sizes exist, what the minimum is, how to order with a digital proof and what to confirm if you also sell your product.",
     sections: [
@@ -9057,15 +9059,15 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "Which label size to choose for candles and soaps",
         body: [
-          "There are three sizes: small, up to 4 cm; medium, 5 to 6 cm; and large, 7 to 8 cm. The price per piece goes up with the size. If you need something larger or a specific size, we quote it on WhatsApp with the measurements and quantity.",
+          "There are three sizes: small, up to 4 cm; medium, up to 5.5 cm; and large, up to 7 cm. The price per piece goes up with the size. If you need something larger or a specific size, we quote it on WhatsApp with the measurements and quantity.",
           "You pick the size on the [custom vinyl stickers](/en/products/waterproof-vinyl-stickers) page, together with the cut and the finish.",
         ],
         table: {
           headers: ["Size", "Measurement", "How to order"],
           rows: [
             ["Small", "Up to 4 cm", "Chosen on the product page"],
-            ["Medium", "5 to 6 cm", "Adds a cost per piece over small"],
-            ["Large", "7 to 8 cm", "Adds a cost per piece over small"],
+            ["Medium", "up to 5.5 cm", "Adds a cost per piece over small"],
+            ["Large", "up to 7 cm", "Adds a cost per piece over small"],
             ["Larger or specific", "Based on your order", "Quoted on WhatsApp"],
           ],
         },
@@ -9145,7 +9147,7 @@ export const blogPostsEn: BlogPost[] = [
       "Custom labels for bazaars in Guadalajara: choose product, material, size, cut and quantity, and see when legal labeling is still required.",
     category: "Guides",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "If you sell at bazaars in Guadalajara, your label is part of your brand: it goes with your product and goes home with whoever buys it. This guide to custom labels for entrepreneurs covers which product, material, size, cut and quantity to order, when a brand label is not enough and how to take them to an event.",
     sections: [
@@ -9174,7 +9176,7 @@ export const blogPostsEn: BlogPost[] = [
       {
         heading: "What label size to order for your product",
         body: [
-          "Yume stickers come in three sizes: small, up to 4 cm; medium, from 5 to 6 cm; and large, from 7 to 8 cm. The price per piece changes with the size you choose, and you can check the current amount on each product page.",
+          "Yume stickers come in three sizes: small, up to 4 cm; medium, from up to 5.5 cm; and large, from up to 7 cm. The price per piece changes with the size you choose, and you can check the current amount on each product page.",
           "See the amounts on the page for [labels with your logo](/en/products/custom-logo-stickers) or the one for [vinyl stickers](/en/products/waterproof-vinyl-stickers).",
         ],
       },
@@ -9244,7 +9246,7 @@ export const blogPostsEn: BlogPost[] = [
     ],
     faq: [
       {
-        q: "What if I need a label larger than 8 cm?",
+        q: "What if I need a label larger than 7 cm?",
         a: "Message us on WhatsApp with the size and quantity and we'll quote it separately.",
       },
       {

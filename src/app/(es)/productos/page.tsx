@@ -4,7 +4,6 @@ import { products } from "@/content/products";
 import { FREE_SHIPPING_THRESHOLD, NATIONAL_SHIPPING_PRICE } from "@/content/shipping";
 import { formatMXN } from "@/lib/format";
 import { ProductCard } from "@/components/ProductCard";
-import { QuoteCard } from "@/components/QuoteCard";
 import { waLink } from "@/content/site";
 import { CheckCircle2, Clock, Truck } from "lucide-react";
 import { UI } from "@/lib/i18n";
@@ -47,7 +46,6 @@ export default function ProductosPage() {
       <div className="mt-10 grid gap-8 sm:grid-cols-2">
         {products.flatMap((p, i) => [
           <ProductCard key={p.slug} product={p} index={i} headingAs="h2" />,
-          ...(p.slug === "stickers-logo-personalizado" ? [<QuoteCard key="tattoos" index={i + 1} />] : []),
         ])}
       </div>
       <div className="mt-16 rounded-2xl border border-line bg-paper-raised p-8 text-center">

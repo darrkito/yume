@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { getProduct, tieredPrice } from "@/content/products";
+import { getProduct, tieredPrice, firstRate } from "@/content/products";
 import { EVENT_LEAD, WHATSAPP_DEPOSIT_PCT, FREE_SHIPPING_THRESHOLD, NATIONAL_TRANSIT_DAYS, PRODUCTION_DAYS } from "@/content/shipping";
 import { SITE, waLink } from "@/content/site";
 import { formatMXN } from "@/lib/format";
@@ -45,7 +45,7 @@ const COPY = {
       },
       {
         title: "Tatuajes temporales",
-        body: "Un detalle para los invitados con el diseño del evento, o con fotos de la pareja convertidas en tatuaje. Se cotizan por WhatsApp según diseño, tamaño y cantidad.",
+        body: "Un detalle para los invitados con el diseño del evento, o con fotos de la pareja convertidas en tatuaje. Los de 5 x 5 cm se compran en línea desde $7.50 c/u, mínimo 40; otras medidas por WhatsApp.",
         href: "/productos/tatuajes-temporales-personalizados",
         link: "Ver tatuajes temporales",
       },
@@ -61,7 +61,7 @@ const COPY = {
       "Escríbenos por WhatsApp con la fecha del evento, el tipo de evento, las piezas aproximadas, la temática o los colores y la ciudad de entrega.",
       "Te cotizamos. Los dulceros y los stickers tienen precio publicado en la tienda; lo demás lo cotizamos según tu pedido.",
       "Te enviamos una prueba digital del diseño. No imprimimos nada sin tu aprobación, y puedes mostrársela a tu cliente antes de aprobar.",
-      `Producimos en ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba (los tatuajes temporales, en 2 a 3 días hábiles después del anticipo del ${WHATSAPP_DEPOSIT_PCT}%). Después va el envío, de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles, o recoges en Casa Blanca, Guadalajara. ${EVENT_LEAD.es} Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`,
+      `Producimos en ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba (los tatuajes temporales, en 2 a 3 días hábiles después de aprobar la prueba). Después va el envío, de ${NATIONAL_TRANSIT_DAYS.min} a ${NATIONAL_TRANSIT_DAYS.max} días hábiles, o recoges en Casa Blanca, Guadalajara. ${EVENT_LEAD.es} Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`,
     ],
     knowTitle: "Lo que conviene saber antes de pedir",
     know: [
@@ -72,13 +72,13 @@ const COPY = {
     ],
     faqTitle: "Preguntas frecuentes de planners",
     faq: [
-      ["¿Cuál es el pedido mínimo?", `Depende de la pieza: ${DULCERO_MIN} dulceros, ${VINYL_MIN} stickers de vinil. Los tatuajes temporales, los menús y las invitaciones se cotizan por WhatsApp.`],
+      ["¿Cuál es el pedido mínimo?", `Depende de la pieza: ${DULCERO_MIN} dulceros, ${VINYL_MIN} stickers de vinil. Los tatuajes temporales de 5 x 5 cm tienen mínimo 40 piezas; otras medidas, menús e invitaciones se cotizan por WhatsApp.`],
       ["¿Puedo mostrar el diseño a mi cliente antes de producir?", "Sí. Antes de producir te mandamos una prueba digital del diseño y no imprimimos nada hasta que la apruebes, así que puedes compartirla con la pareja o con el cliente."],
-      ["¿Cuánto tardan los pedidos?", `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más el envío o la recolección. Los tatuajes temporales, 2 a 3 días hábiles después del anticipo del ${WHATSAPP_DEPOSIT_PCT}%. ${EVENT_LEAD.es} Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`],
+      ["¿Cuánto tardan los pedidos?", `La producción toma ${PRODUCTION_DAYS.min} a ${PRODUCTION_DAYS.max} días hábiles después de aprobar la prueba digital, más el envío o la recolección. Los tatuajes temporales, 2 a 3 días hábiles después de aprobar la prueba. ${EVENT_LEAD.es} Los pedidos por WhatsApp comienzan a producirse con un anticipo del ${WHATSAPP_DEPOSIT_PCT}%.`],
       ["¿Envían a otra ciudad?", "Sí, enviamos a todo México. También puedes recoger en sucursales Casa Blanca de la zona metropolitana de Guadalajara."],
       ["¿Emiten factura?", "No emitimos factura (CFDI). Si tu agencia necesita una, escríbenos por WhatsApp antes de pagar."],
-      ["¿Tienen precios especiales para planners?", `Los precios son los publicados en la tienda: los dulceros cuestan ${formatMXN(DULCERO_UNIT)} por pieza y los stickers cuestan desde $3.50 por pieza según el tamaño. Si manejas varios eventos al año, cuéntanos tu volumen por evento al cotizar.`],
-      ["¿Hacen piezas para bodas que no están en la tienda?", "Cotizamos menús, invitaciones y tatuajes temporales para bodas por WhatsApp. Escríbenos qué necesitas y te decimos si podemos hacerlo antes de que pagues nada."],
+      ["¿Tienen precios especiales para planners?", `Los precios son los publicados en la tienda: los dulceros cuestan ${formatMXN(DULCERO_UNIT)} por pieza y los stickers cuestan desde ${formatMXN(firstRate(vinyl.tiers!))} por pieza según el tamaño. Si manejas varios eventos al año, cuéntanos tu volumen por evento al cotizar.`],
+      ["¿Hacen piezas para bodas que no están en la tienda?", "Cotizamos menús, invitaciones y otras medidas de tatuajes temporales para bodas por WhatsApp. Escríbenos qué necesitas y te decimos si podemos hacerlo antes de que pagues nada."],
     ],
     moreTitle: "Guías para planners y parejas",
     more: [
@@ -116,7 +116,7 @@ const COPY = {
       },
       {
         title: "Temporary tattoos",
-        body: "A favor for guests with the event's design, or with photos of the couple turned into tattoos. Quoted on WhatsApp based on design, size, and quantity.",
+        body: "A favor for guests with the event's design, or with photos of the couple turned into tattoos. The 5 x 5 cm size is available online from $7.50 each, minimum 40; other sizes on WhatsApp.",
         href: "/productos/tatuajes-temporales-personalizados",
         link: "See temporary tattoos",
       },
@@ -132,7 +132,7 @@ const COPY = {
       "Message us on WhatsApp with the event date, the event type, the approximate pieces, the theme or colors, and the delivery city.",
       "We send you a quote. Favor boxes and stickers have a published price in the store; everything else we quote based on your order.",
       "We send a digital proof of the design. Nothing is printed without your approval, and you can show it to your client before approving.",
-      `We produce in ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof (temporary tattoos in 2 to 3 business days after the ${WHATSAPP_DEPOSIT_PCT}% deposit). Then shipping takes ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days, or you pick up at Casa Blanca, Guadalajara. ${EVENT_LEAD.en} WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`,
+      `We produce in ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the proof (temporary tattoos in 2 to 3 business days after proof approval). Then shipping takes ${NATIONAL_TRANSIT_DAYS.min} to ${NATIONAL_TRANSIT_DAYS.max} business days, or you pick up at Casa Blanca, Guadalajara. ${EVENT_LEAD.en} WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`,
     ],
     knowTitle: "What to know before ordering",
     know: [
@@ -143,13 +143,13 @@ const COPY = {
     ],
     faqTitle: "Planner FAQ",
     faq: [
-      ["What is the minimum order?", `It depends on the piece: ${DULCERO_MIN} favor boxes, ${VINYL_MIN} vinyl stickers. Temporary tattoos, menus, and invitations are quoted on WhatsApp.`],
+      ["What is the minimum order?", `It depends on the piece: ${DULCERO_MIN} favor boxes, ${VINYL_MIN} vinyl stickers. Temporary tattoos in 5 x 5 cm have a 40-piece minimum; other sizes, menus and invitations are quoted on WhatsApp.`],
       ["Can I show the design to my client before production?", "Yes. Before production we send a digital proof of the design and nothing is printed until you approve it, so you can share it with the couple or the client."],
-      ["How long do orders take?", `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus shipping or pickup. Temporary tattoos take 2 to 3 business days after the ${WHATSAPP_DEPOSIT_PCT}% deposit. ${EVENT_LEAD.en} WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`],
+      ["How long do orders take?", `Production takes ${PRODUCTION_DAYS.min} to ${PRODUCTION_DAYS.max} business days after you approve the digital proof, plus shipping or pickup. Temporary tattoos take 2 to 3 business days after proof approval. ${EVENT_LEAD.en} WhatsApp orders start production with a ${WHATSAPP_DEPOSIT_PCT}% deposit.`],
       ["Do you ship to other cities?", "Yes, we ship across Mexico. You can also pick up at Casa Blanca branches in the Guadalajara metro area."],
       ["Do you issue invoices?", "We do not issue invoices (CFDI). If your agency needs one, message us on WhatsApp before paying."],
-      ["Do you have special prices for planners?", `Prices are the ones published in the store: favor boxes are ${formatMXN(DULCERO_UNIT)} per piece and stickers start at $3.50 per piece depending on size. If you handle several events a year, tell us your volume per event when you ask for a quote.`],
-      ["Do you make wedding pieces that are not in the store?", "We quote wedding menus, invitations, and temporary tattoos on WhatsApp. Tell us what you need and we will say whether we can do it before you pay anything."],
+      ["Do you have special prices for planners?", `Prices are the ones published in the store: favor boxes are ${formatMXN(DULCERO_UNIT)} per piece and stickers start at ${formatMXN(firstRate(vinyl.tiers!))} per piece depending on size. If you handle several events a year, tell us your volume per event when you ask for a quote.`],
+      ["Do you make wedding pieces that are not in the store?", "We quote wedding menus, invitations, and other sizes of temporary tattoos on WhatsApp. Tell us what you need and we will say whether we can do it before you pay anything."],
     ],
     moreTitle: "Guides for planners and couples",
     more: [

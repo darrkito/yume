@@ -10,7 +10,7 @@ import { DesignSheet } from "@/components/DesignSheet";
 import { LineOptionPicker } from "@/components/LineOptionPicker";
 import { QtyInput } from "@/components/QtyInput";
 import { LogoUploadNote } from "@/components/LogoUploadNote";
-import { cartItemLabel, defaultVariantId, lineNeedsDesign, hasVariants, hasWholesale, MAX_PIECES, pieceCount, resolvePrice, tieredPrice, wholesaleRate, withPieces, type Product } from "@/content/products";
+import { cartItemLabel, defaultVariantId, lineNeedsDesign, hasVariants, hasWholesale, MAX_PIECES, pieceCount, resolvePrice, firstRate, tiersFor, bracketLines, withPieces, type Product } from "@/content/products";
 import { cartItemLabelEn, getProductTranslation } from "@/content/products.en";
 import { waLink } from "@/content/site";
 import { CASABLANCA_PRICE, FREE_SHIPPING_THRESHOLD, NATIONAL_SHIPPING_PRICE } from "@/content/shipping";
@@ -22,7 +22,6 @@ import { UI, type Lang } from "@/lib/i18n";
 // a native <select> is the sane control once it's a long list of selectable
 // quantities (stickers) — same variants mechanism either way.
 const RADIO_VS_SELECT_THRESHOLD = 4;
-const QUICK_PICK_MAX = 300;
 
 const WA_QUOTE_MSG = {
   es: (label: string, price: string) => `Hola, me interesa cotizar: ${label} (${price} MXN). ¿Podrían darme más información?`,
@@ -63,11 +62,9 @@ export function ProductPurchase({ product, lang = "es" }: { product: Product; la
     lang === "en" ? (translation?.variantLabels?.[variantIdValue] ?? fallback) : fallback;
   // Per-piece products: the piece count IS the variant (presets or typed),
   // so there's no separate units control; everything else gets one.
-  const tiers = product.tiers;
+  const tiers = tiersFor(product, variantId);
   const pieces = pieceCount(product, variantId);
   const lineTotal = tiers ? price : price * units;
-  const savings = tiers && pieces ? pieces * tiers.rate - tieredPrice(tiers, pieces) : 0;
-  const pct = tiers && pieces ? Math.round((savings / (pieces * tiers.rate)) * 100) : 0;
 
   const handleAdd = () => {
     addProduct(product, variantId, tiers ? 1 : units);
@@ -115,7 +112,8 @@ export function ProductPurchase({ product, lang = "es" }: { product: Product; la
       </p>
     );
   } else if (tiers) {
-    const n = Math.max(tiers.baseQty, Math.ceil(FREE_SHIPPING_THRESHOLD / (price / (pieces || tiers.baseQty))));
+    let n = tiers.baseQty;
+    while (n < MAX_PIECES && resolvePrice(product, withPieces(variantId, n)) < FREE_SHIPPING_THRESHOLD) n++;
     nudge = (
       <button type="button" onClick={() => setVariantId(withPieces(variantId, n))} className={nudgeClass}>
         <Truck size={16} aria-hidden="true" />
@@ -151,11 +149,6 @@ export function ProductPurchase({ product, lang = "es" }: { product: Product; la
           <p className="mt-1 text-sm text-ink">
             {pieces} {t.pieces} · {formatMXN(price)} · {formatMXN(price / pieces)}{t.perPieceSuffix}
           </p>
-          {savings > 0 && (
-            <p className="mt-0.5 text-xs font-semibold text-brand">
-              {t.tierSavings.replace("{saved}", formatMXN(savings)).replace("{pct}", String(pct))}
-            </p>
-          )}
         </>
       )}
       {/* Text CTA right under the price so it is visible on the first phone screen. */}
@@ -175,7 +168,7 @@ export function ProductPurchase({ product, lang = "es" }: { product: Product; la
           <legend className="text-xs text-ink-soft">{t.chooseQuantity}</legend>
           {hasWholesale(tiers) ? (
                       <div className="mt-3 flex flex-wrap gap-2">
-              {(hasWholesale(tiers) ? [tiers.baseQty, tiers.discountQty, QUICK_PICK_MAX] : [tiers.baseQty, tiers.baseQty * 2, tiers.baseQty * 4]).map((n) => (
+              {(hasWholesale(tiers) ? [tiers.baseQty, 100, 500] : [tiers.baseQty, tiers.baseQty * 2, tiers.baseQty * 4]).map((n) => (
                 <button
                   key={n}
                   type="button"
@@ -231,7 +224,7 @@ export function ProductPurchase({ product, lang = "es" }: { product: Product; la
 
       {product.lineOptions && (
         <>
-          <LineOptionPicker baseRate={product.tiers!.rate} variantId={variantId} onChange={setVariantId} lang={lang} />
+          <LineOptionPicker product={product} variantId={variantId} onChange={setVariantId} lang={lang} />
         </>
       )}
 
@@ -324,25 +317,15 @@ export function ProductPurchase({ product, lang = "es" }: { product: Product; la
       {tiers && !hasWholesale(tiers) && (
         <div className="mt-3 rounded-xl bg-brand-tint px-4 py-3 text-sm">
           <p className="text-ink">
-            {t.tierFlat.replace("{unit}", formatMXN(pieces ? price / pieces : tiers.rate)).replace("{min}", String(tiers.baseQty))}
+            {t.tierFlat.replace("{unit}", formatMXN(pieces ? price / pieces : firstRate(tiers))).replace("{min}", String(tiers.baseQty))}
           </p>
         </div>
       )}
 
       {tiers && hasWholesale(tiers) && (
         <div className="mt-3 rounded-xl bg-brand-tint px-4 py-3 text-sm">
-          <p className="text-ink">
-            {t.tierBase
-              .replace("{qty}", String(tiers.discountQty))
-              .replace("{price}", formatMXN(tieredPrice(tiers, tiers.discountQty)))
-              .replace("{unit}", formatMXN(tiers.rate))}
-          </p>
-          <p className="mt-1 font-semibold text-brand-deep">
-            {t.tierWholesale
-              .replace("{qty}", String(tiers.discountQty))
-              .replace("{unit}", formatMXN(wholesaleRate(tiers)))
-              .replace("{pct}", String(Math.round((1 - wholesaleRate(tiers) / tiers.rate) * 100)))}
-          </p>
+          {bracketLines(tiers, lang).map((line) => <p key={line} className="text-ink">{line}</p>)}
+          <p className="mt-1 text-ink-soft">{t.tierNote}</p>
         </div>
       )}
 

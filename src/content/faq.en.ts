@@ -10,7 +10,7 @@ export const generalFaqEn: FaqItem[] = [
   },
   {
     q: "Can I order a custom product that isn't in the catalog?",
-    a: "Yes, we also customize temporary tattoos, event invitations, menus, and more: tell us what you need when you request a quote.",
+    a: "Yes. Buy 5 x 5 cm temporary tattoos online from $7.50 each, minimum 40; other sizes, invitations and menus are quoted on WhatsApp.",
     cta: { label: "Tell us what you need on WhatsApp", href: waLink("Hi, I'm interested in a custom Yume product."), external: true },
   },
   {

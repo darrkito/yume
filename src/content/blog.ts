@@ -1163,7 +1163,7 @@ export const blogPosts: BlogPost[] = [
     description: "Recuerdos baby shower personalizados: dulceros, stickers y tatuajes temporales para tus invitados, cómo combinarlos, cuántos pedir y cuándo.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro: "Si buscas recuerdos de baby shower personalizados además de dulces, tienes tres opciones que Yume produce con el diseño de tu fiesta: dulcero, sticker y tatuaje temporal. Aquí las comparas, ves cuál conviene según el invitado, cuántos pedir con un ejemplo de cálculo y con qué tiempo hacerlo, tanto si organizas tú como si trabajas con una planner.",
     sections: [
       {
@@ -1232,7 +1232,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Stickers para baby shower: tamaños, corte y acabado",
         body: [
-          "Los stickers de vinil para tu baby shower se piden en tres tamaños: chico de hasta 4 cm, mediano de 5 a 6 cm o grande de 7 a 8 cm. También eliges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico.",
+          "Los stickers de vinil para tu baby shower se piden en tres tamaños: chico de hasta 4 cm, mediano hasta 5.5 cm o grande hasta 7 cm. También eliges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico.",
           "El precio cambia según el tamaño y el acabado holográfico tiene un costo extra por pieza. Se venden por cantidad de piezas, con un mínimo de 40. Para decidir el corte, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
@@ -1241,7 +1241,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Pide un dulcero por invitado confirmado, así cada persona se lleva uno. El pedido mínimo es de 10 dulceros y puedes pedir la cantidad exacta a partir de ahí. Con la lista de confirmados cerrada, la cuenta es directa, y arriba de 100 piezas es precio mayoreo, que se cotiza por WhatsApp.",
           "Primeras 100 piezas: la tabla muestra el total de dulceros según tu número de invitados confirmados.",
-          `Primeras 100 piezas: en tamaño chico, 40 stickers de vinil cuestan $${priceOf("stickers-vinil-impermeable", 40)} MXN y 60 cuestan $${priceOf("stickers-vinil-impermeable", 60)} MXN.`,
+          `En tamaño chico, 40 stickers de vinil cuestan $${priceOf("stickers-vinil-impermeable", 40)} MXN y 60 cuestan $${priceOf("stickers-vinil-impermeable", 60)} MXN.`,
           "Para planear otras cantidades, consulta [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento) y [dulceros para eventos sociales](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
         ],
         table: {
@@ -1293,7 +1293,7 @@ export const blogPosts: BlogPost[] = [
         a: "No. Todos los stickers de vinil llevan laminado BOPP incluido, sin costo extra.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te lo cotizamos aparte.",
       },
       {
@@ -1445,7 +1445,7 @@ export const blogPosts: BlogPost[] = [
       "Stickers personalizados en Guadalajara para bodas, eventos y marcas pequeñas: cómo elegir, de qué depende el precio y cómo pedir con prueba digital.",
     category: "Guías",
     publishedAt: "2026-08-28",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro:
       "Si buscas stickers personalizados en Guadalajara, aquí encuentras qué opción elegir para una boda, un evento, un regalo o una marca pequeña, de qué depende el precio, qué tamaños y acabados hay, cómo recibir tu pedido y cómo pedirlo paso a paso.",
     sections: [
@@ -1482,7 +1482,7 @@ export const blogPosts: BlogPost[] = [
         heading: "De qué depende el precio de los stickers personalizados",
         body: [
           "El precio depende de la opción que elijas, del tamaño, de la cantidad de piezas y del acabado. Mate y brillante cuestan igual, mientras que el holográfico tiene un costo extra por pieza. Vendemos por pieza, no por hoja, y la tabla muestra el total según la cantidad.",
-          `Primeras 100 piezas, en tamaño chico: 100 etiquetas con tu logo cuestan $${priceOf("stickers-logo-personalizado", 100)} y 100 stickers de vinil cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Para más contexto, lee [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).`,
+          `En tamaño chico, 100 etiquetas con tu logo cuestan $${priceOf("stickers-logo-personalizado", 100)} y 100 stickers de vinil cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Para más contexto, lee [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).`,
         ],
         table: {
           ...sizeTable(["stickers-logo-personalizado", "stickers-vinil-impermeable"], [50, 100, 200, 300], "es"),
@@ -1491,7 +1491,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños, cortes y acabados que puedes elegir",
         body: [
-          "Eliges entre tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Si necesitas una medida mayor o algo específico, lo cotizamos por WhatsApp.",
+          "Eliges entre tres tamaños: chico (hasta 4 cm), mediano (hasta 5.5 cm) y grande (hasta 7 cm). El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Si necesitas una medida mayor o algo específico, lo cotizamos por WhatsApp.",
           "Si dudas entre los dos cortes, lee la comparación de [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
@@ -1568,7 +1568,7 @@ export const blogPosts: BlogPost[] = [
       "Papelería personalizada para negocios en Jalisco: recetarios, etiquetas y stickers con tu marca, precios reales, prueba digital y envío a todo México.",
     category: "Negocio local",
     publishedAt: "2026-08-28",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Ya sea que tengas un consultorio médico o un emprendimiento que vende en bazares de Guadalajara, la papelería personalizada que usas todos los días (recetarios, etiquetas) es una de las formas más sencillas de verse consistente. No es la parte más vistosa de un negocio, pero es la que el cliente o paciente tiene literalmente en la mano. Esta guía explica qué piezas puedes personalizar, cuánto cuestan, cómo se trabaja desde Guadalajara y por dónde conviene empezar.",
     sections: [
@@ -1590,7 +1590,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué piezas de papelería puedes pedir en Yume",
         body: [
-          "En Yume puedes pedir recetarios médicos, etiquetas con tu logo y stickers de vinil, todos con precio publicado en la tienda. Todos nuestros stickers llevan laminado BOPP de alta calidad. También cotizamos por WhatsApp invitaciones, menús y tatuajes temporales para eventos. Cada pedido pasa por una prueba digital antes de imprimirse.",
+          "En Yume puedes pedir recetarios médicos, etiquetas con tu logo y stickers de vinil, todos con precio publicado en la tienda. Todos nuestros stickers llevan laminado BOPP de alta calidad. Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; otros tamaños, invitaciones y menús se cotizan por WhatsApp. Cada pedido pasa por una prueba digital antes de imprimirse.",
           "Para consultorios en Guadalajara, Zapopan o cualquier ciudad de Jalisco, el [recetario médico personalizado](/productos/recetario-medico-personalizado) se pide sin diseño, si ya traes el tuyo, o con diseño, si lo armamos contigo. Hay una guía completa de [recetarios médicos en Guadalajara](/blog/recetarios-medicos-personalizados-guadalajara) con los datos que lleva el membrete.",
           "Las [Etiquetas con tu Logo](/productos/stickers-logo-personalizado) y los [stickers de vinil](/productos/stickers-vinil-impermeable) sirven para cerrar empaques, identificar productos o dar un detalle de marca a tus clientes. Se venden por cantidad de piezas, no por hoja. Si vendes productos, también tenemos una guía de [stickers para negocios en Guadalajara](/blog/stickers-personalizados-para-negocios-guadalajara).",
         ],
@@ -1598,14 +1598,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Stickers de vinil: tamaño, corte y acabado a elegir",
         body: [
-          "En los Stickers de Vinil Personalizados eliges tamaño, tipo de corte y acabado al pedir. Los tamaños son chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Todos llevan laminado BOPP.",
-          "Son de vinil premium y el precio por pieza depende del tamaño; el acabado holográfico tiene un costo extra por pieza. Si dudas entre los dos cortes, revisa la guía de [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si necesitas una medida mayor a 8 cm o algo más específico, se cotiza por WhatsApp.",
+          "En los Stickers de Vinil Personalizados eliges tamaño, tipo de corte y acabado al pedir. Los tamaños son chico (hasta 4 cm), mediano (hasta 5.5 cm) y grande (hasta 7 cm). El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico. Todos llevan laminado BOPP.",
+          "Son de vinil premium y el precio por pieza depende del tamaño; el acabado holográfico tiene un costo extra por pieza. Si dudas entre los dos cortes, revisa la guía de [troquelado vs. semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si necesitas una medida mayor a 7 cm o algo más específico, se cotiza por WhatsApp.",
         ],
       },
       {
         heading: "Cuánto cuesta la papelería personalizada",
         body: [
-          `Primeras 100 piezas de Etiquetas con tu Logo (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN. El recetario médico de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo. El mínimo es de 50 piezas en las etiquetas y de 40 en los stickers de vinil.`,
+          `100 Etiquetas con tu Logo (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN. El recetario médico de 100 hojas cuesta $${recetarioPrice("sin-diseno")} MXN si ya tienes tu diseño y $${recetarioPrice("con-diseno")} MXN si lo diseñamos contigo. El mínimo es de 50 piezas en las etiquetas y de 40 en los stickers de vinil.`,
           "Esta tabla muestra cuánto cuesta cada cantidad, para que pidas lo que de verdad vas a usar:",
         ],
         table: {
@@ -1638,7 +1638,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Papelería para los eventos de tu negocio",
         body: [
-          "Si tu negocio organiza una posada, un aniversario o un lanzamiento, puedes sumar piezas con el mismo diseño: stickers, invitaciones, menús o tatuajes temporales. Las invitaciones, los menús y los tatuajes se cotizan por WhatsApp según cantidad y diseño, así que escríbenos con la fecha y el número de invitados.",
+          "Si tu negocio organiza una posada, un aniversario o un lanzamiento, puedes sumar piezas con el mismo diseño: stickers, invitaciones, menús o tatuajes temporales. Las invitaciones y los menús se cotizan por WhatsApp. Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; el precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000. Otros tamaños se cotizan por WhatsApp.",
           "También puedes sumar [dulceros personalizados](/productos/dulceros-personalizados) tipo lunch box, con asa, con nombre y temática o el logo de tu empresa. Llegan armados y vacíos, con pedido mínimo de 10 piezas. Hay más ideas en la guía de [dulceros para eventos empresariales](/blog/dulceros-para-eventos-empresariales).",
           "La misma lógica de consistencia aplica a un evento: cuando la invitación, el menú y el detalle que se llevan los invitados comparten diseño, todo se ve planeado. Para ideas de cada pieza, revisa nuestras guías de [invitaciones personalizadas para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos), [menú de boda personalizado](/blog/menu-de-boda-personalizado) y [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
           "Si es una posada o un aniversario de tu empresa, tenemos guías de [detalles para posada de empresa](/blog/detalles-posada-empresa-personalizados) y de [detalles para aniversario de empresa](/blog/aniversario-empresa-detalles-personalizados).",
@@ -1657,11 +1657,11 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Qué papelería personalizada puedo pedir para mi negocio en Jalisco?",
-        a: "Recetarios médicos, etiquetas con tu logo y stickers de vinil, con precio publicado en la tienda. También cotizamos por WhatsApp invitaciones, menús y tatuajes temporales para eventos.",
+        a: "Recetarios médicos, etiquetas con tu logo y stickers de vinil, con precio publicado en la tienda. Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; otros tamaños, invitaciones y menús se cotizan por WhatsApp.",
       },
       {
         q: "¿Cuánto cuestan las etiquetas con mi logo?",
-        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
+        a: `100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
       },
       {
         q: "¿Cuánto cuesta un recetario médico personalizado?",
@@ -1715,7 +1715,7 @@ export const blogPosts: BlogPost[] = [
       "Papelería personalizada en línea en México: qué preparar, cómo funciona la prueba digital, cuánto cuesta y cuánto tarda tu pedido.",
     category: "Guías",
     publishedAt: "2026-08-31",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "No necesitas visitar una imprenta física para tener papelería con tu marca: en Yume funcionamos como una imprenta online en Guadalajara, con todo el proceso a distancia y envíos a cualquier ciudad de México. Esta guía explica paso a paso cómo cotizar papelería personalizada y pedirla en línea, para que sepas qué preparar antes de escribirnos.",
     sections: [
@@ -1743,7 +1743,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué opciones eliges al pedir stickers de vinil",
         body: [
-          "Al pedir stickers de vinil eliges la cantidad, el tamaño, el tipo de corte y el acabado. Los tamaños son chico, hasta 4 cm; mediano, de 5 a 6 cm, y grande, de 7 a 8 cm. El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico.",
+          "Al pedir stickers de vinil eliges la cantidad, el tamaño, el tipo de corte y el acabado. Los tamaños son chico, hasta 4 cm; mediano, hasta 5.5 cm, y grande, hasta 7 cm. El corte puede ser troquelado o semitroquelado, y el acabado mate, brillante u holográfico.",
           "El acabado holográfico tiene un costo extra por pieza. Las diferencias entre ambos cortes están explicadas en [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
@@ -1820,7 +1820,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí, envíanos una foto de tu perro o gato y la convertimos en un sticker troquelado con su silueta.",
       },
       {
-        q: "¿Qué hago si necesito un sticker de más de 8 cm?",
+        q: "¿Qué hago si necesito un sticker de más de 7 cm?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -1962,14 +1962,14 @@ export const blogPosts: BlogPost[] = [
       "Tatuajes temporales personalizados en Guadalajara para bodas, XV años y fiestas: cómo cotizar por WhatsApp y recibir prueba digital antes de producir.",
     category: "Guías",
     publishedAt: "2026-08-31",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Un tatuaje temporal con un diseño hecho para la ocasión convierte un detalle pequeño en parte de la fiesta. Aquí encuentras cómo pedir tatuajes temporales personalizados, para qué eventos sirven, ideas de diseño para bodas, XV años y empresas, qué preguntar si hay piel sensible, qué necesitamos para cotizar y cómo planear tu pedido.",
     sections: [
       {
         heading: "¿Cómo pedir tatuajes temporales personalizados para eventos?",
         body: [
-          "Los tatuajes temporales personalizados para eventos se piden por WhatsApp y no tienen precio fijo publicado: se cotizan según tu diseño, el tamaño y la cantidad. Antes de producir recibes una prueba digital, y no imprimimos nada hasta que la apruebas. Así revisas nombres, fechas y logo con calma.",
+          "Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; el precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000. Otros tamaños se cotizan por WhatsApp. Antes de producir recibes una prueba digital, y no imprimimos nada hasta que la apruebas. Así revisas nombres, fechas y logo con calma.",
           "Para empezar, escríbenos con la fecha del evento y tu idea. También puedes partir de la página de [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados).",
         ],
       },
@@ -2183,7 +2183,7 @@ export const blogPosts: BlogPost[] = [
       "Stickers personalizados para mascotas con la foto de tu perro o gato: qué imagen enviar, cómo queda, precio por piezas y cuánto tarda tu pedido.",
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Los stickers personalizados para mascotas llevan como protagonista la foto de tu perro o gato, convertida en un sticker de vinil cortado a la forma de su silueta. Esta guía te explica qué foto enviar, cómo se ve el resultado, qué tamaños hay, cuánto cuesta, cómo pedirlos, cuánto tardan y qué ideas funcionan para regalarlos o usarlos en tu negocio.",
     sections: [
@@ -2206,14 +2206,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños de los stickers de mascotas",
         body: [
-          "Los stickers de tu mascota se piden en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza depende del tamaño que elijas. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
+          "Los stickers de tu mascota se piden en tres tamaños: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. El precio por pieza depende del tamaño que elijas. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
           "Para cotizar una medida especial, escríbenos la medida y la cantidad que necesitas.",
         ],
       },
       {
         heading: "Cantidad y precio de los stickers de tu mascota",
         body: [
-          `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. Los stickers de vinil se venden por cantidad de piezas, no por planilla, con un mínimo de compra de 40 piezas. Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. Los stickers de vinil se venden por cantidad de piezas, no por planilla, con un mínimo de compra de 40 piezas. Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido.`,
           `Como referencia en tamaño chico: 150 piezas quedan en $${priceOf("stickers-vinil-impermeable", 150)} y 200 en $${priceOf("stickers-vinil-impermeable", 200)}. Puedes ver todas las opciones en la página de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).`,
           "Es el mismo vinil premium resistente al agua, al sol y a rayones que usamos para cualquier otro diseño personalizado. Si quieres comparar materiales, lee [vinil vs. papel](/blog/stickers-vinil-vs-papel-diferencias), y para ampliar el tema de precios revisa [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
@@ -2257,7 +2257,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuestan los stickers de mi mascota?",
-        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. El mínimo de compra es de 40 piezas.`,
+        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. El mínimo de compra es de 40 piezas.`,
       },
       {
         q: "¿Qué corte y acabado puedo elegir?",
@@ -2581,10 +2581,10 @@ export const blogPosts: BlogPost[] = [
     slug: "yume-vs-imprentas-online-stickers",
     title: "Imprentas online de stickers: Yume y qué comparar",
     metaTitle: "Imprentas online de stickers: comparativa con Yume",
-    description: `Imprentas online de stickers en México comparadas con Yume. Primeras 100 piezas chicas: $${priceOf("stickers-vinil-impermeable", 100)} en vinil, con prueba digital.`,
+    description: `Imprentas online de stickers en México comparadas con Yume. 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en vinil, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Antes de pedir stickers para tu boda, tu evento o tu negocio vale la pena comparar bien. En septiembre de 2026 revisamos los precios públicos de varias imprentas mexicanas de stickers personalizados y los pusimos junto a los de Yume. Aquí están los números, qué más conviene revisar además del precio por pieza y cómo pedir sin comprar de más.",
     sections: [
@@ -2605,22 +2605,22 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Los números: precio por pieza y mínimo de compra",
         body: [
-          `Primeras 100 piezas (tamaño chico) en Yume: $${priceOf("stickers-vinil-impermeable", 100)} en vinil y $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con logo. Las imprentas mexicanas que revisamos en septiembre de 2026 cobraban de $1.83 a $11.00 MXN por pieza y pedían mínimos de $319 a $550 MXN. En Yume el mínimo en vinil es de $${priceOf("stickers-vinil-impermeable", 40)} MXN.`,
+          `100 piezas (tamaño chico) en Yume: $${priceOf("stickers-vinil-impermeable", 100)} en vinil y $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con logo. Las imprentas mexicanas que revisamos en septiembre de 2026 cobraban de $1.83 a $11.00 MXN por pieza y pedían mínimos de $319 a $550 MXN. En Yume el mínimo en vinil es de $${priceOf("stickers-vinil-impermeable", 40)} MXN.`,
           "En algunas imprentas el mínimo real solo se alcanza comprando varias planillas completas de una vez, por eso conviene mirar el mínimo en pesos y no solo el precio por pieza.",
         ],
         table: {
           headers: ["", "Precio por pieza", "Mínimo de compra"],
           rows: [
             ["Imprentas mexicanas revisadas (precios públicos, septiembre 2026)", "$1.83 a $11.00 MXN", "$319 a $550 MXN"],
-            ["Yume: Stickers y Etiquetas con tu Logo (primeras 100 piezas, tamaño chico)", `$${perPiece("stickers-logo-personalizado", 100)} MXN`, `$${priceOf("stickers-logo-personalizado", 50)} MXN (50 piezas)`],
-            ["Yume: Stickers de Vinil Personalizados (primeras 100 piezas, tamaño chico)", `$${perPiece("stickers-vinil-impermeable", 100)} MXN`, `$${priceOf("stickers-vinil-impermeable", 40)} MXN (40 piezas)`],
+            ["Yume: Stickers y Etiquetas con tu Logo (100 piezas, tamaño chico)", `$${perPiece("stickers-logo-personalizado", 100)} MXN`, `$${priceOf("stickers-logo-personalizado", 50)} MXN (50 piezas)`],
+            ["Yume: Stickers de Vinil Personalizados (100 piezas, tamaño chico)", `$${perPiece("stickers-vinil-impermeable", 100)} MXN`, `$${priceOf("stickers-vinil-impermeable", 40)} MXN (40 piezas)`],
           ],
         },
       },
       {
         heading: "Cuánto cuesta cada tamaño de sticker en Yume",
         body: [
-          "En Yume el precio se calcula por pieza y cambia según el tamaño: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. La tabla muestra los precios de los dos productos en cantidades comunes, para que compares la misma medida que cotices en otro lado.",
+          "En Yume el precio se calcula por pieza y cambia según el tamaño: chico hasta 4 cm, mediano hasta 5.5 cm y grande hasta 7 cm. La tabla muestra los precios de los dos productos en cantidades comunes, para que compares la misma medida que cotices en otro lado.",
           "En Stickers de Vinil Personalizados, el acabado holográfico tiene un costo extra por pieza. Para entender mejor qué mueve el precio, revisa [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
         table: {
@@ -2677,7 +2677,7 @@ export const blogPosts: BlogPost[] = [
         a: `40 piezas en Stickers de Vinil Personalizados ($${priceOf("stickers-vinil-impermeable", 40)} MXN) y 50 piezas en Stickers y Etiquetas con tu Logo ($${priceOf("stickers-logo-personalizado", 50)} MXN), en tamaño chico.`,
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí, se cotiza aparte. Escríbenos por WhatsApp con la medida y la cantidad que necesitas.",
       },
       {
@@ -2700,10 +2700,10 @@ export const blogPosts: BlogPost[] = [
     slug: "stickers-vinil-vs-papel-diferencias",
     title: "Stickers de vinil vs papel: cuál elegir para tu evento",
     metaTitle: "Stickers de vinil vs papel: ¿cuál te conviene?",
-    description: `Stickers de vinil vs papel para bodas y fiestas: qué cambia con agua y sol. Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}, con prueba digital.`,
+    description: `Stickers de vinil vs papel para bodas y fiestas: qué cambia con agua y sol. 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-09",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Si vas a regalar o a preparar un detalle para una boda, unos XV años, un bautizo o un baby shower, elegir entre stickers de vinil y de papel cambia cómo aguanta la pieza en la mesa, en la copa o en la bolsita. Aquí te explicamos la diferencia, qué pasa con el agua y el hielo, cuándo conviene el vinil, cuánto cuesta y por qué en Yume trabajamos solo ese material.",
     sections: [
@@ -2761,14 +2761,14 @@ export const blogPosts: BlogPost[] = [
           rows: [
             ["Corte", "Troquelado o semitroquelado"],
             ["Acabado", "Mate, brillante u holográfico"],
-            ["Tamaño", "Chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm)"],
+            ["Tamaño", "Chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm)"],
           ],
         },
       },
       {
         heading: "Cuánto cuestan los stickers de vinil",
         body: [
-          `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} en Stickers y Etiquetas con tu Logo. El mínimo es de 40 piezas en el primero y de 50 en el segundo. El precio cambia según el tamaño, y arriba de 100 piezas es precio mayoreo.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} en Stickers y Etiquetas con tu Logo. El mínimo es de 40 piezas en el primero y de 50 en el segundo. El precio cambia según el tamaño, y el precio por pieza baja desde la pieza 80 y otra vez desde la 500.`,
           `En tamaño chico, 150 piezas de Stickers de Vinil Personalizados cuestan $${priceOf("stickers-vinil-impermeable", 150)} y 200 piezas cuestan $${priceOf("stickers-vinil-impermeable", 200)}. La tabla compara ambos productos, y en la guía de [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers) puedes seguir leyendo sobre precios.`,
         ],
         table: {
@@ -2794,7 +2794,7 @@ export const blogPosts: BlogPost[] = [
         a: "Se venden por cantidad de piezas, no por planilla. A partir del mínimo de cada producto puedes elegir una cantidad o escribir la exacta que necesitas.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí, se cotiza aparte. Escríbenos por WhatsApp con la medida y la cantidad que necesitas.",
       },
       {
@@ -3594,7 +3594,7 @@ export const blogPosts: BlogPost[] = [
       "Papelería personalizada vs. plantillas genéricas: qué cambia en una boda, un evento o tu marca y cuándo conviene el diseño a medida.",
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Cuando cotizas papelería es fácil toparte con dos tipos de proveedor muy distintos: el que te vende una plantilla genérica ya lista, y el que diseña la pieza a la medida de tu evento o de tu marca. Los dos resuelven tener papelería impresa, pero no resuelven lo mismo. Si estás planeando una boda, un bautizo, unos XV años o un detalle para alguien especial, la diferencia se nota en la mesa. Aquí está lo que cambia entre papelería personalizada y plantilla, y cuándo cada opción tiene sentido.",
     sections: [
@@ -3676,7 +3676,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuestan las etiquetas con mi logo?",
-        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
+        a: `100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN.`,
       },
       {
         q: "¿Cuándo llega la prueba digital?",
@@ -3701,7 +3701,7 @@ export const blogPosts: BlogPost[] = [
       "Stickers para empaques de negocio y eventos: dónde pegarlos, tamaños, cortes, acabados, qué archivo mandar y cómo pedir tu prueba digital.",
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "El empaque es uno de los puntos de contacto más fáciles de mejorar: no necesitas cambiar tu caja o tu bolsa, basta con cerrarla o decorarla con un sticker que lleve tu logo, tu nombre o el de los festejados. Esta guía de stickers para empaques de negocio y de evento cubre usos, tamaños, opciones, archivos y cómo cotizar.",
     sections: [
@@ -3738,15 +3738,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué tamaño de sticker elegir para tus empaques",
         body: [
-          "En Yume puedes elegir entre tres tamaños de sticker: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza cambia según el tamaño: el chico es la base, y el mediano y el grande suman un monto a cada sticker.",
+          "En Yume puedes elegir entre tres tamaños de sticker: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. El precio por pieza cambia según el tamaño: el chico es la base, y el mediano y el grande suman un monto a cada sticker.",
           "El tamaño se elige en la página del producto, junto con el corte y el acabado. Para entender el presupuesto, consulta [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
         table: {
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -3799,7 +3799,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. El acabado holográfico suma un costo extra por cada pieza.",
       },
       {
-        q: "¿Puedo pedir stickers de más de 8 cm?",
+        q: "¿Puedo pedir stickers de más de 7 cm?",
         a: "En los stickers de vinil, si necesitas una medida más grande o algo específico, escríbenos por WhatsApp con la medida y la cantidad para cotizarlo aparte.",
       },
       {
@@ -3812,10 +3812,10 @@ export const blogPosts: BlogPost[] = [
     slug: "stickers-para-marca-pequena-vs-grande",
     title: "Stickers para marca pequeña vs grande: cuántos pedir",
     metaTitle: "Stickers para marca pequeña vs grande",
-    description: `Stickers para marca pequeña o grande: cuántos pedir según tu etapa o evento. Primeras 100 piezas chicas: $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
+    description: `Stickers para marca pequeña o grande: cuántos pedir según tu etapa o evento. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Una marca que recién arranca y una que ya vende seguido no necesitan la misma cantidad de stickers, y un evento tampoco: una boda de 80 invitados, una posada de empresa o un regalo para alguien especial piden otra cuenta. En Yume se vende por cantidad de piezas, no por planilla, así que puedes pedir lo que realmente necesitas. Aquí te explicamos cómo elegir la cantidad correcta según tu etapa, qué cuesta cada opción y qué esperar del proceso.",
     sections: [
@@ -3829,7 +3829,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Si tu marca ya vende seguido: cómo calcular el total",
         body: [
-          `Si tu marca ya vende seguido, calcula el total según las piezas, el tamaño y el acabado. En el catálogo, estos stickers no tienen escalón de mayoreo: el precio por pieza no baja por pedir más. Primeras 100 piezas chicas: $${priceOf("stickers-logo-personalizado", 100)} con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en vinil personalizado.`,
+          `Si tu marca ya vende seguido, calcula el total según las piezas, el tamaño y el acabado. El precio por pieza baja desde la pieza 80 y otra vez desde la 500. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en vinil personalizado.`,
           "La tabla de abajo muestra cantidades típicas con precios tomados del catálogo. En los stickers de vinil puedes elegir una cantidad del selector o escribir la cantidad exacta que necesitas.",
         ],
         table: {
@@ -3868,10 +3868,10 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿El precio cambia según el tamaño?",
-        a: "Sí. Hay tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm), y el precio por pieza sube con el tamaño.",
+        a: "Sí. Hay tres tamaños: chico (hasta 4 cm), mediano (hasta 5.5 cm) y grande (hasta 7 cm), y el precio por pieza sube con el tamaño.",
       },
       {
-        q: "¿Y si necesito un sticker de más de 8 cm?",
+        q: "¿Y si necesito un sticker de más de 7 cm?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -3897,10 +3897,10 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "stickers-para-bodas-eventos-y-fiestas",
     title: "Stickers personalizados para bodas, eventos y fiestas",
-    description: `Stickers personalizados para bodas, eventos y fiestas: bolsitas, cajas y botellas. Primeras 100 piezas chicas: $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
+    description: `Stickers personalizados para bodas, eventos y fiestas: bolsitas, cajas y botellas. 100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Un sticker con el nombre de los novios, la fecha o el tema de la fiesta convierte una bolsita o una caja de recuerdo en un detalle que se ve planeado. Esta guía explica cómo usar stickers para bodas, eventos y fiestas en bolsitas de recuerdo, cajas, sobres y botellas, qué formato y tamaño pedir, cuánto cuestan y con qué anticipación encargarlos.",
     sections: [
@@ -3941,7 +3941,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños de stickers para bodas y fiestas",
         body: [
-          "Hay tres tamaños de stickers para bodas y fiestas: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza cambia según el tamaño. Si necesitas en vinil una medida mayor o algo específico, se cotiza por WhatsApp.",
+          "Hay tres tamaños de stickers para bodas y fiestas: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. El precio por pieza cambia según el tamaño. Si necesitas en vinil una medida mayor o algo específico, se cotiza por WhatsApp.",
           "El tamaño se elige al pedir, junto con el corte y el acabado, tanto en etiquetas con logo como en stickers de vinil.",
         ],
       },
@@ -3956,7 +3956,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuántos stickers pedir y cuánto cuestan",
         body: [
-          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil. El mínimo es de 50 piezas en etiquetas con logo y de 40 en vinil, así que puedes pedir una cantidad cercana a tus invitados o mesas.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil. El mínimo es de 50 piezas en etiquetas con logo y de 40 en vinil, así que puedes pedir una cantidad cercana a tus invitados o mesas.`,
           "Para planear el total de recuerdos, revisa [cuántos souvenirs pedir](/blog/cuantos-souvenirs-pedir-por-evento). Esta es la tabla de precio por cantidad y tamaño:",
         ],
         table: {
@@ -4017,7 +4017,7 @@ export const blogPosts: BlogPost[] = [
     description: "Ideas de tatuajes temporales para fiestas en México por tipo de evento: boda, XV años, baby shower y posada, con cuidados de piel y cómo cotizar.",
     category: "Guías",
     publishedAt: "2026-09-23",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Un tatuaje temporal con las iniciales de los novios, el nombre de la festejada o el motivo de la fiesta es un detalle que el invitado se lleva puesto el resto del evento. Aquí encuentras tatuajes temporales para fiestas en México ordenados por tipo de evento: boda, despedida, XV años, primera comunión, bautizo, baby shower, cumpleaños, graduación, posada y evento de empresa, con cuidados de piel y lo que necesitamos para cotizar. Si buscas la versión para marcas, revisa nuestra guía de [tatuajes temporales para eventos](/blog/tatuajes-temporales-personalizados-para-eventos).",
     sections: [
@@ -4125,7 +4125,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuestan los tatuajes temporales?",
-        a: "Se cotizan por WhatsApp según tu diseño y la cantidad, porque no tienen un precio publicado en el sitio.",
+        a: "Compra [tatuajes de 5 x 5 cm](/productos/tatuajes-temporales-personalizados) en línea desde $7.50 por pieza, con mínimo de 40. El precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000; otros tamaños se cotizan por WhatsApp.",
       },
       {
         q: "¿Envían a todo México?",
@@ -4158,7 +4158,7 @@ export const blogPosts: BlogPost[] = [
     description: "Dónde mandar hacer stickers personalizados para tu evento o regalo: compara plataformas, marketplaces y estudios con prueba digital.",
     category: "Guías",
     publishedAt: "2026-09-29",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Si buscas dónde mandar hacer stickers personalizados para un evento o un regalo, tienes tres caminos: plataformas internacionales de impresión, marketplaces con catálogo y un estudio que diseña contigo. Esta guía los compara con criterios claros, explica qué stickers pedir para cada ocasión y cómo funciona el proceso para imprimirlos en línea en México, sin comprar equipo ni ir a una imprenta física.",
     sections: [
@@ -4183,14 +4183,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Cuánto cuesta imprimir stickers personalizados en México?",
         body: [
-          "Primeras 100 piezas: los stickers de vinil cuestan desde $3.50 MXN por pieza y las etiquetas con tu logo desde $3 MXN por pieza. El precio depende del tamaño que elijas: mientras más grande es el sticker, más cuesta cada uno. Se venden por cantidad de piezas, no por planilla.",
+          "Los stickers de vinil cuestan desde $5.50, $8 y $11 por pieza en tamaño chico, mediano y grande; las etiquetas con logo desde $5, $7.50 y $10.50. El mínimo es de 40 piezas en vinil y 50 en etiquetas con logo. El precio por pieza baja desde la pieza 80 y otra vez desde la 500.",
           "Para ver la tabla por cantidad, ejemplos y el envío, lee [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
       },
       {
         heading: "Tamaños de stickers personalizados: chico, mediano o grande",
         body: [
-          "Hay tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Eliges uno al pedir. Si no estás seguro de cuál te conviene, dinos dónde vas a pegar el sticker y lo ajustamos contigo en la prueba digital.",
+          "Hay tres tamaños: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. Eliges uno al pedir. Si no estás seguro de cuál te conviene, dinos dónde vas a pegar el sticker y lo ajustamos contigo en la prueba digital.",
           "Estos tamaños aplican tanto a los stickers de vinil como a las etiquetas con tu logo.",
         ],
       },
@@ -4295,10 +4295,10 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuestan 100 stickers personalizados?",
-        a: "Primeras 100 piezas: 100 stickers de vinil chicos son $350 MXN y 100 medianos son $500 MXN.",
+        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN. El holográfico suma $0.50 por pieza.`,
       },
       {
-        q: "¿Y si necesito un sticker de más de 8 cm o una medida específica?",
+        q: "¿Y si necesito un sticker de más de 7 cm o una medida específica?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -4327,7 +4327,7 @@ export const blogPosts: BlogPost[] = [
       "Cuánto tarda un pedido de stickers personalizados en Yume: prueba digital, producción y envío a todo México o recolección en Guadalajara.",
     category: "Guías",
     publishedAt: "2026-10-06",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro:
       "Si necesitas tus stickers para una fecha, ya sea una boda, un cumpleaños, un baby shower, un evento de tu empresa o un lanzamiento, lo primero es saber cuántos días tarda cada etapa. Estos son los tiempos de un pedido en Yume, desde que pagas hasta que lo tienes en tus manos, y cómo contar hacia atrás desde tu fecha para pedir a tiempo.",
     sections: [
@@ -4366,7 +4366,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué eliges antes de pagar: corte, acabado y tamaño",
         body: [
           "Antes de pagar eliges la cantidad, el tamaño, el tipo de corte y el acabado de tus stickers. El corte puede ser troquelado o semitroquelado; el acabado, mate, brillante u holográfico. Los tamaños son chico, mediano y grande, y decidirlo desde el primer mensaje ayuda a planear fechas.",
-          "El tamaño chico es de hasta 4 cm, el mediano de 5 a 6 cm y el grande de 7 a 8 cm. Todos nuestros stickers llevan laminado BOPP de alta calidad. Para decidir, revisa [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
+          "El tamaño chico es de hasta 4 cm, el mediano hasta 5.5 cm y el grande hasta 7 cm. Todos nuestros stickers llevan laminado BOPP de alta calidad. Para decidir, revisa [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
       },
       {
@@ -4409,7 +4409,7 @@ export const blogPosts: BlogPost[] = [
         a: "Los stickers de vinil personalizados se piden desde 40 piezas y los stickers con tu logo desde 50 piezas.",
       },
       {
-        q: "¿Puedo pedir stickers de vinil de más de 8 cm?",
+        q: "¿Puedo pedir stickers de vinil de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad, y te cotizamos aparte.",
       },
       {
@@ -4429,7 +4429,7 @@ export const blogPosts: BlogPost[] = [
       "Qué es el semitroquelado, en qué cambia frente al troquelado y qué corte elegir para stickers de bodas, XV años, baby shower y eventos.",
     category: "Guías",
     publishedAt: "2026-10-16",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Al pedir stickers personalizados te topas con dos palabras: semitroquelado y troquelado. En Yume hacemos los dos y tú eliges al pedir. Esta guía explica qué es cada uno, en qué se diferencian y cuál te conviene para una boda, unos XV años, un baby shower, un bautizo o un evento de empresa.",
     sections: [
@@ -4498,7 +4498,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Cuánto cuestan los stickers semitroquelados y troquelados?",
         body: [
-          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-vinil-impermeable", 100)} MXN en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} MXN en Stickers y Etiquetas con tu Logo. El mínimo de compra es de 40 piezas en vinil y de 50 en etiquetas con logo. El precio cambia según el tamaño y la cantidad, como muestra la tabla de esta sección.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN en Stickers de Vinil Personalizados y $${priceOf("stickers-logo-personalizado", 100)} MXN en Stickers y Etiquetas con tu Logo. El mínimo de compra es de 40 piezas en vinil y de 50 en etiquetas con logo. El precio cambia según el tamaño y la cantidad, como muestra la tabla de esta sección.`,
           "Pide la cantidad exacta que necesitas: la eliges o la escribes al hacer tu pedido. Para más contexto, revisa [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).",
         ],
         table: {
@@ -4532,7 +4532,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Qué tamaños de sticker puedo pedir?",
-        a: "Chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
+        a: "Chico (hasta 4 cm), mediano (hasta 5.5 cm) y grande (hasta 7 cm). Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp.",
       },
       {
         q: "¿Los stickers de vinil resisten el agua?",
@@ -4554,7 +4554,7 @@ export const blogPosts: BlogPost[] = [
       "¿Cuánto duran los tatuajes temporales? De 1 a 7 días según tipo y zona. Mira la tabla, cómo quitarlos con aceite y la alerta de henna negra.",
     category: "Guías",
     publishedAt: "2026-10-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Cuánto duran los tatuajes temporales es la duda más común antes de una fiesta, una boda o una activación. La respuesta corta: de 1 a 7 días, según el tipo de producto, la zona del cuerpo y cuánto se froten. Aquí encuentras una tabla por zona y tipo, qué los borra antes, cuándo aplicarlos antes de un evento, cómo quitarlos con calma y una alerta sobre la henna negra.",
     sections: [
@@ -4651,7 +4651,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tatuajes temporales personalizados para fiestas y eventos",
         body: [
-          "En Yume hacemos tatuajes temporales a la medida con tu logo, tu diseño o tus fotos: estampillas, personajes, fotos de pareja o de infancia. Se cotizan por WhatsApp según diseño, tamaño y cantidad. La producción toma 2 a 3 días hábiles después del anticipo del 50% y enviamos a todo México o puedes recogerlos en Guadalajara.",
+          "En Yume hacemos tatuajes temporales a la medida con tu logo, tu diseño o tus fotos: estampillas, personajes, fotos de pareja o de infancia. Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; el precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000. Otros tamaños se cotizan por WhatsApp. La producción toma 2 a 3 días hábiles después del anticipo del 50% y enviamos a todo México o puedes recogerlos en Guadalajara.",
           "Puedes ver el servicio en [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados).",
           "Más ideas: [tatuajes para eventos](/blog/tatuajes-temporales-personalizados-para-eventos), [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas) y [stickers de vinil](/productos/stickers-vinil-impermeable) con el mismo diseño.",
         ],
@@ -4715,10 +4715,10 @@ export const blogPosts: BlogPost[] = [
     slug: "etiquetas-escolares-personalizadas-guadalajara",
     title: "Etiquetas escolares personalizadas en Guadalajara: guía",
     metaTitle: "Etiquetas escolares personalizadas en Guadalajara",
-    description: `Etiquetas escolares personalizadas en Guadalajara: qué llevan y cuándo pedirlas. Primeras 100 piezas chicas: $${priceOf("stickers-vinil-impermeable", 100)}, con prueba digital.`,
+    description: `Etiquetas escolares personalizadas en Guadalajara: qué llevan y cuándo pedirlas. 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}, con prueba digital.`,
     category: "Guías",
     publishedAt: "2026-10-17",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Las etiquetas escolares son pegatinas con el nombre del niño (y a veces su grupo o un dibujo) para marcar cuadernos, loncheras, botellas y mochilas, y que nada se pierda ni se confunda en el salón. En Yume las hacemos en vinil, con el diseño que tú elijas. Esta guía explica qué llevan, en qué útiles se pegan, qué tamaños y acabados hay, cómo se piden, cuántas pedir, cuándo hacerlo en el ciclo 2026-2027 y cómo recibirlas en tu casa o en una sucursal en Guadalajara.",
     sections: [
@@ -4740,7 +4740,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "¿Qué tamaños, corte y acabado puedes elegir?",
         body: [
-          "Hay tres tamaños: chico de hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Al pedir eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todas llevan laminado BOPP, y el holográfico tiene un costo extra por pieza.",
+          "Hay tres tamaños: chico de hasta 4 cm, mediano hasta 5.5 cm y grande hasta 7 cm. Al pedir eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todas llevan laminado BOPP, y el holográfico tiene un costo extra por pieza.",
           "Para comparar los dos cortes, revisa [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Para decidir el material, revisa la diferencia entre [vinil y papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
@@ -4789,7 +4789,7 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuestan las etiquetas escolares personalizadas?",
-        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN. El precio depende del tamaño y de la cantidad.`,
+        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN. El precio depende del tamaño y de la cantidad.`,
       },
       {
         q: "¿Puedo pedir etiquetas con los nombres de varios hermanos?",
@@ -4800,7 +4800,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Los stickers de vinil se personalizan con tu diseño, personaje o foto. Envíanos la imagen o una referencia.",
       },
       {
-        q: "¿Puedo pedir una etiqueta de más de 8 cm o con una medida específica?",
+        q: "¿Puedo pedir una etiqueta de más de 7 cm o con una medida específica?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -4824,7 +4824,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas con nombre para botellas, loncheras y mochilas: dónde pegarlas, cómo cuidarlas, cuántas pedir y cuánto cuestan en vinil resistente al agua.",
     category: "Guías",
     publishedAt: "2026-10-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Una botella, una lonchera o una mochila sin nombre se pierde más fácil, y en un salón donde todos tienen la misma, se confunde. Una etiqueta con nombre lo resuelve en segundos. Esta guía explica dónde pegarla, cómo aplicarla y cuidarla, qué diseño, tamaño y acabado elegir, cuántas pedir y cuánto cuestan. Las hacemos en Guadalajara y enviamos a todo México.",
     sections: [
@@ -4869,7 +4869,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños, corte y acabado de tus etiquetas con nombre",
         body: [
-          "Puedes elegir entre tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. También escoges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico. Todas llevan laminado BOPP de alta calidad sobre vinil premium.",
+          "Puedes elegir entre tres tamaños: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. También escoges el corte, troquelado o semitroquelado, y el acabado: mate, brillante u holográfico. Todas llevan laminado BOPP de alta calidad sobre vinil premium.",
           "El acabado holográfico tiene un costo extra por pieza. Para decidir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Si dudas del material, compara [vinil frente a papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
       },
@@ -4884,7 +4884,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuánto cuestan las etiquetas con nombre y cómo cotizarlas",
         body: [
-          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-vinil-impermeable", 100)}. El precio es por pieza y depende del tamaño que elijas para tus etiquetas. Para cotizar, mándanos por WhatsApp el nombre, el diseño y la cantidad, y antes de imprimir recibirás una prueba digital para aprobar.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)}. El precio es por pieza y depende del tamaño que elijas para tus etiquetas. Para cotizar, mándanos por WhatsApp el nombre, el diseño y la cantidad, y antes de imprimir recibirás una prueba digital para aprobar.`,
           "La prueba llega normalmente en un máximo de 24 horas después del pago, con hasta 2 rondas de ajustes. No imprimimos nada sin tu aprobación. También puedes elegir tus opciones en la página de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Así se ve el precio por cantidad:",
         ],
         table: {
@@ -4910,7 +4910,7 @@ export const blogPosts: BlogPost[] = [
         a: "No. El laminado BOPP va siempre incluido, sin costo extra, sea cual sea el acabado que elijas.",
       },
       {
-        q: "¿Puedo pedir una etiqueta de más de 8 cm?",
+        q: "¿Puedo pedir una etiqueta de más de 7 cm?",
         a: "Sí, como medida especial. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -4935,7 +4935,7 @@ export const blogPosts: BlogPost[] = [
       "Impresión de etiquetas en rollo, en hoja o por pieza: cuál elegir según cantidad, diseños y material, con precios reales desde 50 piezas.",
     category: "Guías",
     publishedAt: "2026-10-20",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Cuando buscas dónde mandar a hacer la impresión de etiquetas, una de las primeras decisiones es el formato: en rollo, en hoja o por pieza. Cada uno responde a una necesidad distinta, ya sea el empaque de tu marca, los detalles de una boda o el souvenir de un baby shower. Aquí los comparas antes de pedir.",
     sections: [
@@ -4972,7 +4972,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "La etiqueta por pieza sigue la silueta de tu logo o diseño y la pides por cantidad de piezas, no por hoja ni por rollo. Es el formato que trabajamos en Yume, con prueba digital para que apruebes cómo se ve tu etiqueta antes de imprimir.",
           "Al pedir eliges entre [troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers): el primero entrega cada etiqueta suelta y el segundo la corta a la forma sobre su respaldo.",
-          "También eliges el tamaño: chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm).",
+          "También eliges el tamaño: chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm).",
           "Para el logo de tu marca están las [etiquetas con tu logo](/productos/stickers-logo-personalizado), y para un personaje, una mascota o una foto, los [stickers de vinil](/productos/stickers-vinil-impermeable).",
         ],
       },
@@ -4993,7 +4993,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cuánto cuesta la impresión de etiquetas por pieza",
         body: [
-          `Primeras 100 piezas en tamaño chico: $${priceOf("stickers-logo-personalizado", 100)} MXN en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} MXN en stickers de vinil con tu diseño. El precio cambia según el tamaño que elijas, y en la tabla puedes comparar ambos productos en distintas cantidades antes de hacer tu pedido.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-logo-personalizado", 100)} MXN en etiquetas con tu logo y $${priceOf("stickers-vinil-impermeable", 100)} MXN en stickers de vinil con tu diseño. El precio cambia según el tamaño que elijas, y en la tabla puedes comparar ambos productos en distintas cantidades antes de hacer tu pedido.`,
           `El pedido mínimo es de 50 piezas en las etiquetas con tu logo ($${priceOf("stickers-logo-personalizado", 50)} MXN en tamaño chico) y de 40 piezas en los stickers de vinil ($${priceOf("stickers-vinil-impermeable", 40)} MXN en tamaño chico).`,
           `El envío va aparte: $${NATIONAL_SHIPPING_PRICE} a todo México o $${CASABLANCA_PRICE} si recoges en una sucursal de Guadalajara, y es gratis en compras de $${FREE_SHIPPING_THRESHOLD} o más. Hay más detalle en [cuánto cuesta imprimir stickers](/blog/cuanto-cuesta-imprimir-stickers).`,
         ],
@@ -5033,7 +5033,7 @@ export const blogPosts: BlogPost[] = [
         a: "Usan el mismo tipo de vinil, con distinto mínimo y precio. Las etiquetas con tu logo están pensadas para la imagen de tu negocio y los stickers de vinil para cualquier diseño, personaje, mascota o foto.",
       },
       {
-        q: "¿Puedo pedir una etiqueta de más de 8 cm?",
+        q: "¿Puedo pedir una etiqueta de más de 7 cm?",
         a: "Sí, escríbenos por WhatsApp con la medida y la cantidad para cotizarla aparte.",
       },
       {
@@ -5056,7 +5056,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas navideñas personalizadas para regalos, botellas, aguinaldos y posadas: en vinil con tu diseño y prueba digital, o en PDF gratis.",
     category: "Guías",
     publishedAt: "2026-10-19",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Una posada tiene varios momentos que piden un detalle con nombre: el aguinaldo, la mesa de bebidas, el intercambio y el recuerdo del invitado. Las etiquetas navideñas y para posada de Yume se hacen en vinil, con tu diseño y en la forma que quieras, para la familia, la escuela o la empresa. Aquí va qué etiqueta va en cada momento, qué material elegir, cuánto cuestan y cuándo pedirlas.",
     sections: [
@@ -5118,9 +5118,9 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños, forma, acabado y precio de las etiquetas en vinil",
         body: [
-          "Las etiquetas en vinil se piden en tres tamaños: chico (hasta 4 cm), mediano (de 5 a 6 cm) y grande (de 7 a 8 cm). Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza.",
+          "Las etiquetas en vinil se piden en tres tamaños: chico (hasta 4 cm), mediano (hasta 5.5 cm) y grande (hasta 7 cm). Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo extra por pieza.",
           "El corte sigue la forma de tu diseño: redondas, de esfera, de estrella o cuadradas. Todos nuestros stickers llevan laminado BOPP de alta calidad.",
-          `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), con mínimo de 40 piezas, y $${priceOf("stickers-logo-personalizado", 100)} en las [etiquetas con tu logo](/productos/stickers-logo-personalizado), con mínimo de 50 piezas.`,
+          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), con mínimo de 40 piezas, y $${priceOf("stickers-logo-personalizado", 100)} en las [etiquetas con tu logo](/productos/stickers-logo-personalizado), con mínimo de 50 piezas.`,
           "Si dudas entre los dos cortes, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
         table: {
@@ -5148,14 +5148,14 @@ export const blogPosts: BlogPost[] = [
     faq: [
       {
         q: "¿Cuánto cuestan las etiquetas navideñas personalizadas?",
-        a: `Primeras 100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil personalizados (mínimo 40 piezas) y $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo (mínimo 50 piezas).`,
+        a: `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} en stickers de vinil personalizados (mínimo 40 piezas) y $${priceOf("stickers-logo-personalizado", 100)} en etiquetas con tu logo (mínimo 50 piezas).`,
       },
       {
         q: "¿Qué diferencia hay entre stickers de vinil y etiquetas con logo?",
         a: "Es el mismo tipo de vinil, con distinto mínimo y escalón de precio. Las etiquetas con tu logo están pensadas para el logo de tu negocio (desde 50 piezas); los stickers de vinil personalizados sirven para cualquier diseño, personaje, mascota o foto (desde 40 piezas).",
       },
       {
-        q: "¿Puedo pedir una etiqueta navideña de más de 8 cm?",
+        q: "¿Puedo pedir una etiqueta navideña de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad que necesitas y la cotizamos aparte.",
       },
       {
@@ -5189,7 +5189,7 @@ export const blogPosts: BlogPost[] = [
       "Souvenirs de boda personalizados con nombre y fecha: dulceros, stickers y tatuajes temporales, cuántos pedir, precios por cantidad y cuándo cotizar.",
     category: "Guías",
     publishedAt: "2026-10-28",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Los souvenirs de boda personalizados convierten un detalle de mesa en algo que tus invitados sí quieren llevarse a casa: un recuerdo con el nombre de los novios y la fecha, dentro de un diseño propio. Hoy el nombre y la fecha solos ya no bastan, lo que se queda es una pieza pensada para tu boda. Esta guía te explica qué puedes pedir en Yume, cómo darle un diseño elegante, cuántos pedir, cómo combinarlo con tu papelería y cuándo cotizar para llegar con calma a tu boda.",
     sections: [
@@ -5222,22 +5222,22 @@ export const blogPosts: BlogPost[] = [
           "Con Yume puedes hacer tres tipos de souvenir de boda: dulceros con los nombres de los novios, stickers con iniciales y fecha para sellar tus detalles, y tatuajes temporales para la pista de baile. Los tres se diseñan contigo y te mostramos una prueba digital antes de producir.",
           "Dulceros: una cajita con asa en cartulina opalina, con el nombre de los novios y la temática de tu boda. Llega armada y vacía, lista para llenar. Puede ir en la mesa de dulces, para que cada invitado arme la suya, o ya llena en cada lugar como recuerdo. Conoce los [dulceros personalizados](/productos/dulceros-personalizados) y la guía de [dulceros para bodas, XV y baby shower](/blog/dulceros-para-eventos-sociales-boda-xv-baby-shower).",
           "Stickers: iniciales y fecha en [stickers de vinil](/productos/stickers-vinil-impermeable), para sellar bolsitas de detalle, cerrar sobres de invitación o decorar frascos de la mesa de dulces. Si buscas más ideas, revisa los [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
-          "Tatuajes temporales: las iniciales de los novios o la fecha como detalle en la mesa de bienvenida o en la pista. El invitado se lo lleva puesto el resto de la fiesta y aparece en las fotos. Se cotizan según tu diseño y la cantidad. Mira los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados) y la guía de [tatuajes temporales para boda](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas).",
+          "Tatuajes temporales: las iniciales de los novios o la fecha como detalle en la mesa de bienvenida o en la pista. El invitado se lo lleva puesto el resto de la fiesta y aparece en las fotos. Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; el precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000. Otros tamaños se cotizan por WhatsApp. Mira los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados) y la guía de [tatuajes temporales para boda](/blog/tatuajes-temporales-para-boda-eventos-y-fiestas).",
         ],
       },
       {
         heading: "Stickers para recuerdos de boda: tamaño, corte y acabado",
         body: [
-          "Los stickers de vinil para boda se piden en tres tamaños: chico de hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Tú eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todos llevan laminado BOPP.",
+          "Los stickers de vinil para boda se piden en tres tamaños: chico de hasta 4 cm, mediano hasta 5.5 cm y grande hasta 7 cm. Tú eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Todos llevan laminado BOPP.",
           "El acabado holográfico tiene un costo adicional por pieza y el precio cambia según el tamaño. Para decidir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
       {
         heading: "¿Cuántos recuerdos de boda pedir y cuánto cuestan?",
         body: [
-          "Pide un souvenir por invitado confirmado. En Yume se vende por pieza exacta, así que parte de tu lista de asistentes: el mínimo es de 10 piezas en dulceros y de 40 en stickers de vinil, y los tatuajes temporales se cotizan por WhatsApp según diseño y cantidad.",
+          "Pide un souvenir por invitado confirmado. En Yume se vende por pieza exacta, así que parte de tu lista de asistentes: el mínimo es de 10 piezas en dulceros y de 40 en stickers de vinil, y los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; otros tamaños se cotizan por WhatsApp.",
           "Para decidir cantidades y presupuesto, revisa [cuántos souvenirs pedir por evento](/blog/cuantos-souvenirs-pedir-por-evento) y el [presupuesto de recuerdos por invitado](/blog/presupuesto-recuerdos-de-boda-por-invitado).",
-          `Primeras 100 piezas: 100 dulceros cuestan $${priceOf("dulceros-personalizados", 100)} y 100 stickers de vinil chicos (hasta 4 cm) cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Precio por cantidad:`,
+          `100 dulceros cuestan $${priceOf("dulceros-personalizados", 100)} y 100 stickers de vinil chicos (hasta 4 cm) cuestan $${priceOf("stickers-vinil-impermeable", 100)}. Precio por cantidad:`,
         ],
         table: {
           ...sizeTable(["dulceros-personalizados", "stickers-vinil-impermeable"], [50, 100, 200], "es"),
@@ -5316,7 +5316,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Puedes enviar tu diseño, un personaje o una foto, incluida la de tu perro o gato, y revisas la prueba digital antes de imprimir.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí. Las medidas más grandes o específicas se cotizan por WhatsApp con la medida y la cantidad.",
       },
       {
@@ -5329,7 +5329,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         q: "¿Cuánto cuestan los tatuajes temporales para boda?",
-        a: "Se cotizan según el diseño y la cantidad. Escríbenos por WhatsApp con la fecha de tu boda y el número de invitados.",
+        a: "Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; el precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000. Otros tamaños se cotizan por WhatsApp.",
       },
     ],
     relatedProductSlugs: ["dulceros-personalizados", "stickers-vinil-impermeable"],
@@ -5347,7 +5347,7 @@ export const blogPosts: BlogPost[] = [
     description: "Buen Fin 2026: stickers y dulceros personalizados. El cupón YumeBuenFin terminó el 17 de noviembre. Mira cómo pedir hoy para tu evento.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-12-07",
+    modifiedAt: "2026-12-10",
     intro: "Actualización: la promoción del Buen Fin 2026 ya terminó. Aquí queda lo que ofreció y, sobre todo, cómo pedir hoy stickers y dulceros personalizados para tu posada, boda, baby shower o XV años: productos, opciones, prueba digital y envío.",
     sections: [
       {
@@ -5367,7 +5367,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Stickers y dulceros personalizados que puedes pedir hoy",
         body: [
           "Puedes pedir [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) desde 40 piezas, [etiquetas con tu logo](/productos/stickers-logo-personalizado) desde 50 y [dulceros personalizados](/productos/dulceros-personalizados) desde 10. Los stickers de vinil aceptan cualquier diseño, personaje, mascota o foto, las etiquetas llevan el logo de tu marca y los dulceros, nombre y temática.",
-          "Los tatuajes temporales se cotizan por WhatsApp según diseño y cantidad.",
+          "Los tatuajes de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40; el precio por pieza baja desde las piezas 200, 1,000, 1,500 y 3,000. Otros tamaños se cotizan por WhatsApp.",
         ],
         table: {
           headers: ["Producto", "Pedido mínimo", "Para qué sirve"],
@@ -5381,7 +5381,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños, cortes y acabados de los stickers de vinil",
         body: [
-          "Los stickers de vinil se piden en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo extra. Todos llevan laminado BOPP.",
+          "Los stickers de vinil se piden en tres tamaños: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, este último con costo extra. Todos llevan laminado BOPP.",
           "El vinil es resistente al agua, al sol y a rayones. Si necesitas una medida más grande o algo específico, se cotiza por WhatsApp. Para elegir el corte, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
@@ -5430,7 +5430,7 @@ export const blogPosts: BlogPost[] = [
       "Detalles para posada de empresa personalizados: dulceros con logo, stickers, cuántos pedir, cuándo hacerlo y qué consultar con tu contador.",
     category: "Guías",
     publishedAt: "2026-11-04",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Los detalles para posada de empresa personalizados, con el nombre de cada persona o tu logo, ayudan a que la celebración se sienta pensada para tu equipo y tus clientes. Aquí tienes opciones de dulceros y stickers, cuántos pedir, una referencia de presupuesto por persona, cómo contar hacia atrás desde la fecha y qué consultar con tu contador.",
     sections: [
@@ -5467,8 +5467,8 @@ export const blogPosts: BlogPost[] = [
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -5566,7 +5566,7 @@ export const blogPosts: BlogPost[] = [
       "Proveedor de detalles para wedding planner en Guadalajara: brief, prueba digital, aprobación por escrito, anticipo y entrega por WhatsApp.",
     category: "Guías",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Si organizas bodas en Guadalajara, tu trabajo es que todo llegue a tiempo y que la pareja quede feliz. Esta guía explica cómo trabajamos en Yume con wedding planners: qué puedes pedir, qué datos reunir, cómo se aprueba la prueba digital, cómo se paga y cómo se coordina cada evento por WhatsApp.",
     sections: [
@@ -5580,7 +5580,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué productos puedes pedir para un evento",
         body: [
-          "Para un evento puedes pedir dulceros con nombre y temática, stickers con el diseño de la boda, tatuajes temporales, menús de boda e invitaciones. Los stickers y los dulceros tienen precio publicado en el sitio, mientras que los menús, las invitaciones y los tatuajes se cotizan por WhatsApp.",
+          "Para un evento puedes pedir dulceros con nombre y temática, stickers con el diseño de la boda, tatuajes temporales, menús de boda e invitaciones. Los stickers, dulceros y tatuajes de 5 x 5 cm tienen precio publicado en el sitio. Los menús, las invitaciones y otros tamaños de tatuajes se cotizan por WhatsApp.",
           "Revisa los [dulceros personalizados](/productos/dulceros-personalizados), los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), los [stickers con tu logo](/productos/stickers-logo-personalizado) y los [tatuajes temporales personalizados](/productos/tatuajes-temporales-personalizados). Para papelería de la boda, mira el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y cómo [pedir invitaciones personalizadas](/blog/como-pedir-invitaciones-personalizadas-para-eventos).",
         ],
         table: {
@@ -5589,14 +5589,15 @@ export const blogPosts: BlogPost[] = [
             ["Dulceros personalizados", "10 piezas", "Nombre y temática"],
             ["Stickers de vinil", "40 piezas", "Diseño, tamaño, corte y acabado"],
             ["Stickers con logo", "50 piezas", "Logo y tamaño"],
-            ["Tatuajes, menús e invitaciones", "Se confirma por WhatsApp", "Cotización según tu evento"],
+            ["Tatuajes de 5 x 5 cm", "Desde $7.50 por pieza", "Mínimo 40 piezas"],
+            ["Menús e invitaciones", "Se confirma por WhatsApp", "Cotización según tu evento"],
           ],
         },
       },
       {
         heading: "Cómo elegir tamaño, corte y acabado de los stickers de boda",
         body: [
-          "En los stickers de vinil eliges tres cosas: el tamaño, el tipo de corte y el acabado. Hay chico de hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm, con corte troquelado o semitroquelado y acabado mate, brillante u holográfico.",
+          "En los stickers de vinil eliges tres cosas: el tamaño, el tipo de corte y el acabado. Hay chico de hasta 4 cm, mediano hasta 5.5 cm y grande hasta 7 cm, con corte troquelado o semitroquelado y acabado mate, brillante u holográfico.",
           "El precio depende del tamaño y el acabado holográfico tiene un costo extra por pieza. Todos llevan laminado BOPP de alta calidad. Para comparar los cortes, lee sobre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers), y para ver usos en la celebración, los [stickers para bodas](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
@@ -5611,7 +5612,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Cómo es el flujo de un pedido, de la cotización a la entrega",
         body: [
           "El flujo es sencillo: envías el brief por WhatsApp, preparamos la prueba digital, la pareja la revisa, se aprueba por escrito, se produce y se entrega. En los productos de la tienda, la producción se cuenta desde la aprobación de la prueba, no desde que haces el pedido.",
-          "Para menús, invitaciones y tatuajes temporales, que se cotizan caso por caso, el proceso y los tiempos se confirman por WhatsApp según tu evento.",
+          "Para menús, invitaciones y otros tamaños de tatuajes, el proceso y los tiempos se confirman por WhatsApp según tu evento.",
         ],
         table: {
           headers: ["Paso", "Qué pasa"],
@@ -5686,7 +5687,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Son de vinil premium resistente al agua, al sol y a rayones.",
       },
       {
-        q: "¿Puedo pedir stickers de más de 8 cm para una boda?",
+        q: "¿Puedo pedir stickers de más de 7 cm para una boda?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y los cotizamos aparte.",
       },
       {
@@ -5707,7 +5708,7 @@ export const blogPosts: BlogPost[] = [
       "Detalles personalizados para mesa de boda: cómo unir menú, dulcero y stickers con un mismo diseño para que la mesa se vea planeada.",
     category: "Guías",
     publishedAt: "2026-10-29",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Una mesa de boda se ve planeada cuando cada pieza parece parte de lo mismo. Menú, números de mesa, dulcero y stickers pueden llevar el mismo color, la misma letra y el mismo símbolo, y entonces el conjunto se siente cuidado. Aquí tienes cómo combinarlos, qué lleva la tarjeta de menú, cómo tratar las alergias, qué opciones de sticker puedes elegir y qué revisar por invitado y por mesa antes de cotizar.",
     sections: [
@@ -5772,8 +5773,8 @@ export const blogPosts: BlogPost[] = [
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -5847,7 +5848,7 @@ export const blogPosts: BlogPost[] = [
       "Cómo armar una mesa de dulces para boda: cuántos dulces calcular, qué poner en cada dulcero, cómo montarla y personalizar dulceros con prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Una mesa de dulces para boda bien pensada se ve, se fotografía y se disfruta. En esta guía encuentras cuántos dulces y recipientes calcular, qué poner en ellos, cómo montar la mesa, qué decir en las etiquetas y cómo personalizar dulceros y stickers para que combinen con tu boda. También hay una sección para wedding planners.",
     sections: [
@@ -5892,7 +5893,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Stickers personalizados para tu mesa de dulces para boda",
         body: [
           "Los stickers de vinil de Yume aceptan tu diseño, personaje o foto, así que puedes llevar a ellos los nombres o la imagen de tu invitación. Eliges tamaño chico, mediano o grande, corte troquelado o semitroquelado y acabado mate, brillante u holográfico. Recibes una prueba digital antes de imprimir.",
-          "El tamaño chico llega hasta 4 cm, el mediano va de 5 a 6 cm y el grande de 7 a 8 cm. El pedido mínimo es de 40 piezas; el precio depende del tamaño y el acabado holográfico tiene costo extra. Consúltalo en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y encuentra más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
+          "El tamaño chico llega hasta 4 cm, el mediano va hasta 5.5 cm y el grande hasta 7 cm. El pedido mínimo es de 40 piezas; el precio depende del tamaño y el acabado holográfico tiene costo extra. Consúltalo en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) y encuentra más ideas en [stickers para bodas y eventos](/blog/stickers-para-bodas-eventos-y-fiestas).",
         ],
       },
       {
@@ -5940,7 +5941,7 @@ export const blogPosts: BlogPost[] = [
         a: "Escríbenos por WhatsApp con el dato que quieres incluir y lo confirmamos antes de cotizar.",
       },
       {
-        q: "¿Puedo pedir stickers de más de 8 cm?",
+        q: "¿Puedo pedir stickers de más de 7 cm?",
         a: "Sí, se cotizan aparte. Mándanos por WhatsApp la medida y la cantidad.",
       },
       {
@@ -6224,7 +6225,7 @@ export const blogPosts: BlogPost[] = [
       "Recuerdos personalizados para cumpleaños de adultos: qué elegir para los 30, 40, 50 y 60, qué personalizar, cuándo pedir y cómo evitar errores.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro:
       "Cumplir 30, 40, 50 o 60 años merece un detalle que se sienta pensado, no una broma de cotillón. Si preparas una sorpresa para tu mamá, tu papá o tu pareja, o el festejo de un cliente, aquí tienes ideas de recuerdos personalizados para cumpleaños de adultos: una línea visual por década, qué personalizar, cómo combinar piezas y cómo revisar la prueba digital.",
     sections: [
@@ -6240,7 +6241,7 @@ export const blogPosts: BlogPost[] = [
           rows: [
             ["Dulcero", "10 piezas", "Nombre y temática"],
             ["Stickers de vinil", "40 piezas", "Tu diseño, personaje o foto"],
-            ["Tatuajes temporales para eventos", "Por cotización", "El diseño de la fiesta"],
+            ["Tatuajes temporales de 5 x 5 cm", "Desde $7.50 por pieza, mínimo 40", "El diseño de la fiesta"],
           ],
         },
       },
@@ -6271,7 +6272,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Stickers de vinil para cumpleaños de adultos: tamaño, corte y acabado",
         body: [
-          "Los stickers de vinil de Yume vienen en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. Tú eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, con prueba digital antes de imprimir.",
+          "Los stickers de vinil de Yume vienen en tres tamaños: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. Tú eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico, con prueba digital antes de imprimir.",
           "Son de vinil premium y todos llevan laminado BOPP. El precio depende del tamaño y el acabado holográfico tiene un costo extra por pieza. Puedes revisar las opciones en la ficha de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable).",
           "Para entender la diferencia entre los dos cortes, lee sobre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers). Para ver ejemplos reales de trabajos, visita la [galería de Yume](/galeria).",
         ],
@@ -6337,7 +6338,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Son de vinil premium resistente al agua, al sol y a rayones.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí, como cotización aparte. Escríbenos por WhatsApp con la medida y la cantidad.",
       },
       {
@@ -6455,7 +6456,7 @@ export const blogPosts: BlogPost[] = [
       "Cómo elegir detalles personalizados de aniversario para tu empresa: según el hito, el destinatario, con logo y prueba digital. Para empresas y planners.",
     category: "Guías",
     publishedAt: "2026-11-03",
-    modifiedAt: "2026-12-04",
+    modifiedAt: "2026-12-10",
     intro:
       "Un aniversario de empresa se recuerda por detalles pequeños que llevan el nombre correcto: la cifra de los años, el logo y un mensaje breve. Aquí verás cómo elegir el detalle según el hito (5, 10, 20, 30, 40 o 50 años) y según quién lo recibe, cuándo conviene un dulcero con logo o un sticker, qué consultar con tu contador y cómo planear un pedido pequeño por evento, con prueba digital antes de producir. Está pensado para la empresa que organiza y para la planner que coordina.",
     sections: [
@@ -6512,7 +6513,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaños, corte y acabado de los stickers de aniversario",
         body: [
-          "Los stickers se piden en tres tamaños: chico, hasta 4 cm; mediano, de 5 a 6 cm, y grande, de 7 a 8 cm. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo adicional por pieza.",
+          "Los stickers se piden en tres tamaños: chico, hasta 4 cm; mediano, hasta 5.5 cm, y grande, hasta 7 cm. Eliges corte troquelado o semitroquelado y acabado mate, brillante u holográfico. El holográfico tiene un costo adicional por pieza.",
           "En los stickers de vinil, una medida más grande o algo específico se cotiza por WhatsApp. Para decidir el corte, compara [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
@@ -6573,7 +6574,7 @@ export const blogPosts: BlogPost[] = [
       "Detalles personalizados para wedding planners en Guadalajara: cotización por boda, prueba digital, mínimos, anticipo y qué dejar por escrito.",
     category: "Guías",
     publishedAt: "2026-11-05",
-    modifiedAt: "2026-12-07",
+    modifiedAt: "2026-12-10",
     intro:
       "Los detalles personalizados para wedding planners parten de una idea simple: cada boda que coordinas tiene sus propios nombres, fecha y paleta. Aquí ves cómo pedir cotización, aprobar la prueba, qué piezas combinar y qué condiciones explicar a tus clientes en Guadalajara, Zapopan y todo México.",
     sections: [
@@ -6620,7 +6621,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Un paquete coherente: dulceros, stickers y tatuajes temporales",
         body: [
           "Cuando los dulceros, los stickers y los tatuajes temporales comparten paleta, tipografía y textos, la boda se ve planeada de principio a fin. Diseñarlos juntos para un mismo evento te da una identidad visual consistente, y tú coordinas un solo proveedor en lugar de varios.",
-          "El [dulcero personalizado](/productos/dulceros-personalizados) se hace con nombre y temática. Para ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Los [tatuajes temporales para eventos](/productos/tatuajes-temporales-personalizados) se cotizan por WhatsApp.",
+          "El [dulcero personalizado](/productos/dulceros-personalizados) se hace con nombre y temática. Para ideas de relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero). Los [tatuajes temporales para eventos](/productos/tatuajes-temporales-personalizados) de 5 x 5 cm se compran en línea desde $7.50 por pieza, con mínimo de 40. Otros tamaños se cotizan por WhatsApp.",
           "También puedes cotizar el [menú de boda personalizado](/blog/menu-de-boda-personalizado) y las [invitaciones para eventos](/blog/como-pedir-invitaciones-personalizadas-para-eventos). Si además quieres marcar tus propios entregables, tenemos [etiquetas con tu logo](/productos/stickers-logo-personalizado).",
         ],
       },
@@ -6634,8 +6635,8 @@ export const blogPosts: BlogPost[] = [
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -6720,7 +6721,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Los stickers de vinil son resistentes al agua, al sol y a rayones.",
       },
       {
-        q: "¿Puedo pedir stickers de más de 8 cm?",
+        q: "¿Puedo pedir stickers de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
     ],
@@ -7124,7 +7125,7 @@ export const blogPosts: BlogPost[] = [
       "Cómo aprobar la prueba digital de un pedido de evento sin retrasos: qué entregar, rondas de cambios, color en pantalla y calendario para planners.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Para una planner, la prueba digital es el último filtro antes de producir. Si llega con datos completos y comentarios ordenados, hay menos vueltas; si no, puede mover toda la fecha del evento. Aquí tienes qué entregar, cuántas rondas de cambios conviene cuidar, qué revisar en stickers de vinil y dulceros, qué esperar del color en pantalla y cómo calcular tu calendario hacia atrás desde la fecha del evento.",
     sections: [
@@ -7174,12 +7175,12 @@ export const blogPosts: BlogPost[] = [
         heading: "Qué confirmar en la prueba digital de stickers de vinil",
         body: [
           "En los stickers de vinil de Yume confirma cuatro cosas junto con el diseño: tamaño, tipo de corte, acabado y cantidad. El corte puede ser troquelado o semitroquelado, el acabado mate, brillante u holográfico, y el pedido parte de 40 piezas. Así la planner aprueba sabiendo qué va a recibir.",
-          "Puedes pedir la cantidad exacta que necesitas a partir del mínimo. Una medida mayor de 8 cm o algo más específico se cotiza por WhatsApp. Si dudas entre los dos cortes, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
+          "Puedes pedir la cantidad exacta que necesitas a partir del mínimo. Una medida mayor de 7 cm o algo más específico se cotiza por WhatsApp. Si dudas entre los dos cortes, revisa las diferencias entre [troquelado y semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
         table: {
           headers: ["Decisión", "Opciones"],
           rows: [
-            ["Tamaño", "Chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm)"],
+            ["Tamaño", "Chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm)"],
             ["Corte", "Troquelado o semitroquelado"],
             ["Acabado", "Mate, brillante u holográfico (el holográfico tiene costo extra por pieza)"],
             ["Cantidad", "Desde 40 piezas"],
@@ -7242,7 +7243,7 @@ export const blogPosts: BlogPost[] = [
       "Cuándo pedir souvenirs de boda: calendario por etapas desde la fecha del evento, qué decidir primero y qué hacer si tu boda es en menos de un mes.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Los souvenirs de boda se piden antes de lo que parece, pero no hay una fecha única: depende del proveedor y de cuánto personalices la pieza. Esta guía ordena el proceso por etapas: qué decidir, cuándo reservar con una cantidad estimada, cuándo cerrar el número final y qué fecha de entrega marcar. Está pensada para novias y wedding planners que quieren que cada detalle llegue sin prisas.",
     sections: [
@@ -7294,7 +7295,7 @@ export const blogPosts: BlogPost[] = [
         table: {
           headers: ["Elección", "Opciones"],
           rows: [
-            ["Tamaño", "Chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm)"],
+            ["Tamaño", "Chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm)"],
             ["Corte", "Troquelado o semitroquelado"],
             ["Acabado", "Mate, brillante u holográfico (el holográfico tiene costo extra por pieza)"],
             ["Laminado", "BOPP, incluido en todos"],
@@ -7341,7 +7342,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Son de vinil premium, resistente al agua, al sol y a rayones.",
       },
       {
-        q: "¿Puedo pedir un sticker de boda de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de boda de más de 7 cm?",
         a: "Sí, las medidas más grandes o específicas se cotizan aparte. Escríbenos por WhatsApp con la medida y la cantidad que necesitas.",
       },
       {
@@ -7357,7 +7358,7 @@ export const blogPosts: BlogPost[] = [
       "Aprende a calcular cuánto cuestan los recuerdos de boda por invitado: fórmula, ejemplo y qué mueve el costo, sin inventar precios. Luego cotiza.",
     category: "Guías",
     publishedAt: "2026-11-09",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Los recuerdos de boda no tienen un precio fijo. Aquí tienes un método en pasos para calcular el tuyo: fijar un tope por invitado, decidir cuántas piezas necesitas, sumar lo que mueve el precio de cada una, revisar los pedidos mínimos y llevar un número claro a cotizar.",
     sections: [
@@ -7417,7 +7418,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Pedido mínimo: cómo afecta tu presupuesto por invitado",
         body: [
           "El pedido mínimo fija desde cuántas piezas empieza tu cuenta: en Yume son 10 para dulceros personalizados y 40 para stickers de vinil personalizados. Si necesitas menos piezas que el mínimo, calcula el costo por invitado con el total de las piezas que pagas, aunque entregues menos.",
-          "Los stickers tienen tres tamaños: chico, hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza depende del tamaño y el acabado holográfico suma un extra por pieza.",
+          "Los stickers tienen tres tamaños: chico, hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. El precio por pieza depende del tamaño y el acabado holográfico suma un extra por pieza.",
         ],
         table: {
           headers: ["Producto", "Pedido mínimo", "Qué cambia el total"],
@@ -7474,7 +7475,7 @@ export const blogPosts: BlogPost[] = [
         a: "Son de vinil premium y todos llevan laminado BOPP. Resisten el agua, el sol y los rayones.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -7490,7 +7491,7 @@ export const blogPosts: BlogPost[] = [
       "Checklist para planners: los datos que un proveedor necesita para cotizar y producir los detalles personalizados de tu evento.",
     category: "Guías",
     publishedAt: "2026-11-10",
-    modifiedAt: "2026-11-28",
+    modifiedAt: "2026-12-10",
     intro:
       "Un pedido de detalles personalizados avanza más rápido cuando el proveedor tiene todos los datos desde el inicio. Esta checklist reúne lo que conviene tener listo como planner antes de pedir una cotización: cantidad, producto, textos, diseño, cronograma por tipo de pieza, prueba digital, fecha de cierre y entrega.",
     sections: [
@@ -7519,7 +7520,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Antes de cotizar, define qué producto lleva tu evento, porque cambian el pedido mínimo y las opciones. En Yume, los dulceros parten de 10 piezas, los stickers de vinil personalizados de 40 y los stickers con logo de 50. Anota también el diseño de cada uno y, en stickers de vinil, tamaño, corte y acabado.",
           "En los [dulceros personalizados](/productos/dulceros-personalizados), la personalización incluye el nombre y la temática que elijas, con el logo de tu marca si lo necesitas. El dulcero es tipo lunch box, con asa. Para planear el relleno, revisa [qué poner en un dulcero](/blog/que-poner-en-un-dulcero).",
-          "Los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) se piden en tamaño chico (hasta 4 cm), mediano (de 5 a 6 cm) o grande (de 7 a 8 cm), con [corte troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y acabado mate, brillante u holográfico (el holográfico tiene un costo extra por pieza). Si la pieza llevará tu marca o la de tu clienta, revisa los [stickers con tu logo](/productos/stickers-logo-personalizado).",
+          "Los [stickers de vinil personalizados](/productos/stickers-vinil-impermeable) se piden en tamaño chico (hasta 4 cm), mediano (hasta 5.5 cm) o grande (hasta 7 cm), con [corte troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers) y acabado mate, brillante u holográfico (el holográfico tiene un costo extra por pieza). Si la pieza llevará tu marca o la de tu clienta, revisa los [stickers con tu logo](/productos/stickers-logo-personalizado).",
         ],
         table: {
           headers: ["Producto", "Pedido mínimo", "Qué debes definir"],
@@ -7615,7 +7616,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Son de vinil premium con laminado BOPP, resistentes al agua, al sol y a rayones.",
       },
       {
-        q: "¿Y si necesito un sticker de más de 8 cm o una medida específica?",
+        q: "¿Y si necesito un sticker de más de 7 cm o una medida específica?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
     ],
@@ -7627,7 +7628,7 @@ export const blogPosts: BlogPost[] = [
       "Detalles personalizados para evento con clientes: qué entregar según el tipo de evento, cuántos pedir y cómo cuadrar el calendario con prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-11",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Un evento con clientes es una ocasión para agradecer, y un detalle con tu logo o el nombre de tu empresa ayuda a que el evento se vea planeado. Esta guía te ayuda a elegir el detalle según el tipo de evento, revisar los pedidos mínimos, conocer las opciones de los stickers y ordenar el calendario hacia atrás desde tu fecha.",
     sections: [
@@ -7668,8 +7669,8 @@ export const blogPosts: BlogPost[] = [
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -7718,7 +7719,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Todos nuestros stickers llevan laminado BOPP, incluido sin costo extra.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -8370,7 +8371,7 @@ export const blogPosts: BlogPost[] = [
       "Guía de impresión de stickers para eventos y bodas: usos, vinil o papel, tamaños legibles, cantidades y cómo pedir con prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-13",
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "La impresión de stickers para eventos y bodas no se decide como un pedido de catálogo: importa dónde va cada sticker, con qué material, qué tamaño se lee bien y cuántos necesitas. Esta guía te ayuda a decidir con calma y a pedir con la prueba digital en la mano.",
     sections: [
@@ -8398,15 +8399,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué tamaño de sticker mantiene legibles nombres y fechas",
         body: [
-          "Nuestros stickers de vinil se hacen en tres tamaños: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. Si el diseño lleva nombres, fecha o una frase, las medidas mediana y grande dan más espacio al texto que la chica.",
+          "Nuestros stickers de vinil se hacen en tres tamaños: chico hasta 4 cm, mediano hasta 5.5 cm y grande hasta 7 cm. Si el diseño lleva nombres, fecha o una frase, las medidas mediana y grande dan más espacio al texto que la chica.",
           "El tamaño define el precio por pieza, que puedes consultar en [stickers de vinil personalizados](/productos/stickers-vinil-impermeable). Si dudas qué tamaño cabe en tu pieza, mándanos una foto por WhatsApp.",
         ],
         table: {
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
             ["Más grande", "Se cotiza por WhatsApp"],
           ],
         },
@@ -8489,7 +8490,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. El acabado holográfico suma un costo extra por pieza sobre el precio que corresponde al tamaño.",
       },
       {
-        q: "¿Puedo pedir una medida mayor a 8 cm?",
+        q: "¿Puedo pedir una medida mayor a 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
     ],
@@ -8810,7 +8811,7 @@ export const blogPosts: BlogPost[] = [
       "Ideas de souvenirs de fin de año para Año Nuevo: uvas, velas, lentejas y brindis convertidos en detalles personalizados para tus invitados.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Las fiestas de fin de año ya traen sus propios rituales: las 12 uvas, las velas de colores y las lentejas. Esta guía te muestra cómo convertirlos en detalles personalizados para tus invitados, qué tendencias de 2026 puedes adaptar, qué puede hacer Yume en cada uno y cómo pedirlos.",
     sections: [
@@ -8853,8 +8854,8 @@ export const blogPosts: BlogPost[] = [
           headers: ["Tamaño de sticker", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -8905,7 +8906,7 @@ export const blogPosts: BlogPost[] = [
         a: "Los dulceros se piden desde 10 piezas y los stickers de vinil desde 40. En ambos puedes pedir la cantidad exacta a partir del mínimo.",
       },
       {
-        q: "¿Puedo pedir un sticker de más de 8 cm?",
+        q: "¿Puedo pedir un sticker de más de 7 cm?",
         a: "Sí. Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -8941,7 +8942,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas Reyes Magos para regalos, rosca y Candelaria: qué texto poner, qué tamaño elegir y cuándo pedirlas con prueba digital antes de imprimir.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Enero llega con los regalos de Reyes, la rosca y, semanas después, la Candelaria. Una etiqueta o un sticker con nombre y mensaje convierte un regalo cualquiera en un detalle que se ve planeado. Aquí tienes qué poner en las etiquetas Reyes Magos para regalos, rosca y tamales, cómo elegir producto, tamaño y acabado, y cuándo pedirlas para llegar a tiempo.",
     sections: [
@@ -9000,7 +9001,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tamaño, corte y acabado: cómo elegir tu sticker",
         body: [
-          "En los stickers de vinil eliges tamaño, corte y acabado. Hay tres tamaños: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. El corte es troquelado o semitroquelado, y el acabado es mate, brillante u holográfico.",
+          "En los stickers de vinil eliges tamaño, corte y acabado. Hay tres tamaños: chico hasta 4 cm, mediano hasta 5.5 cm y grande hasta 7 cm. El corte es troquelado o semitroquelado, y el acabado es mate, brillante u holográfico.",
           "Todos los stickers de vinil llevan laminado BOPP, sin importar el acabado que elijas. Para decidir el corte, lee [troquelado o semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
         ],
       },
@@ -9264,19 +9265,18 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cuanto-cuesta-imprimir-stickers",
     title: "Cuánto cuesta imprimir stickers personalizados",
-    metaTitle: "Cuánto cuesta imprimir stickers: precios desde $3",
-    description: "Cuánto cuesta imprimir stickers personalizados: desde $3 por pieza según tamaño, mínimo 40 piezas, qué cambia el precio y cuánto cuesta el envío.",
+    metaTitle: "Cuánto cuesta imprimir stickers: precios desde $5",
+    description: "Cuánto cuesta imprimir stickers personalizados: desde $5 por pieza según tamaño, mínimo 40 piezas, qué cambia el precio y cuánto cuesta el envío.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Cuánto cuesta imprimir stickers depende del tamaño, el acabado y la cantidad de piezas. Aquí tienes los precios reales de Yume, con tabla por cantidad, ejemplos de pedidos y lo que suma o no suma al total, para que sepas cuánto gastarás antes de pedir.",
     sections: [
       {
         heading: "¿Cuánto cuesta imprimir stickers personalizados?",
         body: [
-          `Los stickers de vinil cuestan desde $3.50 por pieza y las etiquetas con tu logo desde $3, según el tamaño: chico hasta 4 cm, mediano de 5 a 6 cm y grande de 7 a 8 cm. El mínimo es de 40 piezas en vinil y de 50 en etiquetas con tu logo.`,
-          "En vinil, el chico cuesta $3.50, el mediano $5 y el grande $6.50 por pieza. En etiquetas con tu logo, el chico cuesta $3, el mediano $4.50 y el grande $6.",
+          "Los stickers de vinil cuestan desde $5.50, $8 y $11 por pieza en tamaño chico, mediano y grande; las etiquetas con logo desde $5, $7.50 y $10.50. El mínimo es de 40 piezas en vinil y 50 en etiquetas con logo. El precio por pieza baja desde la pieza 80 y otra vez desde la 500.",
           "Precio total por cantidad en cada tamaño:",
         ],
         table: {
@@ -9286,7 +9286,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "De qué depende el precio de los stickers",
         body: [
-          "En Yume el precio depende del tamaño y de la cantidad de piezas. El corte, troquelado o semitroquelado, y los acabados mate y brillante cuestan lo mismo. Solo el acabado holográfico suma $0.50 por pieza, y los tamaños mediano y grande suman un monto fijo por pieza sobre el precio del chico.",
+          "En Yume el precio depende del tamaño y de la cantidad de piezas. El corte, troquelado o semitroquelado, y los acabados mate y brillante cuestan lo mismo. Solo el acabado holográfico suma $0.50 por pieza, y cada tamaño tiene su propio precio por pieza.",
           "Todos llevan laminado BOPP de alta calidad y vinil premium resistente al agua, al sol y a los rayones, así que no pagas extra por eso. El troquelado corta el vinil y el papel de respaldo; el semitroquelado corta solo el vinil. Para entender qué corte te conviene, lee [troquelado vs semitroquelado](/blog/troquelado-vs-semitroquelado-stickers).",
           "En otros proveedores también pesan la forma, el material y la urgencia del pedido. En una guía de precios de un proveedor de EE. UU., los círculos, cuadrados y rectángulos no llevan recargo de corte y los contornos personalizados cuestan más. Por eso conviene confirmar siempre la cotización. Si dudas entre materiales, revisa [stickers de vinil vs papel](/blog/stickers-vinil-vs-papel-diferencias).",
         ],
@@ -9294,7 +9294,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Ejemplos de cuánto cuesta un pedido",
         body: [
-          "Con el precio por pieza el cálculo es directo: 100 stickers de vinil chicos son $350, 100 medianos son $500 y 100 grandes son $650, antes del envío. Si eliges el acabado holográfico, suma $0.50 por cada pieza, es decir, $50 más por cada 100.",
+          `100 piezas (tamaño chico): $${priceOf("stickers-vinil-impermeable", 100)} MXN antes del envío. El holográfico suma $0.50 por pieza.`,
           "Si los quieres para una boda, un bautizo o un cumpleaños, revisa las ideas de [stickers para bodas, eventos y fiestas](/blog/stickers-para-bodas-eventos-y-fiestas) y la guía de [impresión de stickers para eventos](/blog/impresion-de-stickers-para-eventos).",
         ],
       },
@@ -9321,7 +9321,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cómo saber cuánto costará tu pedido",
         body: [
-          "Para saber cuánto costará tu pedido, elige el tamaño, el corte, el acabado y la cantidad en la ficha del producto: el precio se calcula al momento. Si necesitas una medida mayor a 8 cm o algo específico, escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
+          "Para saber cuánto costará tu pedido, elige el tamaño, el corte, el acabado y la cantidad en la ficha del producto: el precio se calcula al momento. Si necesitas una medida mayor a 7 cm o algo específico, escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
           "Para planear tu fecha, revisa [cuánto tarda un pedido de stickers](/blog/cuanto-tarda-un-pedido-de-stickers-personalizados).",
           "Si todavía comparas opciones, revisa [dónde imprimir stickers personalizados en México](/blog/donde-imprimir-stickers-personalizados-mexico) y la guía de [stickers y etiquetas en Guadalajara](/blog/stickers-personalizados-para-negocios-guadalajara).",
         ],
@@ -9362,7 +9362,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas y stickers personalizados cerca de mí en Guadalajara: sin tienda física, con prueba digital, recolección en Casa Blanca o envío nacional.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Si buscaste etiquetas personalizadas cerca de mí en Guadalajara, la respuesta honesta es esta: Yume no tiene tienda física, pero produce aquí, ofrece recolección en Casa Blanca y envía a todo el país. Esta guía explica cómo pedir paso a paso, qué material elegir y qué revisar antes de decidir, para que tus etiquetas y stickers lleguen listos para tu boda, baby shower, cumpleaños o evento de empresa.",
     sections: [
@@ -9407,8 +9407,8 @@ export const blogPosts: BlogPost[] = [
           headers: ["Tamaño", "Medida"],
           rows: [
             ["Chico", "Hasta 4 cm"],
-            ["Mediano", "De 5 a 6 cm"],
-            ["Grande", "De 7 a 8 cm"],
+            ["Mediano", "Hasta 5.5 cm"],
+            ["Grande", "Hasta 7 cm"],
           ],
         },
       },
@@ -9474,7 +9474,7 @@ export const blogPosts: BlogPost[] = [
         a: "Sí. Mándanos una referencia del personaje o diseño que quieres y te preparamos la prueba.",
       },
       {
-        q: "¿Qué pasa si necesito una medida más grande de 8 cm?",
+        q: "¿Qué pasa si necesito una medida más grande de 7 cm?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad, y te cotizamos aparte.",
       },
     ],
@@ -9486,7 +9486,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas para velas personalizadas, jabones y piezas artesanales para eventos: tamaños, acabados, corte, mínimo de 40 piezas y prueba digital.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Una vela o un jabón con una etiqueta que lleva un nombre y una fecha deja de ser un producto y se vuelve un recuerdo. Si buscas etiquetas para velas personalizadas para una boda, un baby shower, un kit de bienvenida o un regalo corporativo, aquí ves qué etiqueta de Yume conviene, qué tamaños hay, cuál es el mínimo, cómo se pide con prueba digital y qué conviene confirmar si además vendes tu producto.",
     sections: [
@@ -9516,15 +9516,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué tamaño de etiqueta elegir para velas y jabones",
         body: [
-          "Hay tres tamaños: chico, hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza sube con el tamaño. Si necesitas una medida mayor o algo específico, se cotiza por WhatsApp con la medida y la cantidad.",
+          "Hay tres tamaños: chico, hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. El precio por pieza sube con el tamaño. Si necesitas una medida mayor o algo específico, se cotiza por WhatsApp con la medida y la cantidad.",
           "El tamaño se elige en la ficha de [stickers de vinil personalizados](/productos/stickers-vinil-impermeable), junto con el corte y el acabado.",
         ],
         table: {
           headers: ["Tamaño", "Medida", "Cómo se pide"],
           rows: [
             ["Chico", "Hasta 4 cm", "Se elige en la ficha del producto"],
-            ["Mediano", "De 5 a 6 cm", "Suma un costo por pieza sobre el chico"],
-            ["Grande", "De 7 a 8 cm", "Suma un costo por pieza sobre el chico"],
+            ["Mediano", "Hasta 5.5 cm", "Cada tamaño tiene su propio precio por pieza"],
+            ["Grande", "Hasta 7 cm", "Cada tamaño tiene su propio precio por pieza"],
             ["Más grande o específico", "Según tu pedido", "Se cotiza por WhatsApp"],
           ],
         },
@@ -9604,7 +9604,7 @@ export const blogPosts: BlogPost[] = [
       "Etiquetas personalizadas para bazares en Guadalajara: elige producto, material, tamaño, corte y cantidad, y revisa cuándo falta el etiquetado legal.",
     category: "Guías",
     publishedAt: "2026-11-17",
-    modifiedAt: "2026-12-03",
+    modifiedAt: "2026-12-10",
     intro:
       "Si vendes en bazares de Guadalajara, tu etiqueta es parte de tu marca: acompaña a tu producto y se va a casa con quien lo compra. Esta guía de etiquetas personalizadas para emprendedores reúne qué producto, material, tamaño, corte y cantidad pedir, cuándo una etiqueta de marca no basta y cómo llevarlas a un evento.",
     sections: [
@@ -9633,7 +9633,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Qué tamaño de etiqueta pedir para tu producto",
         body: [
-          "Los stickers de Yume se piden en tres tamaños: chico, de hasta 4 cm; mediano, de 5 a 6 cm; y grande, de 7 a 8 cm. El precio por pieza cambia según el tamaño que elijas, y puedes consultar el monto vigente en la página de cada producto.",
+          "Los stickers de Yume se piden en tres tamaños: chico, de hasta 4 cm; mediano, hasta 5.5 cm; y grande, hasta 7 cm. El precio por pieza cambia según el tamaño que elijas, y puedes consultar el monto vigente en la página de cada producto.",
           "Revisa los montos en la ficha de [etiquetas con tu logo](/productos/stickers-logo-personalizado) o en la de [stickers de vinil](/productos/stickers-vinil-impermeable).",
         ],
       },
@@ -9703,7 +9703,7 @@ export const blogPosts: BlogPost[] = [
     ],
     faq: [
       {
-        q: "¿Qué hago si necesito una etiqueta de más de 8 cm?",
+        q: "¿Qué hago si necesito una etiqueta de más de 7 cm?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {

@@ -1,6 +1,6 @@
 "use client";
 
-import { CUT_OPTIONS, FINISH_OPTIONS, SIZE_OPTIONS, parseVariant, type LineOption } from "@/content/products";
+import { CUT_OPTIONS, FINISH_OPTIONS, SIZE_OPTIONS, parseVariant, firstRate, type Product, type LineOption } from "@/content/products";
 import { formatMXN } from "@/lib/format";
 import type { Lang } from "@/lib/i18n";
 
@@ -26,7 +26,7 @@ const COPY = {
 };
 
 /** Cut type + finish pill groups for per-line sticker options; keeps the piece count. */
-export function LineOptionPicker({ variantId, onChange, lang, baseRate, compact = false }: { baseRate: number; variantId: string | undefined; onChange: (id: string) => void; lang: Lang; compact?: boolean }) {
+export function LineOptionPicker({ variantId, onChange, lang, product, compact = false }: { product: Product; variantId: string | undefined; onChange: (id: string) => void; lang: Lang; compact?: boolean }) {
   const oc = COPY[lang];
   const chosen = parseVariant(variantId);
   const pieces = chosen.base;
@@ -38,7 +38,7 @@ export function LineOptionPicker({ variantId, onChange, lang, baseRate, compact 
       <div className={`flex flex-wrap gap-2 ${compact ? "mt-2" : "mt-3"}`}>
         {options.map((o) => {
           const on = chosen[kind]?.id === o.id;
-          const sizeExtra = kind === "size" ? ` · ${formatMXN(baseRate + (o.extraPerPiece ?? 0))} ${oc.perPiece}` : "";
+          const sizeExtra = kind === "size" ? ` · ${formatMXN(firstRate(product.sizeTiers?.[o.id] ?? product.tiers!))} ${oc.perPiece}` : "";
           return (
             <button
               key={o.id}

@@ -2,7 +2,7 @@
 // Guards the per-piece pricing that product pages, the cart and checkout
 // all share: presets, typed counts, and the server-side validation.
 import assert from "node:assert";
-import { getProduct, isValidVariant, resolvePrice } from "../src/content/products";
+import { getProduct, isValidVariant, resolvePrice, tieredPrice } from "../src/content/products";
 import { validateCartItems } from "../src/lib/mercadopago";
 
 const vinyl = getProduct("stickers-vinil-impermeable")!;
@@ -10,24 +10,32 @@ const logo = getProduct("stickers-logo-personalizado")!;
 // Sticker variants carry cut + finish since lineOptions ("437|troquelado|mate").
 const S = (pieces: string, finish = "mate") => `${pieces}|troquelado|${finish}`;
 
-assert.equal(resolvePrice(vinyl, S("100")), 350); // first 100 pieces at $3.50
-assert.equal(resolvePrice(logo, S("100")), 300); // first 100 pieces at $3.00
-assert.equal(resolvePrice(vinyl, S("437")), 1411.55); // 350 + 337 x 3.15 (10% off past 100)
-assert.equal(resolvePrice(logo, S("600")), 1650); // 300 + 500 x 2.70 (10% off past 100)
-assert.equal(resolvePrice(vinyl, S("140")), 476); // dropdown preset: 350 + 40 x 3.15
-assert.equal(resolvePrice(vinyl, S("40")), 140); // minimum order
-assert.equal(resolvePrice(logo, S("50")), 150); // minimum order
-assert.equal(resolvePrice(logo, S("150")), 435);
-assert.equal(resolvePrice(vinyl, S("150")), 507.5);
+assert.equal(resolvePrice(vinyl, S("40")), 220);
+assert.equal(resolvePrice(vinyl, S("100")), 508);
+assert.equal(resolvePrice(vinyl, "100|troquelado|mate|mediano"), 737);
+assert.equal(resolvePrice(vinyl, "600|troquelado|mate|grande"), 5125.80);
+assert.equal(resolvePrice(logo, S("50")), 250);
+assert.equal(resolvePrice(logo, S("100")), 458);
+assert.equal(resolvePrice(logo, "100|troquelado|mate|mediano"), 687);
+assert.equal(resolvePrice(vinyl, S("437")), 1687.5);
+for (const product of [vinyl, logo]) {
+  for (const tiers of Object.values(product.sizeTiers!)) {
+    for (const n of [79, 80, 81, 499, 500, 501]) {
+      const rate = tiers.brackets.filter((bracket) => bracket.from <= n).at(-1)!.rate;
+      assert.equal(Math.round((tieredPrice(tiers, n) - tieredPrice(tiers, n - 1)) * 100), Math.round(rate * 100));
+    }
+    for (let n = tiers.baseQty; n <= 1000; n++) assert.ok(tieredPrice(tiers, n + 1) > tieredPrice(tiers, n));
+  }
+}
 assert.equal(isValidVariant(vinyl, S("39")), false); // below minimum
 assert.equal(isValidVariant(vinyl, "12.5"), false);
 assert.equal(isValidVariant(vinyl, "100"), false); // bare count without cut/finish is rejected
-assert.equal(resolvePrice(vinyl, S("100", "holografico")), 400); // holographic +$0.50 per piece
+assert.equal(resolvePrice(vinyl, S("100", "holografico")), 558); // holographic +$0.50 per piece
 assert.equal(isValidVariant(vinyl, "10001"), false);
 assert.equal(isValidVariant(getProduct("recetario-medico-personalizado")!, "500"), false);
 
 const [line] = validateCartItems([{ slug: vinyl.slug, qty: 1, variantId: S("437"), price: 1 }]);
-assert.equal(line.price, 1411.55); // server ignores the client's price
+assert.equal(line.price, 1687.5); // server ignores the client's price
 assert.throws(() => validateCartItems([{ slug: vinyl.slug, qty: 1, variantId: S("20") }]));
 assert.throws(() => validateCartItems([{ slug: vinyl.slug, qty: 5000, variantId: S("40") }]));
 
@@ -47,3 +55,13 @@ const [dLine] = validateCartItems([{ slug: dulcero.slug, qty: 1, variantId: "12"
 assert.equal(dLine.price, 900);
 
 console.log("pricing checks OK");
+
+const tattoo = getProduct("tatuajes-temporales-personalizados")!;
+for (const [qty, price] of [[40, 300], [100, 750], [200, 1498.7], [1000, 6458], [1500, 9207.5]]) {
+  assert.equal(resolvePrice(tattoo, String(qty)), price);
+}
+assert.equal(isValidVariant(tattoo, "39"), false);
+assert.equal(tattoo.requiresImage, true);
+for (let n = 40; n <= 4000; n++) assert.ok(tieredPrice(tattoo.tiers!, n + 1) > tieredPrice(tattoo.tiers!, n));
+const [tattooLine] = validateCartItems([{ slug: tattoo.slug, qty: 1, variantId: "200", price: 1 }]);
+assert.equal(tattooLine.price, 1498.7);

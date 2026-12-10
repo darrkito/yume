@@ -2,15 +2,16 @@ import { EVENT_LEAD } from "@/content/shipping";
 import Link from "next/link";
 import { tattooItems } from "@/content/gallery";
 import { getGalleryItemsEn } from "@/content/gallery.en";
-import { SITE, waLink } from "@/content/site";
-import { breadcrumbSchema, ORG_ID } from "@/lib/seo";
+import { waLink } from "@/content/site";
+import { breadcrumbSchema, productPageSchema } from "@/lib/seo";
+import { getProduct } from "@/content/products";
+import { getProductTranslation } from "@/content/products.en";
+import { ProductPurchase } from "@/components/ProductPurchase";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { ZoomPhotos } from "@/components/ZoomPhotos";
 import { ShopCta } from "@/components/ShopCta";
 import type { Lang } from "@/lib/i18n";
 
-// Quote-only product page: no price or Offer schema on purpose (price and
-// minimum are confirmed per design on WhatsApp), so it is a Service, not a Product.
 const COPY = {
   es: {
     path: "/productos/tatuajes-temporales-personalizados",
@@ -22,21 +23,21 @@ const COPY = {
       "Tatuajes temporales con tu logo o diseño, hechos a la medida para eventos, activaciones de marca, bodas y fiestas. Los producimos en Guadalajara y los enviamos a todo México.",
     specsTitle: "Lo esencial",
     specs: [
-      ["Tamaño", "Personalizado: el que necesites"],
+      ["Tamaño", "5 x 5 cm en la tienda en línea. ¿Otra medida? La cotizamos por WhatsApp"],
       ["Duración", "De unas horas a un par de días, según la zona y cuánto se frote. El fabricante del papel indica 48 horas o más sin frotar"],
       ["Tintas", "Aptas para la piel, de uso externo"],
       ["Dónde se aplican", "Brazo, muñeca, mano, cuello y pierna (fotos reales abajo). No en ojos ni sobre piel lastimada"],
       ["Edad", "El fabricante no marca edad mínima. En menores, con supervisión de un adulto y una prueba previa en un área pequeña"],
-      ["Producción", `2-3 días hábiles después del anticipo del 50%. ${EVENT_LEAD.es}`],
-      ["Precio y mínimo", "Se cotizan por WhatsApp según diseño, tamaño y cantidad"],
-      ["Prueba digital", "Después del anticipo y antes de producir, con hasta 2 rondas de ajustes"],
+      ["Producción", `2-3 días hábiles después de aprobar tu prueba digital. ${EVENT_LEAD.es}`],
+      ["Precio y mínimo", "Desde $7.50 c/u, mínimo 40 piezas. El precio por pieza baja desde la pieza 200, 1,000, 1,500 y 3,000"],
+      ["Prueba digital", "Antes de producir, con hasta 2 rondas de ajustes"],
     ],
     stepsTitle: "Cómo pedirlos",
     steps: [
-      "Escríbenos por WhatsApp con tu logo o diseño, el tamaño que buscas y la cantidad, y te cotizamos.",
-      "Pagas el 50% de anticipo: es el primer paso antes de producir.",
+      "Elige la cantidad, sube tu diseño y paga en línea (o escríbenos por WhatsApp si quieres otra medida).",
       "Te mandamos la prueba digital y la apruebas (hasta 2 rondas de ajustes).",
       "Producimos en 2-3 días hábiles y te lo enviamos a todo México o lo recoges en Casa Blanca, Guadalajara.",
+      "Los pedidos por WhatsApp inician producción con un anticipo del 50%.",
     ],
     usesTitle: "Para qué eventos",
     uses: [
@@ -66,11 +67,11 @@ const COPY = {
       ["¿En qué partes del cuerpo se pueden poner?", "Las fotos de esta página son en brazo, muñeca, mano, cuello y pierna. Si lo quieres en la cara, evita la zona de los ojos y la piel lastimada, y haz una prueba pequeña antes."],
       ["¿Tienen certificaciones dermatológicas?", "El fabricante del papel no publica certificaciones dermatológicas ni de normas específicas. Si tu evento o marca las necesita, escríbenos antes de cotizar para revisarlo."],
       ["¿Cómo se quitan?", "Con aceite corporal, crema o alcohol, frotando suavemente. También se van solos con el paso de los días."],
-      ["¿De qué tamaño pueden ser?", "El tamaño es personalizado: dinos cuál necesitas y confirmamos que tu diseño se vea bien a ese tamaño."],
-      ["¿Cuánto cuestan y cuál es el pedido mínimo?", "Se cotizan por WhatsApp porque dependen del diseño, el tamaño y la cantidad. Escríbenos y te respondemos con precio."],
-      ["¿Cuánto tardan?", `La producción toma 2-3 días hábiles después del anticipo del 50%, más el envío a tu ciudad o la recolección en Casa Blanca. ${EVENT_LEAD.es}`],
+      ["¿De qué tamaño pueden ser?", "En línea vendemos 5 x 5 cm. Para otra medida, escríbenos por WhatsApp."],
+      ["¿Cuánto cuestan y cuál es el pedido mínimo?", "Mínimo 40 piezas de 5 x 5 cm. Las piezas 1-199 cuestan $7.50 c/u, 200-999 $6.20, 1,000-1,499 $5.50, 1,500-2,999 $5.00 y desde la 3,000 $4.50. Cada pieza paga la tarifa de su rango. Otras medidas se cotizan por WhatsApp."],
+      ["¿Cuánto tardan?", `La producción toma 2-3 días hábiles después de aprobar la prueba digital, más el envío a tu ciudad o la recolección en Casa Blanca. ${EVENT_LEAD.es}`],
     ],
-    cta: "Cotizar por WhatsApp",
+    cta: "¿Otro tamaño? Cotízalo por WhatsApp",
     wa: "Hola, quiero cotizar tatuajes temporales personalizados.\n\nTamaño:\nCantidad:\n¿Ya tengo diseño? (sí / no):",
     moreTitle: "Guías relacionadas",
     more: [
@@ -90,21 +91,21 @@ const COPY = {
       "Temporary tattoos with your logo or design, made to order for events, brand activations, weddings, and parties. We produce them in Guadalajara and ship across Mexico.",
     specsTitle: "The essentials",
     specs: [
-      ["Size", "Custom: whatever you need"],
+      ["Size", "5 x 5 cm in the online store. Another size? We quote it on WhatsApp"],
       ["Wear time", "A few hours to a couple of days, depending on the area and how much it is rubbed. The paper maker states 48 hours or more if left untouched"],
       ["Inks", "Skin-safe, for external use"],
       ["Where to apply", "Arm, wrist, hand, neck, and leg (real photos below). Not on eyes or broken skin"],
       ["Age", "The maker gives no minimum age. For children, an adult should supervise and do a small patch test first"],
-      ["Production", `2-3 business days after the 50% deposit. ${EVENT_LEAD.en}`],
-      ["Price and minimum", "Quoted on WhatsApp based on design, size, and quantity"],
-      ["Digital proof", "After the deposit and before production, with up to 2 rounds of adjustments"],
+      ["Production", `2-3 business days after you approve your digital proof. ${EVENT_LEAD.en}`],
+      ["Price and minimum", "From $7.50 each, minimum 40 pieces. The per-piece rate drops from piece 200, 1,000, 1,500 and 3,000"],
+      ["Digital proof", "Before production, with up to 2 rounds of adjustments"],
     ],
     stepsTitle: "How to order",
     steps: [
-      "Message us on WhatsApp with your logo or design, the size you want, and the quantity, and we send you a quote.",
-      "You pay the 50% deposit: it is the first step before production.",
+      "Choose the quantity, upload your design and pay online (or message us on WhatsApp for another size).",
       "We send the digital proof and you approve it (up to 2 rounds of adjustments).",
       "We produce in 2-3 business days and ship across Mexico, or you pick up at Casa Blanca, Guadalajara.",
+      "WhatsApp orders start production with a 50% deposit.",
     ],
     usesTitle: "What events they suit",
     uses: [
@@ -134,11 +135,11 @@ const COPY = {
       ["Where on the body can they go?", "The photos on this page show arm, wrist, hand, neck, and leg. If you want one on the face, avoid the eye area and broken skin, and do a small test first."],
       ["Do they have dermatological certifications?", "The paper maker does not publish dermatological or specific standards certifications. If your event or brand needs them, message us before quoting so we can check."],
       ["How do you remove them?", "With body oil, lotion, or rubbing alcohol, rubbing gently. They also fade on their own over a few days."],
-      ["What sizes are available?", "Size is custom: tell us what you need and we will confirm your design looks good at that size."],
-      ["How much do they cost and what is the minimum order?", "They are quoted on WhatsApp because they depend on the design, size, and quantity. Message us and we will reply with a price."],
-      ["How long do they take?", `Production takes 2-3 business days after the 50% deposit, plus shipping to your city or pickup at Casa Blanca. ${EVENT_LEAD.en}`],
+      ["What sizes are available?", "We sell 5 x 5 cm online. For another size, message us on WhatsApp."],
+      ["How much do they cost and what is the minimum order?", "Minimum 40 pieces of 5 x 5 cm. Pieces 1-199 are $7.50 each, 200-999 $6.20, 1,000-1,499 $5.50, 1,500-2,999 $5.00 and 3,000 onward $4.50. Each piece pays its bracket rate. Other sizes are quoted on WhatsApp."],
+      ["How long do they take?", `Production takes 2-3 business days after digital proof approval, plus shipping to your city or pickup at Casa Blanca. ${EVENT_LEAD.en}`],
     ],
-    cta: "Get a quote on WhatsApp",
+    cta: "Another size? Get a quote on WhatsApp",
     wa: "Hi, I'd like a quote for custom temporary tattoos.\n\nSize:\nQuantity:\nDo I already have a design? (yes / no):",
     moreTitle: "Related guides",
     more: [
@@ -160,27 +161,17 @@ export function TattooPage({ lang }: { lang: Lang }) {
   const hero = pick([HERO])[0];
   const skin = pick(SKIN);
   const photos = pick(PHOTOS);
-  const url = `${SITE.url}${c.path}`;
+  const product = getProduct("tatuajes-temporales-personalizados")!;
+  const translated = lang === "en" ? getProductTranslation(product.slug) : product;
   const breadcrumb = breadcrumbSchema(c.path, [
     { name: c.home, url: lang === "en" ? "/en" : "/" },
     { name: c.products, url: c.productsHref },
     { name: c.serviceName },
   ]);
-  const service = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `${url}#service`,
-    name: c.serviceName,
-    serviceType: c.serviceName,
-    description: c.intro,
-    url,
-    image: [hero, ...skin, ...photos].map((i) => `${SITE.url}${i.image}`),
-    provider: { "@id": ORG_ID },
-    areaServed: [
-      { "@type": "City", name: "Guadalajara" },
-      { "@type": "Country", name: lang === "en" ? "Mexico" : "México" },
-    ],
-  };
+  const productSchema = productPageSchema(product, {
+    lang, path: c.path, name: translated.name, description: translated.description,
+    category: translated.category, images: [product.image ?? "/og-image.jpg"],
+  });
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -192,7 +183,8 @@ export function TattooPage({ lang }: { lang: Lang }) {
         <div>
           <h1 className="animate-fade-up font-display text-4xl text-ink sm:text-5xl text-balance">{c.h1}</h1>
           <p className="animate-fade-up animate-fade-up-2 mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">{c.intro}</p>
-          <a href={waLink(c.wa)} target="_blank" rel="noopener noreferrer" className="btn-soft btn-soft-solid mt-8 gap-2">
+          <div className="mt-8"><ProductPurchase product={product} lang={lang} /></div>
+          <a href={waLink(c.wa)} target="_blank" rel="noopener noreferrer" className="btn-soft mt-4 gap-2">
             <WhatsAppIcon size={20} />
             {c.cta}
           </a>
@@ -276,11 +268,8 @@ export function TattooPage({ lang }: { lang: Lang }) {
       </ul>
 
       <ShopCta lang={lang} />
-      <div className="quotebar fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper-raised px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:hidden">
-        <a href={waLink(c.wa)} target="_blank" rel="noopener noreferrer" className="btn-soft btn-soft-solid w-full gap-2"><WhatsAppIcon size={20} />{c.cta}</a>
-      </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     </section>
   );

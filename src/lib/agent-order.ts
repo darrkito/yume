@@ -118,8 +118,8 @@ export function orderGuide(product: Product, lang: "es" | "en") {
         ? {
             cutOptions: CUT_OPTIONS.map((o) => ({ id: o.id, label: o.label[lang] })),
             finishOptions: FINISH_OPTIONS.map((o) => ({ id: o.id, label: o.label[lang], extraPerPiece: o.extraPerPiece ?? 0 })),
-            sizeOptions: SIZE_OPTIONS.map((o) => ({ id: o.id, label: o.label[lang], extraPerPiece: o.extraPerPiece ?? 0 })),
-            sizeNote: "Base price per piece is the chico (small) price; mediano and grande add extraPerPiece. Larger or custom sizes: quote on WhatsApp.",
+            sizeOptions: SIZE_OPTIONS.map((o) => ({ id: o.id, label: o.label[lang], brackets: (product.sizeTiers?.[o.id] ?? product.tiers!).brackets })),
+            sizeNote: "Graduated per-piece pricing: each piece is charged the rate of the bracket it falls in (from piece 80 and from piece 500 the rate drops). Larger or custom sizes: quote on WhatsApp.",
             variantIdFormat: "<pieces>|<cut>|<finish>|<size>, e.g. 150|troquelado|holografico|mediano",
           }
         : { variantIdFormat: "<pieces>, e.g. 20" }),

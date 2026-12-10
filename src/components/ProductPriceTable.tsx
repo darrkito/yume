@@ -6,7 +6,7 @@ import { FREE_SHIPPING_THRESHOLD } from "@/content/shipping";
 export function ProductPriceTable({ product, lang }: { product: Product; lang: "es" | "en" }) {
   const tiers = product.tiers;
   if (!tiers || !product.lineOptions) return null;
-  const qtys = [tiers.baseQty, 100, 200, 300].filter((q, i, a) => a.indexOf(q) === i);
+  const qtys = [tiers.baseQty, 100, 200, 500].filter((q, i, a) => a.indexOf(q) === i);
   const t =
     lang === "en"
       ? { h: "Price by size and quantity", note: `Shipping and pickup in Guadalajara are free from $${FREE_SHIPPING_THRESHOLD} MXN.` }

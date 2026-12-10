@@ -1,6 +1,5 @@
 import { products } from "@/content/products";
 import { ProductCard } from "@/components/ProductCard";
-import { QuoteCard } from "@/components/QuoteCard";
 import { QuoteBand } from "@/components/QuoteBand";
 import type { Lang } from "@/lib/i18n";
 
@@ -22,17 +21,7 @@ export function ProductRail({ lang, heading, children }: { lang: Lang; heading: 
               </div>
             </li>
           );
-          // Temporary tattoos are quote-only: they sit right after the two sticker lines.
-          return p.slug === "stickers-logo-personalizado"
-            ? [
-                item,
-                <li key="tattoos" className="flex w-[72%] max-w-72 shrink-0 snap-start scroll-ml-6">
-                  <div className="flex w-full">
-                    <QuoteCard lang={lang} index={i + 1} size="sm" />
-                  </div>
-                </li>,
-              ]
-            : [item];
+          return [item];
         })}
       </ul>
       <QuoteBand lang={lang} className="mx-6 mt-2" />

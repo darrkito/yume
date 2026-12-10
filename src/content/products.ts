@@ -1,3 +1,5 @@
+import { formatMXN } from "@/lib/format";
+import { UI } from "@/lib/i18n";
 import { EVENT_LEAD } from "@/content/shipping";
 export interface ProductVariant {
   id: string;
@@ -46,6 +48,7 @@ export interface Product {
   /** Set for products sold by piece count: any whole count from
    * `baseQty` up is buyable, the variants are just dropdown presets. */
   tiers?: TierPricing;
+  sizeTiers?: Record<string, TierPricing>;
   /** Real last-edit date (ISO) of this product's page content (price, copy,
    * photos), set by hand when it changes. Feeds the sitemap's lastmod; left
    * unset rather than guessed. */
@@ -81,11 +84,11 @@ export const FINISH_OPTIONS: LineOption[] = [
   { id: "brillante", label: L("Brillante", "Glossy") },
   { id: "holografico", label: L("Holográfico", "Holographic"), extraPerPiece: 0.5 },
 ];
-/** Sticker size: the base rate of the product is the "chico" price; the rest add a fixed amount per piece. */
+/** Each sticker size has its own graduated per-piece rates. */
 export const SIZE_OPTIONS: LineOption[] = [
   { id: "chico", label: L("Chico (hasta 4 cm)", "Small (up to 4 cm)") },
-  { id: "mediano", label: L("Mediano (de 5 a 6 cm)", "Medium (5 to 6 cm)"), extraPerPiece: 1.5 },
-  { id: "grande", label: L("Grande (de 7 a 8 cm)", "Large (7 to 8 cm)"), extraPerPiece: 3 },
+  { id: "mediano", label: L("Mediano (hasta 5.5 cm)", "Medium (up to 5.5 cm)") },
+  { id: "grande", label: L("Grande (hasta 7 cm)", "Large (up to 7 cm)") },
 ];
 const DEFAULT_SUFFIX = `|${CUT_OPTIONS[0].id}|${FINISH_OPTIONS[0].id}|${SIZE_OPTIONS[0].id}`;
 
@@ -117,36 +120,36 @@ export const optionSuffix = (variantId?: string) => {
 
 export const lineVariantId = (pieces: number, cutId: string, finishId: string, sizeId: string = SIZE_OPTIONS[0].id) => `${pieces}|${cutId}|${finishId}|${sizeId}`;
 
-/** Per-piece pricing for products sold by piece count (stickers): a flat
- * rate up to `discountQty`, then every piece beyond it at the wholesale
- * rate (`discountedStepPrice` per `stepQty` block, e.g. 10% off). */
+/** Graduated per-piece pricing for products sold by piece count. */
 export interface TierPricing {
   baseQty: number;
-  rate: number;
   stepQty: number;
-  discountQty: number;
-  discountedStepPrice: number;
+  /** Graduated per-piece rates, ascending `from`, first `from` is 1. */
+  brackets: { from: number; rate: number }[];
 }
 
-/** Sanity cap on a typed piece count, not a business limit. */
 export const MAX_PIECES = 10000;
-
-export const wholesaleRate = (t: TierPricing) => t.discountedStepPrice / t.stepQty;
-
-/** False for a flat per-piece price (dulceros: same price at any count): the
- * UI then shows "precio c/u · mínimo N" instead of the first-100/wholesale copy. */
-export const hasWholesale = (t: TierPricing) => t.discountQty < MAX_PIECES;
+export const firstRate = (t: TierPricing) => t.brackets[0].rate;
+export const hasWholesale = (t: TierPricing) => t.brackets.length > 1;
+export const tiersFor = (product: Product, variantId?: string) => product.sizeTiers?.[parseVariant(variantId).size.id] ?? product.tiers;
 
 export function tieredPrice(t: TierPricing, qty: number): number {
-  const price = qty <= t.discountQty ? qty * t.rate : t.discountQty * t.rate + (qty - t.discountQty) * wholesaleRate(t);
+  const price = t.brackets.reduce((sum, bracket, i) => sum + Math.max(0, Math.min(qty, (t.brackets[i + 1]?.from ?? qty + 1) - 1) - bracket.from + 1) * bracket.rate, 0);
   return Math.round(price * 100) / 100;
 }
 
-/** Smallest whole piece count whose tiered price reaches `amount`. */
 export function piecesForAmount(t: TierPricing, amount: number): number {
-  const flat = t.discountQty * t.rate;
-  const n = amount <= flat ? Math.ceil(amount / t.rate) : t.discountQty + Math.ceil((amount - flat) / wholesaleRate(t));
-  return Math.max(t.baseQty, n);
+  for (let n = t.baseQty; n < MAX_PIECES; n++) if (tieredPrice(t, n) >= amount) return n;
+  return MAX_PIECES;
+}
+
+export function bracketLines(t: TierPricing, lang: "es" | "en"): string[] {
+  return t.brackets.map((bracket, i) => {
+    const from = i === 0 ? t.baseQty : bracket.from;
+    const next = t.brackets[i + 1];
+    const unit = formatMXN(bracket.rate);
+    return next ? UI[lang].tierRange.replace("{from}", String(from)).replace("{to}", String(next.from - 1)).replace("{unit}", unit) : UI[lang].tierRangeLast.replace("{from}", String(from)).replace("{unit}", unit);
+  });
 }
 
 // Dropdown presets only: any whole piece count in [baseQty, MAX_PIECES] is
@@ -158,21 +161,23 @@ function buildTieredVariants(t: TierPricing, presets: number, presetStep = t.ste
   });
 }
 
-// Etiquetas con logo: 50 piezas mínimo, precio por pieza según tamaño (sin mayoreo):
-// chico $3, mediano $4.50, grande $6 (`rate` = chico; ver SIZE_OPTIONS).
-const STICKER_TIERS: TierPricing = { baseQty: 50, rate: 3, stepQty: 25, discountQty: MAX_PIECES, discountedStepPrice: 75 };
-const stickerVariants = buildTieredVariants(STICKER_TIERS, 10); // presets 50→300
+// Logo: mínimo 50; chico $5/$3/$2, mediano $7.50/$4.50/$3.30, grande $10.50/$8/$6.30.
+const makeTiers = (baseQty: number, stepQty: number, rates: number[]): TierPricing => ({ baseQty, stepQty, brackets: [1, 80, 500].map((from, i) => ({ from, rate: rates[i] })) });
+const LOGO_SIZES = { chico: makeTiers(50, 25, [5, 3, 2]), mediano: makeTiers(50, 25, [7.5, 4.5, 3.3]), grande: makeTiers(50, 25, [10.5, 8, 6.3]) };
+const STICKER_TIERS = LOGO_SIZES.chico;
+const stickerVariants = buildTieredVariants(STICKER_TIERS, 10);
 const STICKER_BASE_PRICE = tieredPrice(STICKER_TIERS, STICKER_TIERS.baseQty);
 
-// Vinil: 40 piezas mínimo, precio por pieza según tamaño (sin mayoreo):
-// chico $3.50, mediano $5, grande $6.50 (`rate` = chico; ver SIZE_OPTIONS).
-const VINYL_TIERS: TierPricing = { baseQty: 40, rate: 3.5, stepQty: 10, discountQty: MAX_PIECES, discountedStepPrice: 35 };
-const vinylStickerVariants = buildTieredVariants(VINYL_TIERS, 10); // presets 40→140
+// Vinil: mínimo 40; chico $5.50/$3.50/$2.50, mediano $8/$5/$3.80, grande $11/$8.50/$6.80.
+const VINYL_SIZES = { chico: makeTiers(40, 10, [5.5, 3.5, 2.5]), mediano: makeTiers(40, 10, [8, 5, 3.8]), grande: makeTiers(40, 10, [11, 8.5, 6.8]) };
+const VINYL_TIERS = VINYL_SIZES.chico;
+const vinylStickerVariants = buildTieredVariants(VINYL_TIERS, 10);
 const VINYL_BASE_PRICE = tieredPrice(VINYL_TIERS, VINYL_TIERS.baseQty);
 
-// Dulceros: $75 por pieza, mínimo 10 piezas, mismo precio a cualquier
-// cantidad (sin escalón de mayoreo: discountQty = MAX_PIECES).
-const DULCERO_TIERS: TierPricing = { baseQty: 10, rate: 75, stepQty: 1, discountQty: MAX_PIECES, discountedStepPrice: 75 };
+export const TATTOO_TIERS: TierPricing = { baseQty: 40, stepQty: 10, brackets: [{ from: 1, rate: 7.5 }, { from: 200, rate: 6.2 }, { from: 1000, rate: 5.5 }, { from: 1500, rate: 5 }, { from: 3000, rate: 4.5 }] };
+
+// Dulceros: $75 por pieza, mínimo 10 piezas, mismo precio a cualquier cantidad.
+const DULCERO_TIERS: TierPricing = { baseQty: 10, stepQty: 1, brackets: [{ from: 1, rate: 75 }] };
 const dulceroVariants = buildTieredVariants(DULCERO_TIERS, 19, 10); // presets 10→200 by 10; any count ≥ 10 can be typed
 const DULCERO_BASE_PRICE = tieredPrice(DULCERO_TIERS, DULCERO_TIERS.baseQty);
 
@@ -180,18 +185,19 @@ export const products: Product[] = [
   {
     slug: "stickers-vinil-impermeable",
     name: "Stickers de Vinil Personalizados",
-    metaTitle: "Stickers Personalizados de Vinil | Desde $3.50 c/u",
+    metaTitle: "Stickers Personalizados de Vinil | Desde $5.50 c/u",
     price: VINYL_BASE_PRICE,
     currency: "MXN",
-    updatedAt: "2026-10-17",
+    updatedAt: "2026-12-10",
     category: "Stickers de Vinil Personalizados",
     variants: vinylStickerVariants,
     tiers: VINYL_TIERS,
+    sizeTiers: VINYL_SIZES,
     lineOptions: true,
     showGallery: true,
     specs: [
       { label: "Mínimo de compra", value: "40 piezas" },
-      { label: "Precio por pieza", value: "Chico (hasta 4 cm) $3.50 · Mediano (5 a 6 cm) $5 · Grande (7 a 8 cm) $6.50" },
+      { label: "Precio por pieza", value: "Chico (hasta 4 cm) desde $5.50 · Mediano (hasta 5.5 cm) desde $8 · Grande (hasta 7 cm) desde $11" },
       { label: "Otras medidas", value: "Más grande o algo específico: se cotiza por WhatsApp" },
       { label: "Material", value: "Vinil premium" },
       { label: "Laminado", value: "BOPP de alta calidad en todos los stickers" },
@@ -201,13 +207,13 @@ export const products: Product[] = [
       { label: "Personalización", value: "Tu diseño, personaje o foto" },
     ],
     description:
-      "Stickers troquelados en vinil premium con laminado BOPP de alta calidad, resistentes al agua, al sol y a rayones: para cualquier diseño, personaje o foto que quieras convertir en sticker, no solo logos. Se venden por pieza y el precio depende del tamaño: chico (hasta 4 cm) $3.50 c/u, mediano (de 5 a 6 cm) $5 c/u y grande (de 7 a 8 cm) $6.50 c/u. Si necesitas una medida más grande o algo más específico, lo cotizamos por WhatsApp. Envíanos tu imagen o diseño y te mandamos una prueba digital antes de imprimir.",
-    metaDescription: "Stickers personalizados de vinil impermeable con tu diseño, personaje o foto. Desde $3.50 por pieza según tamaño, mínimo 40. Envíos a todo México.",
+      "Stickers troquelados en vinil premium con laminado BOPP de alta calidad, resistentes al agua, al sol y a rayones: para cualquier diseño, personaje o foto que quieras convertir en sticker, no solo logos. Se venden por pieza y el precio depende del tamaño: chico (hasta 4 cm) desde $5.50 c/u, mediano (hasta 5.5 cm) desde $8 c/u y grande (hasta 7 cm) desde $11 c/u. Si necesitas una medida más grande o algo más específico, lo cotizamos por WhatsApp. Envíanos tu imagen o diseño y te mandamos una prueba digital antes de imprimir.",
+    metaDescription: "Stickers personalizados de vinil impermeable con tu diseño, personaje o foto. Desde $5.50 por pieza según tamaño, mínimo 40. Envíos a todo México.",
     details: [
       "Todos con laminado BOPP de alta calidad; el acabado (mate, brillante u holográfico) lo eliges tú",
       "Vinil premium con corte a la forma del diseño: troquelado o semitroquelado, tú eliges al pedir",
       "Se venden por cantidad de piezas, mínimo 40",
-      "Tres tamaños: chico hasta 4 cm ($3.50 c/u), mediano de 5 a 6 cm ($5 c/u) y grande de 7 a 8 cm ($6.50 c/u)",
+      "Tres tamaños: chico hasta 4 cm (desde $5.50 c/u), mediano hasta 5.5 cm (desde $8 c/u) y grande hasta 7 cm (desde $11 c/u)",
       "¿Más grande o algo específico? Se cotiza por WhatsApp",
       "Pide la cantidad exacta que necesitas: elígela o escríbela",
       "Resistentes al agua, al sol y a rayones",
@@ -242,10 +248,10 @@ export const products: Product[] = [
       },
       {
         q: "¿Cuál es el precio de los stickers de vinil?",
-        a: "Depende del tamaño: chico (hasta 4 cm) $3.50 c/u, mediano (de 5 a 6 cm) $5 c/u y grande (de 7 a 8 cm) $6.50 c/u, con mínimo de 40 piezas. El acabado holográfico suma $0.50 por pieza. Por ejemplo, 100 stickers chicos son $350 y 100 medianos son $500.",
+        a: "Depende del tamaño: chico (hasta 4 cm) desde $5.50 c/u, mediano (hasta 5.5 cm) desde $8 c/u y grande (hasta 7 cm) desde $11 c/u, con mínimo de 40 piezas; desde la pieza 80 y desde la 500 el precio por pieza baja. El acabado holográfico suma $0.50 por pieza. Por ejemplo, 100 stickers chicos son $508 y 100 medianos son $737.",
       },
       {
-        q: "¿Y si necesito un sticker más grande de 8 cm o una medida específica?",
+        q: "¿Y si necesito un sticker más grande de 7 cm o una medida específica?",
         a: "Escríbenos por WhatsApp con la medida y la cantidad y te cotizamos aparte.",
       },
       {
@@ -265,18 +271,19 @@ export const products: Product[] = [
   {
     slug: "stickers-logo-personalizado",
     name: "Stickers y Etiquetas con tu Logo",
-    metaTitle: "Etiquetas Personalizadas GDL con Logo | Desde $3 c/u",
+    metaTitle: "Etiquetas Personalizadas GDL con Logo | Desde $5 c/u",
     price: STICKER_BASE_PRICE,
     currency: "MXN",
-    updatedAt: "2026-10-17",
+    updatedAt: "2026-12-10",
     category: "Stickers y etiquetas personalizadas",
     variants: stickerVariants,
     tiers: STICKER_TIERS,
+    sizeTiers: LOGO_SIZES,
     lineOptions: true,
     showGallery: true,
     specs: [
       { label: "Mínimo de compra", value: "50 piezas" },
-      { label: "Precio por pieza", value: "Chico (hasta 4 cm) $3 · Mediano (5 a 6 cm) $4.50 · Grande (7 a 8 cm) $6" },
+      { label: "Precio por pieza", value: "Chico (hasta 4 cm) desde $5 · Mediano (hasta 5.5 cm) desde $7.50 · Grande (hasta 7 cm) desde $10.50" },
       { label: "Otras medidas", value: "Más grande o algo específico: se cotiza por WhatsApp" },
       { label: "Laminado", value: "BOPP de alta calidad en todos los stickers" },
       { label: "Tipo de corte", value: "Troquelado o semitroquelado, tú eliges al pedir" },
@@ -286,12 +293,12 @@ export const products: Product[] = [
       { label: "Producción", value: "Sobre pedido" },
     ],
     description:
-      "Stickers y etiquetas personalizadas con tu logo o diseño, con laminado BOPP de alta calidad y resistentes al agua: etiquetas para productos, etiquetas para empaques, bolsas y cajas de tu negocio. Se venden por pieza y el precio depende del tamaño: chico (hasta 4 cm) $3 c/u, mediano (de 5 a 6 cm) $4.50 c/u y grande (de 7 a 8 cm) $6 c/u. Si necesitas una medida más grande o algo más específico, lo cotizamos por WhatsApp. Envíanos tu imagen (o el diseño que quieras convertir en etiqueta) y te mandamos una prueba digital antes de imprimir.",
-    metaDescription: "Etiquetas y stickers con tu logo para productos y empaques, resistentes al agua. Desde $3 por pieza según tamaño, mínimo 50. Envíos a todo México.",
+      "Stickers y etiquetas personalizadas con tu logo o diseño, con laminado BOPP de alta calidad y resistentes al agua: etiquetas para productos, etiquetas para empaques, bolsas y cajas de tu negocio. Se venden por pieza y el precio depende del tamaño: chico (hasta 4 cm) desde $5 c/u, mediano (hasta 5.5 cm) desde $7.50 c/u y grande (hasta 7 cm) desde $10.50 c/u. Si necesitas una medida más grande o algo más específico, lo cotizamos por WhatsApp. Envíanos tu imagen (o el diseño que quieras convertir en etiqueta) y te mandamos una prueba digital antes de imprimir.",
+    metaDescription: "Etiquetas y stickers con tu logo para productos y empaques, resistentes al agua. Desde $5 por pieza según tamaño, mínimo 50. Envíos a todo México.",
     details: [
       "Todos con laminado BOPP de alta calidad; el acabado (mate, brillante u holográfico) lo eliges tú",
       "Se venden por cantidad de piezas, mínimo 50",
-      "Tres tamaños: chico hasta 4 cm ($3 c/u), mediano de 5 a 6 cm ($4.50 c/u) y grande de 7 a 8 cm ($6 c/u)",
+      "Tres tamaños: chico hasta 4 cm (desde $5 c/u), mediano hasta 5.5 cm (desde $7.50 c/u) y grande hasta 7 cm (desde $10.50 c/u)",
       "¿Más grande o algo específico? Se cotiza por WhatsApp",
       "Pide la cantidad exacta que necesitas: elígela o escríbela",
       "Resistentes al agua",
@@ -322,7 +329,7 @@ export const products: Product[] = [
       },
       {
         q: "¿Cuál es el precio de las etiquetas?",
-        a: "Depende del tamaño: chico (hasta 4 cm) $3 c/u, mediano (de 5 a 6 cm) $4.50 c/u y grande (de 7 a 8 cm) $6 c/u, con mínimo de 50 piezas. El acabado holográfico suma $0.50 por pieza. Por ejemplo, 100 etiquetas chicas son $300 y 100 medianas son $450. Si necesitas más de 8 cm o una medida específica, cotizamos por WhatsApp.",
+        a: "Depende del tamaño: chico (hasta 4 cm) desde $5 c/u, mediano (hasta 5.5 cm) desde $7.50 c/u y grande (hasta 7 cm) desde $10.50 c/u, con mínimo de 50 piezas; desde la pieza 80 y desde la 500 el precio por pieza baja. El acabado holográfico suma $0.50 por pieza. Por ejemplo, 100 etiquetas chicas son $458 y 100 medianas son $687. Si necesitas más de 7 cm o una medida específica, cotizamos por WhatsApp.",
       },
       {
         q: "¿Las etiquetas son resistentes al agua?",
@@ -345,6 +352,25 @@ export const products: Product[] = [
         a: "No emitimos factura (CFDI). Tu comprobante es el correo de confirmación del pedido. Si tu empresa necesita factura, escríbenos por WhatsApp antes de pagar.",
       },
     ],
+  },
+  {
+    slug: "tatuajes-temporales-personalizados",
+    name: "Tatuajes temporales personalizados",
+    price: tieredPrice(TATTOO_TIERS, TATTOO_TIERS.baseQty),
+    currency: "MXN",
+    updatedAt: "2026-12-10",
+    category: "Tatuajes temporales personalizados",
+    tiers: TATTOO_TIERS,
+    variants: buildTieredVariants(TATTOO_TIERS, 10),
+    requiresImage: true,
+    isNew: true,
+    image: "/gallery/gallery-tatuajes-estampillas-sin-cara-cuello.webp",
+    imageWidth: 1067,
+    imageHeight: 1600,
+    description: "Tatuajes temporales de 5 x 5 cm con tu diseño, desde 40 piezas. Otras medidas se cotizan por WhatsApp.",
+    specs: [{ label: "Tamaño", value: "5 x 5 cm" }, { label: "Mínimo", value: "40 piezas" }, { label: "Producción", value: "2-3 días hábiles después de aprobar la prueba digital" }],
+    details: ["Tu diseño en tatuajes temporales", "Prueba digital antes de producir", "Otras medidas por WhatsApp"],
+    faq: [{ q: "¿Cuál es el pedido mínimo?", a: "40 piezas de 5 x 5 cm. Para otras medidas, escríbenos por WhatsApp." }],
   },
   {
     slug: "dulceros-personalizados",
@@ -665,8 +691,8 @@ export const resolvePrice = (product: Product, variantId?: string): number => {
   const pieces = pieceCount(product, variantId);
   if (pieces !== null) {
     const v = parseVariant(variantId);
-    const extra = (v.finish?.extraPerPiece ?? 0) + (v.size.extraPerPiece ?? 0);
-    return Math.round((tieredPrice(product.tiers!, pieces) + extra * pieces) * 100) / 100;
+    const extra = (v.finish?.extraPerPiece ?? 0);
+    return Math.round((tieredPrice(tiersFor(product, variantId)!, pieces) + extra * pieces) * 100) / 100;
   }
   const variant = product.variants?.find((v) => v.id === variantId);
   return variant ? variant.price : product.price;

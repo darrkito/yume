@@ -576,7 +576,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "What to give baptism guests: personalized favor boxes and keepsakes, how to choose for each guest, how many to order, prices and timing.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "If you're wondering what to give baptism guests, here's how to choose between candy, cookies or a candle, and how a personalized favor box can be the keepsake. We also answer questions about first communion favor boxes in Guadalajara: how many to order from your guest list, when to finalize the order, what to put inside, how to design it and what it costs. This guide is for families and planners coordinating the details for their clients.",
     sections: [
@@ -747,7 +747,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Personalized favor boxes with your company logo for holiday parties, anniversaries and client events: design, quantities, price and delivery times.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Favor boxes aren't just for kids' parties. With your company's logo and colors, a lunch-box-style treat box is a corporate gift that looks well put together: for the year-end posada, the company anniversary, welcome kits for new team members or a client event. This guide explains how to order corporate event favor boxes in Guadalajara or with shipping across Mexico: occasions, design, what to put inside, quantities, price and timing.",
     sections: [
@@ -805,7 +805,7 @@ export const dulceroPostsEn: BlogPost[] = [
         body: [
           "If you plan events for companies or clients, you can order per event: the exact quantity, a design with each client's identity and a digital proof that gets approved before production. To coordinate dates and details, message us on WhatsApp before paying.",
           "A workflow that works: send us the event date, the number of attendees and the logo; review the digital proof with your client; confirm the final quantity; and place the order with a margin for shipping.",
-          `Besides favor boxes, we quote stickers with logos, [temporary tattoos for events](/en/blog/${en("tatuajes-temporales-personalizados-para-eventos")}) and [custom invitations](/en/blog/${en("como-pedir-invitaciones-personalizadas-para-eventos")}), so the whole event shares one visual style.`,
+          `Besides favor boxes, you can buy logo stickers and [5 x 5 cm temporary tattoos for events](/en/blog/${en("tatuajes-temporales-personalizados-para-eventos")}) and request a quote for [custom invitations](/en/blog/${en("como-pedir-invitaciones-personalizadas-para-eventos")}), so the whole event shares one visual style.`,
         ],
       },
     ],
@@ -1201,7 +1201,7 @@ export const dulceroPostsEn: BlogPost[] = [
       "Favor boxes, goodie bags, treat cups or fabric pouches: compare presentation, personalization, price and which one suits your party or event.",
     category: "Guides",
     publishedAt: PUBLISHED,
-    modifiedAt: "2026-11-30",
+    modifiedAt: "2026-12-10",
     intro:
       "Look for party favors and you'll find lots of options: cellophane or paper goodie bags, plastic treat cups, fabric pouches and cardstock boxes. None is best at everything; it depends on the occasion, guest age and how much you want the favor to look like part of the decor. This comparison helps you decide, with the price, size and timing of our personalized box so you can compare with real numbers.",
     sections: [

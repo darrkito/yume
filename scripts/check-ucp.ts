@@ -7,8 +7,8 @@ const lines = linesFromBody({ line_items: [{ item: { id: "stickers-vinil-imperme
 const s = checkoutSession(lines, "es");
 assert.equal(s.status, "requires_escalation");
 assert.equal(s.currency, "MXN");
-assert.equal(s.line_items[0].item.price, 58250); // $582.50 in cents
-assert.deepEqual(s.totals, [{ type: "subtotal", amount: 86250 }, { type: "total", amount: 86250 }]);
+assert.equal(s.line_items[0].item.price, 75800); // $758.00 in cents
+assert.deepEqual(s.totals, [{ type: "subtotal", amount: 103800 }, { type: "total", amount: 103800 }]);
 assert.ok(s.continue_url?.startsWith("https://studioyume.mx/carrito?add="));
 assert.deepEqual(linesFromId(s.id), lines); // GET rebuilds the same session
 assert.equal(checkoutSession(lines, "es", { canceled: true }).continue_url, undefined);

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { MessageCircle } from "lucide-react";
-import { hasVariants, hasWholesale, productDisplayPrice, tieredPrice, type Product } from "@/content/products";
+import { hasVariants, hasWholesale, productDisplayPrice, firstRate, type Product } from "@/content/products";
 import { productsEn } from "@/content/products.en";
 import { ProductVisual } from "@/components/ProductVisual";
 import { AddToCartButton } from "@/components/AddToCartButton";
@@ -62,8 +62,8 @@ export function ProductCard({
         {tiers && (
           <p className="mt-1 text-xs leading-relaxed text-ink-soft">
             {hasWholesale(tiers)
-              ? t.cardTier.replace("{qty}", String(tiers.discountQty)).replace("{price}", formatMXN(tieredPrice(tiers, tiers.discountQty)))
-              : t.cardFlat.replace("{unit}", (product.lineOptions ? t.from : "") + formatMXN(tiers.rate)).replace("{min}", String(tiers.baseQty))}
+              ? t.cardTier.replace("{qty}", String(tiers.brackets[1].from)).replace("{unit}", formatMXN(tiers.brackets[1].rate))
+              : t.cardFlat.replace("{unit}", (product.lineOptions ? t.from : "") + formatMXN(firstRate(tiers))).replace("{min}", String(tiers.baseQty))}
           </p>
         )}
         {!product.quickBuy && (

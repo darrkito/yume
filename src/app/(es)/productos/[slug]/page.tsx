@@ -19,12 +19,12 @@ import { ProductPriceTable } from "@/components/ProductPriceTable";
 import { stickerItems } from "@/content/gallery";
 import { hreflangFor } from "@/lib/i18n";
 
-// The price box (ProductPurchase) already states the first-100 / wholesale rule;
+// The price box (ProductPurchase) already states the graduated bracket rule;
 // skip it in the spec grid and bullets so it is not repeated four times.
-const TIER_RESTATEMENT = /primeras 100|first 100|precio mayoreo|wholesale price|más de 100|over 100/i;
+const TIER_RESTATEMENT = /primeras 100|first 100|precio mayoreo|wholesale price|desde la pieza 80|from piece 80/i;
 
 export function generateStaticParams() {
-  return products.map((p) => ({ slug: p.slug }));
+  return products.filter((p) => p.slug !== "tatuajes-temporales-personalizados").map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
