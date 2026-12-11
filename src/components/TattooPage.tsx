@@ -6,6 +6,12 @@ import { waLink } from "@/content/site";
 import { breadcrumbSchema, productPageSchema } from "@/lib/seo";
 import { getProduct } from "@/content/products";
 import { getProductTranslation } from "@/content/products.en";
+import { ProductMedia } from "@/components/ProductMedia";
+import { ProductDetails } from "@/components/ProductDetails";
+import { ShareButton } from "@/components/ShareButton";
+import { LocalPickup } from "@/components/LocalPickup";
+import { RelatedProducts } from "@/components/RelatedProducts";
+import { FaqQuestion } from "@/components/FaqAccordion";
 import { ProductPurchase } from "@/components/ProductPurchase";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { ZoomPhotos } from "@/components/ZoomPhotos";
@@ -16,11 +22,11 @@ const COPY = {
   es: {
     path: "/productos/tatuajes-temporales-personalizados",
     home: "Inicio",
-    products: "Productos",
+    products: "Tienda",
     productsHref: "/productos",
     h1: "Tatuajes temporales personalizados en Guadalajara",
     intro:
-      "Tatuajes temporales con tu logo o diseño, hechos a la medida para eventos, activaciones de marca, bodas y fiestas. Los producimos en Guadalajara y los enviamos a todo México.",
+      "Tatuajes temporales de 5 x 5 cm con tu logo o diseño, hechos a la medida para eventos, activaciones de marca, bodas y fiestas. Los producimos en Guadalajara y los enviamos a todo México. ¿Necesitas otra medida? La cotizamos por WhatsApp.",
     specsTitle: "Lo esencial",
     specs: [
       ["Tamaño", "5 x 5 cm en la tienda en línea. ¿Otra medida? La cotizamos por WhatsApp"],
@@ -29,7 +35,7 @@ const COPY = {
       ["Dónde se aplican", "Brazo, muñeca, mano, cuello y pierna (fotos reales abajo). No en ojos ni sobre piel lastimada"],
       ["Edad", "El fabricante no marca edad mínima. En menores, con supervisión de un adulto y una prueba previa en un área pequeña"],
       ["Producción", `2-3 días hábiles después de aprobar tu prueba digital. ${EVENT_LEAD.es}`],
-      ["Precio y mínimo", "Desde $7.50 c/u, mínimo 40 piezas. El precio por pieza baja desde la pieza 200, 1,000, 1,500 y 3,000"],
+      ["Precio y mínimo", "Desde $7.50 c/u, mínimo 40 piezas. El precio por pieza baja desde la pieza 200, 501, 1,000, 1,500 y 3,000"],
       ["Prueba digital", "Antes de producir, con hasta 2 rondas de ajustes"],
     ],
     stepsTitle: "Cómo pedirlos",
@@ -68,7 +74,7 @@ const COPY = {
       ["¿Tienen certificaciones dermatológicas?", "El fabricante del papel no publica certificaciones dermatológicas ni de normas específicas. Si tu evento o marca las necesita, escríbenos antes de cotizar para revisarlo."],
       ["¿Cómo se quitan?", "Con aceite corporal, crema o alcohol, frotando suavemente. También se van solos con el paso de los días."],
       ["¿De qué tamaño pueden ser?", "En línea vendemos 5 x 5 cm. Para otra medida, escríbenos por WhatsApp."],
-      ["¿Cuánto cuestan y cuál es el pedido mínimo?", "Mínimo 40 piezas de 5 x 5 cm. Las piezas 1-199 cuestan $7.50 c/u, 200-999 $6.20, 1,000-1,499 $5.50, 1,500-2,999 $5.00 y desde la 3,000 $4.50. Cada pieza paga la tarifa de su rango. Otras medidas se cotizan por WhatsApp."],
+      ["¿Cuánto cuestan y cuál es el pedido mínimo?", "Mínimo 40 piezas de 5 x 5 cm. Las piezas 1-199 cuestan $7.50 c/u, 200-500 $7.00, 501-999 $6.50, 1,000-1,499 $5.50, 1,500-2,999 $5.00 y desde la 3,000 $4.50. Cada pieza paga la tarifa de su rango. Otras medidas se cotizan por WhatsApp."],
       ["¿Cuánto tardan?", `La producción toma 2-3 días hábiles después de aprobar la prueba digital, más el envío a tu ciudad o la recolección en Casa Blanca. ${EVENT_LEAD.es}`],
     ],
     cta: "¿Otro tamaño? Cotízalo por WhatsApp",
@@ -84,11 +90,11 @@ const COPY = {
   en: {
     path: "/en/products/custom-temporary-tattoos",
     home: "Home",
-    products: "Products",
+    products: "Shop",
     productsHref: "/en/products",
     h1: "Custom temporary tattoos in Guadalajara",
     intro:
-      "Temporary tattoos with your logo or design, made to order for events, brand activations, weddings, and parties. We produce them in Guadalajara and ship across Mexico.",
+      "Temporary tattoos in 5 x 5 cm with your logo or design, made to order for events, brand activations, weddings, and parties. We produce them in Guadalajara and ship across Mexico. Need another size? We quote it on WhatsApp.",
     specsTitle: "The essentials",
     specs: [
       ["Size", "5 x 5 cm in the online store. Another size? We quote it on WhatsApp"],
@@ -97,7 +103,7 @@ const COPY = {
       ["Where to apply", "Arm, wrist, hand, neck, and leg (real photos below). Not on eyes or broken skin"],
       ["Age", "The maker gives no minimum age. For children, an adult should supervise and do a small patch test first"],
       ["Production", `2-3 business days after you approve your digital proof. ${EVENT_LEAD.en}`],
-      ["Price and minimum", "From $7.50 each, minimum 40 pieces. The per-piece rate drops from piece 200, 1,000, 1,500 and 3,000"],
+      ["Price and minimum", "From $7.50 each, minimum 40 pieces. The per-piece rate drops from piece 200, 501, 1,000, 1,500 and 3,000"],
       ["Digital proof", "Before production, with up to 2 rounds of adjustments"],
     ],
     stepsTitle: "How to order",
@@ -136,7 +142,7 @@ const COPY = {
       ["Do they have dermatological certifications?", "The paper maker does not publish dermatological or specific standards certifications. If your event or brand needs them, message us before quoting so we can check."],
       ["How do you remove them?", "With body oil, lotion, or rubbing alcohol, rubbing gently. They also fade on their own over a few days."],
       ["What sizes are available?", "We sell 5 x 5 cm online. For another size, message us on WhatsApp."],
-      ["How much do they cost and what is the minimum order?", "Minimum 40 pieces of 5 x 5 cm. Pieces 1-199 are $7.50 each, 200-999 $6.20, 1,000-1,499 $5.50, 1,500-2,999 $5.00 and 3,000 onward $4.50. Each piece pays its bracket rate. Other sizes are quoted on WhatsApp."],
+      ["How much do they cost and what is the minimum order?", "Minimum 40 pieces of 5 x 5 cm. Pieces 1-199 are $7.50 each, 200-500 $7.00, 501-999 $6.50, 1,000-1,499 $5.50, 1,500-2,999 $5.00 and 3,000 onward $4.50. Each piece pays its bracket rate. Other sizes are quoted on WhatsApp."],
       ["How long do they take?", `Production takes 2-3 business days after digital proof approval, plus shipping to your city or pickup at Casa Blanca. ${EVENT_LEAD.en}`],
     ],
     cta: "Another size? Get a quote on WhatsApp",
@@ -150,7 +156,6 @@ const COPY = {
   },
 };
 
-const HERO = "tatuaje-sin-cara-estampilla";
 const SKIN = ["tatuaje-chococat", "tatuaje-cumpleanos-detalle", "tatuaje-haku-estampilla", "tatuaje-sprigatito", "tatuaje-hello-kitty-oso", "tatuaje-howl-estampilla", "tatuaje-ponyo-estampilla", "tatuajes-tarjeta-instrucciones"];
 const PHOTOS = ["tatuaje-pareja-antebrazo", "tatuaje-parejas-recortes", "tatuaje-cumpleanos-tarjeta"];
 
@@ -158,7 +163,6 @@ export function TattooPage({ lang }: { lang: Lang }) {
   const c = COPY[lang];
   const all = lang === "en" ? getGalleryItemsEn().filter((i) => i.type === "tattoo") : tattooItems;
   const pick = (slugs: string[]) => slugs.flatMap((s) => all.find((i) => i.slug === s) ?? []);
-  const hero = pick([HERO])[0];
   const skin = pick(SKIN);
   const photos = pick(PHOTOS);
   const product = getProduct("tatuajes-temporales-personalizados")!;
@@ -178,95 +182,106 @@ export function TattooPage({ lang }: { lang: Lang }) {
     mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
   };
   return (
-    <section className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
-      <div className="grid items-center gap-8 sm:grid-cols-[1fr_15rem]">
+    <section className="mx-auto max-w-5xl px-6 pb-20 pt-8 sm:pb-24 sm:pt-16">
+      <nav aria-label="Breadcrumb" className="mb-4 text-xs text-ink-soft sm:mb-10">
+        <Link href={lang === "en" ? "/en" : "/"} className="inline-flex min-h-11 items-center hover:text-brand transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+          {c.home}
+        </Link>
+        {" / "}
+        <Link href={c.productsHref} className="inline-flex min-h-11 items-center hover:text-brand transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+          {c.products}
+        </Link>
+        {" / "}
+        <span className="text-ink">{translated.name}</span>
+      </nav>
+
+      <div className="grid gap-8 sm:gap-14 sm:grid-cols-2 sm:items-start">
+        <div className="sm:sticky sm:top-24 sm:self-start">
+          <ProductMedia product={product} photos={skin.slice(0, 3).map((i) => ({ src: i.image, width: i.width, height: i.height, alt: i.alt }))} badge={product.isNew ? (lang === "en" ? "New" : "Nuevo") : undefined} thumbLabel={lang === "en" ? "Product photos" : "Fotos del producto"} />
+        </div>
         <div>
-          <h1 className="animate-fade-up font-display text-4xl text-ink sm:text-5xl text-balance">{c.h1}</h1>
-          <p className="animate-fade-up animate-fade-up-2 mt-4 max-w-xl text-sm leading-relaxed text-ink-soft">{c.intro}</p>
-          <div className="mt-8"><ProductPurchase product={product} lang={lang} /></div>
+          <div className="flex items-center justify-between gap-3">
+            <p className="animate-fade-up text-xs font-semibold text-brand">{translated.category}</p>
+            <ShareButton name={translated.name} />
+          </div>
+          <h1 className="animate-fade-up animate-fade-up-1 mt-3 font-display text-3xl text-ink sm:text-4xl">{c.h1}</h1>
+          <ProductPurchase product={product} lang={lang} />
           <a href={waLink(c.wa)} target="_blank" rel="noopener noreferrer" className="btn-soft mt-4 gap-2">
             <WhatsAppIcon size={20} />
             {c.cta}
           </a>
+          <ProductDetails title={lang === "en" ? "Product details" : "Detalles del producto"}>
+            <p className="mt-4 sm:mt-6 max-w-[65ch] text-sm leading-relaxed text-ink-soft">{c.intro}</p>
+            <dl className="mt-8 grid grid-cols-2 gap-4 border-y border-line py-6 text-sm">
+              {c.specs.map(([k, v]) => (
+                <div key={k}>
+                  <dt className="text-xs text-ink-soft">{k}</dt>
+                  <dd className="mt-1 font-medium text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </ProductDetails>
         </div>
-        {hero && (
-          <div className="mx-auto w-full max-w-60 sm:max-w-none">
-            <ZoomPhotos photos={[hero]} lang={lang} listClassName="" tileClassName="aspect-[3/4] rounded-2xl border border-line bg-paper-raised" sizes="240px" priority />
-          </div>
-        )}
       </div>
 
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.usesTitle}</h2>
-      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-        {c.uses.map(([name, text]) => (
-          <li key={name} className="rounded-xl border border-line bg-paper-raised p-4">
-            <h3 className="text-sm font-semibold text-ink">{name}</h3>
-            <p className="mt-1 text-sm leading-relaxed text-ink-soft">{text}</p>
-          </li>
-        ))}
-      </ul>
-
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.galleryTitle}</h2>
-      <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">{c.galleryBody}</p>
-      <div className="mt-6">
-        <ZoomPhotos photos={skin} lang={lang} listClassName="grid grid-cols-2 gap-3 sm:grid-cols-4" tileClassName="aspect-[3/4] rounded-xl border border-line bg-paper-raised" sizes="(min-width: 768px) 170px, 47vw" />
+      <div className="mt-20 border-t border-line pt-14">
+        <h2 className="font-display text-2xl text-ink">{c.usesTitle}</h2>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          {c.uses.map(([name, text]) => (
+            <li key={name} className="rounded-xl border border-line bg-paper-raised p-4">
+              <h3 className="text-sm font-semibold text-ink">{name}</h3>
+              <p className="mt-1 text-sm leading-relaxed text-ink-soft">{text}</p>
+            </li>
+          ))}
+        </ul>
       </div>
 
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.photosTitle}</h2>
-      <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">{c.photosBody}</p>
-      <div className="mt-6">
-        <ZoomPhotos photos={photos} lang={lang} listClassName="grid gap-3 sm:grid-cols-3" tileClassName="aspect-[3/2] rounded-xl border border-line bg-paper-raised" sizes="(min-width: 768px) 230px, 94vw" />
-      </div>
-      <Link href={lang === "en" ? "/en/gallery" : "/galeria"} className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-brand transition-colors hover:text-brand-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
-        {c.galleryAll} →
-      </Link>
-
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.specsTitle}</h2>
-      <dl className="mt-4 divide-y divide-line border-y border-line text-sm">
-        {c.specs.map(([k, v]) => (
-          <div key={k} className="grid grid-cols-[9rem_1fr] gap-4 py-3">
-            <dt className="text-ink-soft">{k}</dt>
-            <dd className="text-ink">{v}</dd>
-          </div>
-        ))}
-      </dl>
-
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.stepsTitle}</h2>
-      <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-ink-soft">
-        {c.steps.map((s) => (
-          <li key={s}>{s}</li>
-        ))}
-      </ol>
-
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.careTitle}</h2>
-      <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-ink-soft">
-        {c.care.map((s) => (
-          <li key={s}>{s}</li>
-        ))}
-      </ol>
-      <p className="mt-3 text-sm leading-relaxed text-ink-soft">{c.careRemove}</p>
-
-      <h2 className="mt-14 font-display text-2xl text-ink">{c.faqTitle}</h2>
-      <div className="mt-4 space-y-5">
-        {c.faq.map(([q, a]) => (
-          <div key={q}>
-            <h3 className="text-sm font-semibold text-ink">{q}</h3>
-            <p className="mt-1 text-sm leading-relaxed text-ink-soft">{a}</p>
-          </div>
-        ))}
+      <div className="mt-20 border-t border-line pt-14">
+        <h2 className="font-display text-2xl text-ink">{c.galleryTitle}</h2>
+        <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">{c.galleryBody}</p>
+        <div className="mt-6">
+          <ZoomPhotos photos={skin.slice(3)} lang={lang} listClassName="grid grid-cols-2 gap-3 sm:grid-cols-5" tileClassName="aspect-[3/4] rounded-xl border border-line bg-paper-raised" sizes="(min-width: 768px) 170px, 47vw" />
+        </div>
+        <h2 className="mt-14 font-display text-2xl text-ink">{c.photosTitle}</h2>
+        <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">{c.photosBody}</p>
+        <div className="mt-6">
+          <ZoomPhotos photos={photos} lang={lang} listClassName="grid gap-3 sm:grid-cols-3" tileClassName="aspect-[3/2] rounded-xl border border-line bg-paper-raised" sizes="(min-width: 768px) 230px, 94vw" />
+        </div>
+        <Link href={lang === "en" ? "/en/gallery" : "/galeria"} className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-brand transition-colors hover:text-brand-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+          {c.galleryAll} →
+        </Link>
       </div>
 
+      <div className="mt-20 border-t border-line pt-14">
+        <h2 className="font-display text-2xl text-ink">{c.stepsTitle}</h2>
+        <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-ink-soft">
+          {c.steps.map((s) => <li key={s}>{s}</li>)}
+        </ol>
+      </div>
+      <div className="mt-20 border-t border-line pt-14">
+        <h2 className="font-display text-2xl text-ink">{c.careTitle}</h2>
+        <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-ink-soft">
+          {c.care.map((s) => <li key={s}>{s}</li>)}
+        </ol>
+        <p className="mt-3 text-sm leading-relaxed text-ink-soft">{c.careRemove}</p>
+      </div>
+
+      <LocalPickup lang={lang} />
+      <RelatedProducts excludeSlugs={[product.slug]} lang={lang} />
+      <div className="mt-20 border-t border-line pt-14">
+        <h2 className="font-display text-2xl text-ink">{c.faqTitle}</h2>
+        <div className="mt-4 max-w-2xl divide-y divide-line border-y border-line">
+          {c.faq.map(([q, a]) => <FaqQuestion key={q} item={{ q, a }} />)}
+        </div>
+      </div>
       <h2 className="mt-14 font-display text-2xl text-ink">{c.moreTitle}</h2>
       <ul className="mt-3 space-y-2 text-sm">
         {c.more.map(([label, href]) => (
           <li key={href}>
-            <Link href={href} className="text-brand underline-offset-4 hover:underline">
-              {label}
-            </Link>
+            <Link href={href} className="text-brand underline-offset-4 hover:underline">{label}</Link>
           </li>
         ))}
       </ul>
-
       <ShopCta lang={lang} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
