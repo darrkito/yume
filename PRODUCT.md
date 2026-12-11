@@ -31,7 +31,7 @@ Orders are placed either through the website (cart + Mercado Pago checkout, Chec
 
 - Real Next.js e-commerce site, not a mockup: Mercado Pago payments (Checkout Pro + Bricks), Supabase order storage, real webhook-verified payment confirmation, transactional emails.
 - Fully bilingual (ES canonical, EN at real translated slugs under `/en`), not a machine-translated mirror.
-- **Sales priority (owner, 2026-09-30)**: stickers de vinil, stickers de logo, tatuajes temporales, placa NFC, stand NFC, recetarios al final. Tatuajes temporales are **quote-only** (no catalog entry, no price, WhatsApp only).
+- **Sales priority (owner, 2026-09-30)**: stickers de vinil, stickers de logo, tatuajes temporales, placa NFC, stand NFC, recetarios al final. Tatuajes temporales 5 x 5 cm are buyable online since 2026-12-10 (min 40, graduated brackets in `TATTOO_TIERS`); other sizes WhatsApp.
 - **WhatsApp quoting is a co-primary conversion goal** next to online purchase: the products are personalized, so a chat is often the sale.
 - **Delivery promise**: the clock starts at **proof approval** (3-5 business days production + 2-5 shipping; Casa Blanca pickup = production + 1 business day). No countdown, no proof-turnaround-hours claim until the owner gives a real number.
 - **Deliberately not shown**: meses sin intereses (not offered on the Mercado Pago account), reviews/ratings/counters (none exist; the review pipeline waits for a Google reviews link), gift note, postal-code autofill.
