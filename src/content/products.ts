@@ -174,7 +174,7 @@ const VINYL_TIERS = VINYL_SIZES.chico;
 const vinylStickerVariants = buildTieredVariants(VINYL_TIERS, 10);
 const VINYL_BASE_PRICE = tieredPrice(VINYL_TIERS, VINYL_TIERS.baseQty);
 
-export const TATTOO_TIERS: TierPricing = { baseQty: 40, stepQty: 10, brackets: [{ from: 1, rate: 7.5 }, { from: 200, rate: 7 }, { from: 501, rate: 6.5 }, { from: 1000, rate: 5.5 }, { from: 1500, rate: 5 }, { from: 3000, rate: 4.5 }] };
+export const TATTOO_TIERS: TierPricing = { baseQty: 40, stepQty: 10, brackets: [{ from: 1, rate: 7.5 }, { from: 200, rate: 7 }, { from: 501, rate: 6.5 }, { from: 801, rate: 6 }, { from: 1000, rate: 5.5 }, { from: 1500, rate: 5 }, { from: 3000, rate: 4.5 }] };
 
 // Dulceros: $75 por pieza, mínimo 10 piezas, mismo precio a cualquier cantidad.
 const DULCERO_TIERS: TierPricing = { baseQty: 10, stepQty: 1, brackets: [{ from: 1, rate: 75 }] };
